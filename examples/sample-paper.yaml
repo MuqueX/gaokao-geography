@@ -1,0 +1,61 @@
+# 结构示例（非真题）
+# 本文件仅演示字段如何填写，所有文字均为占位说明，不代表任何真实试题。
+# 真实录入请复制 templates/paper.yaml 到 data/<年份>/<卷别>.yaml。
+
+meta:
+  year: 2024
+  paper: 示例卷（非真题）
+  region: 全国
+  province: []
+  subject: 地理
+  exam_type: 普通高考
+  total_score: 100
+  source:
+    name: 示例来源（占位，非真实出处）
+    url: ""
+    accessed: 2026-11-28
+  completeness: partial
+  notes: 仅用于展示数据结构
+
+sections:
+  - name: 选择题
+    questions:
+      - id: "1"
+        type: 单项选择题
+        score: 4
+        stem: |
+          【结构示例·非真题】此处粘贴题干原文。
+        options:
+          - A. 【示例】选项 A
+          - B. 【示例】选项 B
+          - C. 【示例】选项 C
+          - D. 【示例】选项 D
+        answer: B
+        analysis: |
+          【结构示例·非真题】此处粘贴来源可查证的解析。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: false
+
+  - name: 综合题
+    questions:
+      - id: "36"
+        type: 综合题
+        score: 24
+        stem: |
+          【结构示例·非真题】此处粘贴综合题题干与材料。
+        sub_questions:
+          - id: "36(1)"
+            type: 简答题
+            score: 6
+            stem: |
+              【结构示例·非真题】此处粘贴小问题干。
+            answer: |
+              【结构示例·非真题】此处粘贴参考答案。
+            analysis: |
+              【结构示例·非真题】此处粘贴解析。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            verified: false

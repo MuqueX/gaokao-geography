@@ -1,0 +1,63 @@
+# 高考试卷数据模板
+# 用法：cp templates/paper.yaml data/<年份>/<卷别>.yaml，然后逐项填写。
+# 字段说明见 docs/DATA_SPEC.md；录入前请阅读 CONTRIBUTING.md。
+# 注意：凡不能从权威来源核实的文本，一律留空并用 rubric_status 标明状态，禁止编造。
+
+meta:
+  year: 2024                # 四位年份，必须与所在目录一致
+  paper: 全国甲卷            # 卷别名称，如 全国甲卷 / 新课标卷 / 北京卷
+  region: 全国               # 全国 / 具体省区市（如 江苏、北京）
+  province: []              # 若为多省共用卷，可列出使用省份；全国卷留空
+  subject: 地理
+  exam_type: 普通高考        # 普通高考 / 新高考 / 学业水平考试
+  total_score: 100          # 若官方有明确满分，填写；不确定则删除该行
+  source:
+    name: ""                # 来源名称，如 教育部教育考试院
+    url: ""                 # 可公开访问的来源链接；无则留空并在 notes 说明
+    accessed: 2026-11-28    # 你核对该来源的日期
+  completeness: partial     # full：题目与答案解析均已收全；partial：仍在补充
+  notes: ""                 # 采集说明、缺漏说明、版本差异等
+
+sections:
+  - name: 选择题
+    questions:
+      - id: "1"
+        type: 单项选择题
+        score: 4
+        stem: |
+          （在此粘贴题干原文，保留换行与材料）
+        options:
+          - A. 
+          - B. 
+          - C. 
+          - D. 
+        answer: ""          # 参考答案（如 B）
+        analysis: |
+          （解析原文或来源可查证的解析）
+        rubric: null        # 选择题一般无评分细则
+        rubric_source: null
+        rubric_status: not_applicable   # found / not_found / pending / not_applicable
+        verified: false     # 是否已对照权威来源逐字核对
+
+  - name: 综合题
+    questions:
+      - id: "36"
+        type: 综合题
+        score: 24
+        stem: |
+          （在此粘贴题干与材料）
+        sub_questions:
+          - id: "36(1)"
+            type: 简答题
+            score: 6
+            stem: |
+              （小问题干）
+            answer: |
+              （参考答案）
+            analysis: |
+              （解析）
+            rubric: |
+              （官方评分细则原文，含分值分配与给分点）
+            rubric_source: 教育部教育考试院《试题分析》  # 必须填写，找不到则 rubric 置 null
+            rubric_status: found    # found / not_found / pending
+            verified: false
