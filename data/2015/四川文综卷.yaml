@@ -1,0 +1,376 @@
+meta:
+  year: 2015
+  paper: 四川文综卷
+  region: 四川
+  subject: 地理
+  exam_type: 普通高考
+  total_score: 100
+  source:
+    name: 掌上高考（中国教育在线）静态PDF
+    url: https://static-gkcx.gaokao.cn/upload/zhenti/20230324/1679629650_9582.pdf
+    accessed: 2026-11-29
+  completeness: full
+  notes: |
+    仅收录 2015 年四川卷文科综合中的地理部分（第 1～12 题、13～14 题）。
+    选择题 48 分（12 题×4 分）+ 非选择题 52 分（13 题 30 分、14 题 22 分），满分 100 分。
+    题干、题号、分值以 static-gkcx.gaokao.cn 文综原卷 PDF 为准，微信公众号「高中地理知识」版逐题核对一致。
+    参考答案与逐点分值来自微信公众号解析版，并经 ytowin.com、diyifanwen.net 复核；为网络整理版、非四川省考试院原件。
+    原始文件与页面图见 papers/2015/四川文综卷/。
+
+verification:
+  method: dual_domain
+  status: verified
+  checked_at: 2026-11-29
+  rule: 两个不同注册域名来源的同名试卷，题干、题号、选项与分值逐题一致，即判定试卷真实；答案另行多源比对。
+  sources:
+    - domain: gaokao.cn
+      title: 2015年普通高等学校招生全国统一考试(四川卷)文科综合
+      url: https://static-gkcx.gaokao.cn/upload/zhenti/20230324/1679629650_9582.pdf
+      format: PDF 文字版
+      used_for: 题干、题号、选项、分值、图
+    - domain: mp.weixin.qq.com
+      title: 【高考真题】2015年四川卷（文综地理部分）
+      url: http://mp.weixin.qq.com/s?__biz=MzAxODU4NDgwNw==&mid=2454198924&idx=2&sn=ba739585d4576ed11f3dc19b92a32f5b
+      format: 网页文字版（含答案与逐点分值）
+      used_for: 题干复核、参考答案、评分参考
+    - domain: ytowin.com
+      title: 2015年高考四川卷(地理)-影响工业区位的因素
+      url: https://news.ytowin.com/2016/531/14/46716d8d69e25.html
+      format: 网页文字版
+      used_for: 第 14 题逐点分值复核
+    - domain: renrendoc.com
+      title: 2015 年普通高等学校招生全国统一考试(四川卷) 文科综合 地理
+      url: https://www.renrendoc.com/paper/404016375.html
+      format: 网页预览
+      used_for: 第 13 题答案与分值复核
+  question_text: 逐题一致（gaokao.cn 原卷 PDF、微信公众号版、人人文库版）
+  answer_key: 1 A、2 B、3 D、4 D、5 C、6 B、7 D、8 A、9 C、10 B、11 D、12 C
+  discrepancies: |
+    各来源题干、题号、选项与分值一致，未发现实质冲突。
+    原卷 PDF 第 9～10 题表格中 NO3-、PO43- 的下标在文字提取时丢失，本库按学科网解析版写法还原为 NO3-、PO43-。
+  rubric_note: |
+    未检索到四川省考试院官方《试题分析》评分细则原件。
+    微信公众号「高中地理知识」解析版、ytowin.com、diyifanwen.net 对 13、14 题逐点列出分值（如「比航空运输费用低(2分)」），
+    按二手来源规则标 rubric_status: found，rubric_source 注明二手；非官方原件。
+
+sections:
+  - name: 选择题
+    note: 本题共 12 小题，每小题 4 分，共 48 分。在每题给出的四个选项中，只有一项是最符合题目要求的。
+    materials:
+      M1: |
+        2013 年 4 月 5 日，我国帆船手驾驶“青岛号”帆船荣归青岛港，实现了中国人首次单人不间断环球航行。图 1 为此次航行的航线图。据此完成 1～2 题。
+      M2: |
+        雾是悬浮在近地面空气中的大量微小水滴凝成冰晶。图 2 为“中国年平均雾日空间分布图”。据此完成 3～4 题。
+      M3: |
+        图 3 反映我国某城市某工作日 0:00 时和 10:00 时的人口集聚状况，该图由手机定位功能获取的人口移动数据制作而成。读图完成 5～6 题。
+      M4: |
+        图 4 为北半球某平原城市冬季等温线分布图。读图完成 7～8 题。
+      M5: |
+        农业化肥使用会增加河水中的 NO3-，工业废水和生活污水排放会增加河水中的 PO43-。下表为亚马孙河、密西西比河、长江、黄河四条河流中的 NO3- 和 PO43- 浓度数据。读表完成 9～10 题。
+      M6: |
+        贝加尔湖湖面每年 1～5 月封冻，冰厚可达 90 厘米。图 5 为贝加尔湖地区等高线图。据此完成 11～12 题。
+    questions:
+      - id: "1"
+        type: 单项选择题
+        score: 4
+        material_ref: M1
+        stem: 此次航行中，最能利用盛行风和洋流的航程是
+        options: ["A. 南美洲以南→非洲以南", "B. 非洲以南→南海", "C. 南海→台湾海峡", "D. 台湾海峡→青岛"]
+        answer: A
+        analysis: 南美洲以南至非洲以南航段常年受西风与西风漂流影响，顺风顺流，最充分利用盛行风和洋流。
+        figures:
+          - id: "图1"
+            image: papers/2015/四川文综卷/pages/page-01.png
+            note: “青岛号”环球航行航线图，见该页
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "2"
+        type: 单项选择题
+        score: 4
+        material_ref: M1
+        stem: 帆船返回青岛港当日，青岛
+        options: ["A. 日出东南方向", "B. 于地方时 6 时前日出", "C. 昼长较广州短", "D. 正午物影较春分日长"]
+        answer: B
+        analysis: 4 月 5 日太阳直射北半球，青岛昼长夜短，地方时 6 时前日出；日出东北，昼长较广州长，正午物影较春分日短。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "3"
+        type: 单项选择题
+        score: 4
+        material_ref: M2
+        stem: 下列地区中，年平均雾日最少的是
+        options: ["A. 福建沿海", "B. 黄海沿岸", "C. 准噶尔盆地", "D. 柴达木盆地"]
+        answer: D
+        analysis: 据图 2 图例，柴达木盆地年平均雾日最少。
+        figures:
+          - id: "图2"
+            image: papers/2015/四川文综卷/pages/page-01.png
+            note: 中国年平均雾日空间分布图，见该页
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "4"
+        type: 单项选择题
+        score: 4
+        material_ref: M2
+        stem: 与四川盆地内秋、冬季节多雾直接相关的是
+        options:
+          - "A. 秦岭阻挡冷空气南下"
+          - "B. 气流受地形阻挡抬升"
+          - "C. 受暖湿的东南季风影响明显"
+          - "D. 晴朗的夜间地面辐射冷却强"
+        answer: D
+        analysis: 四川盆地秋冬晴天多，晴朗夜间地面辐射冷却强，近地面水汽易凝结成雾。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "5"
+        type: 单项选择题
+        score: 4
+        material_ref: M3
+        stem: 按城市功能分区，甲地带应为
+        options: ["A. 行政区", "B. 商务区", "C. 住宅区", "D. 工业区"]
+        answer: C
+        analysis: 甲地带 0:00 人口密度大、10:00 人口密度小，符合住宅区昼夜人口变化特征。
+        figures:
+          - id: "图3"
+            image: papers/2015/四川文综卷/pages/page-02.png
+            note: 某工作日 0:00 与 10:00 人口集聚状况图，见该页
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "6"
+        type: 单项选择题
+        score: 4
+        material_ref: M3
+        stem: 根据城市地域结构推断，该城市位于
+        options: ["A. 丘陵地区", "B. 平原地区", "C. 山地地区", "D. 沟谷地区"]
+        answer: B
+        analysis: 该城市地域形态呈团块状、道路网格状、同心圆向外延展，符合平原城市布局特点。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "7"
+        type: 单项选择题
+        score: 4
+        material_ref: M4
+        stem: 该城市可能位于
+        options:
+          - "A. 回归线附近大陆西岸"
+          - "B. 40°N 附近大陆西岸"
+          - "C. 回归线附近大陆东岸"
+          - "D. 40°N 附近大陆东岸"
+        answer: D
+        analysis: 图示城市冬季气温低于 0℃，排除回归线附近；40°N 大陆西岸冬季温和，故为 40°N 大陆东岸。
+        figures:
+          - id: "图4"
+            image: papers/2015/四川文综卷/pages/page-02.png
+            note: 北半球某平原城市冬季等温线分布图，见该页
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "8"
+        type: 单项选择题
+        score: 4
+        material_ref: M4
+        stem: 市中心与郊区的气温差异导致市中心
+        options:
+          - "A. 降水的可能性较郊区大"
+          - "B. 降雪的可能性较郊区大"
+          - "C. 大气污染物不易扩散至郊区"
+          - "D. 不易受郊区燃烧秸秆烟雾的影响"
+        answer: A
+        analysis: 热岛效应使市中心气流上升，水汽易冷却凝结，降水可能性大于郊区。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "9"
+        type: 单项选择题
+        score: 4
+        material_ref: M5
+        stem: 表中代表亚马孙河的序号是
+        options: ["A. ①", "B. ②", "C. ③", "D. ④"]
+        answer: C
+        analysis: 亚马孙河流域人烟稀少、工农业活动少，NO3- 与 PO43- 浓度最低，对应③。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "10"
+        type: 单项选择题
+        score: 4
+        material_ref: M5
+        stem: 若只考虑河流补给，黄河中游河水流经下游，NO3- 和 PO43- 的浓度
+        options:
+          - "A. 均显著增加"
+          - "B. 均不会增加"
+          - "C. NO3- 减少，PO43- 增加"
+          - "D. NO3- 增加，PO43- 减少"
+        answer: B
+        analysis: 黄河下游为地上河，两岸地表径流难以汇入，若只考虑河流补给，两种离子浓度均不会增加。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "11"
+        type: 单项选择题
+        score: 4
+        material_ref: M6
+        stem: 贝加尔湖
+        options:
+          - "A. 结冰主要原因是海拔高"
+          - "B. 湖面中心结冰早于边缘"
+          - "C. 位于山谷导致冰层深厚"
+          - "D. 北部的封冻期长于南部"
+        answer: D
+        analysis: 贝加尔湖南北狭长，北部纬度高、气温低，封冻期长于南部。
+        figures:
+          - id: "图5"
+            image: papers/2015/四川文综卷/pages/page-03.png
+            note: 贝加尔湖地区等高线图，见该页
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "12"
+        type: 单项选择题
+        score: 4
+        material_ref: M6
+        stem: 贝加尔湖对湖区环境的影响是
+        options:
+          - "A. 结冰时使气温降低"
+          - "B. 融冰时使气温升高"
+          - "C. 减小了气温年较差"
+          - "D. 冰层增加空气湿度"
+        answer: C
+        analysis: 结冰放热减轻冬季严寒，融冰吸热减轻夏季炎热，起到调节气候、减小气温年较差的作用。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+  - name: 非选择题
+    note: 第 13～14 题为必考题，共 52 分。
+    questions:
+      - id: "13"
+        type: 综合题
+        score: 30
+        material: |
+          材料一：“蓉欧快铁”货运直达列车于 2013 年 4 月 26 日开始运行。“快铁”线路西端的欧洲中部地区有世界著名的传统工业区，钢铁、汽车制造工业历史悠久；东端的成都平原地区有国家级高新技术产业开发区，电子工业、汽车工业发展较快。两端广阔的货物集散区域经济互补性强。
+          材料二：“蓉欧快铁”运行线路图（图 6），甲区域等高线地形图（图 7）。
+        stem: 阅读材料，回答下列问题。
+        figures:
+          - id: "图6"
+            image: papers/2015/四川文综卷/pages/page-03.png
+            note: “蓉欧快铁”运行线路图，见该页
+          - id: "图7"
+            image: papers/2015/四川文综卷/pages/page-03.png
+            note: 甲区域等高线地形图，见该页
+        sub_questions:
+          - id: "13(1)"
+            type: 简答题
+            score: 6
+            stem: 川企产品利用“蓉欧快铁”出口，请分别指出其相对航空运输、海洋运输的突出优点。
+            answer: 比航空运输运费低，运量大；比海洋运输时间短。
+            rubric: |
+              (6分)比航空运输费用低(2分)，运量大(2分)；比海洋运输时间短(2分)。
+            rubric_source: 二手：微信公众号「高中地理知识」2015四川卷解析版
+            rubric_status: found
+            verified: true
+          - id: "13(2)"
+            type: 简答题
+            score: 6
+            stem: 据图 7，描述图 6 中甲区域的地形特征。
+            answer: 高原、山地为主；高原分布在西南(南)部和东北(北)部，山地主要分布在中部；地势起伏大，西南(南)高，东北(北)低。
+            rubric: |
+              (6分)高原、山地为主(2分)；高原分布在西南(南)部和东北(北)部，山地主要分布在中部(2分)；地势起伏大，西南(南)高，东北(北)低(2分)。
+            rubric_source: 二手：微信公众号「高中地理知识」2015四川卷解析版
+            rubric_status: found
+            verified: true
+          - id: "13(3)"
+            type: 简答题
+            score: 12
+            stem: 据图示信息，分析“蓉欧快铁”运行沿线可能发生的主要自然灾害。
+            answer: 较高纬度地区，冬季气候寒冷，多暴风雪；内陆地区，气候干旱，多风沙；季风气候的山区，夏、秋季节多暴雨，易发生滑坡、泥石流。
+            rubric: |
+              (12分)较高纬度地区，冬季气候寒冷(2分)，多暴风雪(2分)；内陆地区，气候干旱(2分)，多风沙(2分)；季风气候的山区，夏、秋季节多暴雨(2分)，易发生滑坡、泥石流(2分)。
+            rubric_source: 二手：微信公众号「高中地理知识」2015四川卷解析版
+            rubric_status: found
+            verified: true
+          - id: "13(4)"
+            type: 简答题
+            score: 6
+            stem: 一列装有服装鞋帽、家用电器、个人电脑的“蓉欧快铁”奔驰在途中，判断列车的运行方向，并结合汽车生产条件，分析该列车终到站所在地区汽车生产的区位优势。
+            answer: 自东向西。欧洲中部地区有传统工业区，原材料丰富，协作条件好；汽车制造历史悠久，技术水平高，资金雄厚。
+            rubric: |
+              (6分)自东向西(2分)。欧洲中部地区有传统工业区，原材料丰富，协作条件好(2分)；汽车制造历史悠久，技术水平高，资金雄厚(2分)。
+            rubric_source: 二手：微信公众号「高中地理知识」2015四川卷解析版
+            rubric_status: found
+            verified: true
+
+      - id: "14"
+        type: 综合题
+        score: 22
+        material: |
+          材料一：猕猴桃原产于我国，新西兰引入栽培，将改良后的优良品种称“奇异果”（图 8）。奇异果生长怕旱、怕风，宜栽培于湿润、疏松、深厚的土壤。新西兰的奇异果高度集中分布在北岛普伦蒂湾沿岸地区，鲜果主要出口到欧洲、日本等地，出口量居世界第一。我国已引种奇异果，并建立了加工企业。
+          材料二：新西兰北岛图（图 9）。
+        stem: 阅读材料，回答下列问题。
+        figures:
+          - id: "图8"
+            image: papers/2015/四川文综卷/pages/page-04.png
+            note: 奇异果分布图，见该页
+          - id: "图9"
+            image: papers/2015/四川文综卷/pages/page-04.png
+            note: 新西兰北岛图，见该页
+        sub_questions:
+          - id: "14(1)"
+            type: 简答题
+            score: 10
+            stem: 分析新西兰普伦蒂湾沿岸栽培奇异果的有利自然条件。
+            answer: 中纬偏低地区，热量条件好；沿岸有暖流流经，气候湿润；西风受地形阻挡，风较小；沿岸平原，地势低平；河流泥沙淤积，土层疏松、深厚。
+            rubric: |
+              (10分)中纬偏低地区，热量条件好(2分)；沿岸有暖流流经，气候湿润(2分)；西风受地形阻挡，风较小(2分)；沿岸平原，地势低平(2分)；河流泥沙淤积，土层疏松、深厚(2分)。
+            rubric_source: 二手：微信公众号「高中地理知识」2015四川卷解析版、ytowin.com
+            rubric_status: found
+            verified: true
+          - id: "14(2)"
+            type: 简答题
+            score: 4
+            stem: 指出奇异果罐头厂区位选择的主导因素，并说明原因。
+            answer: 原料；鲜果不便长途运输。
+            rubric: |
+              (4分)原料(2分)；鲜果不便长途运输(2分)。
+            rubric_source: 二手：微信公众号「高中地理知识」2015四川卷解析版、ytowin.com
+            rubric_status: found
+            verified: true
+          - id: "14(3)"
+            type: 简答题
+            score: 8
+            stem: 与新西兰相比，评价我国生产的奇异果产品的市场优势。
+            answer: 我国人口多，果品消费市场大；我国劳动力价格相对低，果品生产成本低；距欧洲、日本市场较近；与南半球季节相反，鲜果上市时间不同，利于销售。
+            rubric: |
+              (8分)我国人口多，果品消费市场大(2分)；我国劳动力价格相对低，果品生产成本低(2分)；距欧洲、日本市场较近(2分)；与南半球季节相反，鲜果上市时间不同，利于销售(2分)。
+            rubric_source: 二手：微信公众号「高中地理知识」2015四川卷解析版、ytowin.com
+            rubric_status: found
+            verified: true

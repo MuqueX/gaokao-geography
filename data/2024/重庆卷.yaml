@@ -1,0 +1,460 @@
+meta:
+  year: 2024
+  paper: 重庆卷
+  region: 重庆
+  subject: 地理
+  exam_type: 新高考
+  source:
+    name: 北京高考在线（gaokzx.com）
+    url: https://cdn.gaokzx.com/17271482763042024%E9%87%8D%E5%BA%86%E9%AB%98%E8%80%83%E5%9C%B0%E7%90%86%E8%AF%95%E9%A2%98%E5%8F%8A%E7%AD%94%E6%A1%88.pdf
+    accessed: 2026-11-29
+  completeness: full
+  notes: |
+    重庆市 2024 年普通高中学业水平选择性考试地理试卷。本卷满分 100 分，考试时间 75 分钟。
+    结构：选择题 1～15 题，每题 3 分，共 45 分；综合题 16～18 题共 55 分（原卷未标注各小问分值，故小问不填 score）。
+    原卷 PDF（11 页，含题干、图、参考答案与解析）已从 gaokzx.com 下载，文本经 pdftotext 提取，
+    页面图见 papers/2024/重庆卷/pages/，题干、选项、答案经 xuexitifen.com（学科网解析卷）、bodocs.net、21cnjy.com 复核一致。
+    参考答案与解析来自网络整理版，非重庆市教育考试院官方发布。
+
+verification:
+  method: dual_domain
+  status: verified
+  checked_at: 2026-11-29
+  rule: 不同域名来源的同名试卷，题干、题号、选项、答案逐题一致，并有原卷 PDF 文字版佐证，即判定试卷真实。
+  sources:
+    - domain: gaokzx.com
+      title: 2024 重庆高考真题 地理（含参考答案）
+      url: https://cdn.gaokzx.com/17271482763042024%E9%87%8D%E5%BA%86%E9%AB%98%E8%80%83%E5%9C%B0%E7%90%86%E8%AF%95%E9%A2%98%E5%8F%8A%E7%AD%94%E6%A1%88.pdf
+      format: PDF 文字版（11 页）
+      used_for: 题干、题号、选项、分值、图、参考答案与解析
+    - domain: xuexitifen.com
+      title: 2024年高考地理试卷（重庆）（解析卷）
+      url: https://xuexitifen.com/doc/1598.html
+      format: 网页文本（学科网解析卷）
+      used_for: 题干、选项、答案、解析独立复核
+    - domain: bodocs.net
+      title: 2024年高考真题——地理（重庆卷）含答案
+      url: https://www.bodocs.net/doc/6522717796.html
+      format: 网页文本
+      used_for: 选择题答案串与综合题答案复核
+    - domain: 21cnjy.com
+      title: 【精品解析】【高考真题】2024年重庆市高考地理真题
+      url: https://zy.21cnjy.com/23240235
+      format: 网页文本
+      used_for: 综合题 18 答案与解析复核
+  question_text: |
+    逐题一致。第 1 题“波士顿能建成‘翡翠项链’公园体系，主要是因地制宜利用了（A.弯曲的河流 B.崎岖的地形 C.温暖的气候 D.肥沃的土壤）”、
+    第 5 题“被该农户破坏的永久基本农田，最可能用于种植”、第 15 题“为保证线上会议开始时全球处于同一日期”在 gaokzx PDF、xuexitifen、bodocs 中完全一致。
+  answer_key: 1 A、2 C、3 C、4 A、5 B、6 A、7 C、8 D、9 B、10 B、11 D、12 C、13 D、14 A、15 B
+  discrepancies: 无实质性差异。bodocs.net 的第 18 题答案与 gaokzx PDF、21cnjy 一致；原卷 PDF 答案表与解析相互印证。
+  rubric_note: |
+    已检索 gaokzx.com、xuexitifen.com、bodocs.net、21cnjy.com 等来源，
+    仅见参考答案与解析，未找到含得分点与分值的官方评分细则原文。
+    综合题 16～18 各小问一律标 rubric_status: not_found，不以解析或答案冒充评分细则。
+
+sections:
+  - name: 选择题
+    note: 本题共 15 小题，每小题 3 分，共 45 分。在每小题给出的四个选项中，只有一项是符合题目要求的。
+    materials:
+      M1: |
+        19 世纪中后期，毗邻大西洋的波士顿在城市郊区修建公园绿道，将九大公园有机串联，形成了绵延约 16 千米的公园体系，宛如一条翡翠项链。图示意“翡翠项链”公园体系。据此完成 1～2 题。
+      M2: |
+        20 世纪 50 年代，第一拖拉机制造厂创建于河南省洛阳市，是我国农机装备制造特大型企业。2023 年 12 月，洛阳首次开通中老铁路国际货运列车。该列车从洛阳出发，经陕西省后一路向南，由云南省磨憨口岸抵达老挝首都万象，为我国农机装备出口到东南亚国家增添了一条国际物流通道。据此完成 3～4 题。
+      M3: |
+        辽宁省盘山县位于辽河下游地区。2020 年，该地某农户擅自改变 1.78 公顷永久基本农田的用途、挖塘发展水产养殖，破坏了耕地。该县相关部门及时发现了此违法行为，勒令该农户恢复土地原貌和原种植条件。据此完成 5～7 题。
+      M4: |
+        中国传统复合灰浆由胶凝材料、填料、添加物组成。其中胶凝材料通常由碳酸盐岩烧制而成。糖水灰浆是我国东南沿海某地传统复合灰浆，其胶凝材料由蚝壳烧制而成，其他材料包括河砂、糯米、红糖等。当地居民发现，该地河砂含盐量较高，需用淡水清洗后使用，否则因天气变化，建筑物易受损。据此完成 8～9 题。
+      M5: |
+        花粉日历可以反映一年内不同时期空气传播的花粉数量，常用于指导花粉过敏症的预防。某游客 8 月在西班牙南部滨海城市加的斯（36°32′N，6°18′W）度假时，出现了对油橄榄花粉过敏症状。治愈后在该地区内陆山地又出现对该花粉的过敏症状。图为加的斯油橄榄科植物花粉日历。据此完成 10～11 题。
+      M6: |
+        城市轨道交通出行分担率可以用乘坐轨道交通的人次占所有交通方式出行总人次的比例表示。自然条件会影响城市地面交通，进而影响城市轨道交通出行分担率。图为 2019 年莫斯科（55°45′N，37°42′E）和巴塞罗那（41°23′N，2°11′E）城市轨道交通相关调查数据。据此完成 12～13 题。
+      M7: |
+        特立尼达和多巴哥为加勒比海地区高收入国家，是美国加勒比盆地计划、欧盟伙伴协定受惠国，商品可免关税出口到相关国家和地区。位于利萨斯角港的凤凰工业园是我国“一带一路”倡议在加勒比地区首个落地项目，现已吸引我国多家企业入驻。该园区某跨国企业计划在春季召开全球线上会议，协调产品供销。图示意该国位置。据此完成 14～15 题。
+    questions:
+      - id: "1"
+        type: 单项选择题
+        score: 3
+        material_ref: M1
+        stem: 波士顿能建成“翡翠项链”公园体系，主要是因地制宜利用了（ ）
+        options: ["A. 弯曲的河流", "B. 崎岖的地形", "C. 温暖的气候", "D. 肥沃的土壤"]
+        answer: A
+        analysis: |
+          各公园绿地之间有弯曲的河流连接，“翡翠项链”公园体系因地制宜利用了弯曲的河流；与气候、土壤关系不大，波士顿毗邻大西洋、地形较平坦。故选 A。（解析原文：gaokzx.com）
+        figures:
+          - id: "图1"
+            image: papers/2024/重庆卷/pages/page-01.png
+            note: “翡翠项链”公园体系示意图，见该页
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "2"
+        type: 单项选择题
+        score: 3
+        material_ref: M1
+        stem: 波士顿“翡翠项链”公园体系建成后，对城市发展影响较大的是（ ）
+        options: ["A. 城市规模等级", "B. 港口运输能力", "C. 人口空间分布", "D. 主导产业升级"]
+        answer: C
+        analysis: |
+          公园体系改善城市人居环境，吸引更多市民沿公园体系分布，影响人口空间分布；对城市规模等级、港口运输能力、主导产业影响较小。故选 C。（解析原文：gaokzx.com）
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "3"
+        type: 单项选择题
+        score: 3
+        material_ref: M2
+        stem: 20 世纪 50 年代，第一拖拉机制造厂创建于河南省，主要是因为当时该省（ ）
+        options: ["A. 人口众多", "B. 经济发达", "C. 耕地广布", "D. 技术先进"]
+        answer: C
+        analysis: |
+          河南省大部分地区地处华北平原，地势平坦、耕地广布，对拖拉机需求量大；人口众多、农业劳动力丰富不利于推广机械化；20 世纪 50 年代河南工业基础薄弱、经济技术落后。故选 C。（解析原文：gaokzx.com）
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "4"
+        type: 单项选择题
+        score: 3
+        material_ref: M2
+        stem: 该货运专列将农机装备运输到云南磨憨口岸，通过的线路包含（ ）
+        options: ["A. 成昆线", "B. 哈大线", "C. 京沪线", "D. 兰新线"]
+        answer: A
+        analysis: |
+          列车经陕西省后一路向南，经四川抵达云南磨憨，通过的线路包含成昆线；哈大线在东北、京沪线在东部、兰新线在西北。故选 A。（解析原文：gaokzx.com）
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "5"
+        type: 单项选择题
+        score: 3
+        material_ref: M3
+        stem: 被该农户破坏的永久基本农田，最可能用于种植（ ）
+        options: ["A. 茶叶", "B. 水稻", "C. 棉花", "D. 甘蔗"]
+        answer: B
+        analysis: |
+          辽河下游灌溉水源丰富，最可能种植耗水量大的水稻；茶树、甘蔗主要在南方，辽宁不是棉花主产区。故选 B。（解析原文：gaokzx.com）
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "6"
+        type: 单项选择题
+        score: 3
+        material_ref: M3
+        stem: 耕地的破坏情况可以借助遥感技术及时发现，是因为遥感技术可以监测（ ）
+        options: ["A. 土地利用状况", "B. 土壤肥力", "C. 农业生产效益", "D. 作物熟制"]
+        answer: A
+        analysis: |
+          遥感能实时、动态监测地物信息，可监测土地利用状况；土壤肥力需实验测得，遥感不能计算农业生产效益，作物熟制由积温确定。故选 A。（解析原文：gaokzx.com）
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "7"
+        type: 单项选择题
+        score: 3
+        material_ref: M3
+        stem: 恢复土地原貌和原种植条件的核心措施是（ ）
+        options: ["A. 修筑田坎", "B. 开挖沟渠", "C. 填土培肥", "D. 修建道路"]
+        answer: C
+        analysis: |
+          挖塘使原耕地土层变薄、肥沃耕作层被破坏，恢复的核心是填土培肥；修筑田坎、开挖沟渠、修建道路均不利于恢复土地原貌和原种植条件。故选 C。（解析原文：gaokzx.com）
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "8"
+        type: 单项选择题
+        score: 3
+        material_ref: M4
+        stem: 糖水灰浆的胶凝材料采用蚝壳烧制，是因为当地较缺乏（ ）
+        options: ["A. 砂页岩", "B. 花岗岩", "C. 玄武岩", "D. 石灰岩"]
+        answer: D
+        analysis: |
+          胶凝材料通常由碳酸盐岩烧制，当地改用蚝壳（主要成分碳酸钙）替代，说明缺乏碳酸盐岩；选项中只有石灰岩属于碳酸盐岩。故选 D。（解析原文：gaokzx.com）
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "9"
+        type: 单项选择题
+        score: 3
+        material_ref: M4
+        stem: 过去，当地直接使用河砂作为填料修建的建筑物容易受损。建筑物受损多发生在（ ）
+        options: ["A. 2 月", "B. 6 月", "C. 10 月", "D. 12 月"]
+        answer: B
+        analysis: |
+          河砂含盐量高会腐蚀建筑材料；6 月东南沿海降水多、空气湿度大，盐分加速腐蚀过程；2 月、10 月、12 月降水较少。故选 B。（解析原文：gaokzx.com）
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "10"
+        type: 单项选择题
+        score: 3
+        material_ref: M5
+        stem: 加的斯油橄榄科植物花粉季天气状况为（ ）
+        options: ["A. 低温少雨", "B. 高温少雨", "C. 低温多雨", "D. 高温多雨"]
+        answer: B
+        analysis: |
+          油橄榄花粉季约 4—8 月，加的斯为地中海气候，该时段受副高影响、高温少雨。故选 B。（解析原文：gaokzx.com）
+        figures:
+          - id: "图2"
+            image: papers/2024/重庆卷/pages/page-02.png
+            note: 加的斯油橄榄科植物花粉日历，见该页
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "11"
+        type: 单项选择题
+        score: 3
+        material_ref: M5
+        stem: 该游客再次出现花粉过敏症状，可能是因为内陆山地油橄榄科植物（ ）
+        options: ["A. 花粉更易传播", "B. 植株更加高大", "C. 附生植物更多", "D. 开花日期更晚"]
+        answer: D
+        analysis: |
+          内陆山地海拔高、气温较低，油橄榄开花日期较晚，故 8 月滨海花粉季结束后内陆仍处于花期；其余选项无材料支持。故选 D。（解析原文：gaokzx.com）
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "12"
+        type: 单项选择题
+        score: 3
+        material_ref: M6
+        stem: 两个城市轨道交通站点密度的差异表明巴塞罗那比莫斯科（ ）
+        options: ["A. 交通出行的方式更单一", "B. 轨道里程更长", "C. 站点平均服务范围更小", "D. 人口总量更多"]
+        answer: C
+        analysis: |
+          巴塞罗那轨道交通站点密度大于莫斯科，即单位面积站点更多，每个站点平均服务范围更小；站点密度与出行方式多样性、轨道里程、人口总量无直接关系。故选 C。（解析原文：gaokzx.com）
+        figures:
+          - id: "图3"
+            image: papers/2024/重庆卷/pages/page-02.png
+            note: 莫斯科与巴塞罗那城市轨道交通调查数据，见该页
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "13"
+        type: 单项选择题
+        score: 3
+        material_ref: M6
+        stem: 根据城市轨道交通出行分担率的特征，推测冬季影响莫斯科地面交通的主要气候因素是（ ）
+        options: ["A. 降水多", "B. 光照弱", "C. 风速大", "D. 气温低"]
+        answer: D
+        analysis: |
+          莫斯科冬季寒冷，低温导致路面结冰，一般车辆打滑，而轨道交通受影响较小，且寒冷影响出行舒适度，故冬季轨道交通分担率高；冬季降水多为降雪，光照、风速影响小。故选 D。（解析原文：gaokzx.com）
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "14"
+        type: 单项选择题
+        score: 3
+        material_ref: M7
+        stem: 凤凰工业园吸引我国多家企业入驻的优势条件是该国（ ）
+        options: ["A. 贸易政策优惠", "B. 劳动力便宜", "C. 制造技术发达", "D. 国内市场广"]
+        answer: A
+        analysis: |
+          该国是美国加勒比盆地计划、欧盟伙伴协定受惠国，商品可免关税出口，贸易政策优惠、可避开关税壁垒；该国为高收入国家，劳动力价格较高，制造技术不发达，国土小、人口少。故选 A。（解析原文：gaokzx.com）
+        figures:
+          - id: "图4"
+            image: papers/2024/重庆卷/pages/page-03.png
+            note: 特立尼达和多巴哥位置示意图，见该页
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "15"
+        type: 单项选择题
+        score: 3
+        material_ref: M7
+        stem: 为保证线上会议开始时全球处于同一日期，线上会议开始时当地时间应是（ ）
+        options: ["A. 2：00", "B. 8：00", "C. 14：00", "D. 20：00"]
+        answer: B
+        analysis: |
+          全球同一日期时 0 时经线与 180°经线重合，即 180°经线地方时为 0:00。当地约 61.5°W，属西四区，距西十二区 8 个时区，当地时间为 0:00+8h=8:00。故选 B。（解析原文：gaokzx.com）
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+  - name: 综合题
+    note: 共 55 分。原卷未标注各小问分值，故各小问不填 score。
+    questions:
+      - id: "16"
+        type: 综合题
+        material: |
+          川场村位于日本东京西北部群山之中，森林覆盖率超过 88%，该村种植业耕作方式传统，经济效益一度较低。20 世纪 80 年代高铁开通后，川场村进入东京两小时交通圈。该村利用良好的自然环境和保存完好的传统农耕方式，建设森林公园、文化会馆，开发特色食品，发展康养休闲服务业，吸引大量消费者，促进了当地经济发展。
+        stem: 阅读文字材料，完成下列问题。
+        sub_questions:
+          - id: "16(1)"
+            type: 简答题
+            stem: 说明交通改善前该村种植业经济效益低的原因。
+            answer: |
+              耕地面积小/规模小，产量低；耕作方式传统，劳动投入多/生产效率低；交通不便/外运不便，商品率低。
+            analysis: |
+              山地多、耕地面积小、产量低；交通不便使产品外运少、商品率低；耕作方式传统、机械科技投入少、生产效率低、劳动力投入多。（解析原文：gaokzx.com）
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索多个来源，仅见参考答案与解析，未见含得分点与分值的官方评分细则。
+            verified: true
+
+          - id: "16(2)"
+            type: 简答题
+            stem: 分析交通改善前该村发展休闲服务业的优势条件。
+            answer: |
+              自然景观多样/丰富/优美；环境质量高/森林覆盖率高、空气清新/空气质量高、污染少；农耕文化资源独特/民风淳朴。
+            analysis: |
+              山地景观多样、环境优美；森林覆盖率超 88%，环境质量高、污染少；传统农耕方式保存完好，农耕文化资源独特。（解析原文：gaokzx.com）
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索多个来源，仅见参考答案与解析，未见含得分点与分值的官方评分细则。
+            verified: true
+
+          - id: "16(3)"
+            type: 简答题
+            stem: 从区位因素的角度，分析交通改善后，东京为川场村休闲服务业发展提供的有利条件。
+            answer: |
+              东京人口多，经济发达，提供消费市场/客源市场；东京金融业发达，提供资金支持；东京科技教育发达，提供高技术人才/管理人才。
+            analysis: |
+              东京人口多、消费能力强，提供客源市场；金融业发达可提供资金完善旅游设施、宣传与服务；科技教育发达可提供高技术与管理人才。（解析原文：gaokzx.com）
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索多个来源，仅见参考答案与解析，未见含得分点与分值的官方评分细则。
+            verified: true
+
+      - id: "17"
+        type: 综合题
+        material: |
+          厦门岛位于厦门市中心城区，用地紧张。观音山沙滩位于该岛的东部。为了防止海岸线后退，保护沿岸红土台地，当地修建了人工堤岸。后来发现，修建人工堤岸后，沙滩逐渐演变为砾石滩。2006—2007 年，当地对沙滩进行了修复，砾石滩重新变为长约 1.5 千米的优质沙滩，休闲娱乐的“黄金海岸”。图为观音山沙滩部分人工堤岸示意图。
+        stem: 阅读图文材料，完成下列问题。
+        figures:
+          - id: "图5"
+            image: papers/2024/重庆卷/pages/page-03.png
+            note: 观音山沙滩部分人工堤岸示意图，见该页
+        sub_questions:
+          - id: "17(1)"
+            type: 简答题
+            stem: 说明人工堤岸有利于保护沿海红土台地的原因。
+            answer: |
+              红土松软/疏松；易被海浪/波浪/海水/海水运动/潮汐/潮汐运动侵蚀；堤坝可防土台崩塌/海岸线后退/海浪侵蚀。
+            analysis: |
+              红土土质疏松、易被海浪侵蚀；人工堤岸作为屏障减弱海水侵蚀，防止红土台地崩塌与海岸线后退。（解析原文：gaokzx.com）
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索多个来源，仅见参考答案与解析，未见含得分点与分值的官方评分细则。
+            verified: true
+
+          - id: "17(2)"
+            type: 简答题
+            stem: 分析人工堤岸修建后，近岸海水导致沙滩演变为砾石滩的过程。
+            answer: |
+              坝前水位抬高/涌高/加大浪高/加大水头；回水流速加快，搬运能力加强；细沙被海水带走，砾石保留在原地，形成砾石滩。
+            analysis: |
+              海浪受堤岸阻挡在坝前堆积、水位抬高，与海平面落差加大；回落时流速加快、侵蚀搬运增强，细沙被带走，较重砾石留下，形成砾石滩。（解析原文：gaokzx.com）
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索多个来源，仅见参考答案与解析，未见含得分点与分值的官方评分细则。
+            verified: true
+
+          - id: "17(3)"
+            type: 简答题
+            stem: 沙滩修复后，有人建议在红土台地上规划建设商务区。你是否赞同该观点？请表明态度，并说出两条理由。
+            answer: |
+              赞同：经济发达，有商务需求；商务区经济效益高；黄金海岸，环境优美，满足建商务区的环境要求（或环境吸引力强）。
+              或不赞同：易造成生态破坏或环境问题（答污染不给分）；导致土地更加紧张/造成土地资源浪费；资金不足。
+            analysis: |
+              开放性试题。赞同侧重环境优美、商务需求与经济效益；不赞同侧重生态破坏、用地紧张与资金不足。（解析原文：gaokzx.com）
+            answer_note: 开放性试题，所录为来源提供的两种参考答案，非唯一答案。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 开放性试题，已检索多个来源，未见含得分点与分值的官方评分细则。
+            verified: true
+
+      - id: "18"
+        type: 综合题
+        material: |
+          秦岭细鳞鲑是国家二级野生保护动物，原生于高纬度海域。第四纪冰期由北向南迁徙，通过入海河流溯源而上到达秦岭山区上游支流，现遗存于秦岭山地南北坡海拔 900 至 2300 米溪流中。冬季在跌水（瀑布）下的深水潭越冬，以底栖动物、水生昆虫和其他鱼类为食。近年来，我国通过增殖放流对秦岭细鳞鲑加强了保护。研究表明，在当地秋季较为适宜放流秦岭细鳞鲑苗。图为秦巴山区水系分布示意图。
+        stem: 阅读图文材料，完成下列问题。
+        figures:
+          - id: "图6"
+            image: papers/2024/重庆卷/pages/page-04.png
+            note: 秦巴山区水系分布示意图，见该页
+        sub_questions:
+          - id: "18(1)"
+            type: 简答题
+            stem: 指出原生细鳞鲑溯源进入秦岭南北坡溪流中的入海河流，并说明理由。
+            answer: |
+              黄河，长江。
+              冰期海域水温下降，冷水鱼类南迁；秦岭南北坡溪流通过黄河、长江的干支流与大海相连。
+            analysis: |
+              第四纪冰期海域水温下降，细鳞鲑由北向南迁徙至水温较高海域；秦岭是长江、黄河流域分水岭，其南北坡溪流通过两河干支流与海相连。（解析原文：gaokzx.com）
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索多个来源，仅见参考答案与解析，未见含得分点与分值的官方评分细则。
+            verified: true
+
+          - id: "18(2)"
+            type: 简答题
+            stem: 从海拔和纬度角度，说明细鳞鲑遗存在秦岭海拔 900～2300 米的原因。
+            answer: |
+              原生于高纬度海域的细鳞鲑适应冷水环境；位于中纬度的秦岭山体高大，生境多样；海拔 900～2300 米处气温低/水温低，适合细鳞鲑生存。
+            analysis: |
+              细鳞鲑原生高纬、适应冷水；秦岭位于中纬度、山体高大（主峰 3767 米），垂直差异大、生境多样；海拔 900～2300 米气温与水温低，适合其生存。（解析原文：gaokzx.com）
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索多个来源，仅见参考答案与解析，未见含得分点与分值的官方评分细则。
+            verified: true
+
+          - id: "18(3)"
+            type: 简答题
+            stem: 分析深水潭有利于秦岭细鳞鲑越冬的原因。
+            answer: |
+              深水潭水量大/水体深/水量丰富；深水潭表层结冰，底层受冷空气影响小，不易结冰；底栖生物向潭底迁移，为细鳞鲑提供食物/饵料。
+            analysis: |
+              深水潭水体深、水量丰富，生存空间广；表层结冰但底层受冷空气影响小、水温较高不易结冰；底栖生物向潭底迁移，饵料丰富。（解析原文：gaokzx.com）
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索多个来源，仅见参考答案与解析，未见含得分点与分值的官方评分细则。
+            verified: true
+
+          - id: "18(4)"
+            type: 简答题
+            stem: 与夏季相比，说明秋季更适合放流秦岭细鳞鲑幼鱼的气候原因。
+            answer: |
+              秋季气温低/寒冷/降低/温和/凉爽/不高（或夏季高温，秋季适宜）；降水强度小/降水少/暴雨少/气象灾害少（或夏季降水量大，秋季洪水少）。
+            analysis: |
+              细鳞鲑适应冷水环境，幼鱼生存能力弱；与夏季相比秋季气温较低，且秦岭降水集中在夏季、秋季降水较少，更适宜放流幼鱼。（解析原文：gaokzx.com）
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索多个来源，仅见参考答案与解析，未见含得分点与分值的官方评分细则。
+            verified: true

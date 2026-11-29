@@ -1,0 +1,3176 @@
+<!DOCTYPE html>
+<!--[if IE 8]> <html lang="en" class="ie8 no-js"> <![endif]-->
+<!--[if IE 9]> <html lang="en" class="ie9 no-js"> <![endif]-->
+<!--[if !IE]><!-->
+	<html lang="zh-cn">
+	<!--<![endif]-->
+	<!-- BEGIN HEAD -->
+	<head>
+		<meta charset="utf-8" />
+		<title>2022年高考真题 地理 (重庆卷)-高考-高中-在线模拟-金课件</title>
+		<meta name="keywords" content="2022年高考真题 地理 ,重庆卷,高中,高考,地理,2022,不限" />
+		<meta name="description" content="2022年高考真题 地理 (重庆卷),金课件（kimooc）是一个全学科，综合性的慕课导航平台。平台课程包含大学，中小学以及技能培训等。秉承慕课（mooc）精神，所有同步视频课程免费，是一个以公益为主的在线教育平台。" />
+		<meta http-equiv="X-UA-Compatible" content="IE=edge">
+		<meta content="width=device-width, initial-scale=1" name="viewport" />	
+		<link rel="stylesheet" href="/statics/new/css/header2.css">
+		<link rel="stylesheet" href="/statics/new/css/basic.css">
+		<link href="/statics/admin/global/plugins/font-awesome/css/font-awesome.min.css" rel="stylesheet" type="text/css" />
+		<link href="/statics/admin/global/plugins/simple-line-icons/simple-line-icons.min.css" rel="stylesheet" type="text/css" /> 
+		<script type="text/javascript" src="https://scence.oss-cn-hangzhou.aliyuncs.com/assets/jquery.min.js"></script>
+		<script type="text/javascript">var memberpath = "/";</script>
+		<script type="text/javascript" src="/statics/js/zh-cn.js"></script>
+		<link rel="stylesheet" href="/statics/js/ui-dialog.css">
+		<script type="text/javascript" src="/statics/js/dialog-plus.js"></script>
+		<script type="text/javascript" src="/statics/js/jquery.artDialog.js?skin=default"></script>
+		<script type="text/javascript" src="/statics/js/dayrui.js"></script>
+		<script type="text/javascript" src="/statics/new/js/huandeng.js"></script>
+		<script type="text/javascript" src="/statics/new/js/jquery.slides.min.js"></script>
+
+		<!-- END HEAD -->
+	</head>
+	<body class="">
+
+		<div class="h2_top">
+			<div class="h2_title">
+				<a class="h2_a1" href="https://kimooc.com/">金课件首页</a>
+				<div class="h2_a2 shead-nav1">
+					<img style="vertical-align:middle;margin-top:-2px;margin-right:5px;" src="/statics//new/img/new1.png">全站导航
+					<img style="vertical-align:middle;margin-top:-2px;margin-left:2px;" src="/statics//new/img/new2.png">
+				</div>
+				<div class="head-nav2" style="margin-top:29px !important;margin-left:140px !important;">
+					<ul>
+						<li><a href="https://kimooc.com/" title="金课件">首页</a></li>
+												<li><a href="jingdian.html" target="_blank">图书馆</a></li>
+												<li><a href="/index.php?s=kejian&amp;c=category&amp;id=1" target="_blank">小学课件</a></li>
+												<li><a href="/index.php?s=kejian&amp;c=category&amp;id=2" target="_blank">中学课件</a></li>
+												<li><a href="/index.php?s=suyang" target="_blank">教师成长</a></li>
+												<li><a href="/index.php?s=dang" target="_blank">党史学习</a></li>
+												<li><a href="/video.html" target="_blank">课件教程</a></li>
+												<li><a href="/index.php?s=moni" target="_blank">同步题库</a></li>
+												<li><a href="/index.php?s=moni&amp;c=category&amp;id=26&amp;kemu=&amp;leixing=&amp;nianfen=&amp;diqu=&amp;order=new" target="_blank">中考题库</a></li>
+												<li><a href="/index.php?s=moni&amp;c=category&amp;id=16&amp;kemu=&amp;leixing=&amp;nianfen=&amp;diqu=&amp;order=new" target="_blank">高考题库</a></li>
+												<li><a href="/index.php?s=bbs" target="_blank">教学笔记</a></li>
+												<li><a href="/index.php?s=member&amp;c=account&amp;m=banji" target="_blank">教师进修</a></li>
+												<div class="cl"></div>
+					</ul>
+				</div>
+				<script type="text/javascript">
+					$(".shead-nav1").mouseover(function(){
+						$(".head-nav2").show();
+					})
+$(".shead-nav1").mouseout(function(){
+	$(".head-nav2").hide();					
+})
+$(".head-nav2").mouseover(function(){
+	$(".head-nav2").show();
+})
+$(".head-nav2").mouseout(function(){
+	$(".head-nav2").hide();
+})
+				</script>
+				<div class="h2_a3"  style="height:1px">
+
+				</div>
+
+				<script type="text/javascript">
+					$("#diqu-1 option:first").remove();
+$("#diqu-2 option:first").remove();	
+$(".h2_a3").click(function(){
+	$(".area-sel").show();
+});
+$(".area-btn1").click(function(){						
+	var val=$("#dr_diqu").val();
+	$.post("/index.php?c=Home&m=cookie",{val:val},function(data){
+		if(data==1){
+			location.reload();
+		}
+		else if(data==2){
+			location.reload();
+		}	
+	})	
+});
+$(".area-btn2").click(function(){
+	$(".area-sel").hide();
+});
+
+$(function(){
+	$.ajax({type: "GET", url:dr_url, dataType:'jsonp', jsonp:"callback", async: false,
+		success: function (data) {
+			if (data.status) {
+				$(".dr_notece_num").show();
+				$(".dr_notece_num").html(data.status);
+			} else {
+				$(".dr_notece_num").hide();
+			}
+		},
+		error: function(HttpRequest, ajaxOptions, thrownError) {
+
+		}
+	});
+	$('.mysubmit').click(function(){
+		dr_tips('数据处理中...', 3, 2);
+	});
+});
+
+var dr_url = "https://kimooc.com/index.php?s=member&c=api&m=notice&"+Math.random();
+var dr_step = 0;
+var dr_caltitle = "【　　　】"+document.title;
+var dr_callbacktitle = "【新提醒】"+document.title;
+
+				</script>
+				<span id="dr_mytop">
+					<div class="h2_a5"><a href="https://kimooc.com/index.php?s=member&c=login&m=index&back=https%3A%2F%2Fkimooc.com%2Fmoni-show-8349.html"><img style="vertical-align:middle;margin-right:7px;margin-top:-4px;" src="/statics/new/img/new3.png">一&nbsp键&nbsp登&nbsp录</a></div>
+				</span>
+				<div class="cl"></div>			
+			</div>	
+		</div>
+		<div class="h2_cont">
+			<div class="h2_title">
+				<a class="h2_a1" href="https://kimooc.com/"><img class="h2-logo" src="https://haomoocnew.oss-cn-hangzhou.aliyuncs.com/202610/ff9aa19dd2.png" style="width:400px;padding-top:10px;"></a>
+				<h1>金课件 · 高考</h1>
+				<div class="index_form">
+					<form action="index.php" method="get" target="_blank" class="index_form2">												
+						<input type="hidden" name="c" value="so"/>
+						<input type="hidden" id="type" name="module" value="moni"/>
+						<input type="text" name="keyword" style="width:300px;" class="index_input">
+						<input type="submit" value="搜索" class="index_sub" style="line-height:34px;font-size:16px;">					
+						<div class="cl"></div>
+					</form>	
+					<script type="text/javascript">
+						$(".index_sel").change(function(){
+							var type = $(this).val();
+							$("#type").val(type);						
+						})
+					</script>	
+				</div>
+				<div class="cl"></div>			
+			</div>
+		</div>	
+<link rel="stylesheet" href="https://haomoocnew.oss-cn-hangzhou.aliyuncs.com/favicon/pygment_trac.css">
+<script src="https://haomoocnew.oss-cn-hangzhou.aliyuncs.com/favicon/sketchpad.js"></script>
+<style>
+.newbtn{
+	position: absolute;
+    top: 5px;
+    left: -5px;
+    min-width: 25px;
+    height: 25px;
+    text-align: center;
+    line-height: 25px;
+    background: #07AC72;
+    color: #fff;
+	font-size:13px;
+}
+.maxw img{
+	margin-top:0 !important ;
+	margin-bottom:0 !important ;
+	vertical-align:middle;
+}
+.gkcb-q{
+	position:relative;
+}
+img{
+    max-width: 100%;
+	vertical-align:middle;
+}
+.jiathis-a{
+	margin-top:6px;
+}
+.jiathis_style_24x24  .jtico{
+	height:36px !important;
+	padding-left:36px !important;
+}
+.printer, .noprint{
+	border: 1px solid  lightgray;
+	box-shadow: 2px 2px lightblue;
+	padding: 5px 10px;
+	font-size: 10px;
+	position: relative;
+	left: 1110px;
+	top: 35px;
+	cursor: pointer;
+	z-index:999;
+	display: inline-block;
+}
+.printer img, .noprint img{
+	width:20px;
+	padding-right:5px;
+}
+ .paintBtn{
+	margin: 10px 19px;
+	border-radius: 50px;
+	display: inline-block;
+	width: 40px;
+	color: #07AC72;
+	font-size: 22px;
+	height: 40px;
+	line-height: 45px;
+	text-align: center;
+	box-shadow: 3px 3px 4px #808080;
+	cursor: pointer;
+}
+.paintBtnActive{
+	background-color: crimson;
+	color: white !important;
+}
+.paintBtn:hover{
+	color: darkcyan;
+}
+.gckb-div{
+	position: relative;
+}
+.sketchpad{
+	cursor: pointer !important;
+	position: absolute;
+	z-index: 2;
+	background-color: rgba(200,200,200,0.2);
+}
+.paintBtnsWrap{
+	width: 160px;
+	height: 250px;
+	position: relative;
+	top: 20px;
+	bottom: 20px;
+	background-color: #fff;
+	padding: 10px;
+}
+.gkcb-q {
+	z-index: 1;
+}
+.paintBtnsWrap h3{
+	margin: 5px 0;
+	color: #07AC72;
+}
+.paintBtnsWrap a{
+	box-shadow: 3px 3px 4px #ccc;
+}
+
+.newscore input{
+    width:auto !important;
+}
+span.input_space.tk_input {
+    border-bottom: 1px solid #07ac72 !important;
+    color: steelblue;
+	text-indent:0;
+}
+span.input_space.tk_input:focus {
+    border: 1px solid orange !important;
+    background: lightyellow;
+    color: orange;
+}
+.r_list p{
+	position:relative;
+}
+.waiting_check{
+	color:#005CC8 !important;
+}
+.checked{
+	color:#07ac72;
+}
+.popbox-img1{
+    height: auto !important;
+    margin-top: 9px;
+}
+</style>
+<script>
+document.oncontextmenu = function(){ return false; }
+document.oncopy = function(){ return false; }
+window.ontouchstart = function(){return false}
+</script>
+<script type="text/javascript" src="https://haomoocnew.oss-cn-hangzhou.aliyuncs.com/favicon/jquery.qrcode.min.js"></script>
+<script type="text/javascript" src="https://haomoocnew.oss-cn-hangzhou.aliyuncs.com/sources/print.js"></script>
+
+<script language="javascript">
+            dr_tips('登录后才能做试卷',2,3);
+    	function dr_favorite(mod,id) {
+        $.get("/index.php?s="+mod+"&c=api&m=favorite&id="+id, function(data){
+            if (data == 1) {
+                dr_tips("没有登录，不能收藏",2,3);
+            } else if (data == 2) {
+                dr_tips("试题不存在，无法收藏",2,3);
+            } else if (data == 3) {
+                dr_tips("更新收藏成功", 2, 1);
+            } else if (data == 4) {
+                dr_tips("收藏成功", 2, 1);
+            }
+        });
+    }
+	$(window).scroll(function() {
+		//当前窗口距离顶部的距离
+		var this_scrollTop = $(document).scrollTop();
+		if(this_scrollTop>150){
+			$(".gk-share").css("position", 'fixed');	
+			$(".mns-cl").css("position", 'fixed');	
+			$(".mns-cl").css("top", 30);			
+			$(".gk-share").css("top", 30);			
+		}else{
+			$(".gk-share").css("position", 'absolute');	
+			$(".mns-cl").css("position", 'absolute');	
+			$(".mns-cl").css("top", 312);
+			$(".gk-share").css("top", 312);
+		}
+	})	
+	var answer = new Array;
+	var ydanswer = new Array;
+</script>	
+<link rel="stylesheet" href="/statics/new/css/moni.css">
+<style>
+
+</style>
+
+<div class="index-nav">
+	<ul class="nav-ul">
+		<li class="nav-li"><a href="xiaoxue.html" title="" class="nav-li-a">首页</a></li>
+				<li class="nav-li"><a href="xiaoxue-list-xiaoxue.html" title="小学微课" class="nav-li-a">小学微课</a></li>
+				<li class="nav-li"><a href="xiaoxue-list-chuzhong.html" title="初中微课" class="nav-li-a">初中微课</a></li>
+				<li class="nav-li"><a href="xiaoxue-list-gaozhong.html" title="高中微课" class="nav-li-a">高中微课</a></li>
+				<li class="nav-li"><a href="gaokao-list-zhongkaozhuanti.html" class="nav-li-a">中考专题</a></li>
+		<li class="nav-li"><a href="gaokao-list-gaokaozhuanti.html" class="nav-li-a">高考专题</a></li>
+		<li class="nav-li"><a href="zuowen.html" class="nav-li-a">图书馆</a></li>
+		<li class="nav-li"><a href="moni.html" class="nav-li-a nav_li_sel">在线模拟</a></li>
+		<li class="nav-li"><a href="zmoni.html" class="nav-li-a">终极模拟</a></li>
+		<div class="cl"></div>
+	</ul>	
+</div>
+<div class="mns-img"><img src="/statics/new/img/mns.png"></div>
+
+<div class="mns-content">
+	<div class="mns-cont-vd">
+		<ul class="mns-cont-title">
+			<li>
+				<a href="https://kimooc.com/">金课件首页</a>
+				<i class="fa fa-angle-right"></i>
+			</li>
+			<li>
+				<a href="https://kimooc.com/moni.html">在线模拟</a>
+				<i class="fa fa-angle-right"></i>
+			</li>
+			<li><a href="moni-list-gaozhong.html">高中</a><i class="fa fa-angle-right"></i></li><li><a href="moni-list-kan999.html">高考</a><i class="fa fa-angle-right"></i></li>			<li>
+				<a href="moni-show-8349.html">2022年高考真题 地理 (重庆卷)</a>
+			</li>			
+		</ul>
+		<!-- 登录后才能打印  -->
+					<span class="noprint">
+					<img src="https://haomoocnew.oss-cn-hangzhou.aliyuncs.com/sources/interface_printer_line.png">打印
+			</span> 
+					
+	</div>
+		
+	<div class="mns-t">
+		<div class="mnst-1">2022年高考真题 地理 (重庆卷)</div>
+		<div class="mnst-3" style="width:680px;">
+			<div class="mnst-2">
+				<img src="/statics/new/img/mns-1.png">
+				<div>题数：<font color="#07AC72"><b>19</b></font></div>
+				<div class="cl"></div>
+			</div>
+			<div class="mnst-2" style="margin-left:25px;">
+				<img src="/statics/new/img/mns-1.png">
+				<div>总分：<font color="#07AC72"><b>100</b></font></div>
+				<div class="cl"></div>
+			</div>	
+			<div class="mnst-2" style="margin-left:25px;">
+				<img src="/statics/new/img/mns-2.png" style="margin-top:4px;">
+				<div>浏览数：<font color="#07AC72"><b><span id="dr_show_hits_8349">0</span><script type="text/javascript">
+                $.ajax({
+                    type: "GET",
+                    url:"https://kimooc.com/index.php?c=api&m=hits&module=moni&id=8349",
+                    dataType: "jsonp",
+                    success: function(data){
+			            $("#dr_show_hits_8349").html(data.html);
+                    },
+                    error: function(){ }
+                });
+    </script></b></font></div>
+				<div class="cl"></div>
+			</div>
+			<div class="mnst-2" style="margin-left:25px;">
+				<img src="/statics/new/img/mns-2.png" style="margin-top:4px;">
+				<div>上传者：<font color="#07AC72">
+					<b>220</b></font></div>
+				<div class="cl"></div>
+			</div>
+			<div class="cl"></div>
+		</div>
+	</div>
+	
+	
+	<form action="" id="tijiao" method="post" novalidate="novalidate">
+		<div class="mns-c">
+			<div class="mns-cl">
+			
+				<div class="mns-cl1">
+					<div class="mns-cl1l">
+						<img src="/statics/new/img/mns-3.png">用时 <span id="countdown_time">60:00</span>
+					</div>
+					<div class="mns-cl1r  mns-cl1r1" style="cursor:pointer;">
+						||&nbsp暂停
+					</div>	
+					<div class="mns-cl1r  mns-cl1r2" style="cursor:pointer;display:none;">
+						<i class="fa fa-play"></i>&nbsp继续
+					</div>
+					<input type="hidden" id="stop" value="">
+					<div class="cl"></div>
+				</div>
+						
+					
+				
+
+				
+				<script type="text/javascript">
+				/*时间倒计时*/
+								var sec = 59,min = 59;
+								
+				$(function() {
+					//设置时间倒计时					
+					setCountDown_time();
+				})
+				
+				var format = function(str) {
+					if(parseInt(str) < 10) {
+						return "0" + str;
+					}
+					return str;
+				};
+				function setCountDown_time(){
+					var idt = window.setInterval("ls();", 1000);				
+				}
+				function ls() {
+					var stop  = $("#stop").val();
+					if(stop==1){
+						return false;
+					}
+					sec--;
+					if(sec==0 && min==0){
+						var h = $(document).height();
+						$('#screen').css({ 'height': h });	
+						$('#screen').show();
+						$('.popbox').center();
+						$('.popbox').fadeIn();
+						$("#countdown_time").remove('');
+					}	
+					if(sec == 0) {						
+						min--;
+						sec = 59;
+					}
+					if((min>0&&sec>0)||(min==0&&sec>0)){
+						document.getElementById("countdown_time").innerHTML = format(min) + ":" + format(sec);
+					}
+				}
+				
+
+				$(".mns-cl1r1").click(function(){
+					$("#stop").val('1');					
+					$(this).hide();	
+					$(".mns-cl1r2").show();					
+				})
+				$(".mns-cl1r2").click(function(){
+					$("#stop").val('0');	
+					$(this).hide();
+					$(".mns-cl1r1").show();
+				})
+			
+				</script>
+				
+				
+				<div class="mns-cl2">
+					<!-- <div class="mns-cl21"> -->
+						<!-- <span>答题卡</span> 1/25 -->
+					<!-- </div> -->
+					<div class="mns-cl22" style="max-height:850px;overflow-y:auto;">						
+													<div class="mns-cl22t">
+								一、单项选择题							</div>
+							<div class="mns-cl22b">
+								<ul>
+																						<li><a class="cuoti yddx1_cuoti_98634 timu_1" rel="0" href="#yddx1_1">1</a></li>
+																									<li><a class="cuoti yddx1_cuoti_98635 timu_2" rel="1" href="#yddx1_2">2</a></li>
+																									<li><a class="cuoti yddx1_cuoti_98636 timu_3" rel="2" href="#yddx1_3">3</a></li>
+																									<li><a class="cuoti yddx1_cuoti_98637 timu_4" rel="3" href="#yddx1_4">4</a></li>
+																									<li><a class="cuoti yddx1_cuoti_98638 timu_5" rel="4" href="#yddx1_5">5</a></li>
+																									<li><a class="cuoti yddx1_cuoti_98639 timu_6" rel="5" href="#yddx1_6">6</a></li>
+																									<li><a class="cuoti yddx1_cuoti_98640 timu_7" rel="6" href="#yddx1_7">7</a></li>
+																									<li><a class="cuoti yddx1_cuoti_98641 timu_8" rel="7" href="#yddx1_8">8</a></li>
+																									<li><a class="cuoti yddx1_cuoti_98642 timu_9" rel="8" href="#yddx1_9">9</a></li>
+																									<li><a class="cuoti yddx1_cuoti_98643 timu_10" rel="9" href="#yddx1_10">10</a></li>
+																									<li><a class="cuoti yddx1_cuoti_98644 timu_11" rel="10" href="#yddx1_11">11</a></li>
+																									<li><a class="cuoti yddx1_cuoti_98645 timu_12" rel="11" href="#yddx1_12">12</a></li>
+																									<li><a class="cuoti yddx1_cuoti_98646 timu_13" rel="12" href="#yddx1_13">13</a></li>
+																									<li><a class="cuoti yddx1_cuoti_98647 timu_14" rel="13" href="#yddx1_14">14</a></li>
+																									<li><a class="cuoti yddx1_cuoti_98648 timu_15" rel="14" href="#yddx1_15">15</a></li>
+																					<div class="cl"></div>
+								</ul>
+							</div>
+														<div class="mns-cl22t">
+								二、非选择题							</div>
+							<div class="mns-cl22b">
+								<ul>
+																			<li><a class="timu_16 tk_cuoti_48793 cuoti" rel="0" href="#tiankong_1">16</a></li>
+																				<li><a class="timu_17 tk_cuoti_48794 cuoti" rel="1" href="#tiankong_2">17</a></li>
+																				<li><a class="timu_18 tk_cuoti_48795 cuoti" rel="2" href="#tiankong_3">18</a></li>
+																				<li><a class="timu_19 tk_cuoti_48796 cuoti" rel="3" href="#tiankong_4">19</a></li>
+																			<div class="cl"></div>
+								</ul>
+							</div>
+													
+						
+						<div class="mnslt2">
+							<!-- <div>保存进度，下次继续</div> -->
+															<a class="mnslt-s2" href="https://kimooc.com/index.php?s=member&c=login&m=index">请先登录</a>
+								
+							<input type="hidden" name="type" id="jindu" value="1">
+						</div>
+						
+					</div>								
+				</div>
+				
+			</div>
+			
+			<div class="gk-share">
+				<div id="menu">
+					<ul>
+					        
+						<li><a href="index.php?s=member&c=account&m=lianxi" class="item item1">练习历史</a><div class="menu_bd"></div></li>
+						<li><a href="index.php?s=member&c=account&m=cuoti" class="item item1">错题记录</a><div class="menu_bd"></div></li>
+						<li><a href="index.php?s=member&c=account&m=moni" class="item item1">试题收藏</a><div class="menu_bd"></div></li>
+											</ul>
+				</div>
+				<style>
+				.jiathis_style_32x32 .jtico{
+					height:36px!important;
+				}
+				</style>
+				<img class="fx-img" src="/statics/new/img/gk10.png">
+				<div class="bdsharebuttonbox jiathis_style_32x32">
+					<a href="#" style="margin:9px 5px;" class="bds_qzone" data-cmd="qzone" title="分享到QQ空间"></a>
+					<a href="#" style="margin:9px 5px;" class="bds_tsina" data-cmd="tsina" title="分享到新浪微博"></a>
+					<a href="#" style="margin:9px 5px;" class="bds_weixin" data-cmd="weixin" title="分享到微信"></a>
+					<a href="#" style="margin:9px 5px;" class="bds_sqq" data-cmd="sqq" title="分享到QQ好友"></a>
+				</div>
+				<script>window._bd_share_config={"common":{"bdSnsKey":{},"bdText":"","bdMini":"2","bdMiniList":["tqf","tieba","douban","bdhome","sqq","thx","ibaidu","meilishuo","mogujie","diandian","huaban","duitang","hx","fx","youdao","sdo","qingbiji","people","xinhua","mail","isohu","yaolan","wealink","ty","iguba","fbook","twi"],"bdPic":"","bdStyle":"1","bdSize":"32"},"share":{}};with(document)0[(getElementsByTagName('head')[0]||body).appendChild(createElement('script')).src='/static/api/js/share.js?v=89860593.js?cdnversion='+~(-new Date()/36e5)];</script>
+				<p class="paintBtn" title="涂鸦板">
+		            <i class="fa fa-magic" aria-hidden="true"></i>
+		        </p>
+		        <div>
+		            
+		            <div class="paintBtnsWrap" hidden>
+		                <h3>画笔大小</h3>
+		                <input type="range" id="range" min="0" max="60" value="0">
+		                <h3>画笔颜色</h3>
+		                <input  type="color" name="color" id="txtColor" value="#ff0000" />
+		                <h3>操作</h3>
+		                <a id="paintUndo">撤销</a>   |   <a id="paintRedo">重做</a> | <a id="paintClean">清空</a>
+		                <h3>动画</h3>
+		                <a id="paintPlay">重播动画</a>
+		            </div>
+		        </div>
+		       
+		
+			</div>
+			
+			
+			<div class="mns-cr">
+			    <!--反馈有奖-->
+			    <div class="gkcb-d1" id="report_qrcode" style="margin-bottom: 10px;text-align: center;">
+      纠错请加微信:  kimooc 反馈 ( 采纳有奖)
+<i class="fa fa-qrcode" aria-hidden="true" style="margin-left: 10px;color: #07ac72;font-size: 1.2em;"></i>
+</div>
+<div class="pop-modal" style="display: none;">
+	<div class="err_title">客服微信</div>
+	<div class="popbox-b" style="margin-top:10px;padding-bottom:20px;">				
+		<div class="pb-d1"></div>
+		<div class="mnslt" style="width:100%;margin-top: 10px;">
+			<div style="margin:0 auto;float:inherit;" class="close-btn">返回试卷</div>
+		</div>	
+	</div>
+</div>
+<script>
+    var html_str = "<img src='https://haomoocnew.oss-cn-hangzhou.aliyuncs.com/20220106/1641441468499288.png' style='width: 30%;'>"
+
+   $("#report_qrcode").attr("onclick", 'popModal(html_str)')
+
+    function popModal(msg){
+        $(".pop-modal .pb-d1").html(msg)
+        $(".pop-modal").show()
+    }
+    $(".pop-modal .close-btn").click(function(){
+        $(".pop-modal").hide()
+    })
+   
+if( $('title').text().includes('一年级')|| $('title').text().includes('二年级') ) {
+        $("#report_qrcode").append("<br/>本练习仅供老师课堂引用讲解用")
+    }
+
+</script>			    <!--反馈有奖-->
+				<input  type="hidden" name="data[subject]"  value="2022年高考真题 地理 (重庆卷)" >
+					
+					<div class="gkcb-d1" id="danxuan">
+						一、单项选择题（本题共15题，每题3分，共45分。在每题给出的四个选项中，只有一项是符合题目要求的。）
+					</div>
+					
+					
+										
+					<div class="gckb-div">
+						<canvas class="sketchpad" id="sketchpad"  hidden ></canvas> 						
+												<div class="gkcb-q no-ydtk">					
+							<div class="gkcb-qt">
+								<div class="gkcbq-t"><p style="text-indent: 2em;">湖北省淡水养殖业发达。每年冬季鄂东地区民间都排干养殖池塘，挖去淤泥，让塘底接受充分的晾晒，俗称晒塘。通过晒塘可以消毒杀菌，改善水质，提高池塘养殖能力。据此完成1～2题。</p></div>
+							</div>
+						</div>
+						
+													<div class="gkcb-q" id="yddx1_1">					
+								<div class="gkcb-qt">
+									<div class="gkcbq-t"><span class="newbtn">1</span><p>当地采取晒塘措施的目的在于（　　）</p></div>
+									<div class="gkcbq-b yuedu1 cyuedu1_0" rel="1">												
+																		<div class="xuanz">
+										<input class="fl" type="radio" rel="1" name="data[yddx1][1]" value="a">
+										<div class="fl">A、</div>
+										<div class="fl maxw"><p>提高产量</p></div>
+										<div class="cl"></div>
+									</div>
+																		<div class="xuanz">
+										<input class="fl" type="radio" rel="1" name="data[yddx1][1]" value="b">
+										<div class="fl">B、</div>
+										<div class="fl maxw"><p>缩短养殖周期&nbsp;</p></div>
+										<div class="cl"></div>
+									</div>
+																		<div class="xuanz">
+										<input class="fl" type="radio" rel="1" name="data[yddx1][1]" value="c">
+										<div class="fl">C、</div>
+										<div class="fl maxw"><p>增加饵料</p></div>							
+										<div class="cl"></div>
+									</div>
+																		<div class="xuanz">
+										<input class="fl" type="radio" rel="1" name="data[yddx1][1]" value="d">
+										<div class="fl">D、</div>
+										<div class="fl maxw"><p>降低劳动成本&nbsp;</p></div>
+										<div class="cl"></div>
+									</div>
+																		</div>
+								</div>
+								<div class="gkcb-qb">
+									<div class="gkcb-look gkcb-look62">
+										<img src="/statics/new/img/gk-c.png">【答案解析】
+									</div>
+									<div>
+										<a href="javascript:dr_favorite('yuedu',8085);">
+											<img src="/statics/new/img/gk-add.png">收藏试题
+										</a>	
+									</div>
+									<!-- <div> -->
+										<!-- <img style="margin-top:14px;" src="/statics/new/img/gk-d.png">下载 -->
+									<!-- </div> -->
+									
+								</div>
+							</div>
+														<div class="gkcb-a gkcb-a62">
+								<div class="gkcb-at"><img src="/statics/new/img/gk-cl.png">关闭</div>
+								<h3 class="exam-answer-title" style="margin: 0px 0px 15px; padding: 0px 0px 0px 25px; font-family: &quot;Microsoft YaHei&quot;, &quot;Microsoft Yahei UI&quot;, SimHei, 宋体, simsun, sans-serif, &quot;Helvetica Neue&quot;, Helvetica, Arial; white-space: normal; background-color: rgb(255, 255, 255); background-position: 0% 50%; color: rgb(51, 51, 51); line-height: 25px; font-size: 16px; background-image: url(&quot;http://wkstatic.bdimg.com/static/gaokao/static/miti/tikupc/widget/paperdetail/que/queanalyse/images/answer-ic_e2a51c3.png&quot;); background-repeat: no-repeat; background-size: 14px 18px;">正确答案</h3><p style="margin-top: 0px; margin-bottom: 0px; padding: 0px; text-overflow: ellipsis; font-family: &quot;Microsoft YaHei&quot;, &quot;Microsoft Yahei UI&quot;, SimHei, 宋体, simsun, sans-serif, &quot;Helvetica Neue&quot;, Helvetica, Arial; font-size: 15px; white-space: normal; background-color: rgb(255, 255, 255);"><span style="font-size: 18px;"></span></p><p style="margin-top: 0px; margin-bottom: 0px; padding: 0px; text-overflow: ellipsis; font-family: &quot;Microsoft YaHei&quot;, &quot;Microsoft Yahei UI&quot;, SimHei, 宋体, simsun, sans-serif, &quot;Helvetica Neue&quot;, Helvetica, Arial; font-size: 15px; white-space: normal; background-color: rgb(255, 255, 255);"><span style="font-family: 微软雅黑; font-size: 18px;"></span></p><p style="margin-top: 0px; margin-bottom: 0px; padding: 0px; text-overflow: ellipsis; font-family: &quot;Microsoft YaHei&quot;, &quot;Microsoft Yahei UI&quot;, SimHei, 宋体, simsun, sans-serif, &quot;Helvetica Neue&quot;, Helvetica, Arial; font-size: 15px; white-space: normal;"><span style="font-family: Calibri; font-size: 14px;"><span style="font-family: 宋体;"></span></span></p><p style="margin-top: 0px; margin-bottom: 0px; padding: 0px; text-overflow: ellipsis; font-family: &quot;Microsoft YaHei&quot;, &quot;Microsoft Yahei UI&quot;, SimHei, 宋体, simsun, sans-serif, &quot;Helvetica Neue&quot;, Helvetica, Arial; font-size: 15px; white-space: normal;"><span style="font-family: Calibri; font-size: 14px;"><span style="font-family: 宋体;"></span></span></p><p style="margin-top: 0px; margin-bottom: 0px; padding: 0px; text-overflow: ellipsis; font-family: &quot;Microsoft YaHei&quot;, &quot;Microsoft Yahei UI&quot;, SimHei, 宋体, simsun, sans-serif, &quot;Helvetica Neue&quot;, Helvetica, Arial; font-size: 15px; white-space: normal;">A</p><p style="margin-top: 0px; margin-bottom: 0px; padding: 0px; text-overflow: ellipsis; font-family: &quot;Microsoft YaHei&quot;, &quot;Microsoft Yahei UI&quot;, SimHei, 宋体, simsun, sans-serif, &quot;Helvetica Neue&quot;, Helvetica, Arial; font-size: 15px; white-space: normal;"><br/></p><h3 class="exam-analysis-title" style="margin: 0px 0px 15px; padding: 0px; font-family: &quot;Microsoft YaHei&quot;, &quot;Microsoft Yahei UI&quot;, SimHei, 宋体, simsun, sans-serif, &quot;Helvetica Neue&quot;, Helvetica, Arial; white-space: normal; background-color: rgb(255, 255, 255); color: rgb(51, 51, 51); line-height: 25px; font-size: 16px;"><span style="background-position: 0% 50%; padding-left: 25px; display: inline-block; background-image: url(&quot;http://wkstatic.bdimg.com/static/gaokao/static/miti/tikupc/widget/paperdetail/que/queanalyse/images/analyse-ic_9ed7fd8.png&quot;); background-repeat: no-repeat; background-size: 18px 18px;">解析</span></h3><p>解：根据材料可得，晒塘能够提高池塘养殖能力，提高产量，故A正确。</p><p>晒塘不会缩短水产的养殖周期，故B错误。</p><p>晒塘可以消毒杀菌，改善水质，不会增加饵料，故C错误。</p><p>晒塘需要劳动力排干池塘，增加了劳动成本，故D错误。</p><p>故选：A。</p>							</div>
+							<script type="text/javascript">
+							$(".gkcb-look62").click(function(){								
+									var jindu = $("#jindu").val();
+									if(jindu==2 || 0>0 || 1==1){
+										if($(this).parent(".gkcb-qb").parent(".gkcb-q").next(".gkcb-a62").css('display')=='block'){
+											$(this).parent(".gkcb-qb").parent(".gkcb-q").next(".gkcb-a62").hide();
+										}else{
+											$(this).parent(".gkcb-qb").parent(".gkcb-q").next(".gkcb-a62").show();
+										}
+									}		
+									else{
+										dr_tips('交卷之后方可查看解析',2,3);
+									}								
+								});
+								$(".gkcb-at").click(function(){
+									$(this).parent(".gkcb-a62").hide();
+								});
+							</script>
+														<div class="gkcb-q" id="yddx1_2">					
+								<div class="gkcb-qt">
+									<div class="gkcbq-t"><span class="newbtn">2</span><p>当地选择在冬季晒塘的有利气候条件是（　　）</p></div>
+									<div class="gkcbq-b yuedu1 cyuedu1_0" rel="2">												
+																		<div class="xuanz">
+										<input class="fl" type="radio" rel="2" name="data[yddx1][2]" value="a">
+										<div class="fl">A、</div>
+										<div class="fl maxw"><p>湿度小</p></div>
+										<div class="cl"></div>
+									</div>
+																		<div class="xuanz">
+										<input class="fl" type="radio" rel="2" name="data[yddx1][2]" value="b">
+										<div class="fl">B、</div>
+										<div class="fl maxw"><p>光照强</p></div>
+										<div class="cl"></div>
+									</div>
+																		<div class="xuanz">
+										<input class="fl" type="radio" rel="2" name="data[yddx1][2]" value="c">
+										<div class="fl">C、</div>
+										<div class="fl maxw"><p>蒸发强</p></div>							
+										<div class="cl"></div>
+									</div>
+																		<div class="xuanz">
+										<input class="fl" type="radio" rel="2" name="data[yddx1][2]" value="d">
+										<div class="fl">D、</div>
+										<div class="fl maxw"><p>降水少</p></div>
+										<div class="cl"></div>
+									</div>
+																		</div>
+								</div>
+								<div class="gkcb-qb">
+									<div class="gkcb-look gkcb-look63">
+										<img src="/statics/new/img/gk-c.png">【答案解析】
+									</div>
+									<div>
+										<a href="javascript:dr_favorite('yuedu',8085);">
+											<img src="/statics/new/img/gk-add.png">收藏试题
+										</a>	
+									</div>
+									<!-- <div> -->
+										<!-- <img style="margin-top:14px;" src="/statics/new/img/gk-d.png">下载 -->
+									<!-- </div> -->
+									
+								</div>
+							</div>
+														<div class="gkcb-a gkcb-a63">
+								<div class="gkcb-at"><img src="/statics/new/img/gk-cl.png">关闭</div>
+								<h3 class="exam-answer-title" style="margin: 0px 0px 15px; padding: 0px 0px 0px 25px; font-family: &quot;Microsoft YaHei&quot;, &quot;Microsoft Yahei UI&quot;, SimHei, 宋体, simsun, sans-serif, &quot;Helvetica Neue&quot;, Helvetica, Arial; white-space: normal; background-color: rgb(255, 255, 255); background-position: 0% 50%; color: rgb(51, 51, 51); line-height: 25px; font-size: 16px; background-image: url(&quot;http://wkstatic.bdimg.com/static/gaokao/static/miti/tikupc/widget/paperdetail/que/queanalyse/images/answer-ic_e2a51c3.png&quot;); background-repeat: no-repeat; background-size: 14px 18px;">正确答案</h3><p style="margin-top: 0px; margin-bottom: 0px; padding: 0px; text-overflow: ellipsis; font-family: &quot;Microsoft YaHei&quot;, &quot;Microsoft Yahei UI&quot;, SimHei, 宋体, simsun, sans-serif, &quot;Helvetica Neue&quot;, Helvetica, Arial; font-size: 15px; white-space: normal; background-color: rgb(255, 255, 255);"><span style="font-size: 18px;"></span></p><p style="margin-top: 0px; margin-bottom: 0px; padding: 0px; text-overflow: ellipsis; font-family: &quot;Microsoft YaHei&quot;, &quot;Microsoft Yahei UI&quot;, SimHei, 宋体, simsun, sans-serif, &quot;Helvetica Neue&quot;, Helvetica, Arial; font-size: 15px; white-space: normal; background-color: rgb(255, 255, 255);"><span style="font-family: 微软雅黑; font-size: 18px;"></span></p><p style="margin-top: 0px; margin-bottom: 0px; padding: 0px; text-overflow: ellipsis; font-family: &quot;Microsoft YaHei&quot;, &quot;Microsoft Yahei UI&quot;, SimHei, 宋体, simsun, sans-serif, &quot;Helvetica Neue&quot;, Helvetica, Arial; font-size: 15px; white-space: normal;"><span style="font-family: Calibri; font-size: 14px;"><span style="font-family: 宋体;"></span></span></p><p style="margin-top: 0px; margin-bottom: 0px; padding: 0px; text-overflow: ellipsis; font-family: &quot;Microsoft YaHei&quot;, &quot;Microsoft Yahei UI&quot;, SimHei, 宋体, simsun, sans-serif, &quot;Helvetica Neue&quot;, Helvetica, Arial; font-size: 15px; white-space: normal;"><span style="font-family: Calibri; font-size: 14px;"><span style="font-family: 宋体;"></span></span></p><p style="margin-top: 0px; margin-bottom: 0px; padding: 0px; text-overflow: ellipsis; font-family: &quot;Microsoft YaHei&quot;, &quot;Microsoft Yahei UI&quot;, SimHei, 宋体, simsun, sans-serif, &quot;Helvetica Neue&quot;, Helvetica, Arial; font-size: 15px; white-space: normal;">D</p><p style="margin-top: 0px; margin-bottom: 0px; padding: 0px; text-overflow: ellipsis; font-family: &quot;Microsoft YaHei&quot;, &quot;Microsoft Yahei UI&quot;, SimHei, 宋体, simsun, sans-serif, &quot;Helvetica Neue&quot;, Helvetica, Arial; font-size: 15px; white-space: normal;"><br/></p><h3 class="exam-analysis-title" style="margin: 0px 0px 15px; padding: 0px; font-family: &quot;Microsoft YaHei&quot;, &quot;Microsoft Yahei UI&quot;, SimHei, 宋体, simsun, sans-serif, &quot;Helvetica Neue&quot;, Helvetica, Arial; white-space: normal; background-color: rgb(255, 255, 255); color: rgb(51, 51, 51); line-height: 25px; font-size: 16px;"><span style="background-position: 0% 50%; padding-left: 25px; display: inline-block; background-image: url(&quot;http://wkstatic.bdimg.com/static/gaokao/static/miti/tikupc/widget/paperdetail/que/queanalyse/images/analyse-ic_9ed7fd8.png&quot;); background-repeat: no-repeat; background-size: 18px 18px;">解析</span></h3><p>解：根据材料和所学知识可得，晒塘需要排干池塘，湖北属于亚热带季风气候，夏秋降水多，冬天降水少，冬季池塘不易产生积水，因此冬天适合排干池塘，故D正确。<br/></p><p>我国湖北地区冬天湿度大，故A错误。</p><p>冬季较春、夏、秋季节光照弱，故B错误。</p><p>晒塘需要让塘底接收充分的晾晒，冬季蒸发较弱，不利于晾晒，故C错误。</p><p>故选：D。</p>							</div>
+							<script type="text/javascript">
+							$(".gkcb-look63").click(function(){								
+									var jindu = $("#jindu").val();
+									if(jindu==2 || 0>0 || 1==1){
+										if($(this).parent(".gkcb-qb").parent(".gkcb-q").next(".gkcb-a63").css('display')=='block'){
+											$(this).parent(".gkcb-qb").parent(".gkcb-q").next(".gkcb-a63").hide();
+										}else{
+											$(this).parent(".gkcb-qb").parent(".gkcb-q").next(".gkcb-a63").show();
+										}
+									}		
+									else{
+										dr_tips('交卷之后方可查看解析',2,3);
+									}								
+								});
+								$(".gkcb-at").click(function(){
+									$(this).parent(".gkcb-a63").hide();
+								});
+							</script>
+													<div class="gkcb-q no-ydtk">					
+							<div class="gkcb-qt">
+								<div class="gkcbq-t"><p style="text-indent: 2em;">近年来，随着区域一体化和生产分工体系的不断深化，我国某个以特大城市为核心的城市圈内部联系进一步加强。如图示意该城市圈内部的四类联系。据此完成3～4题。</p><p style="text-indent: 2em; text-align: center;"><img src="https://haomoocnew.oss-cn-hangzhou.aliyuncs.com/20230816/1692150019293159.png" title="haomooc" alt="haomooc"/></p></div>
+							</div>
+						</div>
+						
+													<div class="gkcb-q" id="yddx1_3">					
+								<div class="gkcb-qt">
+									<div class="gkcbq-t"><span class="newbtn">3</span><p>M级城市为优化城市空间利用，促进区域协调发展，向N级、L级城市优先转移的产业部门属于（　　）</p></div>
+									<div class="gkcbq-b yuedu1 cyuedu1_0" rel="3">												
+																		<div class="xuanz">
+										<input class="fl" type="radio" rel="3" name="data[yddx1][3]" value="a">
+										<div class="fl">A、</div>
+										<div class="fl maxw"><p>金融业</p></div>
+										<div class="cl"></div>
+									</div>
+																		<div class="xuanz">
+										<input class="fl" type="radio" rel="3" name="data[yddx1][3]" value="b">
+										<div class="fl">B、</div>
+										<div class="fl maxw"><p>信息业</p></div>
+										<div class="cl"></div>
+									</div>
+																		<div class="xuanz">
+										<input class="fl" type="radio" rel="3" name="data[yddx1][3]" value="c">
+										<div class="fl">C、</div>
+										<div class="fl maxw"><p>制造业</p></div>							
+										<div class="cl"></div>
+									</div>
+																		<div class="xuanz">
+										<input class="fl" type="radio" rel="3" name="data[yddx1][3]" value="d">
+										<div class="fl">D、</div>
+										<div class="fl maxw"><p>园艺业&nbsp;</p></div>
+										<div class="cl"></div>
+									</div>
+																		</div>
+								</div>
+								<div class="gkcb-qb">
+									<div class="gkcb-look gkcb-look64">
+										<img src="/statics/new/img/gk-c.png">【答案解析】
+									</div>
+									<div>
+										<a href="javascript:dr_favorite('yuedu',8086);">
+											<img src="/statics/new/img/gk-add.png">收藏试题
+										</a>	
+									</div>
+									<!-- <div> -->
+										<!-- <img style="margin-top:14px;" src="/statics/new/img/gk-d.png">下载 -->
+									<!-- </div> -->
+									
+								</div>
+							</div>
+														<div class="gkcb-a gkcb-a64">
+								<div class="gkcb-at"><img src="/statics/new/img/gk-cl.png">关闭</div>
+								<h3 class="exam-answer-title" style="margin: 0px 0px 15px; padding: 0px 0px 0px 25px; font-family: &quot;Microsoft YaHei&quot;, &quot;Microsoft Yahei UI&quot;, SimHei, 宋体, simsun, sans-serif, &quot;Helvetica Neue&quot;, Helvetica, Arial; white-space: normal; background-color: rgb(255, 255, 255); background-position: 0% 50%; color: rgb(51, 51, 51); line-height: 25px; font-size: 16px; background-image: url(&quot;http://wkstatic.bdimg.com/static/gaokao/static/miti/tikupc/widget/paperdetail/que/queanalyse/images/answer-ic_e2a51c3.png&quot;); background-repeat: no-repeat; background-size: 14px 18px;">正确答案</h3><p style="margin-top: 0px; margin-bottom: 0px; padding: 0px; text-overflow: ellipsis; font-family: &quot;Microsoft YaHei&quot;, &quot;Microsoft Yahei UI&quot;, SimHei, 宋体, simsun, sans-serif, &quot;Helvetica Neue&quot;, Helvetica, Arial; font-size: 15px; white-space: normal; background-color: rgb(255, 255, 255);"><span style="font-size: 18px;"></span></p><p style="margin-top: 0px; margin-bottom: 0px; padding: 0px; text-overflow: ellipsis; font-family: &quot;Microsoft YaHei&quot;, &quot;Microsoft Yahei UI&quot;, SimHei, 宋体, simsun, sans-serif, &quot;Helvetica Neue&quot;, Helvetica, Arial; font-size: 15px; white-space: normal; background-color: rgb(255, 255, 255);"><span style="font-family: 微软雅黑; font-size: 18px;"></span></p><p style="margin-top: 0px; margin-bottom: 0px; padding: 0px; text-overflow: ellipsis; font-family: &quot;Microsoft YaHei&quot;, &quot;Microsoft Yahei UI&quot;, SimHei, 宋体, simsun, sans-serif, &quot;Helvetica Neue&quot;, Helvetica, Arial; font-size: 15px; white-space: normal;"><span style="font-family: Calibri; font-size: 14px;"><span style="font-family: 宋体;"></span></span></p><p style="margin-top: 0px; margin-bottom: 0px; padding: 0px; text-overflow: ellipsis; font-family: &quot;Microsoft YaHei&quot;, &quot;Microsoft Yahei UI&quot;, SimHei, 宋体, simsun, sans-serif, &quot;Helvetica Neue&quot;, Helvetica, Arial; font-size: 15px; white-space: normal;"><span style="font-family: Calibri; font-size: 14px;"><span style="font-family: 宋体;"></span></span></p><p style="margin-top: 0px; margin-bottom: 0px; padding: 0px; text-overflow: ellipsis; font-family: &quot;Microsoft YaHei&quot;, &quot;Microsoft Yahei UI&quot;, SimHei, 宋体, simsun, sans-serif, &quot;Helvetica Neue&quot;, Helvetica, Arial; font-size: 15px; white-space: normal;">C</p><p style="margin-top: 0px; margin-bottom: 0px; padding: 0px; text-overflow: ellipsis; font-family: &quot;Microsoft YaHei&quot;, &quot;Microsoft Yahei UI&quot;, SimHei, 宋体, simsun, sans-serif, &quot;Helvetica Neue&quot;, Helvetica, Arial; font-size: 15px; white-space: normal;"><br/></p><h3 class="exam-analysis-title" style="margin: 0px 0px 15px; padding: 0px; font-family: &quot;Microsoft YaHei&quot;, &quot;Microsoft Yahei UI&quot;, SimHei, 宋体, simsun, sans-serif, &quot;Helvetica Neue&quot;, Helvetica, Arial; white-space: normal; background-color: rgb(255, 255, 255); color: rgb(51, 51, 51); line-height: 25px; font-size: 16px;"><span style="background-position: 0% 50%; padding-left: 25px; display: inline-block; background-image: url(&quot;http://wkstatic.bdimg.com/static/gaokao/static/miti/tikupc/widget/paperdetail/que/queanalyse/images/analyse-ic_9ed7fd8.png&quot;); background-repeat: no-repeat; background-size: 18px 18px;">解析</span></h3><p>解：根据题干“M级城市为优化城市空间利用”可知城市经济发展过程中，为了促进城市产业结构升级，优先转移出去的是劳动密集型和资源密集型的产业，制造业属于劳动密集型产业，故C正确。</p><p>金融业属于商业型服务业，属于第三产业，故A错误。</p><p>信息业属于技术型产业，有利于促进产业机构升级，故B错误。</p><p>城市的发展离不开园艺业，故D错误。</p><p>故选：C。</p>							</div>
+							<script type="text/javascript">
+							$(".gkcb-look64").click(function(){								
+									var jindu = $("#jindu").val();
+									if(jindu==2 || 0>0 || 1==1){
+										if($(this).parent(".gkcb-qb").parent(".gkcb-q").next(".gkcb-a64").css('display')=='block'){
+											$(this).parent(".gkcb-qb").parent(".gkcb-q").next(".gkcb-a64").hide();
+										}else{
+											$(this).parent(".gkcb-qb").parent(".gkcb-q").next(".gkcb-a64").show();
+										}
+									}		
+									else{
+										dr_tips('交卷之后方可查看解析',2,3);
+									}								
+								});
+								$(".gkcb-at").click(function(){
+									$(this).parent(".gkcb-a64").hide();
+								});
+							</script>
+														<div class="gkcb-q" id="yddx1_4">					
+								<div class="gkcb-qt">
+									<div class="gkcbq-t"><span class="newbtn">4</span><p>对甲类联系加强起主要作用的运输方式是（　　）</p></div>
+									<div class="gkcbq-b yuedu1 cyuedu1_0" rel="4">												
+																		<div class="xuanz">
+										<input class="fl" type="radio" rel="4" name="data[yddx1][4]" value="a">
+										<div class="fl">A、</div>
+										<div class="fl maxw"><p>公路运输&nbsp;</p></div>
+										<div class="cl"></div>
+									</div>
+																		<div class="xuanz">
+										<input class="fl" type="radio" rel="4" name="data[yddx1][4]" value="b">
+										<div class="fl">B、</div>
+										<div class="fl maxw"><p>航空运输</p></div>
+										<div class="cl"></div>
+									</div>
+																		<div class="xuanz">
+										<input class="fl" type="radio" rel="4" name="data[yddx1][4]" value="c">
+										<div class="fl">C、</div>
+										<div class="fl maxw"><p>管道运输</p></div>							
+										<div class="cl"></div>
+									</div>
+																		<div class="xuanz">
+										<input class="fl" type="radio" rel="4" name="data[yddx1][4]" value="d">
+										<div class="fl">D、</div>
+										<div class="fl maxw"><p>内河航运&nbsp;</p></div>
+										<div class="cl"></div>
+									</div>
+																		</div>
+								</div>
+								<div class="gkcb-qb">
+									<div class="gkcb-look gkcb-look65">
+										<img src="/statics/new/img/gk-c.png">【答案解析】
+									</div>
+									<div>
+										<a href="javascript:dr_favorite('yuedu',8086);">
+											<img src="/statics/new/img/gk-add.png">收藏试题
+										</a>	
+									</div>
+									<!-- <div> -->
+										<!-- <img style="margin-top:14px;" src="/statics/new/img/gk-d.png">下载 -->
+									<!-- </div> -->
+									
+								</div>
+							</div>
+														<div class="gkcb-a gkcb-a65">
+								<div class="gkcb-at"><img src="/statics/new/img/gk-cl.png">关闭</div>
+								<h3 class="exam-answer-title" style="margin: 0px 0px 15px; padding: 0px 0px 0px 25px; font-family: &quot;Microsoft YaHei&quot;, &quot;Microsoft Yahei UI&quot;, SimHei, 宋体, simsun, sans-serif, &quot;Helvetica Neue&quot;, Helvetica, Arial; white-space: normal; background-color: rgb(255, 255, 255); background-position: 0% 50%; color: rgb(51, 51, 51); line-height: 25px; font-size: 16px; background-image: url(&quot;http://wkstatic.bdimg.com/static/gaokao/static/miti/tikupc/widget/paperdetail/que/queanalyse/images/answer-ic_e2a51c3.png&quot;); background-repeat: no-repeat; background-size: 14px 18px;">正确答案</h3><p style="margin-top: 0px; margin-bottom: 0px; padding: 0px; text-overflow: ellipsis; font-family: &quot;Microsoft YaHei&quot;, &quot;Microsoft Yahei UI&quot;, SimHei, 宋体, simsun, sans-serif, &quot;Helvetica Neue&quot;, Helvetica, Arial; font-size: 15px; white-space: normal; background-color: rgb(255, 255, 255);"><span style="font-size: 18px;"></span></p><p style="margin-top: 0px; margin-bottom: 0px; padding: 0px; text-overflow: ellipsis; font-family: &quot;Microsoft YaHei&quot;, &quot;Microsoft Yahei UI&quot;, SimHei, 宋体, simsun, sans-serif, &quot;Helvetica Neue&quot;, Helvetica, Arial; font-size: 15px; white-space: normal; background-color: rgb(255, 255, 255);"><span style="font-family: 微软雅黑; font-size: 18px;"></span></p><p style="margin-top: 0px; margin-bottom: 0px; padding: 0px; text-overflow: ellipsis; font-family: &quot;Microsoft YaHei&quot;, &quot;Microsoft Yahei UI&quot;, SimHei, 宋体, simsun, sans-serif, &quot;Helvetica Neue&quot;, Helvetica, Arial; font-size: 15px; white-space: normal;"><span style="font-family: Calibri; font-size: 14px;"><span style="font-family: 宋体;"></span></span></p><p style="margin-top: 0px; margin-bottom: 0px; padding: 0px; text-overflow: ellipsis; font-family: &quot;Microsoft YaHei&quot;, &quot;Microsoft Yahei UI&quot;, SimHei, 宋体, simsun, sans-serif, &quot;Helvetica Neue&quot;, Helvetica, Arial; font-size: 15px; white-space: normal;"><span style="font-family: Calibri; font-size: 14px;"><span style="font-family: 宋体;"></span></span></p><p style="margin-top: 0px; margin-bottom: 0px; padding: 0px; text-overflow: ellipsis; font-family: &quot;Microsoft YaHei&quot;, &quot;Microsoft Yahei UI&quot;, SimHei, 宋体, simsun, sans-serif, &quot;Helvetica Neue&quot;, Helvetica, Arial; font-size: 15px; white-space: normal;">A</p><p style="margin-top: 0px; margin-bottom: 0px; padding: 0px; text-overflow: ellipsis; font-family: &quot;Microsoft YaHei&quot;, &quot;Microsoft Yahei UI&quot;, SimHei, 宋体, simsun, sans-serif, &quot;Helvetica Neue&quot;, Helvetica, Arial; font-size: 15px; white-space: normal;"><br/></p><h3 class="exam-analysis-title" style="margin: 0px 0px 15px; padding: 0px; font-family: &quot;Microsoft YaHei&quot;, &quot;Microsoft Yahei UI&quot;, SimHei, 宋体, simsun, sans-serif, &quot;Helvetica Neue&quot;, Helvetica, Arial; white-space: normal; background-color: rgb(255, 255, 255); color: rgb(51, 51, 51); line-height: 25px; font-size: 16px;"><span style="background-position: 0% 50%; padding-left: 25px; display: inline-block; background-image: url(&quot;http://wkstatic.bdimg.com/static/gaokao/static/miti/tikupc/widget/paperdetail/que/queanalyse/images/analyse-ic_9ed7fd8.png&quot;); background-repeat: no-repeat; background-size: 18px 18px;">解析</span></h3><p>解：由图上信息可知甲类城市规模等级较小，城市化水平较低，交通方式以公路运输为主，故A正确。</p><p>航空运输这种交通运输方式需要在经济发展水平较高的，城市规模较大的地区运行，故B错误。</p><p>管道运输主要用于能源、资源的运输，不是城市直接加强联系的主要运输方式，故C错误。</p><p>图上没有反映内河航运的信息，故D错误。</p><p>故选：A。</p>							</div>
+							<script type="text/javascript">
+							$(".gkcb-look65").click(function(){								
+									var jindu = $("#jindu").val();
+									if(jindu==2 || 0>0 || 1==1){
+										if($(this).parent(".gkcb-qb").parent(".gkcb-q").next(".gkcb-a65").css('display')=='block'){
+											$(this).parent(".gkcb-qb").parent(".gkcb-q").next(".gkcb-a65").hide();
+										}else{
+											$(this).parent(".gkcb-qb").parent(".gkcb-q").next(".gkcb-a65").show();
+										}
+									}		
+									else{
+										dr_tips('交卷之后方可查看解析',2,3);
+									}								
+								});
+								$(".gkcb-at").click(function(){
+									$(this).parent(".gkcb-a65").hide();
+								});
+							</script>
+													<div class="gkcb-q no-ydtk">					
+							<div class="gkcb-qt">
+								<div class="gkcbq-t"><p style="text-indent: 2em;">常住人口指在某一地区经常居住的人口，通常以是否持续居住半年以上为标准。户籍人口指户籍在某一地区的人口。某市位于黄海之滨，南邻长江，常住人口长期低于户籍人口。近年来，该市积极打造先进制造业基地，经济高速发展，2021年常住人口超过户籍人口。图为该市按户籍人口统计的1970～2019年人口自然增长率变化曲线。据此完成5～6题。</p><p style="text-indent: 2em; text-align: center;"><img src="https://haomoocnew.oss-cn-hangzhou.aliyuncs.com/20230816/1692150142722678.png" title="haomooc" alt="haomooc"/></p></div>
+							</div>
+						</div>
+						
+													<div class="gkcb-q" id="yddx1_5">					
+								<div class="gkcb-qt">
+									<div class="gkcbq-t"><span class="newbtn">5</span><p>1970～2019年，该市户籍人口总量的变化特点是（　　）</p></div>
+									<div class="gkcbq-b yuedu1 cyuedu1_0" rel="5">												
+																		<div class="xuanz">
+										<input class="fl" type="radio" rel="5" name="data[yddx1][5]" value="a">
+										<div class="fl">A、</div>
+										<div class="fl maxw"><p>持续增加</p></div>
+										<div class="cl"></div>
+									</div>
+																		<div class="xuanz">
+										<input class="fl" type="radio" rel="5" name="data[yddx1][5]" value="b">
+										<div class="fl">B、</div>
+										<div class="fl maxw"><p>持续减少</p></div>
+										<div class="cl"></div>
+									</div>
+																		<div class="xuanz">
+										<input class="fl" type="radio" rel="5" name="data[yddx1][5]" value="c">
+										<div class="fl">C、</div>
+										<div class="fl maxw"><p>先增后减&nbsp;</p></div>							
+										<div class="cl"></div>
+									</div>
+																		<div class="xuanz">
+										<input class="fl" type="radio" rel="5" name="data[yddx1][5]" value="d">
+										<div class="fl">D、</div>
+										<div class="fl maxw"><p>先减后增&nbsp;</p></div>
+										<div class="cl"></div>
+									</div>
+																		</div>
+								</div>
+								<div class="gkcb-qb">
+									<div class="gkcb-look gkcb-look66">
+										<img src="/statics/new/img/gk-c.png">【答案解析】
+									</div>
+									<div>
+										<a href="javascript:dr_favorite('yuedu',8087);">
+											<img src="/statics/new/img/gk-add.png">收藏试题
+										</a>	
+									</div>
+									<!-- <div> -->
+										<!-- <img style="margin-top:14px;" src="/statics/new/img/gk-d.png">下载 -->
+									<!-- </div> -->
+									
+								</div>
+							</div>
+														<div class="gkcb-a gkcb-a66">
+								<div class="gkcb-at"><img src="/statics/new/img/gk-cl.png">关闭</div>
+								<h3 class="exam-answer-title" style="margin: 0px 0px 15px; padding: 0px 0px 0px 25px; font-family: &quot;Microsoft YaHei&quot;, &quot;Microsoft Yahei UI&quot;, SimHei, 宋体, simsun, sans-serif, &quot;Helvetica Neue&quot;, Helvetica, Arial; white-space: normal; background-color: rgb(255, 255, 255); background-position: 0% 50%; color: rgb(51, 51, 51); line-height: 25px; font-size: 16px; background-image: url(&quot;http://wkstatic.bdimg.com/static/gaokao/static/miti/tikupc/widget/paperdetail/que/queanalyse/images/answer-ic_e2a51c3.png&quot;); background-repeat: no-repeat; background-size: 14px 18px;">正确答案</h3><p style="margin-top: 0px; margin-bottom: 0px; padding: 0px; text-overflow: ellipsis; font-family: &quot;Microsoft YaHei&quot;, &quot;Microsoft Yahei UI&quot;, SimHei, 宋体, simsun, sans-serif, &quot;Helvetica Neue&quot;, Helvetica, Arial; font-size: 15px; white-space: normal; background-color: rgb(255, 255, 255);"><span style="font-size: 18px;"></span></p><p style="margin-top: 0px; margin-bottom: 0px; padding: 0px; text-overflow: ellipsis; font-family: &quot;Microsoft YaHei&quot;, &quot;Microsoft Yahei UI&quot;, SimHei, 宋体, simsun, sans-serif, &quot;Helvetica Neue&quot;, Helvetica, Arial; font-size: 15px; white-space: normal; background-color: rgb(255, 255, 255);"><span style="font-family: 微软雅黑; font-size: 18px;"></span></p><p style="margin-top: 0px; margin-bottom: 0px; padding: 0px; text-overflow: ellipsis; font-family: &quot;Microsoft YaHei&quot;, &quot;Microsoft Yahei UI&quot;, SimHei, 宋体, simsun, sans-serif, &quot;Helvetica Neue&quot;, Helvetica, Arial; font-size: 15px; white-space: normal;"><span style="font-family: Calibri; font-size: 14px;"><span style="font-family: 宋体;"></span></span></p><p style="margin-top: 0px; margin-bottom: 0px; padding: 0px; text-overflow: ellipsis; font-family: &quot;Microsoft YaHei&quot;, &quot;Microsoft Yahei UI&quot;, SimHei, 宋体, simsun, sans-serif, &quot;Helvetica Neue&quot;, Helvetica, Arial; font-size: 15px; white-space: normal;"><span style="font-family: Calibri; font-size: 14px;"><span style="font-family: 宋体;"></span></span></p><p style="margin-top: 0px; margin-bottom: 0px; padding: 0px; text-overflow: ellipsis; font-family: &quot;Microsoft YaHei&quot;, &quot;Microsoft Yahei UI&quot;, SimHei, 宋体, simsun, sans-serif, &quot;Helvetica Neue&quot;, Helvetica, Arial; font-size: 15px; white-space: normal;">C</p><p style="margin-top: 0px; margin-bottom: 0px; padding: 0px; text-overflow: ellipsis; font-family: &quot;Microsoft YaHei&quot;, &quot;Microsoft Yahei UI&quot;, SimHei, 宋体, simsun, sans-serif, &quot;Helvetica Neue&quot;, Helvetica, Arial; font-size: 15px; white-space: normal;"><br/></p><h3 class="exam-analysis-title" style="margin: 0px 0px 15px; padding: 0px; font-family: &quot;Microsoft YaHei&quot;, &quot;Microsoft Yahei UI&quot;, SimHei, 宋体, simsun, sans-serif, &quot;Helvetica Neue&quot;, Helvetica, Arial; white-space: normal; background-color: rgb(255, 255, 255); color: rgb(51, 51, 51); line-height: 25px; font-size: 16px;"><span style="background-position: 0% 50%; padding-left: 25px; display: inline-block; background-image: url(&quot;http://wkstatic.bdimg.com/static/gaokao/static/miti/tikupc/widget/paperdetail/que/queanalyse/images/analyse-ic_9ed7fd8.png&quot;); background-repeat: no-repeat; background-size: 18px 18px;">解析</span></h3><p>解：由图可知，在2005年之前，该地自然增长率大于0，说明户籍人口总量在增加，故BD错误。</p><p>2005年之后，自然增长率小于0，说明户籍人口总量在减少。故C正确，A错误。</p><p>故选：C。</p>							</div>
+							<script type="text/javascript">
+							$(".gkcb-look66").click(function(){								
+									var jindu = $("#jindu").val();
+									if(jindu==2 || 0>0 || 1==1){
+										if($(this).parent(".gkcb-qb").parent(".gkcb-q").next(".gkcb-a66").css('display')=='block'){
+											$(this).parent(".gkcb-qb").parent(".gkcb-q").next(".gkcb-a66").hide();
+										}else{
+											$(this).parent(".gkcb-qb").parent(".gkcb-q").next(".gkcb-a66").show();
+										}
+									}		
+									else{
+										dr_tips('交卷之后方可查看解析',2,3);
+									}								
+								});
+								$(".gkcb-at").click(function(){
+									$(this).parent(".gkcb-a66").hide();
+								});
+							</script>
+														<div class="gkcb-q" id="yddx1_6">					
+								<div class="gkcb-qt">
+									<div class="gkcbq-t"><span class="newbtn">6</span><p>近年来，该市常住人口逐渐增加并超过户籍人口的原因主要是（　　）</p></div>
+									<div class="gkcbq-b yuedu1 cyuedu1_0" rel="6">												
+																		<div class="xuanz">
+										<input class="fl" type="radio" rel="6" name="data[yddx1][6]" value="a">
+										<div class="fl">A、</div>
+										<div class="fl maxw"><p>城镇化率提高，老龄化加快&nbsp;</p></div>
+										<div class="cl"></div>
+									</div>
+																		<div class="xuanz">
+										<input class="fl" type="radio" rel="6" name="data[yddx1][6]" value="b">
+										<div class="fl">B、</div>
+										<div class="fl maxw"><p>生育政策调整，出生率提高&nbsp;</p></div>
+										<div class="cl"></div>
+									</div>
+																		<div class="xuanz">
+										<input class="fl" type="radio" rel="6" name="data[yddx1][6]" value="c">
+										<div class="fl">C、</div>
+										<div class="fl maxw"><p>工业企业增加，就业机会增多&nbsp;</p></div>							
+										<div class="cl"></div>
+									</div>
+																		<div class="xuanz">
+										<input class="fl" type="radio" rel="6" name="data[yddx1][6]" value="d">
+										<div class="fl">D、</div>
+										<div class="fl maxw"><p>乡村振兴加快，务工人员回流&nbsp;</p></div>
+										<div class="cl"></div>
+									</div>
+																		</div>
+								</div>
+								<div class="gkcb-qb">
+									<div class="gkcb-look gkcb-look67">
+										<img src="/statics/new/img/gk-c.png">【答案解析】
+									</div>
+									<div>
+										<a href="javascript:dr_favorite('yuedu',8087);">
+											<img src="/statics/new/img/gk-add.png">收藏试题
+										</a>	
+									</div>
+									<!-- <div> -->
+										<!-- <img style="margin-top:14px;" src="/statics/new/img/gk-d.png">下载 -->
+									<!-- </div> -->
+									
+								</div>
+							</div>
+														<div class="gkcb-a gkcb-a67">
+								<div class="gkcb-at"><img src="/statics/new/img/gk-cl.png">关闭</div>
+								<h3 class="exam-answer-title" style="margin: 0px 0px 15px; padding: 0px 0px 0px 25px; font-family: &quot;Microsoft YaHei&quot;, &quot;Microsoft Yahei UI&quot;, SimHei, 宋体, simsun, sans-serif, &quot;Helvetica Neue&quot;, Helvetica, Arial; white-space: normal; background-color: rgb(255, 255, 255); background-position: 0% 50%; color: rgb(51, 51, 51); line-height: 25px; font-size: 16px; background-image: url(&quot;http://wkstatic.bdimg.com/static/gaokao/static/miti/tikupc/widget/paperdetail/que/queanalyse/images/answer-ic_e2a51c3.png&quot;); background-repeat: no-repeat; background-size: 14px 18px;">正确答案</h3><p style="margin-top: 0px; margin-bottom: 0px; padding: 0px; text-overflow: ellipsis; font-family: &quot;Microsoft YaHei&quot;, &quot;Microsoft Yahei UI&quot;, SimHei, 宋体, simsun, sans-serif, &quot;Helvetica Neue&quot;, Helvetica, Arial; font-size: 15px; white-space: normal; background-color: rgb(255, 255, 255);"><span style="font-size: 18px;"></span></p><p style="margin-top: 0px; margin-bottom: 0px; padding: 0px; text-overflow: ellipsis; font-family: &quot;Microsoft YaHei&quot;, &quot;Microsoft Yahei UI&quot;, SimHei, 宋体, simsun, sans-serif, &quot;Helvetica Neue&quot;, Helvetica, Arial; font-size: 15px; white-space: normal; background-color: rgb(255, 255, 255);"><span style="font-family: 微软雅黑; font-size: 18px;"></span></p><p style="margin-top: 0px; margin-bottom: 0px; padding: 0px; text-overflow: ellipsis; font-family: &quot;Microsoft YaHei&quot;, &quot;Microsoft Yahei UI&quot;, SimHei, 宋体, simsun, sans-serif, &quot;Helvetica Neue&quot;, Helvetica, Arial; font-size: 15px; white-space: normal;"><span style="font-family: Calibri; font-size: 14px;"><span style="font-family: 宋体;"></span></span></p><p style="margin-top: 0px; margin-bottom: 0px; padding: 0px; text-overflow: ellipsis; font-family: &quot;Microsoft YaHei&quot;, &quot;Microsoft Yahei UI&quot;, SimHei, 宋体, simsun, sans-serif, &quot;Helvetica Neue&quot;, Helvetica, Arial; font-size: 15px; white-space: normal;"><span style="font-family: Calibri; font-size: 14px;"><span style="font-family: 宋体;"></span></span></p><p style="margin-top: 0px; margin-bottom: 0px; padding: 0px; text-overflow: ellipsis; font-family: &quot;Microsoft YaHei&quot;, &quot;Microsoft Yahei UI&quot;, SimHei, 宋体, simsun, sans-serif, &quot;Helvetica Neue&quot;, Helvetica, Arial; font-size: 15px; white-space: normal;">C</p><p style="margin-top: 0px; margin-bottom: 0px; padding: 0px; text-overflow: ellipsis; font-family: &quot;Microsoft YaHei&quot;, &quot;Microsoft Yahei UI&quot;, SimHei, 宋体, simsun, sans-serif, &quot;Helvetica Neue&quot;, Helvetica, Arial; font-size: 15px; white-space: normal;"><br/></p><h3 class="exam-analysis-title" style="margin: 0px 0px 15px; padding: 0px; font-family: &quot;Microsoft YaHei&quot;, &quot;Microsoft Yahei UI&quot;, SimHei, 宋体, simsun, sans-serif, &quot;Helvetica Neue&quot;, Helvetica, Arial; white-space: normal; background-color: rgb(255, 255, 255); color: rgb(51, 51, 51); line-height: 25px; font-size: 16px;"><span style="background-position: 0% 50%; padding-left: 25px; display: inline-block; background-image: url(&quot;http://wkstatic.bdimg.com/static/gaokao/static/miti/tikupc/widget/paperdetail/que/queanalyse/images/analyse-ic_9ed7fd8.png&quot;); background-repeat: no-repeat; background-size: 18px 18px;">解析</span></h3><p>解：由材料“近年来，该市积极打造先进制造业基地，经济高速发展”可知，该市工业企业增多，就业机会增加，故吸引了人口回流，故C正确。</p><p>城市化率上升，老龄化加快不能说明人口的增长，故A错误。</p><p>由图可知，出生率应该是下降的趋势，最近几年也不会明显提高，故B错误。</p><p>乡村振兴加快，务工人员回流对乡村产生影响，对该市影响较小，故D错误。</p><p>故选：C。</p>							</div>
+							<script type="text/javascript">
+							$(".gkcb-look67").click(function(){								
+									var jindu = $("#jindu").val();
+									if(jindu==2 || 0>0 || 1==1){
+										if($(this).parent(".gkcb-qb").parent(".gkcb-q").next(".gkcb-a67").css('display')=='block'){
+											$(this).parent(".gkcb-qb").parent(".gkcb-q").next(".gkcb-a67").hide();
+										}else{
+											$(this).parent(".gkcb-qb").parent(".gkcb-q").next(".gkcb-a67").show();
+										}
+									}		
+									else{
+										dr_tips('交卷之后方可查看解析',2,3);
+									}								
+								});
+								$(".gkcb-at").click(function(){
+									$(this).parent(".gkcb-a67").hide();
+								});
+							</script>
+													<div class="gkcb-q no-ydtk">					
+							<div class="gkcb-qt">
+								<div class="gkcbq-t"><p style="text-indent: 2em;">桥楼殿坐落在太行山脉东部一处坚硬的石英岩悬崖之间，因其建在一座石拱桥上而得名。古人在修建桥楼殿时，就地取材，在适当季节，将大量枯枝、禾草与水一起冻结为结实的、顶部为拱形的支柱，在拱形支柱上用条石架设拱桥，然后在桥上建设了这座巧夺天工的宏伟楼殿。图为桥楼殿景观。据此完成7～8题。</p><p style="text-indent: 2em; text-align: center;"><img src="https://haomoocnew.oss-cn-hangzhou.aliyuncs.com/20230816/1692150184905398.png" title="haomooc" alt="haomooc"/></p></div>
+							</div>
+						</div>
+						
+													<div class="gkcb-q" id="yddx1_7">					
+								<div class="gkcb-qt">
+									<div class="gkcbq-t"><span class="newbtn">7</span><p>该处搭建拱形支柱最适宜的季节是（　　）</p></div>
+									<div class="gkcbq-b yuedu1 cyuedu1_0" rel="7">												
+																		<div class="xuanz">
+										<input class="fl" type="radio" rel="7" name="data[yddx1][7]" value="a">
+										<div class="fl">A、</div>
+										<div class="fl maxw"><p>春季</p></div>
+										<div class="cl"></div>
+									</div>
+																		<div class="xuanz">
+										<input class="fl" type="radio" rel="7" name="data[yddx1][7]" value="b">
+										<div class="fl">B、</div>
+										<div class="fl maxw"><p>夏季</p></div>
+										<div class="cl"></div>
+									</div>
+																		<div class="xuanz">
+										<input class="fl" type="radio" rel="7" name="data[yddx1][7]" value="c">
+										<div class="fl">C、</div>
+										<div class="fl maxw"><p>秋季&nbsp;</p></div>							
+										<div class="cl"></div>
+									</div>
+																		<div class="xuanz">
+										<input class="fl" type="radio" rel="7" name="data[yddx1][7]" value="d">
+										<div class="fl">D、</div>
+										<div class="fl maxw"><p>冬季&nbsp;</p></div>
+										<div class="cl"></div>
+									</div>
+																		</div>
+								</div>
+								<div class="gkcb-qb">
+									<div class="gkcb-look gkcb-look68">
+										<img src="/statics/new/img/gk-c.png">【答案解析】
+									</div>
+									<div>
+										<a href="javascript:dr_favorite('yuedu',8088);">
+											<img src="/statics/new/img/gk-add.png">收藏试题
+										</a>	
+									</div>
+									<!-- <div> -->
+										<!-- <img style="margin-top:14px;" src="/statics/new/img/gk-d.png">下载 -->
+									<!-- </div> -->
+									
+								</div>
+							</div>
+														<div class="gkcb-a gkcb-a68">
+								<div class="gkcb-at"><img src="/statics/new/img/gk-cl.png">关闭</div>
+								<h3 class="exam-answer-title" style="margin: 0px 0px 15px; padding: 0px 0px 0px 25px; font-family: &quot;Microsoft YaHei&quot;, &quot;Microsoft Yahei UI&quot;, SimHei, 宋体, simsun, sans-serif, &quot;Helvetica Neue&quot;, Helvetica, Arial; white-space: normal; background-color: rgb(255, 255, 255); background-position: 0% 50%; color: rgb(51, 51, 51); line-height: 25px; font-size: 16px; background-image: url(&quot;http://wkstatic.bdimg.com/static/gaokao/static/miti/tikupc/widget/paperdetail/que/queanalyse/images/answer-ic_e2a51c3.png&quot;); background-repeat: no-repeat; background-size: 14px 18px;">正确答案</h3><p style="margin-top: 0px; margin-bottom: 0px; padding: 0px; text-overflow: ellipsis; font-family: &quot;Microsoft YaHei&quot;, &quot;Microsoft Yahei UI&quot;, SimHei, 宋体, simsun, sans-serif, &quot;Helvetica Neue&quot;, Helvetica, Arial; font-size: 15px; white-space: normal; background-color: rgb(255, 255, 255);"><span style="font-size: 18px;"></span></p><p style="margin-top: 0px; margin-bottom: 0px; padding: 0px; text-overflow: ellipsis; font-family: &quot;Microsoft YaHei&quot;, &quot;Microsoft Yahei UI&quot;, SimHei, 宋体, simsun, sans-serif, &quot;Helvetica Neue&quot;, Helvetica, Arial; font-size: 15px; white-space: normal; background-color: rgb(255, 255, 255);"><span style="font-family: 微软雅黑; font-size: 18px;"></span></p><p style="margin-top: 0px; margin-bottom: 0px; padding: 0px; text-overflow: ellipsis; font-family: &quot;Microsoft YaHei&quot;, &quot;Microsoft Yahei UI&quot;, SimHei, 宋体, simsun, sans-serif, &quot;Helvetica Neue&quot;, Helvetica, Arial; font-size: 15px; white-space: normal;"><span style="font-family: Calibri; font-size: 14px;"><span style="font-family: 宋体;"></span></span></p><p style="margin-top: 0px; margin-bottom: 0px; padding: 0px; text-overflow: ellipsis; font-family: &quot;Microsoft YaHei&quot;, &quot;Microsoft Yahei UI&quot;, SimHei, 宋体, simsun, sans-serif, &quot;Helvetica Neue&quot;, Helvetica, Arial; font-size: 15px; white-space: normal;"><span style="font-family: Calibri; font-size: 14px;"><span style="font-family: 宋体;"></span></span></p><p style="margin-top: 0px; margin-bottom: 0px; padding: 0px; text-overflow: ellipsis; font-family: &quot;Microsoft YaHei&quot;, &quot;Microsoft Yahei UI&quot;, SimHei, 宋体, simsun, sans-serif, &quot;Helvetica Neue&quot;, Helvetica, Arial; font-size: 15px; white-space: normal;">D</p><p style="margin-top: 0px; margin-bottom: 0px; padding: 0px; text-overflow: ellipsis; font-family: &quot;Microsoft YaHei&quot;, &quot;Microsoft Yahei UI&quot;, SimHei, 宋体, simsun, sans-serif, &quot;Helvetica Neue&quot;, Helvetica, Arial; font-size: 15px; white-space: normal;"><br/></p><h3 class="exam-analysis-title" style="margin: 0px 0px 15px; padding: 0px; font-family: &quot;Microsoft YaHei&quot;, &quot;Microsoft Yahei UI&quot;, SimHei, 宋体, simsun, sans-serif, &quot;Helvetica Neue&quot;, Helvetica, Arial; white-space: normal; background-color: rgb(255, 255, 255); color: rgb(51, 51, 51); line-height: 25px; font-size: 16px;"><span style="background-position: 0% 50%; padding-left: 25px; display: inline-block; background-image: url(&quot;http://wkstatic.bdimg.com/static/gaokao/static/miti/tikupc/widget/paperdetail/que/queanalyse/images/analyse-ic_9ed7fd8.png&quot;); background-repeat: no-repeat; background-size: 18px 18px;">解析</span></h3><p>解：根据材料“人在修建桥楼殿时，就地取材，在适当季节，将大量枯枝、禾草与水一起冻结为结实的、顶部为拱形的支柱”可知，该桥梁是将枯枝、禾草与水冻结来建造，需要温度较低的季节建造；桥楼殿坐落在太行山脉，位于北半球，北半球冬季气温低，有利于冻结，故D正确，ABC错误。</p><p>故选：D。</p>							</div>
+							<script type="text/javascript">
+							$(".gkcb-look68").click(function(){								
+									var jindu = $("#jindu").val();
+									if(jindu==2 || 0>0 || 1==1){
+										if($(this).parent(".gkcb-qb").parent(".gkcb-q").next(".gkcb-a68").css('display')=='block'){
+											$(this).parent(".gkcb-qb").parent(".gkcb-q").next(".gkcb-a68").hide();
+										}else{
+											$(this).parent(".gkcb-qb").parent(".gkcb-q").next(".gkcb-a68").show();
+										}
+									}		
+									else{
+										dr_tips('交卷之后方可查看解析',2,3);
+									}								
+								});
+								$(".gkcb-at").click(function(){
+									$(this).parent(".gkcb-a68").hide();
+								});
+							</script>
+														<div class="gkcb-q" id="yddx1_8">					
+								<div class="gkcb-qt">
+									<div class="gkcbq-t"><span class="newbtn">8</span><p>崖壁对石拱桥长期保存具有重要作用，是因为该处（　　）</p></div>
+									<div class="gkcbq-b yuedu1 cyuedu1_0" rel="8">												
+																		<div class="xuanz">
+										<input class="fl" type="radio" rel="8" name="data[yddx1][8]" value="a">
+										<div class="fl">A、</div>
+										<div class="fl maxw"><p>坡面水流缓</p></div>
+										<div class="cl"></div>
+									</div>
+																		<div class="xuanz">
+										<input class="fl" type="radio" rel="8" name="data[yddx1][8]" value="b">
+										<div class="fl">B、</div>
+										<div class="fl maxw"><p>岩石抗蚀力强&nbsp;</p></div>
+										<div class="cl"></div>
+									</div>
+																		<div class="xuanz">
+										<input class="fl" type="radio" rel="8" name="data[yddx1][8]" value="c">
+										<div class="fl">C、</div>
+										<div class="fl maxw"><p>昼夜温差小</p></div>							
+										<div class="cl"></div>
+									</div>
+																		<div class="xuanz">
+										<input class="fl" type="radio" rel="8" name="data[yddx1][8]" value="d">
+										<div class="fl">D、</div>
+										<div class="fl maxw"><p>植被覆盖度高&nbsp;</p></div>
+										<div class="cl"></div>
+									</div>
+																		</div>
+								</div>
+								<div class="gkcb-qb">
+									<div class="gkcb-look gkcb-look69">
+										<img src="/statics/new/img/gk-c.png">【答案解析】
+									</div>
+									<div>
+										<a href="javascript:dr_favorite('yuedu',8088);">
+											<img src="/statics/new/img/gk-add.png">收藏试题
+										</a>	
+									</div>
+									<!-- <div> -->
+										<!-- <img style="margin-top:14px;" src="/statics/new/img/gk-d.png">下载 -->
+									<!-- </div> -->
+									
+								</div>
+							</div>
+														<div class="gkcb-a gkcb-a69">
+								<div class="gkcb-at"><img src="/statics/new/img/gk-cl.png">关闭</div>
+								<h3 class="exam-answer-title" style="margin: 0px 0px 15px; padding: 0px 0px 0px 25px; font-family: &quot;Microsoft YaHei&quot;, &quot;Microsoft Yahei UI&quot;, SimHei, 宋体, simsun, sans-serif, &quot;Helvetica Neue&quot;, Helvetica, Arial; white-space: normal; background-color: rgb(255, 255, 255); background-position: 0% 50%; color: rgb(51, 51, 51); line-height: 25px; font-size: 16px; background-image: url(&quot;http://wkstatic.bdimg.com/static/gaokao/static/miti/tikupc/widget/paperdetail/que/queanalyse/images/answer-ic_e2a51c3.png&quot;); background-repeat: no-repeat; background-size: 14px 18px;">正确答案</h3><p style="margin-top: 0px; margin-bottom: 0px; padding: 0px; text-overflow: ellipsis; font-family: &quot;Microsoft YaHei&quot;, &quot;Microsoft Yahei UI&quot;, SimHei, 宋体, simsun, sans-serif, &quot;Helvetica Neue&quot;, Helvetica, Arial; font-size: 15px; white-space: normal; background-color: rgb(255, 255, 255);"><span style="font-size: 18px;"></span></p><p style="margin-top: 0px; margin-bottom: 0px; padding: 0px; text-overflow: ellipsis; font-family: &quot;Microsoft YaHei&quot;, &quot;Microsoft Yahei UI&quot;, SimHei, 宋体, simsun, sans-serif, &quot;Helvetica Neue&quot;, Helvetica, Arial; font-size: 15px; white-space: normal; background-color: rgb(255, 255, 255);"><span style="font-family: 微软雅黑; font-size: 18px;"></span></p><p style="margin-top: 0px; margin-bottom: 0px; padding: 0px; text-overflow: ellipsis; font-family: &quot;Microsoft YaHei&quot;, &quot;Microsoft Yahei UI&quot;, SimHei, 宋体, simsun, sans-serif, &quot;Helvetica Neue&quot;, Helvetica, Arial; font-size: 15px; white-space: normal;"><span style="font-family: Calibri; font-size: 14px;"><span style="font-family: 宋体;"></span></span></p><p style="margin-top: 0px; margin-bottom: 0px; padding: 0px; text-overflow: ellipsis; font-family: &quot;Microsoft YaHei&quot;, &quot;Microsoft Yahei UI&quot;, SimHei, 宋体, simsun, sans-serif, &quot;Helvetica Neue&quot;, Helvetica, Arial; font-size: 15px; white-space: normal;"><span style="font-family: Calibri; font-size: 14px;"><span style="font-family: 宋体;"></span></span></p><p style="margin-top: 0px; margin-bottom: 0px; padding: 0px; text-overflow: ellipsis; font-family: &quot;Microsoft YaHei&quot;, &quot;Microsoft Yahei UI&quot;, SimHei, 宋体, simsun, sans-serif, &quot;Helvetica Neue&quot;, Helvetica, Arial; font-size: 15px; white-space: normal;">B</p><p style="margin-top: 0px; margin-bottom: 0px; padding: 0px; text-overflow: ellipsis; font-family: &quot;Microsoft YaHei&quot;, &quot;Microsoft Yahei UI&quot;, SimHei, 宋体, simsun, sans-serif, &quot;Helvetica Neue&quot;, Helvetica, Arial; font-size: 15px; white-space: normal;"><br/></p><h3 class="exam-analysis-title" style="margin: 0px 0px 15px; padding: 0px; font-family: &quot;Microsoft YaHei&quot;, &quot;Microsoft Yahei UI&quot;, SimHei, 宋体, simsun, sans-serif, &quot;Helvetica Neue&quot;, Helvetica, Arial; white-space: normal; background-color: rgb(255, 255, 255); color: rgb(51, 51, 51); line-height: 25px; font-size: 16px;"><span style="background-position: 0% 50%; padding-left: 25px; display: inline-block; background-image: url(&quot;http://wkstatic.bdimg.com/static/gaokao/static/miti/tikupc/widget/paperdetail/que/queanalyse/images/analyse-ic_9ed7fd8.png&quot;); background-repeat: no-repeat; background-size: 18px 18px;">解析</span></h3><p>解：根据材料“桥楼殿坐落在太行山脉东部一处坚硬的石英岩悬崖之间”可知，崖壁坡度大，坡面水流流速快，故A错误。<br/></p><p>根据材料“桥楼殿坐落在太行山脉东部一处坚硬的石英岩悬崖之间”可知，石英岩是变质岩，岩质坚硬，抗侵蚀能力强，有利于石拱桥的保存，故B正确。</p><p>该地地处山谷，昼夜温差较大，故C错误。</p><p>该处坡度较大植被覆盖率较低，故D错误。</p><p>故选：B。</p>							</div>
+							<script type="text/javascript">
+							$(".gkcb-look69").click(function(){								
+									var jindu = $("#jindu").val();
+									if(jindu==2 || 0>0 || 1==1){
+										if($(this).parent(".gkcb-qb").parent(".gkcb-q").next(".gkcb-a69").css('display')=='block'){
+											$(this).parent(".gkcb-qb").parent(".gkcb-q").next(".gkcb-a69").hide();
+										}else{
+											$(this).parent(".gkcb-qb").parent(".gkcb-q").next(".gkcb-a69").show();
+										}
+									}		
+									else{
+										dr_tips('交卷之后方可查看解析',2,3);
+									}								
+								});
+								$(".gkcb-at").click(function(){
+									$(this).parent(".gkcb-a69").hide();
+								});
+							</script>
+													<div class="gkcb-q no-ydtk">					
+							<div class="gkcb-qt">
+								<div class="gkcbq-t"><p style="text-indent: 2em;">三峡水库一般在6-8月和11-12月分别按低、高水位运行。2020年7-8月，长江上游数次洪峰过境，导致库区某江段一处库岸垮塌。为方便施工，当地选择在2021年6月对垮塌库岸进行治理。如图1示意该垮塌岸段位置。据此完成9～10题。</p><p style="text-indent: 2em; text-align: center;"><img src="https://haomoocnew.oss-cn-hangzhou.aliyuncs.com/20230816/1692150215157162.png" title="haomooc" alt="haomooc"/></p></div>
+							</div>
+						</div>
+						
+													<div class="gkcb-q" id="yddx1_9">					
+								<div class="gkcb-qt">
+									<div class="gkcbq-t"><span class="newbtn">9</span><p>图2中的四条曲线符合MN处河床横断面形态的是（　　）</p></div>
+									<div class="gkcbq-b yuedu1 cyuedu1_0" rel="9">												
+																		<div class="xuanz">
+										<input class="fl" type="radio" rel="9" name="data[yddx1][9]" value="a">
+										<div class="fl">A、</div>
+										<div class="fl maxw"><p>①</p></div>
+										<div class="cl"></div>
+									</div>
+																		<div class="xuanz">
+										<input class="fl" type="radio" rel="9" name="data[yddx1][9]" value="b">
+										<div class="fl">B、</div>
+										<div class="fl maxw"><p>②</p></div>
+										<div class="cl"></div>
+									</div>
+																		<div class="xuanz">
+										<input class="fl" type="radio" rel="9" name="data[yddx1][9]" value="c">
+										<div class="fl">C、</div>
+										<div class="fl maxw"><p>③&nbsp;</p></div>							
+										<div class="cl"></div>
+									</div>
+																		<div class="xuanz">
+										<input class="fl" type="radio" rel="9" name="data[yddx1][9]" value="d">
+										<div class="fl">D、</div>
+										<div class="fl maxw"><p>④</p></div>
+										<div class="cl"></div>
+									</div>
+																		</div>
+								</div>
+								<div class="gkcb-qb">
+									<div class="gkcb-look gkcb-look610">
+										<img src="/statics/new/img/gk-c.png">【答案解析】
+									</div>
+									<div>
+										<a href="javascript:dr_favorite('yuedu',8089);">
+											<img src="/statics/new/img/gk-add.png">收藏试题
+										</a>	
+									</div>
+									<!-- <div> -->
+										<!-- <img style="margin-top:14px;" src="/statics/new/img/gk-d.png">下载 -->
+									<!-- </div> -->
+									
+								</div>
+							</div>
+														<div class="gkcb-a gkcb-a610">
+								<div class="gkcb-at"><img src="/statics/new/img/gk-cl.png">关闭</div>
+								<h3 class="exam-answer-title" style="margin: 0px 0px 15px; padding: 0px 0px 0px 25px; font-family: &quot;Microsoft YaHei&quot;, &quot;Microsoft Yahei UI&quot;, SimHei, 宋体, simsun, sans-serif, &quot;Helvetica Neue&quot;, Helvetica, Arial; white-space: normal; background-color: rgb(255, 255, 255); background-position: 0% 50%; color: rgb(51, 51, 51); line-height: 25px; font-size: 16px; background-image: url(&quot;http://wkstatic.bdimg.com/static/gaokao/static/miti/tikupc/widget/paperdetail/que/queanalyse/images/answer-ic_e2a51c3.png&quot;); background-repeat: no-repeat; background-size: 14px 18px;">正确答案</h3><p style="margin-top: 0px; margin-bottom: 0px; padding: 0px; text-overflow: ellipsis; font-family: &quot;Microsoft YaHei&quot;, &quot;Microsoft Yahei UI&quot;, SimHei, 宋体, simsun, sans-serif, &quot;Helvetica Neue&quot;, Helvetica, Arial; font-size: 15px; white-space: normal; background-color: rgb(255, 255, 255);"><span style="font-size: 18px;"></span></p><p style="margin-top: 0px; margin-bottom: 0px; padding: 0px; text-overflow: ellipsis; font-family: &quot;Microsoft YaHei&quot;, &quot;Microsoft Yahei UI&quot;, SimHei, 宋体, simsun, sans-serif, &quot;Helvetica Neue&quot;, Helvetica, Arial; font-size: 15px; white-space: normal; background-color: rgb(255, 255, 255);"><span style="font-family: 微软雅黑; font-size: 18px;"></span></p><p style="margin-top: 0px; margin-bottom: 0px; padding: 0px; text-overflow: ellipsis; font-family: &quot;Microsoft YaHei&quot;, &quot;Microsoft Yahei UI&quot;, SimHei, 宋体, simsun, sans-serif, &quot;Helvetica Neue&quot;, Helvetica, Arial; font-size: 15px; white-space: normal;"><span style="font-family: Calibri; font-size: 14px;"><span style="font-family: 宋体;"></span></span></p><p style="margin-top: 0px; margin-bottom: 0px; padding: 0px; text-overflow: ellipsis; font-family: &quot;Microsoft YaHei&quot;, &quot;Microsoft Yahei UI&quot;, SimHei, 宋体, simsun, sans-serif, &quot;Helvetica Neue&quot;, Helvetica, Arial; font-size: 15px; white-space: normal;"><span style="font-family: Calibri; font-size: 14px;"><span style="font-family: 宋体;"></span></span></p><p style="margin-top: 0px; margin-bottom: 0px; padding: 0px; text-overflow: ellipsis; font-family: &quot;Microsoft YaHei&quot;, &quot;Microsoft Yahei UI&quot;, SimHei, 宋体, simsun, sans-serif, &quot;Helvetica Neue&quot;, Helvetica, Arial; font-size: 15px; white-space: normal;">B</p><p style="margin-top: 0px; margin-bottom: 0px; padding: 0px; text-overflow: ellipsis; font-family: &quot;Microsoft YaHei&quot;, &quot;Microsoft Yahei UI&quot;, SimHei, 宋体, simsun, sans-serif, &quot;Helvetica Neue&quot;, Helvetica, Arial; font-size: 15px; white-space: normal;"><br/></p><h3 class="exam-analysis-title" style="margin: 0px 0px 15px; padding: 0px; font-family: &quot;Microsoft YaHei&quot;, &quot;Microsoft Yahei UI&quot;, SimHei, 宋体, simsun, sans-serif, &quot;Helvetica Neue&quot;, Helvetica, Arial; white-space: normal; background-color: rgb(255, 255, 255); color: rgb(51, 51, 51); line-height: 25px; font-size: 16px;"><span style="background-position: 0% 50%; padding-left: 25px; display: inline-block; background-image: url(&quot;http://wkstatic.bdimg.com/static/gaokao/static/miti/tikupc/widget/paperdetail/que/queanalyse/images/analyse-ic_9ed7fd8.png&quot;); background-repeat: no-repeat; background-size: 18px 18px;">解析</span></h3><p>解：根据图上河流流向可知，该河流自西向东流；三峡大坝位于北半球，河流受地转偏向力的影响右岸侵蚀，左岸堆积，侵蚀的一侧河床横断面坡度大，堆积一侧河床横断面坡度小；N是侵蚀岸，坡度大，M是堆积岸，坡度小，故②正确，④错误。</p><p>①M是侵蚀岸，N是堆积岸，不符合题意，故①错误。</p><p>③是下切侵蚀形成的V形河道，与题意不符，故③错误。</p><p>故选：B。</p>							</div>
+							<script type="text/javascript">
+							$(".gkcb-look610").click(function(){								
+									var jindu = $("#jindu").val();
+									if(jindu==2 || 0>0 || 1==1){
+										if($(this).parent(".gkcb-qb").parent(".gkcb-q").next(".gkcb-a610").css('display')=='block'){
+											$(this).parent(".gkcb-qb").parent(".gkcb-q").next(".gkcb-a610").hide();
+										}else{
+											$(this).parent(".gkcb-qb").parent(".gkcb-q").next(".gkcb-a610").show();
+										}
+									}		
+									else{
+										dr_tips('交卷之后方可查看解析',2,3);
+									}								
+								});
+								$(".gkcb-at").click(function(){
+									$(this).parent(".gkcb-a610").hide();
+								});
+							</script>
+														<div class="gkcb-q" id="yddx1_10">					
+								<div class="gkcb-qt">
+									<div class="gkcbq-t"><span class="newbtn">10</span><p>在治理垮塌库岸时，库区的有利条件是（　　）</p></div>
+									<div class="gkcbq-b yuedu1 cyuedu1_0" rel="10">												
+																		<div class="xuanz">
+										<input class="fl" type="radio" rel="10" name="data[yddx1][10]" value="a">
+										<div class="fl">A、</div>
+										<div class="fl maxw"><p>晴天日数少</p></div>
+										<div class="cl"></div>
+									</div>
+																		<div class="xuanz">
+										<input class="fl" type="radio" rel="10" name="data[yddx1][10]" value="b">
+										<div class="fl">B、</div>
+										<div class="fl maxw"><p>蓄水量少</p></div>
+										<div class="cl"></div>
+									</div>
+																		<div class="xuanz">
+										<input class="fl" type="radio" rel="10" name="data[yddx1][10]" value="c">
+										<div class="fl">C、</div>
+										<div class="fl maxw"><p>河流流速小</p></div>							
+										<div class="cl"></div>
+									</div>
+																		<div class="xuanz">
+										<input class="fl" type="radio" rel="10" name="data[yddx1][10]" value="d">
+										<div class="fl">D、</div>
+										<div class="fl maxw"><p>降雨量少&nbsp;</p></div>
+										<div class="cl"></div>
+									</div>
+																		</div>
+								</div>
+								<div class="gkcb-qb">
+									<div class="gkcb-look gkcb-look611">
+										<img src="/statics/new/img/gk-c.png">【答案解析】
+									</div>
+									<div>
+										<a href="javascript:dr_favorite('yuedu',8089);">
+											<img src="/statics/new/img/gk-add.png">收藏试题
+										</a>	
+									</div>
+									<!-- <div> -->
+										<!-- <img style="margin-top:14px;" src="/statics/new/img/gk-d.png">下载 -->
+									<!-- </div> -->
+									
+								</div>
+							</div>
+														<div class="gkcb-a gkcb-a611">
+								<div class="gkcb-at"><img src="/statics/new/img/gk-cl.png">关闭</div>
+								<h3 class="exam-answer-title" style="margin: 0px 0px 15px; padding: 0px 0px 0px 25px; font-family: &quot;Microsoft YaHei&quot;, &quot;Microsoft Yahei UI&quot;, SimHei, 宋体, simsun, sans-serif, &quot;Helvetica Neue&quot;, Helvetica, Arial; white-space: normal; background-color: rgb(255, 255, 255); background-position: 0% 50%; color: rgb(51, 51, 51); line-height: 25px; font-size: 16px; background-image: url(&quot;http://wkstatic.bdimg.com/static/gaokao/static/miti/tikupc/widget/paperdetail/que/queanalyse/images/answer-ic_e2a51c3.png&quot;); background-repeat: no-repeat; background-size: 14px 18px;">正确答案</h3><p style="margin-top: 0px; margin-bottom: 0px; padding: 0px; text-overflow: ellipsis; font-family: &quot;Microsoft YaHei&quot;, &quot;Microsoft Yahei UI&quot;, SimHei, 宋体, simsun, sans-serif, &quot;Helvetica Neue&quot;, Helvetica, Arial; font-size: 15px; white-space: normal; background-color: rgb(255, 255, 255);"><span style="font-size: 18px;"></span></p><p style="margin-top: 0px; margin-bottom: 0px; padding: 0px; text-overflow: ellipsis; font-family: &quot;Microsoft YaHei&quot;, &quot;Microsoft Yahei UI&quot;, SimHei, 宋体, simsun, sans-serif, &quot;Helvetica Neue&quot;, Helvetica, Arial; font-size: 15px; white-space: normal; background-color: rgb(255, 255, 255);"><span style="font-family: 微软雅黑; font-size: 18px;"></span></p><p style="margin-top: 0px; margin-bottom: 0px; padding: 0px; text-overflow: ellipsis; font-family: &quot;Microsoft YaHei&quot;, &quot;Microsoft Yahei UI&quot;, SimHei, 宋体, simsun, sans-serif, &quot;Helvetica Neue&quot;, Helvetica, Arial; font-size: 15px; white-space: normal;"><span style="font-family: Calibri; font-size: 14px;"><span style="font-family: 宋体;"></span></span></p><p style="margin-top: 0px; margin-bottom: 0px; padding: 0px; text-overflow: ellipsis; font-family: &quot;Microsoft YaHei&quot;, &quot;Microsoft Yahei UI&quot;, SimHei, 宋体, simsun, sans-serif, &quot;Helvetica Neue&quot;, Helvetica, Arial; font-size: 15px; white-space: normal;"><span style="font-family: Calibri; font-size: 14px;"><span style="font-family: 宋体;"></span></span></p><p style="margin-top: 0px; margin-bottom: 0px; padding: 0px; text-overflow: ellipsis; font-family: &quot;Microsoft YaHei&quot;, &quot;Microsoft Yahei UI&quot;, SimHei, 宋体, simsun, sans-serif, &quot;Helvetica Neue&quot;, Helvetica, Arial; font-size: 15px; white-space: normal;">B</p><p style="margin-top: 0px; margin-bottom: 0px; padding: 0px; text-overflow: ellipsis; font-family: &quot;Microsoft YaHei&quot;, &quot;Microsoft Yahei UI&quot;, SimHei, 宋体, simsun, sans-serif, &quot;Helvetica Neue&quot;, Helvetica, Arial; font-size: 15px; white-space: normal;"><br/></p><h3 class="exam-analysis-title" style="margin: 0px 0px 15px; padding: 0px; font-family: &quot;Microsoft YaHei&quot;, &quot;Microsoft Yahei UI&quot;, SimHei, 宋体, simsun, sans-serif, &quot;Helvetica Neue&quot;, Helvetica, Arial; white-space: normal; background-color: rgb(255, 255, 255); color: rgb(51, 51, 51); line-height: 25px; font-size: 16px;"><span style="background-position: 0% 50%; padding-left: 25px; display: inline-block; background-image: url(&quot;http://wkstatic.bdimg.com/static/gaokao/static/miti/tikupc/widget/paperdetail/que/queanalyse/images/analyse-ic_9ed7fd8.png&quot;); background-repeat: no-repeat; background-size: 18px 18px;">解析</span></h3><p>解：根据材料“三峡水库一般在6-8月和11-12月分别按低、高水位运行。”可知，当地在6月治理垮塌库区时库区水位低，蓄水量少，故B正确。</p><p>三峡水库位于我国季风气候区6月降水较多，晴天日数少，故AD错误。</p><p>三峡水库6月降水量大，河流流速快，故C错误。</p><p>故选：B。</p>							</div>
+							<script type="text/javascript">
+							$(".gkcb-look611").click(function(){								
+									var jindu = $("#jindu").val();
+									if(jindu==2 || 0>0 || 1==1){
+										if($(this).parent(".gkcb-qb").parent(".gkcb-q").next(".gkcb-a611").css('display')=='block'){
+											$(this).parent(".gkcb-qb").parent(".gkcb-q").next(".gkcb-a611").hide();
+										}else{
+											$(this).parent(".gkcb-qb").parent(".gkcb-q").next(".gkcb-a611").show();
+										}
+									}		
+									else{
+										dr_tips('交卷之后方可查看解析',2,3);
+									}								
+								});
+								$(".gkcb-at").click(function(){
+									$(this).parent(".gkcb-a611").hide();
+								});
+							</script>
+													<div class="gkcb-q no-ydtk">					
+							<div class="gkcb-qt">
+								<div class="gkcbq-t"><p style="text-indent: 2em;">江苏盐城市滨海平原滩涂面积大。我国在建规模最大的液化天然气储备基地位于该地。2022年2月20日，由我国自主设计和建造的、世界单罐容量最大的6座液化天然气储罐的地基——承台混凝土浇筑工程在该基地全部建成。在承台混凝土浇筑期间，为保证工程质量需要实时监测气温变化情况。如图是该基地建设局部场景图。据此完成11～12题。</p><p style="text-indent: 2em; text-align: center;"><img src="https://haomoocnew.oss-cn-hangzhou.aliyuncs.com/20230816/1692150243684562.png" title="haomooc" alt="haomooc"/></p></div>
+							</div>
+						</div>
+						
+													<div class="gkcb-q" id="yddx1_11">					
+								<div class="gkcb-qt">
+									<div class="gkcbq-t"><span class="newbtn">11</span><p>当地有利于该基地建设的条件是（　　）</p></div>
+									<div class="gkcbq-b yuedu1 cyuedu1_0" rel="11">												
+																		<div class="xuanz">
+										<input class="fl" type="radio" rel="11" name="data[yddx1][11]" value="a">
+										<div class="fl">A、</div>
+										<div class="fl maxw"><p>港阔水深</p></div>
+										<div class="cl"></div>
+									</div>
+																		<div class="xuanz">
+										<input class="fl" type="radio" rel="11" name="data[yddx1][11]" value="b">
+										<div class="fl">B、</div>
+										<div class="fl maxw"><p>地基坚固</p></div>
+										<div class="cl"></div>
+									</div>
+																		<div class="xuanz">
+										<input class="fl" type="radio" rel="11" name="data[yddx1][11]" value="c">
+										<div class="fl">C、</div>
+										<div class="fl maxw"><p>用地充足&nbsp;</p></div>							
+										<div class="cl"></div>
+									</div>
+																		<div class="xuanz">
+										<input class="fl" type="radio" rel="11" name="data[yddx1][11]" value="d">
+										<div class="fl">D、</div>
+										<div class="fl maxw"><p>地下水多&nbsp;</p></div>
+										<div class="cl"></div>
+									</div>
+																		</div>
+								</div>
+								<div class="gkcb-qb">
+									<div class="gkcb-look gkcb-look612">
+										<img src="/statics/new/img/gk-c.png">【答案解析】
+									</div>
+									<div>
+										<a href="javascript:dr_favorite('yuedu',8090);">
+											<img src="/statics/new/img/gk-add.png">收藏试题
+										</a>	
+									</div>
+									<!-- <div> -->
+										<!-- <img style="margin-top:14px;" src="/statics/new/img/gk-d.png">下载 -->
+									<!-- </div> -->
+									
+								</div>
+							</div>
+														<div class="gkcb-a gkcb-a612">
+								<div class="gkcb-at"><img src="/statics/new/img/gk-cl.png">关闭</div>
+								<h3 class="exam-answer-title" style="margin: 0px 0px 15px; padding: 0px 0px 0px 25px; font-family: &quot;Microsoft YaHei&quot;, &quot;Microsoft Yahei UI&quot;, SimHei, 宋体, simsun, sans-serif, &quot;Helvetica Neue&quot;, Helvetica, Arial; white-space: normal; background-color: rgb(255, 255, 255); background-position: 0% 50%; color: rgb(51, 51, 51); line-height: 25px; font-size: 16px; background-image: url(&quot;http://wkstatic.bdimg.com/static/gaokao/static/miti/tikupc/widget/paperdetail/que/queanalyse/images/answer-ic_e2a51c3.png&quot;); background-repeat: no-repeat; background-size: 14px 18px;">正确答案</h3><p style="margin-top: 0px; margin-bottom: 0px; padding: 0px; text-overflow: ellipsis; font-family: &quot;Microsoft YaHei&quot;, &quot;Microsoft Yahei UI&quot;, SimHei, 宋体, simsun, sans-serif, &quot;Helvetica Neue&quot;, Helvetica, Arial; font-size: 15px; white-space: normal; background-color: rgb(255, 255, 255);"><span style="font-size: 18px;"></span></p><p style="margin-top: 0px; margin-bottom: 0px; padding: 0px; text-overflow: ellipsis; font-family: &quot;Microsoft YaHei&quot;, &quot;Microsoft Yahei UI&quot;, SimHei, 宋体, simsun, sans-serif, &quot;Helvetica Neue&quot;, Helvetica, Arial; font-size: 15px; white-space: normal; background-color: rgb(255, 255, 255);"><span style="font-family: 微软雅黑; font-size: 18px;"></span></p><p style="margin-top: 0px; margin-bottom: 0px; padding: 0px; text-overflow: ellipsis; font-family: &quot;Microsoft YaHei&quot;, &quot;Microsoft Yahei UI&quot;, SimHei, 宋体, simsun, sans-serif, &quot;Helvetica Neue&quot;, Helvetica, Arial; font-size: 15px; white-space: normal;"><span style="font-family: Calibri; font-size: 14px;"><span style="font-family: 宋体;"></span></span></p><p style="margin-top: 0px; margin-bottom: 0px; padding: 0px; text-overflow: ellipsis; font-family: &quot;Microsoft YaHei&quot;, &quot;Microsoft Yahei UI&quot;, SimHei, 宋体, simsun, sans-serif, &quot;Helvetica Neue&quot;, Helvetica, Arial; font-size: 15px; white-space: normal;"><span style="font-family: Calibri; font-size: 14px;"><span style="font-family: 宋体;"></span></span></p><p style="margin-top: 0px; margin-bottom: 0px; padding: 0px; text-overflow: ellipsis; font-family: &quot;Microsoft YaHei&quot;, &quot;Microsoft Yahei UI&quot;, SimHei, 宋体, simsun, sans-serif, &quot;Helvetica Neue&quot;, Helvetica, Arial; font-size: 15px; white-space: normal;">C</p><p style="margin-top: 0px; margin-bottom: 0px; padding: 0px; text-overflow: ellipsis; font-family: &quot;Microsoft YaHei&quot;, &quot;Microsoft Yahei UI&quot;, SimHei, 宋体, simsun, sans-serif, &quot;Helvetica Neue&quot;, Helvetica, Arial; font-size: 15px; white-space: normal;"><br/></p><h3 class="exam-analysis-title" style="margin: 0px 0px 15px; padding: 0px; font-family: &quot;Microsoft YaHei&quot;, &quot;Microsoft Yahei UI&quot;, SimHei, 宋体, simsun, sans-serif, &quot;Helvetica Neue&quot;, Helvetica, Arial; white-space: normal; background-color: rgb(255, 255, 255); color: rgb(51, 51, 51); line-height: 25px; font-size: 16px;"><span style="background-position: 0% 50%; padding-left: 25px; display: inline-block; background-image: url(&quot;http://wkstatic.bdimg.com/static/gaokao/static/miti/tikupc/widget/paperdetail/que/queanalyse/images/analyse-ic_9ed7fd8.png&quot;); background-repeat: no-repeat; background-size: 18px 18px;">解析</span></h3><p>解：根据材料“江苏盐城市滨海平原滩涂面积大”分析可知，该地滨海平原滩涂面积大，可供基地建设的用地充足，故C正确。</p><p>该地是滩涂地貌，海水堆积作用明显，沿岸水浅，不利于港口建设，故A错误。</p><p>滨海平原地区由于靠海较近，地基不坚固，故B错误。</p><p>根据材料“我国在建规模最大的液化天然气储备基地位于该地”可知，该基地不需要大量使用地下水，故D错误。</p><p>故选：C。</p>							</div>
+							<script type="text/javascript">
+							$(".gkcb-look612").click(function(){								
+									var jindu = $("#jindu").val();
+									if(jindu==2 || 0>0 || 1==1){
+										if($(this).parent(".gkcb-qb").parent(".gkcb-q").next(".gkcb-a612").css('display')=='block'){
+											$(this).parent(".gkcb-qb").parent(".gkcb-q").next(".gkcb-a612").hide();
+										}else{
+											$(this).parent(".gkcb-qb").parent(".gkcb-q").next(".gkcb-a612").show();
+										}
+									}		
+									else{
+										dr_tips('交卷之后方可查看解析',2,3);
+									}								
+								});
+								$(".gkcb-at").click(function(){
+									$(this).parent(".gkcb-a612").hide();
+								});
+							</script>
+														<div class="gkcb-q" id="yddx1_12">					
+								<div class="gkcb-qt">
+									<div class="gkcbq-t"><span class="newbtn">12</span><p>气温剧变对承台混凝上浇筑质量有重要影响，推测引起该地1月气温剧变的原因是（　　）</p></div>
+									<div class="gkcbq-b yuedu1 cyuedu1_0" rel="12">												
+																		<div class="xuanz">
+										<input class="fl" type="radio" rel="12" name="data[yddx1][12]" value="a">
+										<div class="fl">A、</div>
+										<div class="fl maxw"><p>太阳辐射减弱</p></div>
+										<div class="cl"></div>
+									</div>
+																		<div class="xuanz">
+										<input class="fl" type="radio" rel="12" name="data[yddx1][12]" value="b">
+										<div class="fl">B、</div>
+										<div class="fl maxw"><p>台风次数较多&nbsp;</p></div>
+										<div class="cl"></div>
+									</div>
+																		<div class="xuanz">
+										<input class="fl" type="radio" rel="12" name="data[yddx1][12]" value="c">
+										<div class="fl">C、</div>
+										<div class="fl maxw"><p>海陆热力差异减弱</p></div>							
+										<div class="cl"></div>
+									</div>
+																		<div class="xuanz">
+										<input class="fl" type="radio" rel="12" name="data[yddx1][12]" value="d">
+										<div class="fl">D、</div>
+										<div class="fl maxw"><p>锋面活动频繁&nbsp;</p></div>
+										<div class="cl"></div>
+									</div>
+																		</div>
+								</div>
+								<div class="gkcb-qb">
+									<div class="gkcb-look gkcb-look613">
+										<img src="/statics/new/img/gk-c.png">【答案解析】
+									</div>
+									<div>
+										<a href="javascript:dr_favorite('yuedu',8090);">
+											<img src="/statics/new/img/gk-add.png">收藏试题
+										</a>	
+									</div>
+									<!-- <div> -->
+										<!-- <img style="margin-top:14px;" src="/statics/new/img/gk-d.png">下载 -->
+									<!-- </div> -->
+									
+								</div>
+							</div>
+														<div class="gkcb-a gkcb-a613">
+								<div class="gkcb-at"><img src="/statics/new/img/gk-cl.png">关闭</div>
+								<h3 class="exam-answer-title" style="margin: 0px 0px 15px; padding: 0px 0px 0px 25px; font-family: &quot;Microsoft YaHei&quot;, &quot;Microsoft Yahei UI&quot;, SimHei, 宋体, simsun, sans-serif, &quot;Helvetica Neue&quot;, Helvetica, Arial; white-space: normal; background-color: rgb(255, 255, 255); background-position: 0% 50%; color: rgb(51, 51, 51); line-height: 25px; font-size: 16px; background-image: url(&quot;http://wkstatic.bdimg.com/static/gaokao/static/miti/tikupc/widget/paperdetail/que/queanalyse/images/answer-ic_e2a51c3.png&quot;); background-repeat: no-repeat; background-size: 14px 18px;">正确答案</h3><p style="margin-top: 0px; margin-bottom: 0px; padding: 0px; text-overflow: ellipsis; font-family: &quot;Microsoft YaHei&quot;, &quot;Microsoft Yahei UI&quot;, SimHei, 宋体, simsun, sans-serif, &quot;Helvetica Neue&quot;, Helvetica, Arial; font-size: 15px; white-space: normal; background-color: rgb(255, 255, 255);"><span style="font-size: 18px;"></span></p><p style="margin-top: 0px; margin-bottom: 0px; padding: 0px; text-overflow: ellipsis; font-family: &quot;Microsoft YaHei&quot;, &quot;Microsoft Yahei UI&quot;, SimHei, 宋体, simsun, sans-serif, &quot;Helvetica Neue&quot;, Helvetica, Arial; font-size: 15px; white-space: normal; background-color: rgb(255, 255, 255);"><span style="font-family: 微软雅黑; font-size: 18px;"></span></p><p style="margin-top: 0px; margin-bottom: 0px; padding: 0px; text-overflow: ellipsis; font-family: &quot;Microsoft YaHei&quot;, &quot;Microsoft Yahei UI&quot;, SimHei, 宋体, simsun, sans-serif, &quot;Helvetica Neue&quot;, Helvetica, Arial; font-size: 15px; white-space: normal;"><span style="font-family: Calibri; font-size: 14px;"><span style="font-family: 宋体;"></span></span></p><p style="margin-top: 0px; margin-bottom: 0px; padding: 0px; text-overflow: ellipsis; font-family: &quot;Microsoft YaHei&quot;, &quot;Microsoft Yahei UI&quot;, SimHei, 宋体, simsun, sans-serif, &quot;Helvetica Neue&quot;, Helvetica, Arial; font-size: 15px; white-space: normal;"><span style="font-family: Calibri; font-size: 14px;"><span style="font-family: 宋体;"></span></span></p><p style="margin-top: 0px; margin-bottom: 0px; padding: 0px; text-overflow: ellipsis; font-family: &quot;Microsoft YaHei&quot;, &quot;Microsoft Yahei UI&quot;, SimHei, 宋体, simsun, sans-serif, &quot;Helvetica Neue&quot;, Helvetica, Arial; font-size: 15px; white-space: normal;">D</p><p style="margin-top: 0px; margin-bottom: 0px; padding: 0px; text-overflow: ellipsis; font-family: &quot;Microsoft YaHei&quot;, &quot;Microsoft Yahei UI&quot;, SimHei, 宋体, simsun, sans-serif, &quot;Helvetica Neue&quot;, Helvetica, Arial; font-size: 15px; white-space: normal;"><br/></p><h3 class="exam-analysis-title" style="margin: 0px 0px 15px; padding: 0px; font-family: &quot;Microsoft YaHei&quot;, &quot;Microsoft Yahei UI&quot;, SimHei, 宋体, simsun, sans-serif, &quot;Helvetica Neue&quot;, Helvetica, Arial; white-space: normal; background-color: rgb(255, 255, 255); color: rgb(51, 51, 51); line-height: 25px; font-size: 16px;"><span style="background-position: 0% 50%; padding-left: 25px; display: inline-block; background-image: url(&quot;http://wkstatic.bdimg.com/static/gaokao/static/miti/tikupc/widget/paperdetail/que/queanalyse/images/analyse-ic_9ed7fd8.png&quot;); background-repeat: no-repeat; background-size: 18px 18px;">解析</span></h3><p>解：根据所学知识可知，1月份太阳直射点在南半球并逐渐向北半球移动，北半球太阳辐射增强，故A错误。</p><p>我国的受台风的影响主要发生在夏季，1月是我国的冬季，故B错误。</p><p>海陆热力性质差异减弱会导致气温变化幅度变小，故C错误。</p><p>1月份我国处于冬季，如果西北季风势力增强，来自大陆的冷气团与来自低纬的暖气团相遇，冷锋过境，导致气温短时间内骤降，气温剧变，故D正确。</p><p>故选：D。</p>							</div>
+							<script type="text/javascript">
+							$(".gkcb-look613").click(function(){								
+									var jindu = $("#jindu").val();
+									if(jindu==2 || 0>0 || 1==1){
+										if($(this).parent(".gkcb-qb").parent(".gkcb-q").next(".gkcb-a613").css('display')=='block'){
+											$(this).parent(".gkcb-qb").parent(".gkcb-q").next(".gkcb-a613").hide();
+										}else{
+											$(this).parent(".gkcb-qb").parent(".gkcb-q").next(".gkcb-a613").show();
+										}
+									}		
+									else{
+										dr_tips('交卷之后方可查看解析',2,3);
+									}								
+								});
+								$(".gkcb-at").click(function(){
+									$(this).parent(".gkcb-a613").hide();
+								});
+							</script>
+													<div class="gkcb-q no-ydtk">					
+							<div class="gkcb-qt">
+								<div class="gkcbq-t"><p style="text-indent: 2em;">冰川是全球环境变化灵敏的响应器。如图示意阿拉斯加湾某濒海冰川同一区域1941年和2004年的不同景观。近几十年冰川消退后，当地出现幽深的峡湾地貌。据此完成13～15题。</p><p style="text-indent: 2em; text-align: center;"><img src="https://haomoocnew.oss-cn-hangzhou.aliyuncs.com/20230816/1692150276548600.png" title="haomooc" alt="haomooc"/></p></div>
+							</div>
+						</div>
+						
+													<div class="gkcb-q" id="yddx1_13">					
+								<div class="gkcb-qt">
+									<div class="gkcbq-t"><span class="newbtn">13</span><p>冰川消退后，在消退区可出现的景观变化是（　　）</p></div>
+									<div class="gkcbq-b yuedu1 cyuedu1_0" rel="13">												
+																		<div class="xuanz">
+										<input class="fl" type="radio" rel="13" name="data[yddx1][13]" value="a">
+										<div class="fl">A、</div>
+										<div class="fl maxw"><p>平原面积增加</p></div>
+										<div class="cl"></div>
+									</div>
+																		<div class="xuanz">
+										<input class="fl" type="radio" rel="13" name="data[yddx1][13]" value="b">
+										<div class="fl">B、</div>
+										<div class="fl maxw"><p>植被覆盖增加&nbsp;</p></div>
+										<div class="cl"></div>
+									</div>
+																		<div class="xuanz">
+										<input class="fl" type="radio" rel="13" name="data[yddx1][13]" value="c">
+										<div class="fl">C、</div>
+										<div class="fl maxw"><p>裸岩面积减少</p></div>							
+										<div class="cl"></div>
+									</div>
+																		<div class="xuanz">
+										<input class="fl" type="radio" rel="13" name="data[yddx1][13]" value="d">
+										<div class="fl">D、</div>
+										<div class="fl maxw"><p>野生动物减少&nbsp;</p></div>
+										<div class="cl"></div>
+									</div>
+																		</div>
+								</div>
+								<div class="gkcb-qb">
+									<div class="gkcb-look gkcb-look614">
+										<img src="/statics/new/img/gk-c.png">【答案解析】
+									</div>
+									<div>
+										<a href="javascript:dr_favorite('yuedu',8091);">
+											<img src="/statics/new/img/gk-add.png">收藏试题
+										</a>	
+									</div>
+									<!-- <div> -->
+										<!-- <img style="margin-top:14px;" src="/statics/new/img/gk-d.png">下载 -->
+									<!-- </div> -->
+									
+								</div>
+							</div>
+														<div class="gkcb-a gkcb-a614">
+								<div class="gkcb-at"><img src="/statics/new/img/gk-cl.png">关闭</div>
+								<h3 class="exam-answer-title" style="margin: 0px 0px 15px; padding: 0px 0px 0px 25px; font-family: &quot;Microsoft YaHei&quot;, &quot;Microsoft Yahei UI&quot;, SimHei, 宋体, simsun, sans-serif, &quot;Helvetica Neue&quot;, Helvetica, Arial; white-space: normal; background-color: rgb(255, 255, 255); background-position: 0% 50%; color: rgb(51, 51, 51); line-height: 25px; font-size: 16px; background-image: url(&quot;http://wkstatic.bdimg.com/static/gaokao/static/miti/tikupc/widget/paperdetail/que/queanalyse/images/answer-ic_e2a51c3.png&quot;); background-repeat: no-repeat; background-size: 14px 18px;">正确答案</h3><p style="margin-top: 0px; margin-bottom: 0px; padding: 0px; text-overflow: ellipsis; font-family: &quot;Microsoft YaHei&quot;, &quot;Microsoft Yahei UI&quot;, SimHei, 宋体, simsun, sans-serif, &quot;Helvetica Neue&quot;, Helvetica, Arial; font-size: 15px; white-space: normal; background-color: rgb(255, 255, 255);"><span style="font-size: 18px;"></span></p><p style="margin-top: 0px; margin-bottom: 0px; padding: 0px; text-overflow: ellipsis; font-family: &quot;Microsoft YaHei&quot;, &quot;Microsoft Yahei UI&quot;, SimHei, 宋体, simsun, sans-serif, &quot;Helvetica Neue&quot;, Helvetica, Arial; font-size: 15px; white-space: normal; background-color: rgb(255, 255, 255);"><span style="font-family: 微软雅黑; font-size: 18px;"></span></p><p style="margin-top: 0px; margin-bottom: 0px; padding: 0px; text-overflow: ellipsis; font-family: &quot;Microsoft YaHei&quot;, &quot;Microsoft Yahei UI&quot;, SimHei, 宋体, simsun, sans-serif, &quot;Helvetica Neue&quot;, Helvetica, Arial; font-size: 15px; white-space: normal;"><span style="font-family: Calibri; font-size: 14px;"><span style="font-family: 宋体;"></span></span></p><p style="margin-top: 0px; margin-bottom: 0px; padding: 0px; text-overflow: ellipsis; font-family: &quot;Microsoft YaHei&quot;, &quot;Microsoft Yahei UI&quot;, SimHei, 宋体, simsun, sans-serif, &quot;Helvetica Neue&quot;, Helvetica, Arial; font-size: 15px; white-space: normal;"><span style="font-family: Calibri; font-size: 14px;"><span style="font-family: 宋体;"></span></span></p><p style="margin-top: 0px; margin-bottom: 0px; padding: 0px; text-overflow: ellipsis; font-family: &quot;Microsoft YaHei&quot;, &quot;Microsoft Yahei UI&quot;, SimHei, 宋体, simsun, sans-serif, &quot;Helvetica Neue&quot;, Helvetica, Arial; font-size: 15px; white-space: normal;">B</p><p style="margin-top: 0px; margin-bottom: 0px; padding: 0px; text-overflow: ellipsis; font-family: &quot;Microsoft YaHei&quot;, &quot;Microsoft Yahei UI&quot;, SimHei, 宋体, simsun, sans-serif, &quot;Helvetica Neue&quot;, Helvetica, Arial; font-size: 15px; white-space: normal;"><br/></p><h3 class="exam-analysis-title" style="margin: 0px 0px 15px; padding: 0px; font-family: &quot;Microsoft YaHei&quot;, &quot;Microsoft Yahei UI&quot;, SimHei, 宋体, simsun, sans-serif, &quot;Helvetica Neue&quot;, Helvetica, Arial; white-space: normal; background-color: rgb(255, 255, 255); color: rgb(51, 51, 51); line-height: 25px; font-size: 16px;"><span style="background-position: 0% 50%; padding-left: 25px; display: inline-block; background-image: url(&quot;http://wkstatic.bdimg.com/static/gaokao/static/miti/tikupc/widget/paperdetail/que/queanalyse/images/analyse-ic_9ed7fd8.png&quot;); background-repeat: no-repeat; background-size: 18px 18px;">解析</span></h3><p>解：根据图上信息可知，冰川消退以后，此处变为峡湾地貌；冰川消融是全球气候变暖导致的，气温上升，此处冰川融水增多，有利于植被的生长，植被覆盖率增加，故B正确。</p><p>冰川消退，增加的是山地和峡湾，故A错误。</p><p>冰川消退，原本被冰川覆盖的岩石裸露出来，裸岩面积增加，故C错误。</p><p>冰川消退，气候变暖，冰川融水增加，有利于生物动物的生存，故D错误。</p><p>故选：B。</p>							</div>
+							<script type="text/javascript">
+							$(".gkcb-look614").click(function(){								
+									var jindu = $("#jindu").val();
+									if(jindu==2 || 0>0 || 1==1){
+										if($(this).parent(".gkcb-qb").parent(".gkcb-q").next(".gkcb-a614").css('display')=='block'){
+											$(this).parent(".gkcb-qb").parent(".gkcb-q").next(".gkcb-a614").hide();
+										}else{
+											$(this).parent(".gkcb-qb").parent(".gkcb-q").next(".gkcb-a614").show();
+										}
+									}		
+									else{
+										dr_tips('交卷之后方可查看解析',2,3);
+									}								
+								});
+								$(".gkcb-at").click(function(){
+									$(this).parent(".gkcb-a614").hide();
+								});
+							</script>
+														<div class="gkcb-q" id="yddx1_14">					
+								<div class="gkcb-qt">
+									<div class="gkcbq-t"><span class="newbtn">14</span><p>峡湾形成后，冰川消退加快。峡湾对冰川消退产生影响的原因主要是（　　）</p></div>
+									<div class="gkcbq-b yuedu1 cyuedu1_0" rel="14">												
+																		<div class="xuanz">
+										<input class="fl" type="radio" rel="14" name="data[yddx1][14]" value="a">
+										<div class="fl">A、</div>
+										<div class="fl maxw"><p>海风强劲蚀冰</p></div>
+										<div class="cl"></div>
+									</div>
+																		<div class="xuanz">
+										<input class="fl" type="radio" rel="14" name="data[yddx1][14]" value="b">
+										<div class="fl">B、</div>
+										<div class="fl maxw"><p>海浪顶托破冰&nbsp;</p></div>
+										<div class="cl"></div>
+									</div>
+																		<div class="xuanz">
+										<input class="fl" type="radio" rel="14" name="data[yddx1][14]" value="c">
+										<div class="fl">C、</div>
+										<div class="fl maxw"><p>寒流加快运冰</p></div>							
+										<div class="cl"></div>
+									</div>
+																		<div class="xuanz">
+										<input class="fl" type="radio" rel="14" name="data[yddx1][14]" value="d">
+										<div class="fl">D、</div>
+										<div class="fl maxw"><p>海水释热融冰&nbsp;</p></div>
+										<div class="cl"></div>
+									</div>
+																		</div>
+								</div>
+								<div class="gkcb-qb">
+									<div class="gkcb-look gkcb-look615">
+										<img src="/statics/new/img/gk-c.png">【答案解析】
+									</div>
+									<div>
+										<a href="javascript:dr_favorite('yuedu',8091);">
+											<img src="/statics/new/img/gk-add.png">收藏试题
+										</a>	
+									</div>
+									<!-- <div> -->
+										<!-- <img style="margin-top:14px;" src="/statics/new/img/gk-d.png">下载 -->
+									<!-- </div> -->
+									
+								</div>
+							</div>
+														<div class="gkcb-a gkcb-a615">
+								<div class="gkcb-at"><img src="/statics/new/img/gk-cl.png">关闭</div>
+								<h3 class="exam-answer-title" style="margin: 0px 0px 15px; padding: 0px 0px 0px 25px; font-family: &quot;Microsoft YaHei&quot;, &quot;Microsoft Yahei UI&quot;, SimHei, 宋体, simsun, sans-serif, &quot;Helvetica Neue&quot;, Helvetica, Arial; white-space: normal; background-color: rgb(255, 255, 255); background-position: 0% 50%; color: rgb(51, 51, 51); line-height: 25px; font-size: 16px; background-image: url(&quot;http://wkstatic.bdimg.com/static/gaokao/static/miti/tikupc/widget/paperdetail/que/queanalyse/images/answer-ic_e2a51c3.png&quot;); background-repeat: no-repeat; background-size: 14px 18px;">正确答案</h3><p style="margin-top: 0px; margin-bottom: 0px; padding: 0px; text-overflow: ellipsis; font-family: &quot;Microsoft YaHei&quot;, &quot;Microsoft Yahei UI&quot;, SimHei, 宋体, simsun, sans-serif, &quot;Helvetica Neue&quot;, Helvetica, Arial; font-size: 15px; white-space: normal; background-color: rgb(255, 255, 255);"><span style="font-size: 18px;"></span></p><p style="margin-top: 0px; margin-bottom: 0px; padding: 0px; text-overflow: ellipsis; font-family: &quot;Microsoft YaHei&quot;, &quot;Microsoft Yahei UI&quot;, SimHei, 宋体, simsun, sans-serif, &quot;Helvetica Neue&quot;, Helvetica, Arial; font-size: 15px; white-space: normal; background-color: rgb(255, 255, 255);"><span style="font-family: 微软雅黑; font-size: 18px;"></span></p><p style="margin-top: 0px; margin-bottom: 0px; padding: 0px; text-overflow: ellipsis; font-family: &quot;Microsoft YaHei&quot;, &quot;Microsoft Yahei UI&quot;, SimHei, 宋体, simsun, sans-serif, &quot;Helvetica Neue&quot;, Helvetica, Arial; font-size: 15px; white-space: normal;"><span style="font-family: Calibri; font-size: 14px;"><span style="font-family: 宋体;"></span></span></p><p style="margin-top: 0px; margin-bottom: 0px; padding: 0px; text-overflow: ellipsis; font-family: &quot;Microsoft YaHei&quot;, &quot;Microsoft Yahei UI&quot;, SimHei, 宋体, simsun, sans-serif, &quot;Helvetica Neue&quot;, Helvetica, Arial; font-size: 15px; white-space: normal;"><span style="font-family: Calibri; font-size: 14px;"><span style="font-family: 宋体;"></span></span></p><p style="margin-top: 0px; margin-bottom: 0px; padding: 0px; text-overflow: ellipsis; font-family: &quot;Microsoft YaHei&quot;, &quot;Microsoft Yahei UI&quot;, SimHei, 宋体, simsun, sans-serif, &quot;Helvetica Neue&quot;, Helvetica, Arial; font-size: 15px; white-space: normal;">D</p><p style="margin-top: 0px; margin-bottom: 0px; padding: 0px; text-overflow: ellipsis; font-family: &quot;Microsoft YaHei&quot;, &quot;Microsoft Yahei UI&quot;, SimHei, 宋体, simsun, sans-serif, &quot;Helvetica Neue&quot;, Helvetica, Arial; font-size: 15px; white-space: normal;"><br/></p><h3 class="exam-analysis-title" style="margin: 0px 0px 15px; padding: 0px; font-family: &quot;Microsoft YaHei&quot;, &quot;Microsoft Yahei UI&quot;, SimHei, 宋体, simsun, sans-serif, &quot;Helvetica Neue&quot;, Helvetica, Arial; white-space: normal; background-color: rgb(255, 255, 255); color: rgb(51, 51, 51); line-height: 25px; font-size: 16px;"><span style="background-position: 0% 50%; padding-left: 25px; display: inline-block; background-image: url(&quot;http://wkstatic.bdimg.com/static/gaokao/static/miti/tikupc/widget/paperdetail/que/queanalyse/images/analyse-ic_9ed7fd8.png&quot;); background-repeat: no-repeat; background-size: 18px 18px;">解析</span></h3><p>解：由图上信息可知，峡湾地貌形成以后，两侧山体较高，对风的摩擦力及阻挡作用较强，此处地形闭塞，海风较弱，故A错误。</p><p>该处风小，峡湾内水面波浪小，不足以顶托破冰，故B错误。</p><p>阿拉斯加湾有沿岸暖流流经，寒流运冰会降低此处海水温度，冰川消退慢，故C错误。</p><p>冰川消退后，海水的比热容较大，海水温度较高，会释放热量，加速冰川消退，故D正确。</p><p>故选：D。</p>							</div>
+							<script type="text/javascript">
+							$(".gkcb-look615").click(function(){								
+									var jindu = $("#jindu").val();
+									if(jindu==2 || 0>0 || 1==1){
+										if($(this).parent(".gkcb-qb").parent(".gkcb-q").next(".gkcb-a615").css('display')=='block'){
+											$(this).parent(".gkcb-qb").parent(".gkcb-q").next(".gkcb-a615").hide();
+										}else{
+											$(this).parent(".gkcb-qb").parent(".gkcb-q").next(".gkcb-a615").show();
+										}
+									}		
+									else{
+										dr_tips('交卷之后方可查看解析',2,3);
+									}								
+								});
+								$(".gkcb-at").click(function(){
+									$(this).parent(".gkcb-a615").hide();
+								});
+							</script>
+														<div class="gkcb-q" id="yddx1_15">					
+								<div class="gkcb-qt">
+									<div class="gkcbq-t"><span class="newbtn">15</span><p>1941～2004年当地下垫面变化可导致（　　）</p></div>
+									<div class="gkcbq-b yuedu1 cyuedu1_0" rel="15">												
+																		<div class="xuanz">
+										<input class="fl" type="radio" rel="15" name="data[yddx1][15]" value="a">
+										<div class="fl">A、</div>
+										<div class="fl maxw"><p>地面辐射增强</p></div>
+										<div class="cl"></div>
+									</div>
+																		<div class="xuanz">
+										<input class="fl" type="radio" rel="15" name="data[yddx1][15]" value="b">
+										<div class="fl">B、</div>
+										<div class="fl maxw"><p>水面蒸发减弱&nbsp;</p></div>
+										<div class="cl"></div>
+									</div>
+																		<div class="xuanz">
+										<input class="fl" type="radio" rel="15" name="data[yddx1][15]" value="c">
+										<div class="fl">C、</div>
+										<div class="fl maxw"><p>太阳辐射增强</p></div>							
+										<div class="cl"></div>
+									</div>
+																		<div class="xuanz">
+										<input class="fl" type="radio" rel="15" name="data[yddx1][15]" value="d">
+										<div class="fl">D、</div>
+										<div class="fl maxw"><p>大气温度下降&nbsp;</p></div>
+										<div class="cl"></div>
+									</div>
+																		</div>
+								</div>
+								<div class="gkcb-qb">
+									<div class="gkcb-look gkcb-look616">
+										<img src="/statics/new/img/gk-c.png">【答案解析】
+									</div>
+									<div>
+										<a href="javascript:dr_favorite('yuedu',8091);">
+											<img src="/statics/new/img/gk-add.png">收藏试题
+										</a>	
+									</div>
+									<!-- <div> -->
+										<!-- <img style="margin-top:14px;" src="/statics/new/img/gk-d.png">下载 -->
+									<!-- </div> -->
+									
+								</div>
+							</div>
+														<div class="gkcb-a gkcb-a616">
+								<div class="gkcb-at"><img src="/statics/new/img/gk-cl.png">关闭</div>
+								<h3 class="exam-answer-title" style="margin: 0px 0px 15px; padding: 0px 0px 0px 25px; font-family: &quot;Microsoft YaHei&quot;, &quot;Microsoft Yahei UI&quot;, SimHei, 宋体, simsun, sans-serif, &quot;Helvetica Neue&quot;, Helvetica, Arial; white-space: normal; background-color: rgb(255, 255, 255); background-position: 0% 50%; color: rgb(51, 51, 51); line-height: 25px; font-size: 16px; background-image: url(&quot;http://wkstatic.bdimg.com/static/gaokao/static/miti/tikupc/widget/paperdetail/que/queanalyse/images/answer-ic_e2a51c3.png&quot;); background-repeat: no-repeat; background-size: 14px 18px;">正确答案</h3><p style="margin-top: 0px; margin-bottom: 0px; padding: 0px; text-overflow: ellipsis; font-family: &quot;Microsoft YaHei&quot;, &quot;Microsoft Yahei UI&quot;, SimHei, 宋体, simsun, sans-serif, &quot;Helvetica Neue&quot;, Helvetica, Arial; font-size: 15px; white-space: normal; background-color: rgb(255, 255, 255);"><span style="font-size: 18px;"></span></p><p style="margin-top: 0px; margin-bottom: 0px; padding: 0px; text-overflow: ellipsis; font-family: &quot;Microsoft YaHei&quot;, &quot;Microsoft Yahei UI&quot;, SimHei, 宋体, simsun, sans-serif, &quot;Helvetica Neue&quot;, Helvetica, Arial; font-size: 15px; white-space: normal; background-color: rgb(255, 255, 255);"><span style="font-family: 微软雅黑; font-size: 18px;"></span></p><p style="margin-top: 0px; margin-bottom: 0px; padding: 0px; text-overflow: ellipsis; font-family: &quot;Microsoft YaHei&quot;, &quot;Microsoft Yahei UI&quot;, SimHei, 宋体, simsun, sans-serif, &quot;Helvetica Neue&quot;, Helvetica, Arial; font-size: 15px; white-space: normal;"><span style="font-family: Calibri; font-size: 14px;"><span style="font-family: 宋体;"></span></span></p><p style="margin-top: 0px; margin-bottom: 0px; padding: 0px; text-overflow: ellipsis; font-family: &quot;Microsoft YaHei&quot;, &quot;Microsoft Yahei UI&quot;, SimHei, 宋体, simsun, sans-serif, &quot;Helvetica Neue&quot;, Helvetica, Arial; font-size: 15px; white-space: normal;"><span style="font-family: Calibri; font-size: 14px;"><span style="font-family: 宋体;"></span></span></p><p style="margin-top: 0px; margin-bottom: 0px; padding: 0px; text-overflow: ellipsis; font-family: &quot;Microsoft YaHei&quot;, &quot;Microsoft Yahei UI&quot;, SimHei, 宋体, simsun, sans-serif, &quot;Helvetica Neue&quot;, Helvetica, Arial; font-size: 15px; white-space: normal;">A</p><p style="margin-top: 0px; margin-bottom: 0px; padding: 0px; text-overflow: ellipsis; font-family: &quot;Microsoft YaHei&quot;, &quot;Microsoft Yahei UI&quot;, SimHei, 宋体, simsun, sans-serif, &quot;Helvetica Neue&quot;, Helvetica, Arial; font-size: 15px; white-space: normal;"><br/></p><h3 class="exam-analysis-title" style="margin: 0px 0px 15px; padding: 0px; font-family: &quot;Microsoft YaHei&quot;, &quot;Microsoft Yahei UI&quot;, SimHei, 宋体, simsun, sans-serif, &quot;Helvetica Neue&quot;, Helvetica, Arial; white-space: normal; background-color: rgb(255, 255, 255); color: rgb(51, 51, 51); line-height: 25px; font-size: 16px;"><span style="background-position: 0% 50%; padding-left: 25px; display: inline-block; background-image: url(&quot;http://wkstatic.bdimg.com/static/gaokao/static/miti/tikupc/widget/paperdetail/que/queanalyse/images/analyse-ic_9ed7fd8.png&quot;); background-repeat: no-repeat; background-size: 18px 18px;">解析</span></h3><p>解：由图上信息可知，冰川消退，大面积山体裸露，冰面减少，土地面积增加，冰面对太阳辐射有反射作用，地面吸收太阳辐射能而增温，同时又以长波辐射的形式把热量传递给近地面大气，地面辐射增强，故A正确。</p><p>由图上信息可知，当地冰川消退，此处成为峡湾，峡湾水面蒸发比冰面强，故B错误。</p><p>下垫面的改变不影响太阳辐射的强弱，故C错误。</p><p>冰川消退是全球气候变暖的结果，大气温度上升，故D错误。</p><p>故选：A。</p>							</div>
+							<script type="text/javascript">
+							$(".gkcb-look616").click(function(){								
+									var jindu = $("#jindu").val();
+									if(jindu==2 || 0>0 || 1==1){
+										if($(this).parent(".gkcb-qb").parent(".gkcb-q").next(".gkcb-a616").css('display')=='block'){
+											$(this).parent(".gkcb-qb").parent(".gkcb-q").next(".gkcb-a616").hide();
+										}else{
+											$(this).parent(".gkcb-qb").parent(".gkcb-q").next(".gkcb-a616").show();
+										}
+									}		
+									else{
+										dr_tips('交卷之后方可查看解析',2,3);
+									}								
+								});
+								$(".gkcb-at").click(function(){
+									$(this).parent(".gkcb-a616").hide();
+								});
+							</script>
+												
+					</div>
+						
+					<div class="gkcb-d1" id="danxuan">
+						二、非选择题（共55分。第16～18题为必考题，每个试题考生都必须作答。第19题为选考题，考生根据要求作答。）
+					</div>
+					
+					
+								
+					<div class="gckb-div">
+						<canvas class="sketchpad" id="sketchpad"  hidden ></canvas> 
+												<div class="gkcb-q" id="tiankong_1">					
+							<div class="gkcb-qt">
+								<div class="gkcbq-t"><span class="newbtn">16</span><p><span style="color: #FF0000;"><strong>（一）必考题：共47分。</strong></span></p><p><span style="color: #FF0000;"><strong><br/></strong></span></p><p>（15分）阅读图文材料，完成下列要求。</p><p style="text-indent: 2em;">斯里兰卡是人口稠密的中低收入国家。该国甲地的居民在农舍周边种植许多高大乔木用以遮阴。受降水等自然条件和人类活动影响，当地水土流失严重。近年来在某国际组织支持下，当地居民种植喜阴的攀缘植物香草（高档食品调香原料），获得较好的经济和生态效益。如图示意斯里兰卡所在区域。</p><p style="text-align: center;"><img src="https://haomoocnew.oss-cn-hangzhou.aliyuncs.com/20230816/1692149065141377.png" title="haomooc" alt="haomooc"/></p><p>（1）推测4～5月控制甲地的气压带，并说明理由。（3分）</p><p>（2）1～2月甲、乙两地同受季风影响，但季风为甲地带来更多降水。分析季风为甲地带来更多降水的原因。（6分）</p><p>（3）分析甲地居民利用农舍附近的高大乔木栽种香草的有利条件。（6分）</p></div>
+								<div class="gkcbq-b">
+									填写答案：
+									<div class="pfr tiankong ctiankong_1">
+											<!--填空题型1 题号：17-->
+											<div class="newscore tkid" rel1="17">
+											   <label for="data[tktdaf][116]">
+											   对<input class="pffl" type="radio" name="data[tktdaf][1]" value="1" id="data[tktdaf][116]">
+											   </label>
+											   <label for="data[tktdaf][118]">
+                                                错<input class="pffl" type="radio" name="data[tktdaf][1]" value="0"
+                                                id="data[tktdaf][118]"> 
+                                                </label>
+											   <label for="data[tktdaf][117]">
+                                                半对<input class="pffl" type="radio" name="data[tktdaf][1]" value="2"
+                                                id="data[tktdaf][117]">
+                                                </label>
+											</div>
+											
+									</div>
+									<textarea name="data[tktda][1]" style="height:auto;" rows="5"></textarea>
+								</div>
+							</div>
+							<div class="gkcb-qb">
+								<div class="gkcb-look gkcb-look31">
+									<img src="/statics/new/img/gk-c.png">【答案解析】
+								</div>
+								<div>
+									<a href="javascript:dr_favorite('tiankong',48793);">
+										<img src="/statics/new/img/gk-add.png">收藏试题
+									</a>	
+								</div>								
+							</div>
+						</div>
+												<div class="gkcb-a gkcb-a31">
+							<div class="gkcb-at"><img src="/statics/new/img/gk-cl.png">关闭</div>
+							<h3 class="exam-answer-title" style="margin: 0px 0px 15px; padding: 0px 0px 0px 25px; font-family: &quot;Microsoft YaHei&quot;, &quot;Microsoft Yahei UI&quot;, SimHei, 宋体, simsun, sans-serif, &quot;Helvetica Neue&quot;, Helvetica, Arial; white-space: normal; background-color: rgb(255, 255, 255); background-position: 0% 50%; color: rgb(51, 51, 51); line-height: 25px; font-size: 16px; background-image: url(&quot;http://wkstatic.bdimg.com/static/gaokao/static/miti/tikupc/widget/paperdetail/que/queanalyse/images/answer-ic_e2a51c3.png&quot;); background-repeat: no-repeat; background-size: 14px 18px;">正确答案</h3><p style="margin-top: 0px; margin-bottom: 0px; padding: 0px; text-overflow: ellipsis; font-family: &quot;Microsoft YaHei&quot;, &quot;Microsoft Yahei UI&quot;, SimHei, 宋体, simsun, sans-serif, &quot;Helvetica Neue&quot;, Helvetica, Arial; font-size: 15px; white-space: normal; background-color: rgb(255, 255, 255);"><span style="font-size: 18px;"></span></p><p style="margin-top: 0px; margin-bottom: 0px; padding: 0px; text-overflow: ellipsis; font-family: &quot;Microsoft YaHei&quot;, &quot;Microsoft Yahei UI&quot;, SimHei, 宋体, simsun, sans-serif, &quot;Helvetica Neue&quot;, Helvetica, Arial; font-size: 15px; white-space: normal; background-color: rgb(255, 255, 255);"><span style="font-family: 微软雅黑; font-size: 18px;"></span></p><p style="margin-top: 0px; margin-bottom: 0px; padding: 0px; text-overflow: ellipsis; font-family: &quot;Microsoft YaHei&quot;, &quot;Microsoft Yahei UI&quot;, SimHei, 宋体, simsun, sans-serif, &quot;Helvetica Neue&quot;, Helvetica, Arial; font-size: 15px; white-space: normal;"><span style="font-family: Calibri; font-size: 14px;"><span style="font-family: 宋体;"></span></span></p><p style="margin-top: 0px; margin-bottom: 0px; padding: 0px; text-overflow: ellipsis; font-family: &quot;Microsoft YaHei&quot;, &quot;Microsoft Yahei UI&quot;, SimHei, 宋体, simsun, sans-serif, &quot;Helvetica Neue&quot;, Helvetica, Arial; font-size: 15px; white-space: normal;"><span style="font-family: Calibri; font-size: 14px;"><span style="font-family: 宋体;"></span></span></p><p>（1）赤道低气压带，理由：甲地地处北纬5-10度之间，4、5月太阳直射点北移，气压带、风带随之北移，所以该地受赤道低气压带控制。</p><p>（2）甲、乙两地1-2月受东北季风控制；甲地季风经过孟加拉湾的海域面积更广，路程更长，且甲地纬度更低，对季风的增温增湿作用更强。因此甲地空气中水汽更充足。</p><p>（3）离农舍近，方便管理；乔木多，种植量大（产量大）；高大乔木利于攀缘、遮阴。</p><p style="margin-top: 0px; margin-bottom: 0px; padding: 0px; text-overflow: ellipsis; font-family: &quot;Microsoft YaHei&quot;, &quot;Microsoft Yahei UI&quot;, SimHei, 宋体, simsun, sans-serif, &quot;Helvetica Neue&quot;, Helvetica, Arial; font-size: 15px; white-space: normal;"><br/></p><h3 class="exam-analysis-title" style="margin: 0px 0px 15px; padding: 0px; font-family: &quot;Microsoft YaHei&quot;, &quot;Microsoft Yahei UI&quot;, SimHei, 宋体, simsun, sans-serif, &quot;Helvetica Neue&quot;, Helvetica, Arial; white-space: normal; background-color: rgb(255, 255, 255); color: rgb(51, 51, 51); line-height: 25px; font-size: 16px;"><span style="background-position: 0% 50%; padding-left: 25px; display: inline-block; background-image: url(&quot;http://wkstatic.bdimg.com/static/gaokao/static/miti/tikupc/widget/paperdetail/que/queanalyse/images/analyse-ic_9ed7fd8.png&quot;); background-repeat: no-repeat; background-size: 18px 18px;">解析</span></h3><p>解：（1）根据图上信息可知，甲地位于斯里兰卡，所处纬度在北纬5°到10°之间，纬度较低，4、5月该地降水丰富，太阳直射点在北半球且继续向北移动，受太阳直射点北移影响，气压带风带跟随太阳直射点北移，该纬度受赤道低气压带控制，4、5月控制甲地的气压带即为赤道低气压带。</p><p>（2）根据所学知识，甲、乙两地1-2月受东北季风控制，风从海洋吹向陆地，带来充足的降水；甲地东北季风经过孟加拉湾的海域面积更广，路程更长，携带的水汽更充足，且甲地纬度更低，气温高，对季风的增温增湿作用更强，因此甲地空气中水汽更充足，降水更多。</p><p>（3）甲地纬度低、降水丰富、气温高，自然条件优越，满足种植香草的水热条件；同时农舍附近的高大乔木可供香草攀缘生长，位于农舍附近也便于收割管护；热带地区高大乔木数量较多，可种植香草数量多。</p>						</div>
+						<script type="text/javascript">
+							$(".gkcb-look31").click(function(){
+								var jindu = $("#jindu").val();
+								if(jindu==2 || 0>0 || 1==1){
+									if($(this).parent(".gkcb-qb").parent(".gkcb-q").parent(".gckb-div").find(".gkcb-a31").css('display')=='block'){
+										$(this).parent(".gkcb-qb").parent(".gkcb-q").parent(".gckb-div").find(".gkcb-a31").hide();
+									}else{
+										$(this).parent(".gkcb-qb").parent(".gkcb-q").parent(".gckb-div").find(".gkcb-a31").show();
+									}
+								}		
+								else{
+									dr_tips('交卷之后方可查看解析',2,3);
+								}	
+							});
+							$(".gkcb-at").click(function(){
+								$(this).parent(".gkcb-a31").hide();
+							});
+						</script>
+												<div class="gkcb-q" id="tiankong_2">					
+							<div class="gkcb-qt">
+								<div class="gkcbq-t"><span class="newbtn">17</span><p>（16分）阅读文字材料，完成下列要求。</p><p style="text-indent: 2em;">石景山区位于北京城区西部。上世纪五六十年代，被称为“京西八大厂”的首都钢铁厂、北京锅炉厂、石景山发电总厂等八家重型工业企业集聚于此，占地面积达1032公顷。北京锅炉厂是行业领先、效益良好的国家大型重点锅炉制造企业，主要生产工业锅炉、电站锅炉及相关设备。从2022年开始，该厂的生产制造环节将全部迁往河北曹妃甸，部分老厂区转型为特色产业园，重点引入工业服务等新兴产业项目。工业服务是从工业内部生产服务部门独立发展起来的新兴产业，着力于促进工业技术进步和提高生产效率等。</p><p>（1）指出北京锅炉厂布局于石景山区的有利生产协作条件。（6分）</p><p>（2）分析北京锅炉厂在老厂区转型发展新兴产业的自身优势。（6分）</p><p>（3）有人认为，引入工业服务项目可以提高北京锅炉厂的经济效益。请为这种观点说出两点理由。（4分）</p></div>
+								<div class="gkcbq-b">
+									填写答案：
+									<div class="pfr tiankong ctiankong_1">
+											<!--填空题型1 题号：18-->
+											<div class="newscore tkid" rel1="18">
+											   <label for="data[tktdaf][217]">
+											   对<input class="pffl" type="radio" name="data[tktdaf][2]" value="1" id="data[tktdaf][217]">
+											   </label>
+											   <label for="data[tktdaf][219]">
+                                                错<input class="pffl" type="radio" name="data[tktdaf][2]" value="0"
+                                                id="data[tktdaf][219]"> 
+                                                </label>
+											   <label for="data[tktdaf][218]">
+                                                半对<input class="pffl" type="radio" name="data[tktdaf][2]" value="2"
+                                                id="data[tktdaf][218]">
+                                                </label>
+											</div>
+											
+									</div>
+									<textarea name="data[tktda][2]" style="height:auto;" rows="5"></textarea>
+								</div>
+							</div>
+							<div class="gkcb-qb">
+								<div class="gkcb-look gkcb-look32">
+									<img src="/statics/new/img/gk-c.png">【答案解析】
+								</div>
+								<div>
+									<a href="javascript:dr_favorite('tiankong',48794);">
+										<img src="/statics/new/img/gk-add.png">收藏试题
+									</a>	
+								</div>								
+							</div>
+						</div>
+												<div class="gkcb-a gkcb-a32">
+							<div class="gkcb-at"><img src="/statics/new/img/gk-cl.png">关闭</div>
+							<h3 class="exam-answer-title" style="margin: 0px 0px 15px; padding: 0px 0px 0px 25px; font-family: &quot;Microsoft YaHei&quot;, &quot;Microsoft Yahei UI&quot;, SimHei, 宋体, simsun, sans-serif, &quot;Helvetica Neue&quot;, Helvetica, Arial; white-space: normal; background-color: rgb(255, 255, 255); background-position: 0% 50%; color: rgb(51, 51, 51); line-height: 25px; font-size: 16px; background-image: url(&quot;http://wkstatic.bdimg.com/static/gaokao/static/miti/tikupc/widget/paperdetail/que/queanalyse/images/answer-ic_e2a51c3.png&quot;); background-repeat: no-repeat; background-size: 14px 18px;">正确答案</h3><p style="margin-top: 0px; margin-bottom: 0px; padding: 0px; text-overflow: ellipsis; font-family: &quot;Microsoft YaHei&quot;, &quot;Microsoft Yahei UI&quot;, SimHei, 宋体, simsun, sans-serif, &quot;Helvetica Neue&quot;, Helvetica, Arial; font-size: 15px; white-space: normal; background-color: rgb(255, 255, 255);"><span style="font-size: 18px;"></span></p><p style="margin-top: 0px; margin-bottom: 0px; padding: 0px; text-overflow: ellipsis; font-family: &quot;Microsoft YaHei&quot;, &quot;Microsoft Yahei UI&quot;, SimHei, 宋体, simsun, sans-serif, &quot;Helvetica Neue&quot;, Helvetica, Arial; font-size: 15px; white-space: normal; background-color: rgb(255, 255, 255);"><span style="font-family: 微软雅黑; font-size: 18px;"></span></p><p style="margin-top: 0px; margin-bottom: 0px; padding: 0px; text-overflow: ellipsis; font-family: &quot;Microsoft YaHei&quot;, &quot;Microsoft Yahei UI&quot;, SimHei, 宋体, simsun, sans-serif, &quot;Helvetica Neue&quot;, Helvetica, Arial; font-size: 15px; white-space: normal;"><span style="font-family: Calibri; font-size: 14px;"><span style="font-family: 宋体;"></span></span></p><p style="margin-top: 0px; margin-bottom: 0px; padding: 0px; text-overflow: ellipsis; font-family: &quot;Microsoft YaHei&quot;, &quot;Microsoft Yahei UI&quot;, SimHei, 宋体, simsun, sans-serif, &quot;Helvetica Neue&quot;, Helvetica, Arial; font-size: 15px; white-space: normal;"><span style="font-family: Calibri; font-size: 14px;"><span style="font-family: 宋体;"></span></span></p><p>（1）钢铁厂给锅炉厂提供原料；发电厂给锅炉厂提供动力；锅炉厂给钢铁厂、发电厂提供设备。</p><p>（2）资金优势；地理位置优势；可利用土地多。</p><p>（3）延长产业链，增加附加值；有利于提高产量（或降低生产成本）；有利于提高产品质量，提升市场竞争力（市场占有率）。</p><p style="margin-top: 0px; margin-bottom: 0px; padding: 0px; text-overflow: ellipsis; font-family: &quot;Microsoft YaHei&quot;, &quot;Microsoft Yahei UI&quot;, SimHei, 宋体, simsun, sans-serif, &quot;Helvetica Neue&quot;, Helvetica, Arial; font-size: 15px; white-space: normal;"><br/></p><h3 class="exam-analysis-title" style="margin: 0px 0px 15px; padding: 0px; font-family: &quot;Microsoft YaHei&quot;, &quot;Microsoft Yahei UI&quot;, SimHei, 宋体, simsun, sans-serif, &quot;Helvetica Neue&quot;, Helvetica, Arial; white-space: normal; background-color: rgb(255, 255, 255); color: rgb(51, 51, 51); line-height: 25px; font-size: 16px;"><span style="background-position: 0% 50%; padding-left: 25px; display: inline-block; background-image: url(&quot;http://wkstatic.bdimg.com/static/gaokao/static/miti/tikupc/widget/paperdetail/que/queanalyse/images/analyse-ic_9ed7fd8.png&quot;); background-repeat: no-repeat; background-size: 18px 18px;">解析</span></h3><p>解：（1）结合材料分析：“上世纪五六十年代，被称为‘京西八大厂’的首都钢铁厂、北京锅炉厂、石景山发电总厂等八家重型工业企业集聚于此，占地面积达1032公顷。”说明石景山土地资源丰富，工业发展历史早，产业基础较好，基础设施较完善；首都钢铁厂在石景山，为锅炉长提供了生产原料，减少运输成本，提高企业生产效率；石景山发电总厂为锅炉厂的发展提供了动力，节省了其他能源消耗；锅炉厂的发展为钢铁厂和发电厂提供了锅炉等设备，促进了产业之间的协调发展。</p><p>（2）结合材料“从2022年开始，该厂的生产制造环节将全部迁往河北曹妃甸，部分老厂区转型为特色产业园，重点引入工业服务等新兴产业项目。”分析可知，部分老厂区的产业基础较好，占地面积较大，新兴产业可利用该地的土地资源较多，政策支持，可以用的资金较充足，而且石景山距离北京较近，位置优越，且交通便利。</p><p>（3）根据材料“工业服务是从工业内部生产服务部门独立发展起来的新兴产业，着力于促进工业技术进步和提高生产效率等。”分析可知，工业技术进步有利于提高产品的质量，使产品的市场竞争力更强；提高生产效率有利于增加产品的生产数量，降低生产成本，延长了工业的产业链，提升工业附加值，促进工业发展。</p>						</div>
+						<script type="text/javascript">
+							$(".gkcb-look32").click(function(){
+								var jindu = $("#jindu").val();
+								if(jindu==2 || 0>0 || 1==1){
+									if($(this).parent(".gkcb-qb").parent(".gkcb-q").parent(".gckb-div").find(".gkcb-a32").css('display')=='block'){
+										$(this).parent(".gkcb-qb").parent(".gkcb-q").parent(".gckb-div").find(".gkcb-a32").hide();
+									}else{
+										$(this).parent(".gkcb-qb").parent(".gkcb-q").parent(".gckb-div").find(".gkcb-a32").show();
+									}
+								}		
+								else{
+									dr_tips('交卷之后方可查看解析',2,3);
+								}	
+							});
+							$(".gkcb-at").click(function(){
+								$(this).parent(".gkcb-a32").hide();
+							});
+						</script>
+												<div class="gkcb-q" id="tiankong_3">					
+							<div class="gkcb-qt">
+								<div class="gkcbq-t"><span class="newbtn">18</span><p>（16分）阅读图文材料，完成下列要求。</p><p style="text-indent: 2em;">河南省北部某村地下水丰富且埋藏较浅，土壤中水分过多，影响农业生产。在古代，当地百姓独创出“合瓦地”。人们在“合瓦地”上种植了品质上乘的早熟特色产品——济渎红蒜。红蒜一般在10月初播种，次年5月中下旬收获。近几十年来，由于“合瓦地”年久失修、暗渠逐渐干涸，红蒜品质下降，部分蒜农拆除“合瓦地”改种粮食作物。如图示意“合瓦地”建造过程与结构。</p><p style="text-align: center;"><img src="https://haomoocnew.oss-cn-hangzhou.aliyuncs.com/20230816/1692149240272793.png" title="haomooc" alt="haomooc"/></p><p>（1）“合瓦地”缓解了当地土壤水分过多和干旱对红蒜生长的威胁。请说明其原因。（6分）</p><p>（2）指出红蒜越冬时面临的主要气象灾害，并从“合瓦地”改善土壤温度角度分析红蒜早熟的原因。（6分）</p><p>（3）你是否赞同当地部分蒜农拆除“合瓦地”改种粮食作物的行为？请表明态度并说出两点理由。（4分）</p></div>
+								<div class="gkcbq-b">
+									填写答案：
+									<div class="pfr tiankong ctiankong_1">
+											<!--填空题型1 题号：19-->
+											<div class="newscore tkid" rel1="19">
+											   <label for="data[tktdaf][317]">
+											   对<input class="pffl" type="radio" name="data[tktdaf][3]" value="1" id="data[tktdaf][317]">
+											   </label>
+											   <label for="data[tktdaf][319]">
+                                                错<input class="pffl" type="radio" name="data[tktdaf][3]" value="0"
+                                                id="data[tktdaf][319]"> 
+                                                </label>
+											   <label for="data[tktdaf][318]">
+                                                半对<input class="pffl" type="radio" name="data[tktdaf][3]" value="2"
+                                                id="data[tktdaf][318]">
+                                                </label>
+											</div>
+											
+									</div>
+									<textarea name="data[tktda][3]" style="height:auto;" rows="8"></textarea>
+								</div>
+							</div>
+							<div class="gkcb-qb">
+								<div class="gkcb-look gkcb-look33">
+									<img src="/statics/new/img/gk-c.png">【答案解析】
+								</div>
+								<div>
+									<a href="javascript:dr_favorite('tiankong',48795);">
+										<img src="/statics/new/img/gk-add.png">收藏试题
+									</a>	
+								</div>								
+							</div>
+						</div>
+												<div class="gkcb-a gkcb-a33">
+							<div class="gkcb-at"><img src="/statics/new/img/gk-cl.png">关闭</div>
+							<h3 class="exam-answer-title" style="margin: 0px 0px 15px; padding: 0px 0px 0px 25px; font-family: &quot;Microsoft YaHei&quot;, &quot;Microsoft Yahei UI&quot;, SimHei, 宋体, simsun, sans-serif, &quot;Helvetica Neue&quot;, Helvetica, Arial; white-space: normal; background-color: rgb(255, 255, 255); background-position: 0% 50%; color: rgb(51, 51, 51); line-height: 25px; font-size: 16px; background-image: url(&quot;http://wkstatic.bdimg.com/static/gaokao/static/miti/tikupc/widget/paperdetail/que/queanalyse/images/answer-ic_e2a51c3.png&quot;); background-repeat: no-repeat; background-size: 14px 18px;">正确答案</h3><p style="margin-top: 0px; margin-bottom: 0px; padding: 0px; text-overflow: ellipsis; font-family: &quot;Microsoft YaHei&quot;, &quot;Microsoft Yahei UI&quot;, SimHei, 宋体, simsun, sans-serif, &quot;Helvetica Neue&quot;, Helvetica, Arial; font-size: 15px; white-space: normal; background-color: rgb(255, 255, 255);"><span style="font-size: 18px;"></span></p><p style="margin-top: 0px; margin-bottom: 0px; padding: 0px; text-overflow: ellipsis; font-family: &quot;Microsoft YaHei&quot;, &quot;Microsoft Yahei UI&quot;, SimHei, 宋体, simsun, sans-serif, &quot;Helvetica Neue&quot;, Helvetica, Arial; font-size: 15px; white-space: normal; background-color: rgb(255, 255, 255);"><span style="font-family: 微软雅黑; font-size: 18px;"></span></p><p style="margin-top: 0px; margin-bottom: 0px; padding: 0px; text-overflow: ellipsis; font-family: &quot;Microsoft YaHei&quot;, &quot;Microsoft Yahei UI&quot;, SimHei, 宋体, simsun, sans-serif, &quot;Helvetica Neue&quot;, Helvetica, Arial; font-size: 15px; white-space: normal;"><span style="font-family: Calibri; font-size: 14px;"><span style="font-family: 宋体;"></span></span></p><p style="margin-top: 0px; margin-bottom: 0px; padding: 0px; text-overflow: ellipsis; font-family: &quot;Microsoft YaHei&quot;, &quot;Microsoft Yahei UI&quot;, SimHei, 宋体, simsun, sans-serif, &quot;Helvetica Neue&quot;, Helvetica, Arial; font-size: 15px; white-space: normal;"><span style="font-family: Calibri; font-size: 14px;"><span style="font-family: 宋体;"></span></span></p><p>（1）水渠降低地下水的水位，减少土壤中过多的水分，避免红蒜受涝烂根；干旱时积蓄于水渠中的地下水蒸发可增加土壤水分，满足红蒜生长对水分的需求。</p><p>（2）气象灾害：寒潮或冻害。天气寒冷时段，水渠中汇集的地下水水温高于土壤温度；热量向上传递，提高土壤温度；为红蒜生长提供热量，促进红蒜早熟。</p><p>（3）赞同：合瓦地年久失修，水渠逐渐干涸，合瓦地调节土壤温度和水分的作用逐渐消失；修复成本高；红蒜品质下降，经济效益减少；可保障粮食安全。</p><p>不赞同：红蒜是特色农产品，经济效益高；该地地下水埋藏浅，易渍涝；位于半干旱区域，易导致盐碱化；不利于种植粮食；合瓦地反映了人地协调的可持续发展思想，应加以保护；导致特色农产品红蒜的消失。</p><p style="margin-top: 0px; margin-bottom: 0px; padding: 0px; text-overflow: ellipsis; font-family: &quot;Microsoft YaHei&quot;, &quot;Microsoft Yahei UI&quot;, SimHei, 宋体, simsun, sans-serif, &quot;Helvetica Neue&quot;, Helvetica, Arial; font-size: 15px; white-space: normal;"><br/></p><h3 class="exam-analysis-title" style="margin: 0px 0px 15px; padding: 0px; font-family: &quot;Microsoft YaHei&quot;, &quot;Microsoft Yahei UI&quot;, SimHei, 宋体, simsun, sans-serif, &quot;Helvetica Neue&quot;, Helvetica, Arial; white-space: normal; background-color: rgb(255, 255, 255); color: rgb(51, 51, 51); line-height: 25px; font-size: 16px;"><span style="background-position: 0% 50%; padding-left: 25px; display: inline-block; background-image: url(&quot;http://wkstatic.bdimg.com/static/gaokao/static/miti/tikupc/widget/paperdetail/que/queanalyse/images/analyse-ic_9ed7fd8.png&quot;); background-repeat: no-repeat; background-size: 18px 18px;">解析</span></h3><p>解：（1）根据图示信息可知，合瓦地瓦片下面有水渠，能够降低地下水水位，减少土壤中的水分，减少涝灾的出现，减少红蒜烂根的发生；干旱时，水渠中的地下水蒸发，可以增加土壤中的含水量，为红蒜的生长提供充足的水源。</p><p>（2）红蒜在10月初播种，播种时和幼苗期地温较低，容易遭受冻害或寒潮自然灾害。红蒜在10月初播种，播种时和幼苗期地温较低，水渠中的地下水比热容大于土壤，降温速度较慢，地下水水温高于土壤；水体的热量向上传输，能够提高土壤温度；土壤温度升高，能够为红蒜生长提供充足的热量，促进红蒜的生长发育，促进其早熟。</p><p>（3）若赞同，根据材料信息“近几十年来，由于合瓦地年久失修、水渠淤塞严重，红蒜品质下降”可知，合瓦地年久失修，导致其调节土壤温度和水分的能力降低，甚至逐渐消失；合瓦地的修复成本较高，修复投入的资金较多；根据材料信息“红蒜品质下降”可知，合瓦地种植的红蒜品质下降，导致农民收入降低；改种粮食作物，能够增加粮食产量，保障粮食安全。</p><p>若不赞同，根据材料信息可知，红蒜是当地的特色农产品，经济效益较高；根据材料信息“河南省北部某村地下水丰富且埋藏较浅”可知，当地地下水埋藏较浅，改种粮食作物易发生涝灾；该地位于河南省，属于半干旱地区，大规模种植粮食易发生盐渍化，导致土壤盐度升高，不利于粮食种植；合瓦地是当地居民适应地理环境的见证，体现了人地和谐的可持续发展理念，是农业文化遗产，应该加以保护；大规模改种粮食，会导致红蒜的种植规模减小，甚至会导致该特色农产品的消失等。</p>						</div>
+						<script type="text/javascript">
+							$(".gkcb-look33").click(function(){
+								var jindu = $("#jindu").val();
+								if(jindu==2 || 0>0 || 1==1){
+									if($(this).parent(".gkcb-qb").parent(".gkcb-q").parent(".gckb-div").find(".gkcb-a33").css('display')=='block'){
+										$(this).parent(".gkcb-qb").parent(".gkcb-q").parent(".gckb-div").find(".gkcb-a33").hide();
+									}else{
+										$(this).parent(".gkcb-qb").parent(".gkcb-q").parent(".gckb-div").find(".gkcb-a33").show();
+									}
+								}		
+								else{
+									dr_tips('交卷之后方可查看解析',2,3);
+								}	
+							});
+							$(".gkcb-at").click(function(){
+								$(this).parent(".gkcb-a33").hide();
+							});
+						</script>
+												<div class="gkcb-q" id="tiankong_4">					
+							<div class="gkcb-qt">
+								<div class="gkcbq-t"><span class="newbtn">19</span><p><span style="color: #FF0000;"><strong>（二）选考题：共8分。请考生从第A～B题中任选一题作答。若两题都做，则按所做的第一题计分。</strong></span></p><p><br/></p><p><strong>（8分）A.【选修3：旅游地理】</strong></p><p style="text-indent: 2em;">近年来，自驾越野旅游逐渐兴起，游客在驾驶越野车辆挑战各种复杂路况中克服困难、欣赏自然风光，获得超越自我的成就感。河北蔚县四十里峡有一条长约25千米的越野线路，海拔较低，峡谷内崎岖不平，有乱石、沙地、淌水等路段，对自驾越野旅游者具有较大吸引力。如图示意该越野线路局部景观。</p><p style="text-align: center;"><img src="https://haomoocnew.oss-cn-hangzhou.aliyuncs.com/20230816/1692149330398298.png" title="haomooc" alt="haomooc"/></p><p>分析该线路的地形特点对开展自驾越野旅游的有利影响。</p><p><br/></p><p><strong>（8分）B.【选修6：环境保护】</strong></p><p style="text-indent: 2em;">昆明市东川区石灰岩广布，石漠化严重。为治理石漠化，当地实施了“光伏+集水灌溉+生态修复”项目，取得较好的生态修复效果。如图示意“光伏+集水灌溉”系统的组成。</p><p style="text-align: center;"><img src="https://haomoocnew.oss-cn-hangzhou.aliyuncs.com/20230816/1692149916332102.png" title="haomooc" alt="haomooc"/></p><p>从雨水资源利用量和利用效率角度，分析“光伏+集水灌溉”系统有利于当地植被恢复的原因。</p></div>
+								<div class="gkcbq-b">
+									填写答案：
+									<div class="pfr tiankong ctiankong_1">
+											<!--填空题型1 题号：20-->
+											<div class="newscore tkid" rel1="20">
+											   <label for="data[tktdaf][49]">
+											   对<input class="pffl" type="radio" name="data[tktdaf][4]" value="1" id="data[tktdaf][49]">
+											   </label>
+											   <label for="data[tktdaf][411]">
+                                                错<input class="pffl" type="radio" name="data[tktdaf][4]" value="0"
+                                                id="data[tktdaf][411]"> 
+                                                </label>
+											   <label for="data[tktdaf][410]">
+                                                半对<input class="pffl" type="radio" name="data[tktdaf][4]" value="2"
+                                                id="data[tktdaf][410]">
+                                                </label>
+											</div>
+											
+									</div>
+									<textarea name="data[tktda][4]" style="height:auto;" rows="5"></textarea>
+								</div>
+							</div>
+							<div class="gkcb-qb">
+								<div class="gkcb-look gkcb-look34">
+									<img src="/statics/new/img/gk-c.png">【答案解析】
+								</div>
+								<div>
+									<a href="javascript:dr_favorite('tiankong',48796);">
+										<img src="/statics/new/img/gk-add.png">收藏试题
+									</a>	
+								</div>								
+							</div>
+						</div>
+												<div class="gkcb-a gkcb-a34">
+							<div class="gkcb-at"><img src="/statics/new/img/gk-cl.png">关闭</div>
+							<h3 class="exam-answer-title" style="margin: 0px 0px 15px; padding: 0px 0px 0px 25px; font-family: &quot;Microsoft YaHei&quot;, &quot;Microsoft Yahei UI&quot;, SimHei, 宋体, simsun, sans-serif, &quot;Helvetica Neue&quot;, Helvetica, Arial; white-space: normal; background-color: rgb(255, 255, 255); background-position: 0% 50%; color: rgb(51, 51, 51); line-height: 25px; font-size: 16px; background-image: url(&quot;http://wkstatic.bdimg.com/static/gaokao/static/miti/tikupc/widget/paperdetail/que/queanalyse/images/answer-ic_e2a51c3.png&quot;); background-repeat: no-repeat; background-size: 14px 18px;">正确答案</h3><p style="margin-top: 0px; margin-bottom: 0px; padding: 0px; text-overflow: ellipsis; font-family: &quot;Microsoft YaHei&quot;, &quot;Microsoft Yahei UI&quot;, SimHei, 宋体, simsun, sans-serif, &quot;Helvetica Neue&quot;, Helvetica, Arial; font-size: 15px; white-space: normal; background-color: rgb(255, 255, 255);"><span style="font-size: 18px;"></span></p><p style="margin-top: 0px; margin-bottom: 0px; padding: 0px; text-overflow: ellipsis; font-family: &quot;Microsoft YaHei&quot;, &quot;Microsoft Yahei UI&quot;, SimHei, 宋体, simsun, sans-serif, &quot;Helvetica Neue&quot;, Helvetica, Arial; font-size: 15px; white-space: normal; background-color: rgb(255, 255, 255);"><span style="font-family: 微软雅黑; font-size: 18px;"></span></p><p style="margin-top: 0px; margin-bottom: 0px; padding: 0px; text-overflow: ellipsis; font-family: &quot;Microsoft YaHei&quot;, &quot;Microsoft Yahei UI&quot;, SimHei, 宋体, simsun, sans-serif, &quot;Helvetica Neue&quot;, Helvetica, Arial; font-size: 15px; white-space: normal;"><span style="font-family: Calibri; font-size: 14px;"><span style="font-family: 宋体;"></span></span></p><p style="margin-top: 0px; margin-bottom: 0px; padding: 0px; text-overflow: ellipsis; font-family: &quot;Microsoft YaHei&quot;, &quot;Microsoft Yahei UI&quot;, SimHei, 宋体, simsun, sans-serif, &quot;Helvetica Neue&quot;, Helvetica, Arial; font-size: 15px; white-space: normal;"><span style="font-family: Calibri; font-size: 14px;"><span style="font-family: 宋体;"></span></span></p><p><strong style="white-space: normal;">A.【选修3：旅游地理】</strong></p><p>地表崎岖，路况复杂且多样，对越野者有一定的吸引力和挑战性；海拔低，地势起伏较小，巨型石较少，越野危险度不高；越野线路长，游玩时间久，体验价值高。</p><p><br/></p><p><strong style="white-space: normal;">B.【选修6：环境保护】</strong></p><p>太阳能电池板阻挡流水溶蚀，减少下渗量，减缓石漠化，有利于植被恢复；光伏产业为当地提供能源，减少樵采，利于植被保护；太阳能光伏板收集雨水，灌溉植被，缓解当地水资源短缺，采用滴灌，提高水资源利用率，有利于植被恢复。</p><p style="margin-top: 0px; margin-bottom: 0px; padding: 0px; text-overflow: ellipsis; font-family: &quot;Microsoft YaHei&quot;, &quot;Microsoft Yahei UI&quot;, SimHei, 宋体, simsun, sans-serif, &quot;Helvetica Neue&quot;, Helvetica, Arial; font-size: 15px; white-space: normal;"><br/></p><h3 class="exam-analysis-title" style="margin: 0px 0px 15px; padding: 0px; font-family: &quot;Microsoft YaHei&quot;, &quot;Microsoft Yahei UI&quot;, SimHei, 宋体, simsun, sans-serif, &quot;Helvetica Neue&quot;, Helvetica, Arial; white-space: normal; background-color: rgb(255, 255, 255); color: rgb(51, 51, 51); line-height: 25px; font-size: 16px;"><span style="background-position: 0% 50%; padding-left: 25px; display: inline-block; background-image: url(&quot;http://wkstatic.bdimg.com/static/gaokao/static/miti/tikupc/widget/paperdetail/que/queanalyse/images/analyse-ic_9ed7fd8.png&quot;); background-repeat: no-repeat; background-size: 18px 18px;">解析</span></h3><p><strong style="white-space: normal;">A.【选修3：旅游地理】</strong></p><p>解：根据材料“游客在驾驶越野车辆挑战各种复杂路况中克服困难、欣赏自然风光，获得超越自我的成就感”可知，越野者喜欢挑战复杂的路况；根据材料“峡谷内崎岖不平，有乱石、沙地、淌水等路段”可知，蔚县四十里峡的这条越野线路，地表崎岖，路况复杂，对越野者来说有一定的挑战和吸引力；读图可知，河北蔚县四十里峡，平均海拔较低，山区石头较小，地势落差小，越野危险度不高，不会产生重大事故，有利于保障游客生命安全；根据材料“河北蔚县四十里峡有一条长约25千米的越野线路”可知，越野线路长，越野体验时间久，有利于吸引越野者。</p><p><br/></p><p><br/></p><p><strong style="white-space: normal;">B.【选修6：环境保护】</strong></p><p>解：根据材料“昆明市东川区石灰岩广布，石漠化严重。”可知，该地区石灰岩广布，位于我国东南季风气候区，夏季降水充沛且强度大，雨水对石灰岩的溶蚀作用较强，加剧当地的石漠化；根据材料“为治理石漠化，当地实施了‘光伏+集水灌溉+生态修复’项目，取得较好的生态修复效果”可知，当地光伏发电的面积巨大，众多的光伏发电设备，可以从一定程度上收集雨水，通过集水槽将雨水收集并通过集水沟进入水窖，进入蓄水池，使到达地面的雨水减少，从而减弱雨水对石灰岩的溶蚀，减弱流水对植被的破坏，缓解土地石漠化；该地喀斯特地貌广布，地表水缺乏，不利于植被的生长，该地通过光伏电板集水以后，将收集的水资源用于灌溉植被，使用滴灌，提高水资源利用率，促进植被的生长。</p>						</div>
+						<script type="text/javascript">
+							$(".gkcb-look34").click(function(){
+								var jindu = $("#jindu").val();
+								if(jindu==2 || 0>0 || 1==1){
+									if($(this).parent(".gkcb-qb").parent(".gkcb-q").parent(".gckb-div").find(".gkcb-a34").css('display')=='block'){
+										$(this).parent(".gkcb-qb").parent(".gkcb-q").parent(".gckb-div").find(".gkcb-a34").hide();
+									}else{
+										$(this).parent(".gkcb-qb").parent(".gkcb-q").parent(".gckb-div").find(".gkcb-a34").show();
+									}
+								}		
+								else{
+									dr_tips('交卷之后方可查看解析',2,3);
+								}	
+							});
+							$(".gkcb-at").click(function(){
+								$(this).parent(".gkcb-a34").hide();
+							});
+						</script>
+												
+					</div>
+							
+			</div>
+			<div class="cl"></div>
+		</div>
+	</form>
+	
+	<div  style="display:none">
+	    <img id="qrCodeIco" src="https://haomoocnew.oss-cn-hangzhou.aliyuncs.com/202201/49da6d38e5.jpg"  crossorigin="anonymous"/>
+	    <div id="qrcode" style="position:absolute;top:0px;right:10%;width:80px;text-align:center;">
+	        <span id="mycode"></span>
+	        <br/>
+	        <span style="font-size:18px;display:inline-block;margin-top:5px;">答案解析</span>
+	    </div>
+	</div>
+	
+	
+</div>
+<div id="screen"></div>
+<div class="popbox">
+	<div class="popbox-t">
+		<img class="popbox-img1" src="https://haomoocnew.oss-cn-hangzhou.aliyuncs.com/202610/dcecdafeb5.png">
+		<img class="popbox-img2 close1" src="/statics/new/img/close.png">	
+	</div>
+	<div class="popbox-b" style="margin-top:10px;">				
+		<div class="pb-d1">考试时间到</div>	
+		<div class="mnslt" style="width:300px;height:50px;margin-top:10px;">
+			<div class="pb-input2 close1">继续答题</div>
+			<div class="pb-input2 jingdu2-2">返回评分</div>
+		</div>	
+	</div>
+</div>
+
+
+<div class="popbox3">
+	<div class="popbox-t">
+		<img class="popbox-img1" src="https://haomoocnew.oss-cn-hangzhou.aliyuncs.com/202610/dcecdafeb5.png">
+		<img class="popbox-img2 close3" src="/statics/new/img/close.png">	
+	</div>
+	<div class="popbox-b" style="margin-top:10px;">				
+		<div class="pb-d1">请确认</div>
+		<div class="pb-d2">
+		<b>主观题</b>
+		<font color="#4DAFEA">需查看解析后自行评分</font>
+		</div>
+		<div class="mnslt" style="width:300px;height:50px;margin-top:10px;">
+			<div class="pb-input2 jingdu2-1">继续交卷</div>
+			<div class="pb-input2 jingdu2-2">返回做题</div>
+		</div>	
+	</div>
+</div>
+
+<div class="popbox4">
+	<div class="popbox-t">
+		<img class="popbox-img1" src="https://haomoocnew.oss-cn-hangzhou.aliyuncs.com/202610/dcecdafeb5.png">
+		<img class="popbox-img2 close4" src="/statics/new/img/close.png">	
+	</div>
+	<div class="popbox-b" style="margin-top:10px;">				
+		<div class="pb-d1">请确认</div>
+		<div class="pb-d2" style="color:#333;" id="timunum">你还有主观题没评分</div>
+		<div class="mnslt" style="width:300px;height:50px;margin-top:10px;">
+			<div class="pb-input2 jingdu3-1">查看成绩</div>
+			<div class="pb-input2 jingdu3-2">返回评分</div>
+		</div>	
+	</div>
+</div>
+
+<div class="popbox5">
+	<div class="popbox-t">
+		<img class="popbox-img1" src="https://haomoocnew.oss-cn-hangzhou.aliyuncs.com/202610/dcecdafeb5.png">
+		<img class="popbox-img2 close5" src="/statics/new/img/close.png">	
+	</div>
+	<div class="popbox-b" style="margin-top:10px;">				
+		<div class="pb-d1">考试结果</div>
+		<div class="pb-d2" style="color:#333;" id="chengji">你本次得分:</div>
+		<div class="mnslt" style="width:300px;height:50px;margin-top:10px;">
+			<div class="pb-input2 jingdu4">再考一次</div>
+			<div class="pb-input2 close5">返回试卷</div>
+		</div>	
+	</div>
+</div>
+
+
+<div class="popbox6">
+	<div class="popbox-t">
+		<img class="popbox-img1" src="https://haomoocnew.oss-cn-hangzhou.aliyuncs.com/202610/dcecdafeb5.png">
+		<img class="popbox-img2 close6" src="/statics/new/img/close.png">	
+	</div>
+	<div class="popbox-b" style="margin-top:10px;padding-bottom:20px;">				
+		<div class="pb-d1">提示</div>
+		<div class="pb-d2" style="color:#FF1A1A;font-size:16px;" id="tishi"></div>
+		<div class="mnslt" style="width:100%;margin-top:10px;">
+			<div style="margin:0 auto;float:inherit;" class="pb-input2 close6">返回试卷</div>
+		</div>	
+	</div>
+</div>
+
+<!-- <div class="popbox7">
+	<div class="popbox-t">
+		<img class="popbox-img1" src="https://haomoocnew.oss-cn-hangzhou.aliyuncs.com/202610/dcecdafeb5.png">
+		<img class="popbox-img2 close7" src="/statics/new/img/close.png">	
+	</div>
+	<div class="popbox-b" style="margin-top:10px;padding-bottom:20px;">				
+		<div class="pb-d7">尊敬的用户：</div>
+		<div class="pb-d7">该功能属于会员专属，请升级VIP会员继续体验。</div>
+		<div class="mnslt" style="width:100%;margin-top:20px;">
+			<a target="_blank" href="index.php?s=order&c=buy&m=vip" class="pb-input7">开通VIP会员</a>
+			<img class="pb-img7" src="/statics/new/img/vipyd.jpg">
+		</div>	
+	</div>
+</div> -->
+<div class="popbox7">
+	<div class="popbox-t">
+		<img class="popbox-img1" src="https://haomoocnew.oss-cn-hangzhou.aliyuncs.com/202610/dcecdafeb5.png">
+		<img class="popbox-img2 close7" src="/statics/new/img/close.png">	
+	</div>
+	<div class="popbox-b" style="padding-top:0px;padding-bottom:20px;">	
+		<a style="width:100%;height:auto;margin:0;" target="_blank" href="index.php?s=order&c=buy&m=vip" class="pb-input7">			
+		<img class="pb-img7" src="/statics/new/img/vipxy.jpg">	
+		</a>
+	</div>	
+</div>
+
+<style>
+.done{
+	color:#fff !important;
+	background:#aaa;
+}
+.xuanz{
+    position:relative;
+}
+.xuanz input{
+    position:initial;
+    pointer-events: none;
+}
+.tk_input.show_answer:hover::after{
+	content:attr(data);
+	position:absolute;
+	top:35px;
+	right:0;
+	border:1px solid green;
+	padding:3px 5px;
+	background:#F2FDDB;
+	min-width:120px;
+	text-align:center;
+	z-index:999999;
+}
+.true_class,.wrong_class{
+	pointer-events:none;
+} 
+</style>
+<script type="text/javascript">
+
+
+
+//连一连划线
+function drawline(ctx,canvas_w,left,right){
+	left = left*30+15 
+	right = right*30+15 
+	ctx.strokeStyle =  '#ccc';
+	ctx.lineWidth = "1.5";
+	ctx.beginPath();
+	ctx.moveTo( 0, left);
+	ctx.lineTo( canvas_w, right);
+	ctx.lineCap="round";
+	ctx.stroke();
+	
+}
+
+
+document.onkeypress = function() {
+	if (event.keyCode == 13){
+		return false;
+	}
+}
+if (window.event && window.event.keyCode == 13) {
+	window.event.returnValue = false;
+}
+var num=0;
+$(".tk_input").each(function(){	
+	$(this).attr('num',num++);
+})
+	$(".tk_input").mouseover(function(){
+		var type=$("#jindu").val();
+		if(type==2){
+			$(this).addClass('show_answer');
+			var data = $(this).attr('data');
+			if(data=='undefined' || !data || data==''){
+				var znum = $(this).attr('num');		
+				zqda = $(".tkzqda_"+znum).text();
+				$(this).attr('data',zqda);
+			}
+		}		
+	})	
+$(".xuanz").click(function(){
+	var rel = $(this).children("input").attr('rel');
+	$(".timu_"+rel).addClass('done');	
+	if($(this).children("input").attr('type')=='checkbox'){
+		if($(this).children("input").prop('checked')==true){			
+			$(this).children("input").prop('checked',false);
+		}else{
+			$(this).children("input").prop('checked',true);
+		}
+	}else{
+		$(this).children("input").prop('checked',true);
+	}
+	
+})
+
+
+//主观题点击改色
+$(".newscore").click(function(){
+    var rel = $(this).attr('rel');
+    rel = parseInt(rel)-1;
+	$(".timu_"+rel).addClass('done');
+})
+
+$(".ntkid input[type='radio']").click(function(){
+	$(this).parent().parent().children().css('color','#333');
+	if($(this).attr('checked')=='checked'){			
+		$(this).parent().css('color','#FFA500');	
+	}
+})
+
+$("input[type='checkbox']").click(function(){
+	
+	var rel = $(this).attr('rel');
+	var rel2 = $(this).attr('rel2');
+	$(".timu_"+rel).addClass('done');
+	
+	<!-- var lstInt = "";   -->
+	<!-- var items =  document.getElementsByName("data[dxtda1]["+rel2+"][]");	 -->
+	<!-- for(var i=0;i<items.length;i++){  				 -->
+		<!-- if(items[i].checked){   -->
+			<!-- lstInt  = items[i].value + "," + lstInt;   -->
+		<!-- }   -->
+	<!-- }  	 -->
+	<!-- if (lstInt.length <= 0) { -->
+		<!-- var rel = $(this).attr('rel'); -->
+		<!-- $(".timu_"+rel).removeClass('done'); -->
+	<!-- } -->
+	
+	if($(this).attr('checked')=='checked'){			
+		$(this).removeAttr('checked');	
+	}else{
+		$(this).attr('checked','checked');
+	} 
+})	
+
+	
+function checkmax(max,type,i){	
+	var val = $("input[name='data["+type+"]["+i+"]']").val();
+	if(val){
+		if(val>max){
+			dr_tips('本题最大分值为'+max+'，请重新填写。',2,3);
+			$("input[name='data["+type+"]["+i+"]']").val('');
+		}
+		if(val<0){
+			dr_tips('本题最小分值为0，请重新填写。',2,3);
+			$("input[name='data["+type+"]["+i+"]']").val('');
+		}
+	}			
+	return false;						
+}
+
+
+$(document).ready(function(){
+	$('.close1').click(function(){
+		$('.popbox').fadeOut(function(){ $('#screen').hide(); });
+		return false;
+	});
+	
+	$('.close2').click(function(){
+		$('.popbox2').fadeOut(function(){ $('#screen').hide(); });
+		return false;
+	});
+	$('.close3').click(function(){
+		$('.popbox3').fadeOut(function(){ $('#screen').hide(); });
+		return false;
+	});
+	$('.close4').click(function(){
+		$('.popbox4').fadeOut(function(){ $('#screen').hide(); });
+		return false;
+	});
+	$('.close5').click(function(){
+		$('.popbox5').fadeOut(function(){ $('#screen').hide(); });
+		return false;
+	});
+	$('.close6').click(function(){
+		$('.popbox6').fadeOut(function(){ $('#screen').hide(); });
+		return false;
+	});
+	
+	$('.jingdu2-1').click(function(){
+		$('.popbox3').hide();
+
+		var num2=0;	
+		
+		
+		var jdLg = $(".jianda").length;
+		for(var i =1;i<= jdLg;i++){  
+// 			var jdflag = $("input[name='data[jdtdaf]["+i+"]']").val();
+			var jdflag = $("input:radio[name='data[jdtdaf]["+i+"]']:checked").val();
+			if(jdflag==''){				
+				num2++;
+			}  
+		}
+		
+		if(num2>0){				
+			$("#timunum").html('你还有<span style="color:#FF3336">'+num2+'道简答题</span>没有评分');				
+			var h = $(document).height();
+			$('#screen').css({ 'height': h });	
+			$('#screen').show();
+			$('.popbox4').center();
+			$('.popbox4').fadeIn();
+			return false;
+		}else{
+			$('.popbox4').fadeOut();
+			$("#jindu").val('2');
+			
+			pingfen();
+			
+			$(".gkcb-a").show();
+		}		
+	})
+	
+	$('.jingdu2-2').click(function(){
+		$('.popbox').fadeOut(function(){ $('#screen').hide(); });
+		$('.popbox3').fadeOut(function(){ $('#screen').hide(); });		
+		$("#jindu").val('2');
+		return false;
+	})
+	
+	$('.jingdu3-1').click(function(){
+		$(".gkcb-a").show();
+		$('.popbox3').hide();
+		$('.popbox4').hide();
+		$("#jindu").val('2');
+		
+		
+		pingfen();
+		
+		
+	})
+	
+	$('.jingdu3-2').click(function(){
+		$(".gkcb-a").show();
+		$('#screen').hide();
+		$('.popbox4').hide();		
+		$("#jindu").val('2');
+		
+		return false;
+	})
+	
+	$('.jingdu4').click(function(){
+		location.reload();
+		return false;
+	})
+	
+	//交卷按钮
+	$('.mnslt-s').click(function(){
+	    //单选题判断
+		var raoLg = $(".danxuan").length;
+		for(var i =1;i<= raoLg;i++){  
+			var flag = $("input[name='data[dxtda]["+i+"]']:checked").val();   
+			if(flag==null){
+				var num = $("input[name='data[dxtda]["+i+"]']").attr('rel');
+				$("#tishi").html("第"+num+"道单选题尚未选择答案！");
+				var h = $(document).height();
+				$('#screen').css({ 'height': h });	
+				$('#screen').show();
+				$('.popbox6').center();
+				$('.popbox6').fadeIn();	
+				return false;  
+			}  
+		}
+		
+		//填空题判断
+		var raoLg_tk = $(".ntkid").length;		
+		for(var i =0;i< raoLg_tk;i++){  
+			var length = $(".ntkid").eq(i).find('.grp_radio').length; 
+			var cknum = $(".ntkid").eq(i).find("input[type=radio]:checked").length; 			
+			//num = i+1;
+			console.log(length);
+			console.log(cknum);
+			if(length>cknum){
+				var num = $(".ntkid").eq(i).find(".newbtn").text();
+				$("#tishi").html("第"+num+"题未做完！");
+				var h = $(document).height();
+				$('#screen').css({ 'height': h });	
+				$('#screen').show();
+				$('.popbox6').center();
+				$('.popbox6').fadeIn();	
+				return false;  
+			}  
+		}
+		
+		var raoLg_tk = $(".tk_input").length;
+		for(var i =0;i< raoLg_tk;i++){  
+			var flag = $(".tk_input").eq(i).text(); 
+			//num = i+1;
+			if(flag=='' || !flag){
+				var num = $(".tk_input").eq(i).parentsUntil(".gkcb-qt").find(".newbtn").text();
+				$("#tishi").html("第"+num+"题未做完！");
+				var h = $(document).height();
+				$('#screen').css({ 'height': h });	
+				$('#screen').show();
+				$('.popbox6').center();
+				$('.popbox6').fadeIn();	
+				return false;  
+			}  
+		}
+				
+		//完形填空
+		var raoLg1 = $(".wanxing").length;
+		for(var i =1;i<= raoLg1;i++){  
+			var flag = $("input[name='data[wxdx]["+i+"]']:checked").val();   
+			if(flag==null){
+				var num = $("input[name='data[wxdx]["+i+"]']").attr('rel'); 				  
+				$("#tishi").html("第"+num+"道单选题尚未选择答案！");
+				var h = $(document).height();
+				$('#screen').css({ 'height': h });	
+				$('#screen').show();
+				$('.popbox6').center();
+				$('.popbox6').fadeIn();	
+				return false;  
+			}  
+		}
+		//阅读
+		var raoLg2 = $(".yuedu1").length;
+		for(var i =1;i<= raoLg2;i++){  
+			var flag = $("input[name='data[yddx1]["+i+"]']:checked").val();   
+			if(flag==null){
+				var num = $("input[name='data[yddx1]["+i+"]']").attr('rel');
+				$("#tishi").html("第"+num+"道单选题尚未选择答案！");
+				var h = $(document).height();
+				$('#screen').css({ 'height': h });	
+				$('#screen').show();
+				$('.popbox6').center();
+				$('.popbox6').fadeIn();	
+				return false;   
+			}  
+		}
+		//多选		
+		var chkLg = $(".duoxuan").length;
+		for(var i1 =1;i1<= chkLg;i1++){  
+			var lstInt = "";  
+			var items =  document.getElementsByName("data[dxtda1]["+i1+"][]");
+			for(var i=0;i<items.length;i++){  				
+				if(items[i].checked){  
+					lstInt  = items[i].value + "," + lstInt;  
+				}  
+			}  
+			if (lstInt.length <= 0) {
+				var num1 = $("input[name='data[dxtda1]["+i1+"][]']").attr('rel');
+				$("#tishi").html("第"+num1+"道多选题尚未选择答案！");
+				var h = $(document).height();
+				$('#screen').css({ 'height': h });	
+				$('#screen').show();
+				$('.popbox6').center();
+				$('.popbox6').fadeIn();	
+				return false;   
+			}  
+		}
+        // 阅读2		
+		var chkLg1 = $(".yuedu2").length;
+		for(var i1 =1;i1<= chkLg1;i1++){  
+			var lstInt = "";  
+			var items =  document.getElementsByName("data[yddx2]["+i1+"][]");
+			for(var i=0;i<items.length;i++){  				
+				if(items[i].checked){  
+					lstInt  = items[i].value + "," + lstInt;  
+				}  
+			}  
+			if (lstInt.length <= 0) {
+				var num1 = $("input[name='data[yddx2]["+i1+"][]']").attr('rel');
+				$("#tishi").html("第"+num1+"道多选题尚未选择答案！");
+				var h = $(document).height();
+				$('#screen').css({ 'height': h });	
+				$('#screen').show();
+				$('.popbox6').center();
+				$('.popbox6').fadeIn();	
+				return false; 
+			}  
+		}
+		
+		// 交卷主观题逻辑
+        let tmLen = $(".newscore").length -1
+        for (let i = 0; i<= tmLen; i++){
+        	//获得题号
+        	var timu = $(".newscore").eq(i).attr("rel1")-1
+        	//循环
+        	let inputs =  $(".newscore").eq(i).children("label").children("input");
+        	var checked = false;
+        	$.each(inputs, function(){
+        		if(this.checked){
+        			checked = true;
+        		}
+        	})
+        	if (checked == false ){
+        		$("#tishi").html("第"+timu+"道题尚未选择答案！");
+        		var h = $(document).height();
+        		$('#screen').css({ 'height': h });	
+        		$('#screen').show();
+        		$('.popbox6').center();
+        		$('.popbox6').fadeIn();	
+        		return false;  
+        	}
+        }
+		
+		$("#stop").val('1');					
+		$(".mns-cl1r1").hide();	
+		$(".mns-cl1r2").show();
+		
+		var type=$("#jindu").val();
+		if(type==1){
+			var h = $(document).height();
+			$('#screen').css({ 'height': h });	
+			$('#screen').show();
+			$('.popbox3').center();
+			$('.popbox3').fadeIn();
+			return false;
+		}else if(type==2){
+			$(".gkcb-a").show();
+			var num=0;	
+			
+			var jdLg = $(".jianda").length;
+			for(var i =1;i<= jdLg;i++){  
+				// var jdflag = $("input[name='data[jdtdaf]["+i+"]']").val();   
+				var jdflag = $("input:radio[name='data[jdtdaf]["+i+"]']:checked").val();
+				if(jdflag==''){				
+					num++;
+				}  
+			}
+			
+			if(num>0){
+				$("#timunum").html('你还有<span style="color:#FF3336">'+num+'道主观题</span>没有评分');
+				var h = $(document).height();
+				$('#screen').css({ 'height': h });	
+				$('#screen').show();
+				$('.popbox4').center();
+				$('.popbox4').fadeIn();
+				return false;
+			}else{			
+				pingfen();								
+			}
+			
+		}		
+	});
+	
+	function pingfen(){
+		var dxtarr = new Array();
+		$(".true_class").remove();
+		$(".wrong_class").remove();
+		var dxnum = 0;
+		for(a=0;a<15;a++){
+			dxtarr[a] = new Array();
+			var raoLg = $(".cdanxuan_"+a).length;
+			if(raoLg>0){
+				for(var i =1;i<= raoLg;i++){
+					dxnum++;
+					var flag = $("input[name='data[dxtda]["+dxnum+"]']:checked").val();   
+					dxtarr[a][i-1] = flag;
+				}
+			}
+		}
+		
+	
+		//识别填空
+		var tktarr = new Array();
+		var tknum = 0;
+		for(f=0;f<15;f++){
+			tktarr[f] = new Array();
+			
+			var raoLg = $(".ctiankong_"+f).find(".tkid").length;
+
+			if(raoLg>0){
+				
+				for(var i =1;i<= raoLg;i++){
+					tknum++;
+					var flag = $("input:radio[name='data[tktdaf]["+tknum+"]']:checked").val();			
+					if(flag){						
+						tktarr[f][i-1] = flag;						
+					}else{
+						var ntk_id = $(".ctiankong_"+f).eq(i-1).find(".ntkid").attr('rel');				
+						var ltk_id = $(".ctiankong_"+f).eq(i-1).find(".ltkid").attr('rel');				
+						if(ntk_id){						
+							var ntext = '';		
+							var tname = '';		
+							$(".ntkid_"+ntk_id).find(".grp_radio").find("input[type=radio]").each(function(){
+																	
+								if($(this).prop('checked')==true){
+									var len = $(this)[0].nextSibling.nodeValue;
+									ntext += len+',';
+									tktarr[f][i-1] = {tk_id:ntk_id,cont:ntext};
+									tname = $(this).attr('name');
+								}else{
+									ztname = $(this).attr('name');
+									if((ztname!=tname && tname)){
+										tname = $(this).attr('name');
+										ntext += 'null'+',';
+										tktarr[f][i-1] = {tk_id:ntk_id,cont:ntext};
+									}else{
+										tname = '';
+									}									
+								}		  
+							})
+							
+						}else if(ltk_id){						
+							var ltk_num = $(".ctiankong_"+f).eq(i-1).find(".ltkid").attr('num');
+							tktarr[f][i-1] = {tk_id:ltk_id,cont:answer[ltk_num]};				
+						}else{
+							var tk_id = $(".ctiankong_"+f).eq(i-1).find(".tkid").attr('rel');
+							if(tk_id){
+								var text = '';	
+								$(".tkid_"+tk_id).find(".tk_input").each(function(){
+									text = text+$(this).text()+',';								
+								})
+								tktarr[f][i-1] = {tk_id:tk_id,cont:text};
+							}
+						}
+												
+					}
+					
+				}				
+			}				
+		}
+		
+		var jdtarr = new Array();
+		var jdnum = 0;
+		for(g=0;g<15;g++){
+			jdtarr[g] = new Array();
+			var raoLg = $(".cjianda_"+g).length;
+			if(raoLg>0){
+				for(var i =1;i<= raoLg;i++){
+					jdnum++;
+			// 		var flag = $("input[name='data[jdtdaf]["+jdnum+"]']").val();   
+					var flag = $("input:radio[name='data[jdtdaf]["+jdnum+"]']:checked").val();
+					jdtarr[g][i-1] = flag;
+				}
+			}
+		}
+		
+		var dxnum2 = 0;		
+		var dxtarr2 = new Array();
+		for(b=0;b<15;b++){
+			dxtarr2[b] = new Array();	
+			var chkLg = $(".cduoxuan_"+b).length;			
+			if(chkLg>0){
+				for(var i1 =1;i1<= chkLg;i1++){  
+					var lstInt = "";  
+					dxnum2++;
+					var items =  document.getElementsByName("data[dxtda1]["+dxnum2+"][]");
+					for(var i=0;i<items.length;i++){  				
+						if(items[i].checked){  
+							lstInt  = lstInt + "," + items[i].value;  
+						}  
+					}  
+					if (lstInt.length>0) {  
+						dxtarr2[b][i1-1] =  lstInt;
+					}					
+				}
+			}
+		}
+		
+		
+		var wxnum = 0;
+		var wxarr = new Array();
+		for(c=0;c<15;c++){
+			wxarr[c] = new Array();
+			var raoLg = $(".cwanxing_"+c).length;
+			if(raoLg>0){
+				for(var i =1;i<= raoLg;i++){
+					wxnum++;
+					var flag = $("input[name='data[wxdx]["+wxnum+"]']:checked").val();   
+					wxarr[c][i-1] = flag;
+				}
+			}
+		}
+		
+		var ydnum1 = 0;
+		var ydarr1 = new Array();
+		for(d=0;d<15;d++){
+			ydarr1[d] = new Array();
+			var raoLg = $(".cyuedu1_"+d).length;
+			if(raoLg>0){
+				for(var i =1;i<= raoLg;i++){
+					ydnum1++;
+					var flag = $("input[name='data[yddx1]["+ydnum1+"]']:checked").val();   
+					ydarr1[d][i-1] = flag;
+				}
+			}
+		}
+		
+		var ydnum2 = 0;
+		var ydarr2 = new Array();
+		for(e=0;e<15;e++){
+			ydarr2[e] = new Array();	
+			var chkLg = $(".cyuedu2_"+e).length;			
+			if(chkLg>0){
+				for(var i1 =1;i1<= chkLg;i1++){  
+					var lstInt = "";  
+					ydnum2++;
+					var items =  document.getElementsByName("data[yddx2]["+ydnum2+"][]");
+					for(var i=0;i<items.length;i++){  				
+						if(items[i].checked){  
+							lstInt  = lstInt + "," + items[i].value;  
+						}  
+					}  
+					if (lstInt.length>0) {  
+						ydarr2[e][i1-1] =  lstInt;
+					}					
+				}
+			}
+		}
+		
+		
+		//识别填空
+		
+		var ydnum3 = 0;
+		var ydarr3 = new Array();
+		for(var d=0;d<15;d++){
+			ydarr3[d] = new Array();
+			
+			var raoLg = $(".cyuedu3_"+d).find(".ydtkid").length;
+				
+			if(raoLg>0){
+				for(var i =1;i<= raoLg;i++){	
+					ydnum3++;
+					var flag = $("input:radio[name='data[ydtk]["+ydnum3+"]']:checked").val();			
+					if(flag){						
+						ydarr3[d][i-1] = flag;						
+					}else{
+						var ntk_id = $(".cyuedu3_"+d).eq(i-1).find(".nydtkid").attr('rel');				
+						var ltk_id = $(".cyuedu3_"+d).eq(i-1).find(".lydtkid").attr('rel');
+						if(ntk_id || ltk_id){
+							if(ltk_id){
+								var ltk_num = $(".cyuedu3_"+d).eq(i-1).find(".lydtkid").attr('num');				
+								ydarr3[d][i-1] = {tk_id:ltk_id,cont:ydanswer[ltk_num]};	
+							}else{
+								var ntext = '';		
+								var tname = '';		
+								$(".nydtkid_"+ntk_id).find(".grp_radio").find("input[type=radio]").each(function(){
+									if($(this).prop('checked')==true){
+										var len = $(this)[0].nextSibling.nodeValue;
+										ntext += len+',';
+										ydarr3[d][i-1] = {tk_id:ntk_id,cont:ntext};
+										tname = $(this).attr('name');
+									}else{
+										ztname = $(this).attr('name');
+										if((ztname!=tname && tname) || tname==''){
+											tname = $(this).attr('name');
+											ntext += 'null'+',';
+											ydarr3[d][i-1] = {tk_id:ntk_id,cont:ntext};
+										}else{
+											tname = '';
+										}									
+									}	  
+								})
+							}
+						}else{
+							var tk_id = $(".cyuedu3_"+d).eq(i-1).find(".ydtkid").attr('rel');
+							var text = '';	
+							$(".ydtkid_"+tk_id).find(".tk_input").each(function(){
+								text = text+$(this).text()+',';															
+							})
+							ydarr3[d][i-1] = {tk_id:tk_id,cont: text};
+						}
+					}										
+				}				
+				
+			}
+				
+		}
+		
+		var ydnum4 = 0;
+		var ydarr4 = new Array();
+		for(var d=0;d<15;d++){
+			ydarr4[d] = new Array();
+			var raoLg = $(".cyuedu4_"+d).length;
+			if(raoLg>0){
+				for(var i =1;i<= raoLg;i++){
+					ydnum4++;
+			// 		var flag = $("input[name='data[ydjd]["+ydnum4+"]']").val();   
+					var flag = $("input:radio[name='data[ydjd]["+ydnum4+"]']:checked").val();
+					ydarr4[d][i-1] = flag;
+				}
+			}
+		}
+		
+		
+		var id = 8349;
+		var bjid = '0';
+		$.post('index.php?s=moni&c=show&m=pingfen',
+			{bjid:bjid,id:id,dxtarr:dxtarr,dxtarr2:dxtarr2,wxarr:wxarr,ydarr1:ydarr1,ydarr2:ydarr2,ydarr3:ydarr3,ydarr4:ydarr4,tktarr:tktarr,jdtarr:jdtarr},
+			function(data){
+				if(data=='login'){
+					dr_tips('请先登录',2,3);
+					return false;
+				}else{
+					var res = JSON.parse(data);	
+					
+					$(".cuoti").attr('style','color:#666 !important;background:#fff');
+					$(".gkcb-q").find(".true_class").remove();
+					$(".gkcb-q").find(".wrong_class").remove();
+					$(".gkcb-q").not(".no-ydtk").append('<div class="true_class" style="position: absolute;top: 0;right: 10px;font-size: 24px;color: green;">✔</div>')
+					$(".tk_input,.grp_radio,.r_list p").css('padding-right','40px');
+					$(".tk_input,.grp_radio,.r_list p").append('<div class="true_class" style="position: absolute;top: 0;right: 0px;font-size: 24px;color: green;">✔</div>')
+							
+					//单选错题标注
+					var dx1_cuoti = res.dx1_cuoti;
+					if(dx1_cuoti){
+						var	dx1_ctarr = dx1_cuoti.split(",");						
+						for(var i=0;i<dx1_ctarr.length;i++){
+							$(".dx1_cuoti_"+dx1_ctarr[i]).css('color','#fff');
+							$(".dx1_cuoti_"+dx1_ctarr[i]).css('background','red');
+							rel = parseInt($(".dx1_cuoti_"+dx1_ctarr[i]).attr('rel'))+parseInt(1);
+							$("#danxuan_"+rel).find(".true_class").remove();
+							$("#danxuan_"+rel).append('<div class="wrong_class" style="position: absolute;top: 0;right: 10px;font-size: 24px;color: red;">✘</div>')
+
+						}
+					}
+					
+					//阅读单选错题标注
+					var yddx1_cuoti = res.yddx1_cuoti;
+					if(yddx1_cuoti){
+						var	dx1_ctarr = yddx1_cuoti.split(",");						
+						for(var i=0;i<dx1_ctarr.length;i++){
+							$(".yddx1_cuoti_"+dx1_ctarr[i]).css('color','#fff');
+							$(".yddx1_cuoti_"+dx1_ctarr[i]).css('background','red');
+							rel = parseInt($(".yddx1_cuoti_"+dx1_ctarr[i]).attr('rel'))+parseInt(1);
+
+							$("#yddx1_"+rel).find(".true_class").remove();
+							$("#yddx1_"+rel).append('<div class="wrong_class" style="position: absolute;top: 0;right: 10px;font-size: 24px;color: red;">✘</div>')
+						
+						}
+					}
+					
+					
+					//多选错题标注
+					var dx2_cuoti = res.dx2_cuoti;
+					if(dx2_cuoti){
+						var	dx2_ctarr = dx2_cuoti.split(",");
+						for(var i=0;i<dx2_ctarr.length;i++){
+							$(".dx2_cuoti_"+dx2_ctarr[i]).css('color','#fff');
+							$(".dx2_cuoti_"+dx2_ctarr[i]).css('background','red');
+							rel = parseInt($(".dx2_cuoti_"+dx2_ctarr[i]).attr('rel'))+parseInt(1);
+							$("#duoxuan_"+rel).find(".true_class").remove();
+							$("#duoxuan_"+rel).append('<div class="wrong_class" style="position: absolute;top: 0;right: 10px;font-size: 24px;color: red;">✘</div>')
+
+						}
+					}
+					
+					//阅读多选错题标注
+					var dx2_cuoti = res.yddx2_cuoti;
+					if(dx2_cuoti){
+						var	dx2_ctarr = dx2_cuoti.split(",");
+						for(var i=0;i<dx2_ctarr.length;i++){
+							$(".yddx2_cuoti_"+dx2_ctarr[i]).css('color','#fff');
+							$(".yddx2_cuoti_"+dx2_ctarr[i]).css('background','red');
+							rel = parseInt($(".yddx2_cuoti_"+dx2_ctarr[i]).attr('rel'))+parseInt(1);
+							
+							$("#yddx2_"+rel).find(".true_class").remove();
+							$("#yddx2_"+rel).append('<div class="wrong_class" style="position: absolute;top: 0;right: 10px;font-size: 24px;color: red;">✘</div>')
+						
+						}
+					}
+					
+					//填空错题标注
+					var tk_cuoti = res.tk_cuoti;						
+					if(tk_cuoti){
+						var	tk_ctarr = tk_cuoti.split(",");
+						for(var i=0;i<tk_ctarr.length;i++){
+							$(".tk_cuoti_"+tk_ctarr[i]).css('color','#fff');
+							$(".tk_cuoti_"+tk_ctarr[i]).css('background','red');
+							rel = parseInt($(".tk_cuoti_"+tk_ctarr[i]).attr('rel'))+parseInt(1);
+							$("#tiankong_"+rel).not(".no-ydtk").find(".gkcb-qb").next(".true_class").remove();
+							$("#tiankong_"+rel).not(".no-ydtk").append('<div class="wrong_class" style="position: absolute;top: 0;right: 10px;font-size: 24px;color: red;">✘</div>')
+							
+						}
+					}
+					
+					//填空错题小题标注
+					var tk_cuoti_l = res.tk_cuoti_l;						
+					if(tk_cuoti_l){
+						var	tk_cuoti_l = tk_cuoti_l.split(",");
+						
+						for(var i=0;i<tk_cuoti_l.length;i++){
+							val = tk_cuoti_l[i];
+							var	tk_cuoti_arr = val.split("_");
+							tk_id = tk_cuoti_arr[0];
+							tk_key = tk_cuoti_arr[1];
+							$(".tkid_"+tk_id).find(".tk_input").eq(tk_key).find(".true_class").remove();
+							$(".tkid_"+tk_id).find(".tk_input").eq(tk_key).append('<div class="wrong_class" style="position: absolute;top: 0;right: 0px;font-size: 24px;color: red;">✘</div>')
+							
+							$(".ntkid_"+tk_id).find(".grp_radio").eq(tk_key).find(".true_class").remove();
+							$(".ntkid_"+tk_id).find(".grp_radio").eq(tk_key).append('<div class="wrong_class" style="position: absolute;top: 0;right: 0px;font-size: 24px;color: red;">✘</div>')
+							
+							$(".ltkid_"+tk_id).find(".r_list p").eq(tk_key).find(".true_class").remove();
+							$(".ltkid_"+tk_id).find(".r_list p").eq(tk_key).append('<div class="wrong_class" style="position: absolute;top: 0;right: 0px;font-size: 24px;color: red;">✘</div>')
+							
+						}
+					}
+					
+					//阅读填空错题标注
+					var tk_cuoti = res.ydtk_cuoti;						
+					if(tk_cuoti){
+						var	tk_ctarr = tk_cuoti.split(",");
+						for(var i=0;i<tk_ctarr.length;i++){
+							$(".ydtk_cuoti_"+tk_ctarr[i]).css('color','#fff');
+							$(".ydtk_cuoti_"+tk_ctarr[i]).css('background','red');
+							rel = parseInt($(".ydtk_cuoti_"+tk_ctarr[i]).attr('rel'))+parseInt(1);
+
+							$("#ydtiankong_"+rel).not(".no-ydtk").find(".true_class").remove();
+							$("#ydtiankong_"+rel).not(".no-ydtk").append('<div class="wrong_class" style="position: absolute;top: 0;right: 10px;font-size: 24px;color: red;">✘</div>')
+						
+						}
+					}
+					
+					//阅读填空错题小题标注
+					var tk_cuoti = res.ydtk_cuoti_l;						
+					if(tk_cuoti){
+						var	tk_cuoti_l = tk_cuoti.split(",");
+						
+						for(var i=0;i<tk_cuoti_l.length;i++){
+							val = tk_cuoti_l[i];
+							var	tk_cuoti_arr = val.split("_");
+							tk_id = tk_cuoti_arr[0];
+							tk_key = tk_cuoti_arr[1];
+
+							$(".ydtkid_"+tk_id).find(".tk_input").eq(tk_key).find(".true_class").remove();
+							$(".ydtkid_"+tk_id).find(".tk_input").eq(tk_key).append('<div class="wrong_class" style="position: absolute;top: 0;right: 0px;font-size: 24px;color: red;">✘</div>')
+							
+							$(".nydtkid_"+tk_id).find(".grp_radio").eq(tk_key).find(".true_class").remove();
+							$(".nydtkid_"+tk_id).find(".grp_radio").eq(tk_key).append('<div class="wrong_class" style="position: absolute;top: 0;right: 0px;font-size: 24px;color: red;">✘</div>')
+							
+							$(".lydtkid_"+tk_id).find(".r_list p").eq(tk_key).find(".true_class").remove();
+							$(".lydtkid_"+tk_id).find(".r_list p").eq(tk_key).append('<div class="wrong_class" style="position: absolute;top: 0;right: 0px;font-size: 24px;color: red;">✘</div>')
+							
+						}
+					}
+					
+					
+					//简答错题标注
+					var jd_cuoti = res.jd_cuoti;
+					if(jd_cuoti){
+						var	jd_ctarr = jd_cuoti.split(",");
+						for(var i=0;i<jd_ctarr.length;i++){
+							$(".jd_cuoti_"+jd_ctarr[i]).css('color','#fff');
+							$(".jd_cuoti_"+jd_ctarr[i]).css('background','red');
+							rel = parseInt($(".jd_cuoti_"+jd_ctarr[i]).attr('rel'))+parseInt(1);
+							$("#jianda_"+rel).find(".true_class").remove();
+							$("#jianda_"+rel).append('<div class="wrong_class" style="position: absolute;top: 0;right: 10px;font-size: 24px;color: red;">✘</div>')			
+						
+						}
+					}
+					
+					//阅读简答错题标注
+					var jd_cuoti = res.ydjd_cuoti;
+					if(jd_cuoti){
+						var	jd_ctarr = jd_cuoti.split(",");
+						for(var i=0;i<jd_ctarr.length;i++){
+							$(".ydjd_cuoti_"+jd_ctarr[i]).css('color','#fff');
+							$(".ydjd_cuoti_"+jd_ctarr[i]).css('background','red');
+							rel = parseInt($(".ydjd_cuoti_"+jd_ctarr[i]).attr('rel'))+parseInt(1);
+		
+							$("#ydjianda_"+rel).find(".true_class").remove();
+							$("#ydjianda_"+rel).append('<div class="wrong_class" style="position: absolute;top: 0;right: 10px;font-size: 24px;color: red;">✘</div>')
+						
+						}
+					}
+					
+					
+					$("#chengji").html('你本次得分：<span style="color:#FF3336">'+res.zongfen);
+					var h = $(document).height();
+					$('#screen').css({ 'height': h });	
+					$('#screen').show();
+					$('.popbox5').center();
+					$('.popbox5').fadeIn();
+				}
+				
+			}
+		)
+	}
+	
+});
+
+jQuery.fn.center = function(loaded) {
+	var obj = this;
+	body_width = parseInt($(window).width());
+	body_height = parseInt($(window).height());
+	block_width = parseInt(obj.width());
+	block_height = parseInt(obj.height());
+	
+	left_position = parseInt((body_width/2) - (block_width/2)  + $(window).scrollLeft());
+	if (body_width<block_width) { left_position = 0 + $(window).scrollLeft(); };
+	
+	top_position = parseInt((body_height/2) - (block_height/2) + $(window).scrollTop());
+	if (body_height<block_height) { top_position = 0 + $(window).scrollTop(); };
+	
+	if(!loaded) {
+		
+		obj.css({'position': 'absolute'});
+		obj.css({ 'top': top_position, 'left': left_position });
+		$(window).bind('resize', function() { 
+			obj.center(!loaded);
+		});
+		$(window).bind('scroll', function() { 
+			obj.center(!loaded);
+		});
+		
+	} else {
+		obj.stop();
+		obj.css({'position': 'absolute'});
+		obj.animate({ 'top': top_position }, 200, 'linear');
+	}
+}
+
+
+
+jQuery('#mycode').qrcode({
+    render: "canvas",
+    text: window.location.href,
+    width: 200,
+    height: 200,
+    background: "#ffffff",
+    foreground: "#07AC72",
+    imgWidth: 50,
+    imgHeight: 50,
+});
+var canvas = $("#mycode canvas")[0];
+//添加logo
+canvas.getContext('2d').drawImage($("#qrCodeIco")[0], 200*0.4, 200*0.4, 200*0.2, 200*0.2);
+//将canvas生成的二维码内容添加到img里，使得移动端能长按识别二维码
+$("#mycode").html("<img src="+canvas.toDataURL('image/jpeg',1)+">");
+
+
+//打印页面
+$(".printer").click(function(evt){
+    var ua = window.navigator.userAgent.toLowerCase();
+    var is_wx_brower = false
+    if (ua.match(/MicroMessenger/i) == 'micromessenger') {
+        is_wx_brower =  true;
+    }
+
+    if( is_wx_brower ){
+        layer.open({
+          type: 1,
+          title : '点击左上角《默认浏览器》打印',
+          area: ['420px', '240px'],
+          content: '<p><img src="https://haomoocnew.oss-cn-hangzhou.aliyuncs.com/001/click_web.png" style="width:100%"></p>'
+        });
+    }else{
+        // $(".gckb-div .gkcb-a").hide();
+        // 隐藏关闭按钮和答案解析边框
+        $(".gkcb-at").hide()
+        $(".gkcb-a").css({border: 'none',padding:'0 20px'})
+        $(".gkcb-qt").css({padding:'0 30px'})
+        $(".exam-answer-title").css({padding:0,margin:0})
+        //解析
+        $(".exam-analysis-title").prev().hide()
+        $(".exam-analysis-title").css({margin:0})
+        $(".exam-analysis-title span").css({padding:0})
+        // 隐藏二维码
+        $("#report_qrcode").hide()
+        
+        //打印
+        $(".mns-content").print({
+            globalStyles: true,
+            stylesheet : "https://haomoocnew.oss-cn-hangzhou.aliyuncs.com/sources/moni_printer.css",  //引入css+
+            iframe : false,
+            title : '　',
+            // noPrintSelector : $(".gkcb-a"),
+            append : null,
+            prepend : $('#qrcode')
+        });
+    }
+});
+
+
+$(".noprint").click(function(){
+	location.href="https://kimooc.com/index.php?s=member&c=login&m=index&back=https%3A%2F%2Fkimooc.com%2Fmoni-show-8349.html";
+});
+
+
+// 初始化画板
+var sketchpad = new Sketchpad({
+	element: '#sketchpad',
+	width: 950,
+	height: $(".mns-cr").height()
+});
+
+// 涂鸦版按钮
+$(".paintBtn").click(function(){
+	sketchpad.color =  $("#txtColor").val();
+	$("#sketchpad").toggle();
+	$(".paintBtnsWrap").toggle();
+	$(".paintBtn").toggleClass("paintBtnActive");
+});
+
+// 修改颜色
+$("#txtColor").change(function(){
+	sketchpad.color = this.value;
+})
+
+// 修改线条尺寸
+$("#range").change(function(){
+	sketchpad.penSize = this.value;
+})
+
+// 撤销
+$("#paintUndo").click(function(){
+	sketchpad.undo();
+});
+
+// 重做
+$("#paintRedo").click(function(){
+	sketchpad.redo();
+})
+
+// 清空
+$("#paintClean").click(function(){
+	var c=document.getElementById("sketchpad");  
+	var cxt=c.getContext("2d");  
+	c.height=c.height; 
+})
+
+//回播绘制的线条动画（每条线之间间隔10毫秒）
+$("#paintPlay").click(function(){
+	sketchpad.animate(10);
+})
+
+</script>
+<script src="/statics/layuiadmin/layui/layui.js"></script>  
+<script type="text/javascript">
+  layui.use(['form', 'layedit', 'laydate'], function(){
+	  var form = layui.form
+	  ,layer = layui.layer
+	  ,layedit = layui.layedit
+	  ,laydate = layui.laydate;
+    
+	   form.render(null, 'component-form-element');
+	   
+	   
+	   $("body").delegate("#tijiao img","click",function(){
+			var data = $(this).attr('src'); 
+			var  exception_img = [
+			    '/statics/new/img/pause.png',
+			    '/statics/new/img/playing.gif',
+			    '/statics/new/img/gk-c.png',
+			    '/statics/new/img/gk-add.png',
+			    '/statics/new/img/gk-cl.png',
+			];
+			if($.inArray(data, exception_img) != -1){
+			   return
+			}
+			layer.open({
+				type: 1
+				,title: '图片详情'
+				,closeBtn: false
+				,area: '60%;'
+				,shade: 0.8
+				,id: 'LAY_layuipro'
+				,btn: ['关闭']
+				,btnAlign: 'c'
+				,moveType: 0 //拖拽模式，0或者1
+				,content: '<div style="text-align:center;padding:30px;max-height: 500px;overflow:auto;"><img style="max-width: inherit !important;" src='+data+'></div>'
+				,success: function(layero){
+
+				}
+			});					
+		});
+	   
+	   
+	   })
+
+// 连一连左右等高
+document.querySelectorAll(".canvas_wrap").forEach(function(item){
+	let l_plist = item.querySelector(".l_list").children
+	let r_plist = item.querySelector(".r_list").children
+	for (var i = 0; i < l_plist.length; i++) {
+		let final_height = l_plist[i].clientHeight>r_plist[i].clientHeight ? l_plist[i].clientHeight : r_plist[i].clientHeight
+		let final_list =  l_plist[i].clientHeight<r_plist[i].clientHeight ? l_plist[i] : r_plist[i]
+	    final_list.style.height = final_height+"px";
+	}
+})
+
+//隐藏在线模拟关于退费公告弹窗
+ window.onload = function () {
+    if( location.href.indexOf("&hide")> 0 ){ 
+      document.querySelector("#screen_z").style.display="none"
+      document.querySelector(".popbox_z").style.display="none"
+    }  
+ }
+ 
+  $(".input_space").blur(function(e){
+   let text = $(this).text()
+   var num =  $(this).parent().siblings("span").text()
+   if(text){
+        $(".timu_"+num).addClass("done")
+   }else{
+        $(".timu_"+num).removeClass("done")
+   }
+})
+</script>
+<!-- 网站统计-->
+<script defer src="https://umami.kimooc.com/script.js" data-website-id="6f67aabe-54d8-4a7e-a030-f22d2bc5cff3"></script><!-- 网站统计-->
+
+<link rel="stylesheet" href="/statics/new/css/footer.css">
+<div class="footer-nav">
+	<ul class="footer-ul">
+				<li class="footer-li"><a href="jingdian.html" title="图书馆" >图书馆</a></li>
+				<li class="footer-li"><a href="/index.php?s=kejian&amp;c=category&amp;id=1" title="小学课件" >小学课件</a></li>
+				<li class="footer-li"><a href="/index.php?s=kejian&amp;c=category&amp;id=2" title="中学课件" >中学课件</a></li>
+				<li class="footer-li"><a href="/index.php?s=suyang" title="教师成长" >教师成长</a></li>
+				<li class="footer-li"><a href="/index.php?s=dang" title="党史学习" >党史学习</a></li>
+				<li class="footer-li"><a href="/video.html" title="课件教程" >课件教程</a></li>
+				<li class="footer-li"><a href="/index.php?s=moni" title="同步题库" >同步题库</a></li>
+				<li class="footer-li"><a href="/index.php?s=moni&amp;c=category&amp;id=26&amp;kemu=&amp;leixing=&amp;nianfen=&amp;diqu=&amp;order=new" title="中考题库" >中考题库</a></li>
+				<li class="footer-li"><a href="/index.php?s=moni&amp;c=category&amp;id=16&amp;kemu=&amp;leixing=&amp;nianfen=&amp;diqu=&amp;order=new" title="高考题库" >高考题库</a></li>
+				<li class="footer-li"><a href="/index.php?s=bbs" title="教学笔记" >教学笔记</a></li>
+				<li class="footer-li"><a href="/index.php?s=member&amp;c=account&amp;m=banji" title="教师进修" >教师进修</a></li>
+				<div class="cl"></div>
+	</ul>
+</div>
+<div class="footer-info">
+	<div class="footer-info2" style="width:1200px;">
+		<div class="footer-linfo">
+			<ul class="flinfo-ul">
+				<li><a href="/index.php?c=page&id=3">联系我们</a></li>
+				<li><a href="/index.php?c=page&id=2">关于我们</a></li>
+				<li><a href="/index.php?c=page&id=4">使用帮助</a></li>
+				<li><a href="/index.php?c=page&id=5">意见反馈.</a></li>
+				<!--<li><a href="page-6.html">退费规则</a></li>-->
+				<div class="cl"></div>
+			</ul>
+			<div class="flinfo-div">
+				<a style="color:#fff" href="https://beian.miit.gov.cn/" target="_blank"><p style="text-align: center;display: flex;justify-content: center;"><span style="color: #3F3F3F;">金课件&nbsp;</span><img align="absbottom" id="60122d306baea72be23865c82ffbc578_img_123067" src="https://xc-haomooc.oss-cn-hangzhou.aliyuncs.com/2026/0120/icon_police.png" title="1570593361382485.png" alt="b.png"/><span style="color: #3F3F3F;">&nbsp;</span><a href="https://beian.miit.gov.cn/" target="_blank" style="text-decoration: underline; color: rgb(63, 63, 63);"><span style="color: #3F3F3F;">闽ICP备16026847号-13</span></a></p></a>
+			</div>
+			<div class="flinfo-div">
+				<p>举报电话:&nbsp;13328368808 &nbsp; 举报邮箱：kimooc@126.com</p><p><br/></p><script type="text/javascript" src="https://s9.cnzz.com/z_stat.php?id=1280757632&web_id=1280757632"></script>			</div>
+		</div>
+		<div class="footer-rinfo" style="width:700px;">	
+			<div class="frinfo-div2" style="width:200px;">关注我们，海量优质好课任你选</div>
+			<!--<div class="frinfo-div"><img class="frinfo-code" src="">金课件APP</div>-->
+			<div class="frinfo-div"><img class="frinfo-code" src="https://haomoocnew.oss-cn-hangzhou.aliyuncs.com/202203/e1005f1aa8.jpg">微信公众号</div>
+			<!--<div class="frinfo-div" style="height:auto;margin-top:45px;"><a target="cyxyv" href="https://v.yunaq.com/certificate?domain=www.haomooc.com&from=label&code=90020"><img src="https://aqyzmedia.yunaq.com/labels/label_lg_90020.png"></a></div>-->
+		</div>
+		<div class="cl"></div>
+	</div>
+</div>
+<!-- END INNER FOOTER -->
+<!-- END FOOTER -->
+
+<div style="position:fixed;bottom:50px;right:50px;border:1px solid #07AC72;padding:10px;background:#fff;text-align:center;">你已在线<div id="timetips" style="margin-top:3px;"></div></div>
+
+		<script>
+						var count=0;
+			
+
+
+			var hour = 0, minute = 0, second = 0;
+			clearInterval(study_time);
+			var study_time = setInterval(function(){
+				hour=parseInt(count/60/60);
+				minute=parseInt(count/60%60);
+				second=parseInt(count%60);
+				if(hour>0){
+					var str = hour+'时'+minute+'分'+second+'秒';
+				}else{
+					var str = minute+'分'+second+'秒';
+				}	
+				$("#timetips").html(str);
+				$("#timetips").attr('rel',count);	
+				if(count%1800==0 && count>=1800){
+					hour=parseInt(count/60/60);
+					minute=parseInt(count/60%60);
+					if(hour>0){
+						dr_tips('你已上线学习'+hour+'时'+minute+'分钟了。适当的休息可以保护视力，提高学习效率！',5,1);
+					}else{
+						dr_tips('你已上线学习'+minute+'分钟了。适当的休息可以保护视力，提高学习效率！',5,1);
+					}		
+				}
+				var end = new Date(new Date(new Date().toLocaleDateString()).getTime() +24 * 60 * 60 * 1000 -1);
+				document.cookie="timeadd="+count+";expires="+end.toGMTString();
+				count++;
+			}, 1000);
+
+		</script>
+		</body>
+		</html>

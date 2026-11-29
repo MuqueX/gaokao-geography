@@ -1,0 +1,411 @@
+meta:
+  year: 2026
+  paper: 重庆卷
+  region: 重庆
+  subject: 地理
+  exam_type: 新高考
+  source:
+    name: 高考直通车
+    url: https://app.gaokaozhitongche.com/newsexam/pc/0wYrmyRg
+    accessed: 2026-11-29
+  completeness: partial
+  notes: |
+    重庆市 2026 年普通高等学校招生统一考试地理试题。本试卷满分 100 分。
+    结构：选择题 1～15 题，每题 3 分，共 45 分；综合题 16（18 分）、17（17 分）、18（20 分），共 55 分。
+    原卷题干、选项、分值与参考答案取自高考直通车（2026-09-21 发布），经 21cnjy.com、wordmao.com 两域名复核一致。
+    仅找到网页文本，未取得可下载的原卷 PDF，故无页面图；图中信息以文字描述随材料保留，figures 留空，completeness: partial。
+    参考答案来自网络整理版，非重庆市教育考试院官方发布。部分来源（人人文库 523007203）题名为“重庆 2026”但内容为另一套试题，未采用。
+
+verification:
+  method: dual_domain
+  status: verified
+  checked_at: 2026-11-29
+  rule: 不同域名来源的同名试卷，题干、题号、选项、分值、答案逐题一致，即判定试卷真实。
+  sources:
+    - domain: gaokaozhitongche.com
+      title: 2026重庆高考（新高考Ⅱ卷）地理试题及参考答案
+      url: https://app.gaokaozhitongche.com/newsexam/pc/0wYrmyRg
+      format: 网页文本（含原卷与参考答案）
+      used_for: 题干、题号、选项、分值、参考答案
+    - domain: 21cnjy.com
+      title: 【精品解析】【高考真题】重庆市2026年高考地理试题
+      url: https://zy.21cnjy.com/26773971
+      format: 网页文本
+      used_for: 选择题题干选项、综合题 16 答案与解析独立复核
+    - domain: 21cnjy.com
+      title: 重庆市2026年高考真题地理试卷（含答案）
+      url: https://zy.21cnjy.com/27070877
+      format: 网页文本
+      used_for: 综合题 17、18 答案复核
+    - domain: wordmao.com
+      title: 2026年高考重庆市地理卷真题 Word/PDF 电子版下载（含答案）
+      url: https://www.wordmao.com/shiti/ki7s1t2n.html
+      format: 网页文本
+      used_for: 选择题 1～6 题干、选项复核
+  question_text: |
+    逐题一致。第 1 题“惠通桥采用改建而非重建的方案，主要是因为改建方案（A.建设周期短 B.原料消耗少 C.占用土地少 D.劳动投入低）”、
+    第 3 题哈利法克斯港水深成因、第 16 题竹林关镇“灾区变景区”在三个域名来源中题干、题号与选项一致。
+  answer_key: 1 A、2 B、3 D、4 D、5 B、6 C、7 A、8 C、9 D、10 A、11 B、12 C、13 D、14 B、15 C
+  discrepancies: |
+    人人文库“重庆市2026年普通高等学校招生全国统一考试 地理+答案”（renrendoc.com/paper/523007203.html）题名标注重庆 2026，
+    但正文为“无人机空投柜、磷矿、古盐田”等试题，答案串 1～5 BDCCA 6～10 CDABC 11～15 ABBAD，与三个独立来源的重庆卷完全不同，
+    判定为误标来源，未采用。
+  rubric_note: |
+    已检索高考直通车、21cnjy、wordmao 等来源，仅见参考答案（部分含解析），
+    未找到含得分点与分值的官方评分细则原文。
+    综合题 16～18 各小问一律标 rubric_status: not_found，不以解析或答案冒充评分细则。
+
+sections:
+  - name: 选择题
+    note: 本大题共 15 小题，每小题 3 分，共 45 分。每题给出的四个选项中，只有一项符合题目要求。
+    materials:
+      M1: |
+        惠通桥原名腊勐桥，跨越滇西怒江峡谷，是抗战时期滇缅公路的咽喉要道。1935 年该桥仅能通行驮马。抗日战争全面爆发后，为保障抗战“生命线”畅通，惠通桥实施改建工程。该桥自 1938 年 4 月开始改建，8 月初步通车，次年 2 月完工。全桥改建后可通行 10 吨卡车，成为当时怒江上唯一的公路通道。据此完成 1～2 题。
+      M2: |
+        哈利法克斯港（44°38′N，63°33′W）水深 16 米以上，是世界第二大自然深水港，是加拿大在大西洋沿岸唯一的不冻港。优越的地理位置使该港成为加拿大通向欧洲的门户。据此完成 3～4 题。
+      M3: |
+        热那亚是南欧国家意大利的海滨城市。1848—1939 年，为了增加城市建设用地并兼顾防洪需要，该市对波尔切韦拉河（流域内最高海拔约 1000 米）流经城区的河段进行了渠道化改造。图示意 1848 年和 1939 年该河段的河道形态。据此完成 5～6 题。（原图见原卷，本库无页面图）
+      M4: |
+        重庆被誉为“鹰飞之城”，每年有大量凤头蜂鹰过境，迁往我国东北及俄罗斯远东等地。重庆市规划了数条候鸟迁徙保护通道，图示意其中一条通道位置（29°33′N—29°50′N，106°15′E—106°23′E），图中照片为候鸟观察员在甲地拍摄到的凤头蜂鹰沿迁徙保护通道飞向迁徙目的地的照片。据此完成 7～8 题。（原图见原卷，本库无页面图）
+      M5: |
+        紫云苗族布依族自治县（以下简称“紫云县”）隶属于贵州省安顺市。2020 年第七次全国人口普查结果显示，该县 65 岁及以上的老年人口占比为 11.75%，略高于全市的 11.61%，老年人口密度却低于全市。图示意该县分乡镇（街道）老年人口比重差异。据此完成 9～10 题。（原图见原卷，本库无页面图）
+      M6: |
+        地—气相互作用受下垫面内部热量传输的影响。某学者收集了北半球某市 1981—2021 年的土壤数据，绘制出不同季节、不同深度处的土壤平均温度分布图（下图）。该市各季节 0 厘米地温与气温的均值差在 4℃以内。据此完成 11～12 题。（原图见原卷，本库无页面图）
+      M7: |
+        归一化植被指数（NDVI）是利用遥感影像数据计算所得的植被指数。该指数值越高，植被越茂密。某中学利用 2025 年所在县同类用地的逐日 NDVI 平均值，绘制出水田、旱地、林地、建设用地和水域的 NDVI 变化曲线（下图），并依此选择合适时段组织学生参与农业劳动。据此完成 13～15 题。（原图见原卷，本库无页面图）
+    questions:
+      - id: "1"
+        type: 单项选择题
+        score: 3
+        material_ref: M1
+        stem: 惠通桥采用改建而非重建的方案，主要是因为改建方案（ ）
+        options: ["A. 建设周期短", "B. 原料消耗少", "C. 占用土地少", "D. 劳动投入低"]
+        answer: A
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "2"
+        type: 单项选择题
+        score: 3
+        material_ref: M1
+        stem: 从开始改建到初步通车期间，对惠通桥改建施工进度影响更多的可能是（ ）
+        options: ["A. 高温", "B. 暴雨", "C. 浓雾", "D. 大风"]
+        answer: B
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "3"
+        type: 单项选择题
+        score: 3
+        material_ref: M2
+        stem: 哈利法克斯港水深特点形成的主要外力作用是（ ）
+        options: ["A. 河流侵蚀", "B. 海水溶蚀", "C. 风力吹蚀", "D. 冰川刨蚀"]
+        answer: D
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "4"
+        type: 单项选择题
+        score: 3
+        material_ref: M2
+        stem: 影响该港成为不冻港的洋流是（ ）
+        options: ["A. 阿拉斯加暖流", "B. 厄加勒斯暖流", "C. 几内亚暖流", "D. 墨西哥湾暖流"]
+        answer: D
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "5"
+        type: 单项选择题
+        score: 3
+        material_ref: M3
+        stem: 该市对河道进行渠道化改造，更适宜的季节是（ ）
+        options: ["A. 春季", "B. 夏季", "C. 秋季", "D. 冬季"]
+        answer: B
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "6"
+        type: 单项选择题
+        score: 3
+        material_ref: M3
+        stem: 渠道化后，上游来水量相同时该河段（ ）
+        options: ["A. 水位更低", "B. 水深更小", "C. 流速更快", "D. 来沙量更多"]
+        answer: C
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "7"
+        type: 单项选择题
+        score: 3
+        material_ref: M4
+        stem: 候鸟观察员拍摄该照片时，镜头应大致朝向（ ）
+        options: ["A. 南偏西 40°", "B. 北偏东 40°", "C. 南偏东 50°", "D. 北偏西 50°"]
+        answer: A
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "8"
+        type: 单项选择题
+        score: 3
+        material_ref: M4
+        stem: 该迁徙保护通道长度更接近于（ ）
+        options: ["A. 15 千米", "B. 25 千米", "C. 35 千米", "D. 45 千米"]
+        answer: C
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "9"
+        type: 单项选择题
+        score: 3
+        material_ref: M5
+        stem: 甲地老年人口比重特征的形成原因可能是该地（ ）
+        options: ["A. 人口规模较小", "B. 人口自然增长慢", "C. 城镇化水平高", "D. 迁入人口数量多"]
+        answer: D
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "10"
+        type: 单项选择题
+        score: 3
+        material_ref: M5
+        stem: 根据老年人口占比和密度，可以推测紫云县比全市（ ）
+        options: ["A. 人口密度低", "B. 劳动人口占比低", "C. 人口密度高", "D. 劳动人口占比高"]
+        answer: A
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "11"
+        type: 单项选择题
+        score: 3
+        material_ref: M6
+        stem: 该地所处的自然带可能属于（ ）
+        options: ["A. 苔原带", "B. 温带草原带", "C. 亚寒带针叶林带", "D. 亚热带常绿阔叶林带"]
+        answer: B
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "12"
+        type: 单项选择题
+        score: 3
+        material_ref: M6
+        stem: 该地土壤中，热量传输方向从自上而下转换为自下而上的月份可能是（ ）
+        options: ["A. 3 月", "B. 6 月", "C. 9 月", "D. 12 月"]
+        answer: C
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "13"
+        type: 单项选择题
+        score: 3
+        material_ref: M7
+        stem: 图中表示水域的曲线是（ ）
+        options: ["A. 甲", "B. 乙", "C. 丙", "D. 丁"]
+        answer: D
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "14"
+        type: 单项选择题
+        score: 3
+        material_ref: M7
+        stem: NDVI 变化特征表明该县林地（ ）
+        options: ["A. 树木种类单一", "B. 落叶时差较大", "C. 木材蓄积量大", "D. 秋分时最茂密"]
+        answer: B
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "15"
+        type: 单项选择题
+        score: 3
+        material_ref: M7
+        stem: 从水田与旱地农时均较为紧迫的角度考虑，学生参与农业劳动的时段应为（ ）
+        options: ["A. ①", "B. ②", "C. ③", "D. ④"]
+        answer: C
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+  - name: 综合题
+    note: 本大题共 3 小题，共 55 分。第 16 题 18 分、第 17 题 17 分、第 18 题 20 分。
+    questions:
+      - id: "16"
+        type: 综合题
+        score: 18
+        material: |
+          陕西省丹凤县竹林关镇地处秦岭南麓和丹江口水库上游，曾是丹江上著名的水旱码头，有船帮会馆、城隍庙等文化古迹。2010 年 7 月，该镇遭遇特大暴雨，大柴沟发生大型泥石流灾害。灾后当地政府在银花河北岸新建移民安置区，将老镇区打造为商业旅游街区。同时，当地采取坡面封育、沟道拦沙等水土保持措施治理大柴沟，使其成为全国灾后生态重建典范。由此，该镇成功实现“灾区”向“景区”的蜕变，为风景名胜区众多的秦岭地区增加又一旅游目的地。图示意竹林关镇老镇区及安置区位置。（原图见原卷，本库无页面图）
+        stem: 阅读图文材料，完成下列要求。
+        sub_questions:
+          - id: "16(1)"
+            type: 简答题
+            score: 6
+            stem: 指出从该镇沿江而下可达的第一个省会城市，并说出依据。
+            answer: |
+              武汉。丹江是汉江的支流，汉江在武汉汇入长江，沿途无其他省会城市。
+            analysis: |
+              竹林关镇位于丹江上游，丹江为汉江支流，汉江在武汉汇入长江；沿汉江干流直至武汉沿途无省会城市，故第一个省会城市为武汉。（解析原文：21cnjy.com）
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索多个来源，仅见参考答案与解析，未见含得分点与分值的官方评分细则。
+            verified: true
+
+          - id: "16(2)"
+            type: 简答题
+            score: 6
+            stem: 与老镇区相比，分析移民安置区选址于银花河北岸的有利条件。
+            answer: |
+              平坦地区面积大，可利用的建设用地较多；地处山体南侧，向阳，利于采光；距离大沟谷较远（大沟谷较少），地质灾害隐患较小。
+            analysis: |
+              北岸地势平缓开阔、建设用地充足；位于山体南侧向阳坡、采光好；远离大型汇水沟谷，山洪、泥石流等地质灾害风险低。（解析原文：21cnjy.com）
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索多个来源，仅见参考答案与解析，未见含得分点与分值的官方评分细则。
+            verified: true
+
+          - id: "16(3)"
+            type: 简答题
+            score: 6
+            stem: 分析该镇实现“灾区”变“景区”的独特资源条件与客源优势。
+            answer: |
+              曾是丹江上著名的水旱码头，有船帮会馆、城隍庙等文化古迹，历史文化厚重、人文旅游资源独特；灾害治理典范，生态重建工程特色鲜明，具有考察研学的独特资源价值；依托秦岭地区旅游客源市场，客源充足。
+            analysis: |
+              历史上为丹江上游水陆商贸枢纽，文化古迹众多、人文底蕴深厚；灾后生态修复示范形成稀缺研学资源；地处秦岭旅游廊道，可共享广阔客源。（解析原文：21cnjy.com）
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索多个来源，仅见参考答案与解析，未见含得分点与分值的官方评分细则。
+            verified: true
+
+      - id: "17"
+        type: 综合题
+        score: 17
+        material: |
+          冲浪运动是冲浪者利用滑板，借助海浪力量沿浪墙前进的体育运动。如浪墙位于冲浪者左手边，则称“左手浪”（左图）。每年 4—10 月，秘鲁小镇马拉布里戈附近海域冲浪条件优越，有世界最长的“左手浪”，吸引了世界各地冲浪爱好者。该地的海浪是形成于南纬 40°—60° 海域的风浪在离开风暴后，不依赖风力驱动、长距离传播于此的涌浪。右图为马拉布里戈所在地影像及位置。（原图见原卷，本库无页面图）
+        stem: 阅读图文材料，完成下列要求。
+        sub_questions:
+          - id: "17(1)"
+            type: 简答题
+            score: 5
+            stem: 从海浪前进方向及海陆风风向角度，判断 4—10 月白天在该海域冲浪的安全性。
+            answer: |
+              4—10 月该地海浪较为稳定，海浪前进方向由远海涌向海岸；白天该地海陆风为海风，由海洋吹向陆地；两者均使冲浪者不易远离海岸带，利于冲浪安全。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索多个来源，仅见参考答案，未见含得分点与分值的官方评分细则。
+            verified: true
+
+          - id: "17(2)"
+            type: 简答题
+            score: 6
+            stem: 分析 4—10 月南纬 40°—60° 海域产生的海浪能够抵达该海域的原因。
+            answer: |
+              南纬 40°—60° 属于西风带，4—10 月西风带位置偏北，风浪形成海域距离冲浪地更近；该时段西风势力强盛，产生的波浪能量大；南太平洋没有大面积陆地分布，波浪传播过程中受到陆地阻隔少。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索多个来源，仅见参考答案，未见含得分点与分值的官方评分细则。
+            verified: true
+
+          - id: "17(3)"
+            type: 简答题
+            score: 6
+            stem: 该地吸引世界各地冲浪爱好者来此，主要的天气原因是：①该地处热带，____，适宜开展冲浪运动；②4—10 月，该地位于____（填天气系统名称）东北边缘，盛行下沉气流，同时，近海受秘鲁寒流影响，____，对冲浪运动影响小。
+            answer: |
+              ①全年水温较高（或气温高，海水温暖）；②副热带高压；③降水少，晴天多（或大气稳定，风暴天气少）。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索多个来源，仅见参考答案，未见含得分点与分值的官方评分细则。
+            verified: true
+
+      - id: "18"
+        type: 综合题
+        score: 20
+        material: |
+          2024 年底贵州省毕节市户籍人口超过 900 万，常住人口约 662 万。近年来，该市积极承接东部地区产业转移，大力发展纺织服装产业，全市纺织服装企业已超 100 家。某中学地理小组拟聚焦企业成本，探究该地纺织服装产业发展，确定项目如下：
+          项目一：理清纺织服装业的产品类型及成本构成。该小组收集了该产业的主要产品类型，并绘制出产业链图（下图）。同时，该小组还收集到我国纺织服装企业的主要成本构成（下表）。在成本构成中，中游和下游原材料成本占比差异较大（中游 60%—70%，下游 55%—60%）。
+          表：原材料成本 55%—70%；①成本 10%—25%；用水、用电及运输等 8%；厂房租金、税收等 6%；其他成本 6%。
+          项目二：毕节市纺织服装产业的发展现状分析。根据项目一的探究成果，该小组对毕节市纺织服装企业进行了调查研究。调研结果表明：该市当前纺织服装企业更多集中在产业链的下游。
+          项目三：探究毕节市纺织服装产业的发展方向。该小组开展此项目的探究时，有同学认为，当地企业大力研发民族服装可较大幅度提高利润。（产业链图与原图见原卷，本库无页面图）
+        stem: 阅读图文材料，完成下列要求。
+        sub_questions:
+          - id: "18(1)"
+            type: 简答题
+            score: 6
+            stem: 在表中 ①处填出成本名称并说明理由。
+            answer: |
+              劳动力。纺织服装产业属于劳动力密集型产业，劳动力成本较高；而表中该栏成本占比较高。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索多个来源，仅见参考答案，未见含得分点与分值的官方评分细则。
+            verified: true
+
+          - id: "18(2)"
+            type: 简答题
+            score: 4
+            stem: 说明该小组得出“当前该市纺织服装企业更多集中在产业链下游”这一结论的主要过程。
+            answer: |
+              调查该地各纺织服装企业的主要产品类型；从产品角度统计全市企业在产业链上、中、下游的数量占比，得出结论。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索多个来源，仅见参考答案，未见含得分点与分值的官方评分细则。
+            verified: true
+
+          - id: "18(3)"
+            type: 简答题
+            score: 6
+            stem: 分析当前该地纺织服装企业更多集中在产业链下游的原因。
+            answer: |
+              该地上游产业原材料较为缺乏；下游产业的原材料成本占比较低；当地剩余劳动力多，劳动力成本较低，下游产业可以获得更多的利润。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索多个来源，仅见参考答案，未见含得分点与分值的官方评分细则。
+            verified: true
+
+          - id: "18(4)"
+            type: 简答题
+            score: 4
+            stem: 你是否赞同“当地企业大力研发民族服装可较大幅度提高利润”这一观点？请表明态度并说出两点理由。
+            answer: |
+              赞同。少数民族服装特色鲜明，有一定的市场需求；研发新品可提升产品的市场竞争力，扩大销量，利于企业提高利润。
+              不赞同。少数民族人口较少，市场较小；研发设计投入大，成本较高，影响企业利润。
+            answer_note: 开放性试题，所录为来源提供的两种参考答案，非唯一答案。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 开放性试题，已检索多个来源，未见含得分点与分值的官方评分细则。
+            verified: true

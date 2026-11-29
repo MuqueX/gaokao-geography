@@ -1,0 +1,414 @@
+meta:
+  year: 2025
+  paper: 贵州卷
+  region: 贵州
+  subject: 地理
+  exam_type: 新高考
+  total_score: 100
+  source:
+    name: 高考直通车（2025贵州高考新高考Ⅱ卷地理真题及参考答案）
+    url: https://app.gaokaozhitongche.com/newsexam/pc/KwWQP4mD
+    accessed: 2026-11-29
+  completeness: full
+  notes: |
+    本卷为贵州省2025年普通高中学业水平选择性考试地理单科卷：选择题16题每题3分共48分，非选择题3题共52分。
+    题干、选项、题号经 app.gaokaozhitongche.com、21cnjy.com、7cxk.com 等来源逐题比对一致。
+    答案采用高考直通车与二一教育一致版本；参考答案为网络整理版，非考试院正式发布文本。
+    评分细则未找到，综合题各小问均标 not_found。
+
+verification:
+  method: dual_domain
+  status: verified
+  checked_at: 2026-11-29
+  rule: 两个不同注册域名来源的同名试卷，题干、题号、选项与分值逐题一致即判定试卷真实；答案另行多源比对。
+  sources:
+    - domain: gaokaozhitongche.com
+      title: 2025贵州高考（新高考Ⅱ卷）地理真题及参考答案
+      url: https://app.gaokaozhitongche.com/newsexam/pc/KwWQP4mD
+      format: 网页文字版
+      used_for: 题干、选项、参考答案、分值
+    - domain: 21cnjy.com
+      title: 2025年贵州高考地理真题（含答案）
+      url: https://zy.21cnjy.com/24644200
+      format: 网页文字版
+      used_for: 非选择题题干、参考答案与小问分值
+    - domain: 21cnjy.com
+      title: 【精品解析】【高考真题】2025年贵州省高考地理真题
+      url: https://zy.21cnjy.com/25346755
+      format: 网页文字版
+      used_for: 第3～5题题干、选项、答案
+    - domain: 7cxk.com
+      title: 2025年贵州省高考地理试卷真题（含答案）.pdf
+      url: https://www.7cxk.com/d-4097524.html
+      format: 网页预览
+      used_for: 第1～5题题干、选项
+  question_text: 第1～16题题干、选项与第17～19题设问在两个以上不同域名来源逐题一致。
+  answer_key: 1 D、2 B、3 C、4 B、5 C、6 C、7 A、8 C、9 B、10 A、11 A、12 D、13 A、14 D、15 C、16 B
+  discrepancies: 未发现题干、选项或答案的实质性冲突；材料中河流名在各来源有“灣阳河/濞阳河/濂阳河”等写法差异，本库采用高考直通车来源原文“清水江、灣阳河”。
+  rubric_note: 已检索高考直通车、二一教育、七彩学科网等来源，仅见参考答案要点与小问总分，未见逐点给分细则原文，故综合题各小问均标 not_found。
+
+sections:
+  - name: 选择题
+    note: 本题共16小题，每小题3分，共48分。在每小题给出的四个选项中，只有一项符合题目要求。
+    materials:
+      M1: |
+        2010年，德国莱茵—内卡大都市区约70%的人口生活在城市，但呈现出部分人口回流到乡村的现象。2015年，该地区围绕“可持续发展城市和乡村”核心目标，开展城乡跨区域治理和统一规划，促进城乡经济繁荣。据此完成下面小题。
+      M2: |
+        明清时期，沅江上游的清水江、灣阳河是贵州对外联系的重要通道，沿岸贸易往来频繁，木材成为该流域经济贸易的大宗商品之一。流域内分布数处徽派建筑风格聚落，其建筑风格与本土传统木构建筑差异较大。下图示意该流域部分徽派建筑风格聚落分布。据此完成下面小题。
+      M3: |
+        随着社会发展和家庭结构变化，我国传统家庭的“一老一小”问题日益受到社会关注。近年来，杭州市成为我国最具活力的城市之一，常住人口增长较快。为完善人口服务体系，杭州市积极进行社区服务数智化建设的探索。通过搭建数智化平台，提供健康监测与康复、婴幼儿护育、助餐助学等数智医养一体化服务。据此完成下面小题。
+      M4: |
+        下图为桂中上林地区某地质剖面图。该区缺失志留纪地层，发育有侵蚀面（甲）、断层（F1、F2）和褶皱等。据此完成下面小题。
+      M5: |
+        酋长岛位于非洲奥卡万戈三角洲中部，长约75km，最宽处约12km，是局部地壳抬升作用形成的岛屿。2009—2012年，该三角洲连续发生大范围洪涝灾害，酋长岛上地带性植被大面积死亡。下图示意奥卡万戈三角洲位置。据此完成下面小题。
+      M6: |
+        冰雹是由强对流引发的一种天气现象，具有较强的局地性和突发性。我国川西高原某年6月22日经历了一次冰雹天气。下图为当日18时沿32.8°N气流垂直速度剖面（Pa·s⁻¹是气象部门计量空气垂直运动速度的单位）。据此完成下面小题。
+    questions:
+      - id: "1"
+        type: 单项选择题
+        score: 3
+        material_ref: M1
+        stem: 2015年以来，莱茵—内卡的乡村地区
+        options: ["A. 服务功能单一", "B. 空间结构稳定", "C. 通勤人口减少", "D. 信息交流增强"]
+        answer: D
+        analysis: 城乡跨区域治理与统一规划加强了城乡联系，乡村地区信息交流增强。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "2"
+        type: 单项选择题
+        score: 3
+        material_ref: M1
+        stem: 该大都市区实施城乡跨区域治理和统一规划的主要目的是
+        options:
+          - "A. 减少乡村生态环境破坏"
+          - "B. 推动城乡的一体化发展"
+          - "C. 改善乡村居民住房质量"
+          - "D. 节省基础设施建设费用"
+        answer: B
+        analysis: 围绕“可持续发展城市和乡村”核心目标，主要目的是推动城乡一体化发展。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "3"
+        type: 单项选择题
+        score: 3
+        material_ref: M2
+        stem: 明清时期，木材成为该流域大宗商品之一的原因有①水陆交通便利②林木资源丰富③市场需求旺盛④河流蜿蜒湍急
+        options: ["A. ①②", "B. ①④", "C. ②③", "D. ③④"]
+        answer: C
+        analysis: 木材成为大宗商品以本地林木资源丰富为基础，贸易往来频繁说明外部市场需求旺盛；材料仅体现水运便利，河流湍急不利于航运。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "4"
+        type: 单项选择题
+        score: 3
+        material_ref: M2
+        stem: 该流域分布数处徽派建筑风格聚落的主要原因是
+        options: ["A. 自然条件优越", "B. 贸易往来频繁", "C. 建筑材料丰富", "D. 政府大力支持"]
+        answer: B
+        analysis: 徽派建筑源自安徽，贸易往来带动商人、工匠流动，使徽派建筑风格流入该流域。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "5"
+        type: 单项选择题
+        score: 3
+        material_ref: M2
+        stem: 与本土传统建筑相比，徽派建筑
+        options: ["A. 取材更便利", "B. 通风效果好", "C. 火灾隐患少", "D. 选址更灵活"]
+        answer: C
+        analysis: 徽派建筑砖墙木构、马头墙等特征有利于防火，火灾隐患少。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "6"
+        type: 单项选择题
+        score: 3
+        material_ref: M3
+        stem: 推测近年来杭州市人口数量增长最多的是
+        options: ["A. 婴幼儿", "B. 青少年", "C. 劳动力", "D. 老年人"]
+        answer: C
+        analysis: 杭州最具活力、常住人口增长较快，增长最多的应为劳动力人口。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "7"
+        type: 单项选择题
+        score: 3
+        material_ref: M3
+        stem: 杭州市积极进行社区服务数智化建设的主要目的是
+        options:
+          - "A. 提高社区服务效率"
+          - "B. 改善城市营商环境"
+          - "C. 提高数智治理水平"
+          - "D. 增强养老育幼保障"
+        answer: A
+        analysis: 搭建数智化平台提供一体化服务，主要目的是提高社区服务效率。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "8"
+        type: 单项选择题
+        score: 3
+        material_ref: M3
+        stem: 杭州市社区服务数智化建设初期可能面临的困难有①缺乏健全规范的标准体系②平台使用不够熟练③信息化基础设施较为薄弱④社会需求不断减少
+        options: ["A. ①②", "B. ①④", "C. ②③", "D. ③④"]
+        answer: C
+        analysis: 建设初期平台使用不够熟练、信息化基础设施较为薄弱；社会需求并未减少。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "9"
+        type: 单项选择题
+        score: 3
+        material_ref: M4
+        stem: 图中M—N区域地质构造有
+        options: ["A. 地堑，向斜", "B. 地垒，背斜", "C. 地堑，背斜", "D. 地垒，向斜"]
+        answer: B
+        analysis: 依据断层两侧升降与岩层弯曲形态判断为地垒、背斜。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "10"
+        type: 单项选择题
+        score: 3
+        material_ref: M4
+        stem: 图中石炭纪地层、侵蚀面（甲）和断层（F1）形成的先后顺序是
+        options:
+          - "A. 甲、F1、石炭纪地层"
+          - "B. 石炭纪地层、甲、F1"
+          - "C. F1、石炭纪地层、甲"
+          - "D. 甲、石炭纪地层、F1"
+        answer: A
+        analysis: 侵蚀面甲被石炭纪地层覆盖，断层F1又切断石炭纪地层，故顺序为甲、F1、石炭纪地层。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "11"
+        type: 单项选择题
+        score: 3
+        material_ref: M4
+        stem: 该地区志留纪地层缺失的原因可能是
+        options:
+          - "A. 地壳抬升，遭受剥蚀"
+          - "B. 地壳下降，接受沉积"
+          - "C. 地壳下降，遭受剥蚀"
+          - "D. 地壳稳定，接受沉积"
+        answer: A
+        analysis: 地层缺失说明该时期地壳抬升、遭受剥蚀而没有沉积。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "12"
+        type: 单项选择题
+        score: 3
+        material_ref: M5
+        stem: 酋长岛2009—2012年地带性植被大面积死亡的主要原因是
+        options: ["A. 土壤水分少", "B. 地表气温高", "C. 短期强降水", "D. 地下水位高"]
+        answer: D
+        analysis: 连续大范围洪涝使地下水位升高，植被根系缺氧死亡。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "13"
+        type: 单项选择题
+        score: 3
+        material_ref: M5
+        stem: 推测酋长岛中部土壤较周边
+        options: ["A. 透水性好", "B. 肥力高", "C. 质地黏重", "D. 土层厚"]
+        answer: A
+        analysis: 中部为局部地壳抬升形成的岛屿，地势较高、土壤排水较好，透水性优于周边。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "14"
+        type: 单项选择题
+        score: 3
+        material_ref: M5
+        stem: 未发生大范围洪涝灾害前，图中E—E′沿线乔木数量的变化特征是
+        options: ["A. 先增加后减少", "B. 减少", "C. 先减少后增加", "D. 增加"]
+        answer: D
+        analysis: 沿E—E′线由周边湿地向抬升的酋长岛中部，水分条件改善，乔木增多。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "15"
+        type: 单项选择题
+        score: 3
+        material_ref: M6
+        stem: 图中最可能形成冰雹的位置是
+        options: ["A. 甲", "B. 乙", "C. 丙", "D. 丁"]
+        answer: C
+        analysis: 需较强上升气流且位于适宜高度层的位置最易形成冰雹。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "16"
+        type: 单项选择题
+        score: 3
+        material_ref: M6
+        stem: 最易形成冰雹的大气条件是
+        options: ["A. 低层辐散高层辐合", "B. 上干下湿", "C. 近地面气温低于0℃", "D. 上暖下冷"]
+        answer: B
+        analysis: 上干下湿、下暖上冷的不稳定层结最有利于强对流和冰雹形成。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+  - name: 综合题
+    note: 本题共3小题，共52分（17题18分、18题18分、19题16分）。
+    questions:
+      - id: "17"
+        type: 综合题
+        score: 18
+        stem: |
+          阅读材料，按要求作答。
+          为探索现代农业可持续发展之路，2009年以来，在高校、企业以及政府的协作带动下，全国陆续建成1800多家科技小院。科技小院常驻生产地，科研人员在田间地头进行科学研究和技术推广，帮助农民解决实际问题。近年来，相关企业通过组织全国科技强农创新大赛、完善优质农产品供销体系等措施促进科技小院科研成果转化，助力乡村振兴。四川省丹棱县是我国最大的桔橙生产地之一，在丹棱桔橙科技小院及相关企业的助力下，所产桔橙品质更加优良、稳定，农业效益及可持续发展能力显著提高。下图示意丹棱县位置。
+        sub_questions:
+          - id: "17(1)"
+            type: 简答题
+            score: 6
+            stem: 简析丹棱县桔橙品质稳定的原因。
+            answer: |
+              山地光照充足，昼夜温差大，自然环境适合优质桔橙生长；河流流经，提供稳定的灌溉水源；科技小院提供先进的种植与管护技术，保障桔橙品质稳定；生产规模大，经验充足，应变能力强。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 仅见参考答案与小问总分，未见逐点给分细则原文。
+            verified: false
+          - id: "17(2)"
+            type: 简答题
+            score: 6
+            stem: 说明科技小院常驻生产地对其技术推广的益处。
+            answer: |
+              便于科研人员常在田间地头调研，收集一线信息；便于因地制宜，研发更有针对性的技术；及时将科研成果推广，降低交流成本；拉近科研人员与农民的关系，提高农民的积极性；便于及时响应农民需求，做好后期服务。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 仅见参考答案与小问总分，未见逐点给分细则原文。
+            verified: false
+          - id: "17(3)"
+            type: 简答题
+            score: 6
+            stem: 分析企业组织科技强农创新大赛、完善优质农产品供销体系对促进农业可持续发展的作用。
+            answer: |
+              创新大赛：提供农业创新的展示平台，促进技术交流；通过奖励激发农业创新的积极性。
+              供销体系：及时对接市场，拓展销售渠道；提高农民利润，提升农民收入的稳定性；降低流通环节与成本，提高农产品新鲜度。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 仅见参考答案与小问总分，未见逐点给分细则原文。
+            verified: false
+
+      - id: "18"
+        type: 综合题
+        score: 18
+        stem: |
+          阅读材料，按要求作答。
+          我国西南喀斯特山区地表蓄水能力通常较弱，水资源利用率较低（水资源利用率是区域用水量在水资源可利用总量中的占比）。图1示意某地喀斯特地貌剖面及降雨径流过程，图2示意该地区地下河出口处某时段实测降雨及径流响应的两种模拟曲线。
+        sub_questions:
+          - id: "18(1)"
+            type: 简答题
+            score: 8
+            stem: 指出图2中更符合流量实测情况的曲线并说明理由。
+            answer: |
+              曲线Ⅱ。理由：裂隙较多，下渗量大，下渗过程缓慢；地下径流流速较慢，洪峰滞后明显；经过表层岩溶带的阻滞，洪水峰值较低。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 仅见参考答案与小问总分，未见逐点给分细则原文。
+            verified: false
+          - id: "18(2)"
+            type: 简答题
+            score: 6
+            stem: 分析该区域地表蓄水能力弱的原因。
+            answer: 坡度大，地表水易流失；裂隙多，地下河与岩溶带发育，下渗量大；土层浅薄，土壤蓄水能力弱；季风气候降水集中，蓄水难度大。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 仅见参考答案与小问总分，未见逐点给分细则原文。
+            verified: false
+          - id: "18(3)"
+            type: 简答题
+            score: 4
+            stem: 从资源开发的角度，提出喀斯特山区提高水资源利用率的措施。
+            answer: |
+              利用峰丛洼地等适宜的地貌修筑蓄水池；在溶洞、地下河筑坝，形成地下水库；调整用水结构，适当开采地下水；因地制宜植树种草，涵养水源。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 仅见参考答案与小问总分，未见逐点给分细则原文。
+            verified: false
+
+      - id: "19"
+        type: 综合题
+        score: 16
+        stem: |
+          阅读材料，按要求作答。
+          甲烷是大气中主要的温室气体之一。三沙湾是福建省重要的水产养殖区，从河口向海依次为河口养殖区、中部限养区、湾口养殖区。该区域通过水面释放的甲烷主要来源于缺氧条件下水体和沉积物中有机物的降解，其释放量主要受陆源径流输入、温度、投饵量等因素的影响。下图为2023年三沙湾表层水体甲烷释放量的时空变化。
+        sub_questions:
+          - id: "19(1)"
+            type: 简答题
+            score: 4
+            stem: 归纳三沙湾海域表层水体甲烷释放量的时空变化特征。
+            answer: 甲烷释放量季节变化大，夏季最多，冬春季较少；甲烷释放量从河口向海递减。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 仅见参考答案与小问总分，未见逐点给分细则原文。
+            verified: false
+          - id: "19(2)"
+            type: 简答题
+            score: 6
+            stem: 分析影响河口养殖区夏季甲烷释放量的主要原因。
+            answer: |
+              投饵量大，残余饵料分解多；雨季河流进入汛期，入海径流量大，携带的有机物多；水温高，有机物分解快；水温高，溶解氧含量低，易形成水下缺氧环境，加速有机物分解；距外海较远，水域环境较为封闭。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 仅见参考答案与小问总分，未见逐点给分细则原文。
+            verified: false
+          - id: "19(3)"
+            type: 简答题
+            score: 6
+            stem: 为三沙湾低碳养殖提出合理建议。
+            answer: |
+              合理安排养殖时间，限制夏季的养殖规模；优化养殖空间分区，河口养殖区适度向湾口转移；精准投喂饵料，减少饵料浪费；调整养殖结构，增加滤食性鱼类；安装水中增氧泵等装置。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 仅见参考答案与小问总分，未见逐点给分细则原文。
+            verified: false

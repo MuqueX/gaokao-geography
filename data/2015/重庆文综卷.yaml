@@ -1,0 +1,335 @@
+meta:
+  year: 2015
+  paper: 重庆文综卷
+  region: 重庆
+  subject: 地理
+  exam_type: 普通高考
+  total_score: 100
+  source:
+    name: 福建高考网（北科教育）
+    url: http://m.555edu.com/news/detail/id/92531.html
+    accessed: 2026-11-29
+  completeness: partial
+  notes: |
+    仅收录 2015 年重庆卷文科综合中的地理部分：第 1～12 题（选择题，每题 4 分，共 48 分）
+    与第 13～14 题（综合题，每题 26 分，共 52 分），满分 100 分。
+    题干、题号、选项与答案经 555edu.com、renrendoc.com、book118.com 三个不同域名逐题核对一致；
+    解析原文取自 renrendoc.com（人人文库会员上传的解析版），非官方发布。
+    未找到可直接下载的原卷 PDF，故未生成页面图；原图中的图 1～图 5 以文字描述随材料保留，
+    figures 字段留空。completeness 记为 partial。
+    参考答案以网络整理版为准，非重庆市教育考试院官方发布。
+
+verification:
+  method: dual_domain
+  status: verified
+  checked_at: 2026-11-29
+  rule: 三个不同注册域名的同名试卷文本，题干、题号、选项、分值逐题一致，答案相互印证，即判定试卷真实。
+  sources:
+    - domain: 555edu.com
+      title: 2015年高考重庆地理真题及答案解析
+      url: http://m.555edu.com/news/detail/id/92531.html
+      format: 网页文本
+      used_for: 题干、题号、选项、分值、参考答案
+    - domain: renrendoc.com
+      title: 2015年重庆市高考地理试卷（参考答案与试题解析）
+      url: https://m.renrendoc.com/d-81183762.html
+      format: 网页文本
+      used_for: 题干、答案、解析原文
+    - domain: book118.com
+      title: 2015年普通高等学校招生全国统一考试（重庆卷）文科综合地理
+      url: https://max.book118.com/html/2018/1120/8115041001001134.shtm
+      format: 网页预览（前 3 题及解析）
+      used_for: 第 1～3 题题干、选项与答案的独立复核
+  question_text: |
+    逐题一致。第 1 题“露气寒冷，将凝结”、第 2 题“上午忙麦茬，下午摘棉花”、第 3 题“寒露日地球在黄道上的位置为（A.15° B.105° C.195° D.285°）”、第 13 题“中国古典园林…”在三源中题干、选项与分值完全相同。
+  answer_key: 1 A、2 D、3 C、4 B、5 A、6 C、7 B、8 A、9 B、10 C、11 D、12 B
+  discrepancies: |
+    1. book118.com 页面标题误标为“浙江自选模块卷”，但正文首行明确为“2015年普通高等学校招生全国统一考试（重庆卷）文科综合地理”，且第 1～3 题与其余来源完全一致；判定为上传者标题错误，以正文为准。
+    2. book118.com 第 3 题解析文字写“约 196°”，但选项与答案页为 C（195°），其余来源均为 195°；以原卷选项及多数来源为准。
+    3. 555edu.com 第 14 题解析中有“怎讲石油产品的附加值”等 OCR/录入错字，按 renrendoc.com 原文订正为“增加石油产品的附加值”。
+  rubric_note: |
+    已检索 555edu.com、renrendoc.com、book118.com、ksft.cn、mp.weixin.qq.com 等来源，
+    仅见参考答案与解析，未找到含得分点与分值的官方评分细则原文。
+    第 13、14 题各小问一律标 rubric_status: not_found，不以解析或答案冒充评分细则。
+
+sections:
+  - name: 选择题
+    note: 本大题共 12 小题，每小题 4 分，共 48 分。在每小题列出的四个选项中，只有一项是符合题目要求的。
+    materials:
+      M1: |
+        二十四节气是我国独有的农业物候历，是我国优秀传统文化之一，寒露节气在每年公历 10 月 8 日左右。据此回答 1～3 题。
+      M2: |
+        图 1 中的曲线示意中国、日本、意大利和法国四个国家的城镇化率变化情况，曲线上的圆点表示各国不同高铁线路开始运营的年份。读图 1，回答 4～5 题。（图 1 为四国城镇化率折线图，原图见试卷，本库无页面图）
+      M3: |
+        图 2 是某地区农业分布示意图（北美五大湖沿岸地区）。读图 2，回答 6～9 题。（原图见试卷，本库无页面图）
+      M4: |
+        马尔代夫是以旅游业为支柱产业的著名岛国。2014 年 12 月 4 日，马累海水淡化厂设备损毁导致该岛淡水供应中断。应马尔代夫政府请求，中国政府及时向其提供了饮用水等物资和资金援助。图 3 是马尔代夫部分区域示意图。读图 3，回答 10～12 题。（原图见试卷，本库无页面图）
+    questions:
+      - id: "1"
+        type: 单项选择题
+        score: 4
+        material_ref: M1
+        stem: “露气寒冷，将凝结”是寒露时节的天气现象，可引起我国这种天气现象的气压系统是（ ）
+        options: ["A. 蒙古高压", "B. 印度低压", "C. 阿留申低压", "D. 夏威夷高压"]
+        answer: A
+        analysis: |
+          寒露节气出现在秋季，此时蒙古高压势力逐渐增强，受其影响，我国大部分地区吹较为寒冷的偏北风，导致气温降低，形成寒露。故选 A。（解析原文：renrendoc.com）
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "2"
+        type: 单项选择题
+        score: 4
+        material_ref: M1
+        stem: “上午忙麦茬，下午摘棉花”是民间描述寒露时节农事活动的谚语。在下列地区中，该谚语描述的农事活动场景最可能出现在（ ）
+        options: ["A. 珠江三角洲", "B. 柴达木盆地", "C. 藏南谷地", "D. 渭河平原"]
+        answer: D
+        analysis: |
+          谚语说明该地区既种植小麦，又种植棉花。珠江三角洲为季风水田农业和基塘农业；柴达木盆地和藏南谷地位于青藏高原，热量不足；渭河平原为温带季风气候、平原地形，适宜种植小麦和棉花。故选 D。（解析原文：renrendoc.com）
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "3"
+        type: 单项选择题
+        score: 4
+        material_ref: M1
+        stem: 地球绕太阳一周为 360°，以春分日地球在黄道上的位置为 0°，则寒露日地球在黄道上的位置为（ ）
+        options: ["A. 15°", "B. 105°", "C. 195°", "D. 285°"]
+        answer: C
+        analysis: |
+          春分日为 3 月 21 日前后，寒露日为 10 月 8 日前后，地球公转一周（约 365 天）为 360°，约每天公转 1°，据此计算寒露日地球在黄道上的位置为 195°。故选 C。（解析原文：renrendoc.com）
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "4"
+        type: 单项选择题
+        score: 4
+        material_ref: M2
+        stem: 图 1 中第一条高铁开始运营时，四个国家中乡村人口比重最小的为（ ）
+        options: ["A. 20%～30%", "B. 30%～40%", "C. 40%～50%", "D. 60%～70%"]
+        answer: B
+        analysis: |
+          城市化率最高的国家约为 60%～70%，则此时该国乡村人口比重最小，约为 30%～40%。故选 B。（解析原文：renrendoc.com）
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "5"
+        type: 单项选择题
+        score: 4
+        material_ref: M2
+        stem: 图 1 中 2000～2010 年高铁新运营线路最多的国家在此期间（ ）
+        options: ["A. 工业化程度提高", "B. 人口增长率增大", "C. 逆城市化现象明显", "D. 经济发展水平最高"]
+        answer: A
+        analysis: |
+          2000～2010 年高铁新运营线路最多的国家城市化率最低但发展速度最快，处于城市化中期加速阶段，可能为我国；工业化程度不断提高是城市化率提升的主要动力。故选 A。（解析原文：renrendoc.com）
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "6"
+        type: 单项选择题
+        score: 4
+        material_ref: M3
+        stem: 该地区果树、蔬菜布局的主要区位优势是（ ）
+        options: ["A. 地形平坦", "B. 气候适宜", "C. 临近市场", "D. 资金雄厚"]
+        answer: C
+        analysis: |
+          从图中可以看出，果树、蔬菜布局在城市附近，该处人口稠密、市场需求量大，主要区位优势是临近市场。故选 C。（解析原文：renrendoc.com）
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "7"
+        type: 单项选择题
+        score: 4
+        material_ref: M3
+        stem: 与澳大利亚墨累—达令盆地农业地域类型类似的区域是图中的（ ）
+        options: ["A. ①", "B. ②", "C. ③", "D. ④"]
+        answer: B
+        analysis: |
+          澳大利亚墨累—达令盆地农业地域类型是混合农业，以饲养绵羊和种植小麦为主；图中②地区既有种植业又有畜牧业，属于混合农业。故选 B。（解析原文：renrendoc.com）
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "8"
+        type: 单项选择题
+        score: 4
+        material_ref: M3
+        stem: 图 2 中湖泊对①区域农作物生长的有利影响最可能是（ ）
+        options: ["A. 夏季降水增多", "B. 夏季气温降低", "C. 冬季降水增多", "D. 冬季气温增高"]
+        answer: A
+        analysis: |
+          该地为北美洲五大湖沿岸地区，湖泊水蒸发增加大气水汽含量，使降水增加，有利于夏季农作物生长；该地纬度较高，冬季农作物几乎无法生长；湖泊使夏季气温降低、冬季气温增高，均不利于农作物生长。故选 A。（解析原文：renrendoc.com）
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "9"
+        type: 单项选择题
+        score: 4
+        material_ref: M3
+        stem: ④区域大规模农业生产活动对当地原始自然环境的影响主要是（ ）
+        options: ["A. 温室气体减少", "B. 森林覆盖率减小", "C. 入湖泥沙量降低", "D. 草原生产量降低"]
+        answer: B
+        analysis: |
+          ④区域位于北美洲东北部地区，大规模农业生产活动破坏植被，造成森林覆盖率减小；吸收温室气体能力降低；水土流失加剧，入湖泥沙量增加。故选 B。（解析原文：renrendoc.com）
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "10"
+        type: 单项选择题
+        score: 4
+        material_ref: M4
+        stem: 大气降水是该国的淡水来源之一，图 3 所示区域降水类型多为（ ）
+        options: ["A. 台风雨", "B. 地形雨", "C. 对流雨", "D. 锋面雨"]
+        answer: C
+        analysis: |
+          该国位于赤道附近，受赤道低压控制，盛行上升气流，大气垂直运动旺盛，多对流雨。故选 C。（解析原文：renrendoc.com）
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "11"
+        type: 单项选择题
+        score: 4
+        material_ref: M4
+        stem: 该国面临的主要环境问题有（ ）①水土流失 ②雾霾严重 ③珊瑚退化 ④海平面上升
+        options: ["A. ①②", "B. ①④", "C. ②③", "D. ③④"]
+        answer: D
+        analysis: |
+          马尔代夫为热带雨林气候，植被覆盖率高，不易发生水土流失；对流旺盛、旅游业为支柱，基本无雾霾；珊瑚岛因旅游业发展出现珊瑚退化；海拔低，全球变暖导致海平面上升。故选 D。（解析原文：renrendoc.com）
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "12"
+        type: 单项选择题
+        score: 4
+        material_ref: M4
+        stem: 中国一架满载饮用水的飞机紧急从广州飞往马累，若北京时间 12:00 出发，经 4 小时到达马累，机长身高为 1.8 m，到达时其在机场地面的身高影长接近于（tan 55°≈1.43，tan 65°≈2.14）（ ）
+        options: ["A. 0.6 m", "B. 1.2 m", "C. 1.8 m", "D. 2.4 m"]
+        answer: B
+        analysis: |
+          北京时间（120°E）12:00 出发，4 小时后为 16:00；马累约 75°E，地方时约 13:00。12 月 4 日太阳约直射 20°S，马累约 4°N，正午太阳高度约 66°，13:00 时太阳高度约 55°。由 tan55°=1.8 m/影长，得影长约 1.2 m。故选 B。（解析原文：renrendoc.com）
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+  - name: 综合题
+    note: 本大题共 2 小题，每小题 26 分，共 52 分。
+    questions:
+      - id: "13"
+        type: 综合题
+        score: 26
+        material: |
+          中国古典园林强调人与自然的和谐统一，体现了中华民族对自然和美好生活环境的向往与热爱。图 4 为我国某类古典园林的主要分布区域（长江三角洲），明清时期该区域经济繁荣，园林建设蔚然成风。（原图见试卷，本库无页面图）
+        stem: 阅读图文材料，完成下列要求。
+        sub_questions:
+          - id: "13(1)"
+            type: 简答题
+            score: 9
+            stem: 说明明清时期该区域园林迅速发展的有利社会经济条件。
+            answer: |
+              经济发达（资金充足），文化繁荣，市场需求大；水陆交通便利，人口稠密，劳动力丰富，能工巧匠多。
+            analysis: |
+              本小题考查园林建设的区位条件，题干明确要求“社会经济条件”，可从资金、市场需求、交通条件、劳动力、技术等方面分析。明清时期该地逐渐成为我国经济和文化重心，资金充足、文化繁荣，水陆交通便利，人口稠密、能工巧匠众多。（解析原文：renrendoc.com）
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索多个来源，仅见参考答案与解析，未见含得分点与分值的官方评分细则。
+            verified: true
+
+          - id: "13(2)"
+            type: 简答题
+            score: 13
+            stem: 湖、池、溪、泉等丰富多样的水景是该区域园林的突出特点之一。分析该区域自然条件对营造园林水景的有利影响。
+            answer: |
+              亚热带季风气候，降水丰沛，能满足营造园林水景的水量需求；地处长江三角洲，地势低平，利于园林水景水源的汇集；河网稠密（水系发育），水体类型多样，为营造丰富多样的园林水景提供资源条件；沉积物松散，地下水丰富且埋藏浅，有利于减少水景营造的工程量和成本。
+            analysis: |
+              实质考查我国长江中下游地区的自然地理特征，可从气候、地形、水系、地下水等方面分析，先说明自然环境要素特征，再说明对园林水景的有利影响。（解析原文：renrendoc.com）
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索多个来源，仅见参考答案与解析，未见含得分点与分值的官方评分细则。
+            verified: true
+
+          - id: "13(3)"
+            type: 简答题
+            score: 4
+            stem: 以木结构为主的亭、台、楼、阁等建筑是我国古典园林的重要组成部分。根据图所示区域自然条件对该地古典园林建筑可能产生的危害提出两条防护措施。
+            answer: |
+              防火；防潮；防蚁虫；防雷击等。
+            analysis: |
+              长江下游地区夏季高温、有梅雨和雷暴天气：木结构建筑易发生火灾需注意防火；降水丰富、空气湿度大需注意防潮；水热充足易滋生蚁虫需注意防蚁虫；大气对流旺盛易形成雷暴需注意防雷击。（解析原文：renrendoc.com）
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索多个来源，仅见参考答案与解析，未见含得分点与分值的官方评分细则。
+            verified: true
+
+      - id: "14"
+        type: 综合题
+        score: 26
+        material: |
+          近年来，中非合作稳步前行。图 5 是非洲某国局部区域示意图（安哥拉），该国是高度依赖原油出口的发展中国家。洛比托大型炼油厂和图 5 所示铁路是我国与该国合作的典范。（原图见试卷，本库无页面图）
+        stem: 阅读图文材料，完成下列要求。
+        sub_questions:
+          - id: "14(1)"
+            type: 简答题
+            score: 6
+            stem: 指出图中铁路通车对洛比托港口货物运输可能带来的有利变化。
+            answer: |
+              货物集散范围扩大，货物种类增加，货物吞吐量（运输量）增大。
+            analysis: |
+              洛比托是大西洋沿岸港口，经济腹地是影响港口发展的重要因素；铁路建设使港口经济腹地范围大大扩展。（解析原文：renrendoc.com）
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索多个来源，仅见参考答案与解析，未见含得分点与分值的官方评分细则。
+            verified: true
+
+          - id: "14(2)"
+            type: 简答题
+            score: 12
+            stem: 图 5 中甲、乙两路段列车设计速度分别为 90 km/h、40 km/h。请从地形角度分析甲、乙两路段列车设计速度差异的原因。
+            answer: |
+              甲路段位于沿海地区，地势低平，线路较平直，列车设计速度高；乙路段地处沿海地区到高原的过渡地带，地形高差大（地势起伏大），地形破碎，线路弯道多，列车设计速度低。
+            analysis: |
+              对列车速度影响较大的因素是地形和线路曲直。甲路段沿海、等高线稀疏、地势低平、线路平直；乙路段为沿海平原到高原的过渡地带，等高线密集、地势起伏大、地形破碎、弯道多。（解析原文：renrendoc.com）
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索多个来源，仅见参考答案与解析，未见含得分点与分值的官方评分细则。
+            verified: true
+
+          - id: "14(3)"
+            type: 简答题
+            score: 8
+            stem: 请从工业结构和经济效益两方面，说明洛比托炼油厂建成投产对该国石油工业发展的积极影响。
+            answer: |
+              能促进石油加工业发展，延长产业链，有利于石油工业结构优化升级；能促进石油资源的综合利用，增加石油产品的附加值，有利于提高石油工业经济效益。
+            analysis: |
+              结合题干要求，从促进产业（工业）结构调整、提高经济效益两方面分析：炼油厂投产延长产业链、优化石油工业结构，并综合利用石油资源、提高附加值。（解析原文：renrendoc.com）
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索多个来源，仅见参考答案与解析，未见含得分点与分值的官方评分细则。
+            verified: true
