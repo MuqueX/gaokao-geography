@@ -1,0 +1,342 @@
+meta:
+  year: 2011
+  paper: 重庆文综卷
+  region: 重庆
+  subject: 地理
+  exam_type: 普通高考
+  total_score: 100
+  source:
+    name: sinomaps.com（2011重庆卷文综地理部分 PDF 文字版）
+    url: https://www.sinomaps.com/files/head/3-15111G61T0.pdf
+    accessed: 2026-11-30
+  completeness: full
+  notes: |
+    仅收录 2011 年重庆卷文科综合中的地理部分：选择题第 1～11 题（11×4=44 分），
+    综合题第 36 题（36 分）与第 39 题地理小问(3)(4)(5)（20 分），地理满分 100 分。
+    题号采用原卷文综地理题号，非网络重排版把政治题算入的 25～35 题号。
+    题干、题号、选项、分值、答案以 sinomaps.com 地理部分 PDF 文字版为准，
+    经 examcoo.com、zy.21cnjy.com、file.koolearn.com、ytowin.com 等不同域名来源逐题核对一致。
+    PDF 转录的个别错字（如"改善交通建设""1995-1984 年""净迁移率打于 10%"）已按第二来源订正。
+    原始 PDF 与页面图见 papers/2011/重庆文综卷/。综合题各小问仅找到答案要点，
+    未找到含得分点与分值的官方评分细则，标 not_found。
+
+verification:
+  method: dual_domain
+  status: verified
+  checked_at: 2026-11-30
+  rule: 多个不同注册域名的同名试卷，题干、题号、选项、分值逐题一致，答案相互印证，即判定试卷真实。
+  sources:
+    - domain: sinomaps.com
+      title: 2011年普通高等学校招生全国统一考试(重庆卷)文科综合能力测试(地理部分)
+      url: https://www.sinomaps.com/files/head/3-15111G61T0.pdf
+      format: PDF 文字版（含答案）
+      used_for: 题干、题号、选项、分值、参考答案、图
+    - domain: examcoo.com
+      title: 2011年高考文科综合能力（地理部分）（重庆卷）
+      url: https://www.examcoo.com/editor/do/view/id/130287
+      format: 网页文字版
+      used_for: 第 6～11 题及第 36 题题干、答案复核
+    - domain: zy.21cnjy.com
+      title: 2011年高考试题——文综(重庆卷)word版 / 2011年高考地理真题考点点拨与精析
+      url: https://zy.21cnjy.com/759701
+      format: 网页文字版
+      used_for: 第 1～11 题题干复核、第 36 题精讲精析
+    - domain: ytowin.com
+      title: 2011年高考重庆卷(地理)系列解析
+      url: https://www.ytowin.com/article/info/0554188a6141f7f64e55063a105b86b2
+      format: 网页文字版
+      used_for: 第 1～9 题解析与答案复核
+  question_text: |
+    逐题一致。第 1 题"2008 年该城市四类人均用地中，符合国家标准的是"、第 6 题"该流域的气候特点之一是（A.终年炎热 B.冬暖夏凉 C.终年寒冷 D.冬冷夏热）"、
+    第 9 题"图中 20°纬线大陆东西两岸景观差异显著，其主要影响因素是（A.太阳辐射 B.洋流性质 C.距海远近 D.地形差异）"、
+    第 36 题石窟艺术材料与各小问在四源中题干、选项与分值完全相同。
+  answer_key: 1 D、2 C、3 D、4 D、5 C、6 A、7 B、8 A、9 B、10 C、11 B
+  discrepancies: |
+    sinomaps.com PDF 文字版存在若干转录/OCR 错字，已按第二来源订正：
+    第 2 题选项 C 应为"加强交通建设"（PDF 误作"改善交通建设"）；
+    第 4 题应为"1954-1984 年间"（PDF 误作"1995-1984 年"）；
+    第 5 题选项 C 应为"净迁移率大于 10%的省（市、区）少"（PDF 误作"打于"）；
+    第 36 题"石窟的佛教文化由古印度扩散而来"、"提出该工业区的综合整治措施"；
+    第 39 题"半岛南北差异化的区域发展"。上述订正均与 examcoo.com、koolearn.com、ytowin.com 一致。
+  rubric_note: |
+    已检索 sinomaps.com、examcoo.com、zy.21cnjy.com、ytowin.com、koolearn.com 等来源，
+    仅见参考答案与解析，未找到含得分点与分值的官方评分细则原文。
+    第 36、39 题各小问一律标 rubric_status: not_found，不以解析或答案冒充评分细则。
+
+sections:
+  - name: 选择题
+    note: 本大题共 11 小题，每小题 4 分，共 44 分。在每题给出的四个选项中，只有一项是最符合题目要求的。
+    materials:
+      M1: |
+        图 1 表示我国某城市 2008 年部分人均用地状况。读图 1 回答 1～2 题。（原图见试卷，见 page-1.png）
+      M2: |
+        图 2 表示 2000-2005 年我国各省（市、区）实际人口迁入率、迁出率（以 5 年为统计单位，不包括港澳台地区）。读图 2 回答 3～5 题。（原图见试卷，见 page-1.png）
+      M3: |
+        图 3 是非洲赞比西河流域水系分布示意图。读图 3 回答 6～9 题。（原图见试卷，见 page-2.png）
+      M4: |
+        本地北京时间 6 月 22 日 6 时左右日出，13 时太阳高度角达到最大约 83°。回答 10～11 题。
+    questions:
+      - id: "1"
+        type: 单项选择题
+        score: 4
+        material_ref: M1
+        stem: 2008 年该城市四类人均用地中，符合国家标准的是（ ）
+        options: ["A. 居住用地", "B. 工业用地", "C. 道路用地", "D. 绿地用地"]
+        answer: D
+        figures:
+          - id: "图1"
+            image: papers/2011/重庆文综卷/pages/page-1.png
+            note: 某城市 2008 年部分人均用地状况图，见该页
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "2"
+        type: 单项选择题
+        score: 4
+        material_ref: M1
+        stem: 该城市准备打造成为区域性的物流基地，急需采取的措施是（ ）
+        options: ["A. 改善居住条件", "B. 发展高技术工业", "C. 加强交通建设", "D. 美化城市环境"]
+        answer: C
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "3"
+        type: 单项选择题
+        score: 4
+        material_ref: M2
+        stem: 造成图中 A 点所示省（市、区）人口迁移特点的原因最可能是当地（ ）
+        options: ["A. 收入水平高", "B. 远离东部", "C. 人口数量少", "D. 经济落后"]
+        answer: D
+        analysis: 根据图中人口迁入率和迁出率，A 市人口以迁出为主，有大量人口迁往外地。导致这种现象的原因最可能是该市经济落后、就业机会少、收入低，主要受经济条件影响。（解析原文：ytowin.com）
+        figures:
+          - id: "图2"
+            image: papers/2011/重庆文综卷/pages/page-1.png
+            note: 我国各省人口迁入率、迁出率图，见该页
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "4"
+        type: 单项选择题
+        score: 4
+        material_ref: M2
+        stem: 图中 B 点代表的省（市、区）在 1954-1984 年间是我国唯一的人口迁入迁出平衡地区，也是目前我国人口密度最小的地区，该地区典型的农作物是（ ）
+        options: ["A. 棉花", "B. 甜菜", "C. 橡胶", "D. 青稞"]
+        answer: D
+        analysis: 根据人口迁入与迁出平衡以及人口密度最低的特征，可以判断该省是处于青藏高原上的西藏自治区，其典型农作物是青稞。（解析原文：ytowin.com）
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "5"
+        type: 单项选择题
+        score: 4
+        material_ref: M2
+        stem: 图中能够反映的省际人口迁移状况是（ ）
+        options:
+          - "A. 迁入率最大值小于迁出率最大值"
+          - "B. 净迁移率小于-5%的省（市、区）多"
+          - "C. 净迁移率大于 10%的省（市、区）少"
+          - "D. 所有省（市、区）的迁入率均大于迁出率"
+        answer: C
+        analysis: 由图可知，迁出率最大值约为 6.5%，迁入率最大值约为 18%；净迁移率为迁入率与迁出率之差，小于-5%和大于 10%的省（市、区）都比较少。（解析原文：ytowin.com）
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "6"
+        type: 单项选择题
+        score: 4
+        material_ref: M3
+        stem: 该流域的气候特点之一是（ ）
+        options: ["A. 终年炎热", "B. 冬暖夏凉", "C. 终年寒冷", "D. 冬冷夏热"]
+        answer: A
+        analysis: 根据经纬度位置和赞比西河流域可判断该区域的气候主要为热带草原气候，气候特征之一为终年炎热。（解析原文：ytowin.com）
+        figures:
+          - id: "图3"
+            image: papers/2011/重庆文综卷/pages/page-2.png
+            note: 赞比西河流域水系分布示意图，见该页
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "7"
+        type: 单项选择题
+        score: 4
+        material_ref: M3
+        stem: 该流域气候干湿季分明，典型树种为适应干旱而形成的显著特征有（ ）
+        options: ["A. 根系不发达", "B. 叶质坚硬，树皮厚", "C. 板状根大，树干长", "D. 叶面宽大，多气孔"]
+        answer: B
+        analysis: 根系不发达、板状根大和叶面宽大都是多雨湿润环境下的植被特征；叶质坚硬、树皮厚是为了减少旱季水分蒸发和防止强光灼伤而形成的特征，符合热带草原气候下典型树种特征。（解析原文：ytowin.com）
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "8"
+        type: 单项选择题
+        score: 4
+        material_ref: M3
+        stem: 赞比西河在维多利亚瀑布以上的河段为河流上游，该河段（ ）
+        options: ["A. 干流流速缓慢", "B. 峡谷险滩广布", "C. 支流短小急促", "D. 补给以冰雪融水为主"]
+        answer: A
+        analysis: 上游河段一般支流少、流量小、流域集水面积小，且从图中可看出上游段主要流经地形平坦的高原地区，流量小、流速慢。（解析原文：ytowin.com）
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "9"
+        type: 单项选择题
+        score: 4
+        material_ref: M3
+        stem: 图中 20°纬线大陆东西两岸景观差异显著，其主要影响因素是（ ）
+        options: ["A. 太阳辐射", "B. 洋流性质", "C. 距海远近", "D. 地形差异"]
+        answer: B
+        analysis: 图中 20°纬线大陆东侧为热带草原、西侧为热带荒漠，主要原因是大陆东岸为莫桑比克暖流、西岸为本格拉寒流，即最终由洋流性质决定两岸景观的不同。（解析原文：ytowin.com）
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "10"
+        type: 单项选择题
+        score: 4
+        material_ref: M4
+        stem: 该地最可能是（ ）
+        options: ["A. 北京", "B. 沈阳", "C. 成都", "D. 海口"]
+        answer: C
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "11"
+        type: 单项选择题
+        score: 4
+        material_ref: M4
+        stem: 该地当天上午太阳高度角达到 36°时，布宜诺斯艾利斯（西四区）的区时约为（ ）
+        options:
+          - "A. 6 月 21 日 9 时"
+          - "B. 6 月 21 日 21 时"
+          - "C. 6 月 22 日 9 时"
+          - "D. 6 月 22 日 21 时"
+        answer: B
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+  - name: 综合题
+    note: 本部分为原卷文综综合题中的地理部分：第 36 题 36 分 + 第 39 题地理小问(3)(4)(5)20 分，共 56 分。
+    questions:
+      - id: "36"
+        type: 综合题
+        score: 36
+        material: |
+          石窟艺术是古代文化中的一朵奇葩，具有极高的艺术价值、历史价值和科学价值。图 6 是云冈石窟所在区域示意图。（原图见试卷，见 page-3.png）
+        stem: 读图 6 并结合所学知识回答问题。
+        figures:
+          - id: "图6"
+            image: papers/2011/重庆文综卷/pages/page-3.png
+            note: 云冈石窟所在区域示意图，见该页
+        sub_questions:
+          - id: "36(1)"
+            type: 简答题
+            score: 6
+            stem: 敦煌石窟、云冈石窟和________石窟并称为我国古代三大石窟，石窟的佛教文化由古印度扩散而来，该文化扩散方式属于________。图 6 标出的旅游资源中属于自然景观的是________。
+            answer: 龙门；迁移；壶口瀑布。
+            analysis: 龙门石窟和敦煌石窟、云冈石窟均为佛教景观，并称为我国古代三大石窟。佛教从古印度传播到我国，距离较长，属于迁移扩散。图中壶口瀑布属于自然旅游景观，云冈石窟和平遥古城属于人文旅游景观。（解析原文：zy.21cnjy.com）
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索多个来源，仅见答案要点与解析，未见含得分点与分值的官方评分细则。
+            verified: true
+
+          - id: "36(2)"
+            type: 简答题
+            score: 18
+            stem: |
+              图 6 中作为我国重要地形区分界线的山脉名称是________，云冈石窟所在地属于________气候区，气温年较差________。（6 分）该石窟开凿于北魏，建在岩层近于水平、较坚硬的砂岩石壁上，历经多次地震，至今仍保存完好。试从岩性、构造、降水量分析石窟保存完好的原因。（12 分）
+            answer: |
+              太行山；温带季风；大。
+              原因：①岩石较坚硬，抗风化、侵蚀能力强；②岩层稳定，抗地质灾害能力强；③降水量较少，流水侵蚀作用弱。
+            analysis: 图示区域中的太行山是我国二、三级阶梯的分界线，是华北平原与黄土高原两大地形区的分界线；云冈石窟所在地属于温带季风气候区，气温年较差较大。石窟保存完好的原因中岩石坚硬、岩层稳定、降水较少，都增强了石窟的保存能力。（解析原文：zy.21cnjy.com）
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索多个来源，仅见答案要点与解析，未见含得分点与分值的官方评分细则。
+            verified: true
+
+          - id: "36(3)"
+            type: 简答题
+            score: 12
+            stem: |
+              大同是我国传统的煤炭工业区。煤炭外运至秦皇岛的铁路干线是线________。（限填图 6 中的一个铁路编号）（2 分）该地大量使用煤炭产生的 SO2 形成酸性物质可能会对石窟造成损害，从减少 SO2 排放以保护石窟的角度提出该工业区的综合整治措施。（10 分）
+            answer: |
+              ③。措施：①调整产业结构，发展新兴工业和第三产业；②调整工业布局，搬迁污染企业，减少局地污染物排放；③发展清洁能源，调整能源消费结构；④发展新技术（清洁生产、清洁燃烧等技术）；⑤回收利用废弃物，提高煤炭综合利用率。
+            analysis: 晋煤外运的铁路干线是大秦铁路（图中③）。要减少 SO2 排放，在工业发展中要从产业结构、产业布局、能源结构、能源利用技术、SO2 回收利用资源化等方面思考。（解析原文：ytowin.com）
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索多个来源，仅见答案要点与解析，未见含得分点与分值的官方评分细则。
+            verified: true
+
+      - id: "39"
+        type: 综合题
+        score: 20
+        material: |
+          东北亚地区的和平与发展符合时代的主题。朝鲜半岛的经济发展是东北亚和平稳定的基础之一。半岛南北差异化的区域发展受到了区域地理要素的影响。图 7 反映了朝鲜半岛的部分地理要素分布状况，表 2 是图 7 所示区域四个代表性城市降水量的年内分配表。
+          表 2：雄基 3~5 月 15.8%、6~9 月 70.5%、10~11 月 11.0%、12~2 月 2.7%、年均降水量 767.8mm；
+          新义州 15.9%、72.9%、7.9%、3.3%、1050.0mm；
+          全州 17.9%、66.9%、7.5%、7.7%、1240.7mm；
+          西归浦 29.5%、52.2%、8.8%、9.5%、1675.7mm。
+          （原图见表，见 page-4.png）
+        stem: 阅读图文材料，完成下列要求（地理部分为第(3)(4)(5)问）。
+        figures:
+          - id: "图7"
+            image: papers/2011/重庆文综卷/pages/page-4.png
+            note: 朝鲜半岛部分地理要素分布图及表2，见该页
+        sub_questions:
+          - id: "39(3)"
+            type: 简答题
+            score: 6
+            stem: 图 7 中松林与浦项相比，发展钢铁工业的资源优势有哪些？
+            answer: ①原料（铁矿石）丰富；②燃料（煤炭）充足；③水资源丰富。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索多个来源，仅见答案要点，未见含得分点与分值的官方评分细则。
+            verified: true
+
+          - id: "39(4)"
+            type: 简答题
+            score: 4
+            stem: 浦项资源贫乏，但钢铁工业发达。根据图 7 并结合所学知识，归纳资源因素与社会经济因素对钢铁工业布局影响的变化。
+            answer: ①资源因素的影响减弱；②（市场、技术等）社会经济因素的影响增强。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索多个来源，仅见答案要点，未见含得分点与分值的官方评分细则。
+            verified: true
+
+          - id: "39(5)"
+            type: 简答题
+            score: 10
+            stem: |
+              表 2 中 6-9 月降水量占全年比重最高的城市是________。（2 分）根据图 7、图 2 并结合所学知识，说明朝鲜半岛降水的总量和时空分布主要特征。（8 分）
+            answer: |
+              新义州。降水总量和时空分布特征：①大部分地区年降水总量丰富；②降水集中在 6~9 月；③夏秋季节降水集中程度由北向南减弱（或夏秋季节降水集中程度由南向北增强）；④降水量自西北向东南增加（或降水量自东南向西北减少）。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索多个来源，仅见答案要点，未见含得分点与分值的官方评分细则。
+            verified: true

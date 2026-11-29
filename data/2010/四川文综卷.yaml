@@ -1,0 +1,352 @@
+meta:
+  year: 2010
+  paper: 四川文综卷
+  region: 四川
+  subject: 地理
+  exam_type: 普通高考
+  total_score: 100
+  source:
+    name: 樊勇地理工作室（2010年四川卷高清解析版）
+    url: http://mp.weixin.qq.com/s?__biz=MzI1MzkxMzc0OA==&mid=2247544537&idx=7&sn=ece072ea44564caeb3ae2649ac4edf85
+    accessed: 2026-11-30
+  completeness: partial
+  notes: |
+    仅收录 2010 年四川卷文科综合中的地理部分：选择题第 1～11 题（11×4=44 分），
+    综合题第 36 题（36 分）与第 39 题地理小问(1)(2)（20 分），地理满分 100 分。
+    题号采用原卷文综地理题号。组卷网 zujuan.xkw.com/18p19712.html 为专题重排版，
+    综合题标为第 12、13 题，本库按原卷采用 36、39 题号。
+    题干、题号、选项、分值、答案经 mp.weixin.qq.com、yeyulingfeng.com、zujuan.xkw.com、
+    lugao.net、wenku.baidu.com、zy.21cnjy.com 等不同域名来源逐题核对一致。
+    综合题各小问在解析版中逐点列出分值（如"①河流夏季以雨水补给为主（2分）"），
+    按二手来源规则标 rubric_status: found，rubric_source 注明二手；非四川省考试院原件。
+    未找到可直接下载的文字版原卷 PDF，故未生成页面图，原图以文字描述随材料保留，figures 留空，
+    completeness 记为 partial。
+
+verification:
+  method: dual_domain
+  status: verified
+  checked_at: 2026-11-30
+  rule: 多个不同注册域名的同名试卷，题干、题号、选项、分值逐题一致，答案相互印证，即判定试卷真实。
+  sources:
+    - domain: mp.weixin.qq.com
+      title: 【地理题库】高考题汇编：2010年四川卷（高清解析版）
+      url: http://mp.weixin.qq.com/s?__biz=MzI1MzkxMzc0OA==&mid=2247544537&idx=7&sn=ece072ea44564caeb3ae2649ac4edf85
+      format: 网页文字版（含答案与解析）
+      used_for: 题干、题号、选项、分值、参考答案、逐点分值、解析
+    - domain: yeyulingfeng.com
+      title: 2010年高考地理试卷（四川）（解析卷）
+      url: https://www.yeyulingfeng.com/wendang/12303.html
+      format: 网页预览文字版
+      used_for: 题干、题号、选项、分值、逐点分值独立复核
+    - domain: zujuan.xkw.com
+      title: 2010年普通高等学校招生全国统一考试文综地理试题（四川卷）
+      url: https://zujuan.xkw.com/18p19712.html
+      format: 网页文字版（专题重排）
+      used_for: 题干、选项内容比对（题号不采）
+    - domain: lugao.net
+      title: 2010高考地理四川卷（泸州高中）
+      url: http://www.lugao.net/article.aspx?id=1818
+      format: 网页文字版
+      used_for: 第 36、39 题题干与答案复核
+    - domain: wenku.baidu.com
+      title: 2010年普通高等学校招生全国统一考试（四川卷）地理
+      url: https://wenku.baidu.com/view/0fd211d2360cba1aa811daae.html
+      format: 网页预览文字版
+      used_for: 选择题题干、答案复核
+  question_text: |
+    逐题一致（按原卷题号）。第 1 题"与四省能源生产结构相关的叙述，正确的是（A.以可再生能源为主 B.清洁能源的比重大 C.不利于减排温室气体 D.有利于降低酸雨危害）"、
+    第 5 题"图中虚线范围内的地貌是（A.风蚀谷 B.冰蚀谷 C.张裂谷 D.断层谷）"、
+    第 8 题"图所示的这类气候条件容易诱发的地理现象是（A.寒潮 B.泥石流 C.凌汛 D.沙尘暴）"
+    在多源中题干、选项与分值完全相同；第 36、39 题材料、小问与逐点分值亦一致。
+  answer_key: 1 C、2 D、3 C、4 B、5 D、6 A、7 B、8 B、9 C、10 A、11 D
+  discrepancies: |
+    lugao.net 第 6 题答案误作 B，但 mp.weixin.qq.com 与 yeyulingfeng.com 解析卷均作 A
+    （解析：根据河流分布可判断花莲溪西侧平缓、东侧陡峻），本库按多数来源与解析采用 A。
+    第 7 题选项 B：zujuan.xkw.com 作"暖流流经，沿岸增温增湿"，mp.weixin.qq.com 与
+    yeyulingfeng.com 作"暖流流经，渔业资源丰富"，本库采用后者。
+    zujuan.xkw.com 为专题重排版，综合题标为第 12、13 题，本库按原卷采用 36、39 题号。
+  rubric_note: |
+    综合题各小问的参考答案在 mp.weixin.qq.com、yeyulingfeng.com、zy.21cnjy.com/658582 中
+    逐点列出分值（如"①河流夏季以雨水补给为主（2分）"），按二手来源规则标 rubric_status: found，
+    rubric_source 注明二手；非四川省考试院官方《试题分析》原件，未找到官方评分细则原件。
+
+sections:
+  - name: 选择题
+    note: 本大题共 11 小题，每小题 4 分，共 44 分。在每题给出的四个选项中，只有一项是最符合题目要求的。
+    materials:
+      M1: |
+        图 1 是 2004 年河北、甘肃、四川、黑龙江四省能源生产结构图。读图回答 1～2 题。（原图见试卷，本库无页面图）
+      M2: |
+        图 2 中各城市的大气最大降温高度（距地面高度），是连续三年中最强的 15 次冷空气影响的统计平均值。读图回答 3～4 题。（原图见试卷，本库无页面图）
+      M3: |
+        图 3 是我国某省（台湾）部分地区水系分布图。读图回答 5～7 题。（原图见试卷，本库无页面图）
+      M4: |
+        图 4 是某地气温、降水、潜水水位（潜水面海拔）年内变化图。读图回答 8～9 题。（原图见试卷，本库无页面图）
+      M5: |
+        图 5 是某日同一经线日出时刻（地方时）随纬度变化图。图内三条曲线，其中一条是正确的。请阅读正确曲线，回答 10～11 题。（原图见试卷，本库无页面图）
+    questions:
+      - id: "1"
+        type: 单项选择题
+        score: 4
+        material_ref: M1
+        stem: 与四省能源生产结构相关的叙述，正确的是（ ）
+        options: ["A. 以可再生能源为主", "B. 清洁能源的比重大", "C. 不利于减排温室气体", "D. 有利于降低酸雨危害"]
+        answer: C
+        analysis: 原煤、原油、天然气都是非可再生资源，A 错；只有水电是清洁能源，比重很小，B 错；矿物燃料燃烧释放大量温室气体，C 对；煤燃烧产生二氧化硫等酸性气体会增加酸雨危害，D 错。（解析原文：mp.weixin.qq.com）
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "2"
+        type: 单项选择题
+        score: 4
+        material_ref: M1
+        stem: 制约①省进一步开发水能的地理条件，正确的是（ ）
+        options: ["A. 水能资源蕴藏量小", "B. 水能资源分布分散", "C. 水能富集地人口分布稀疏", "D. 水能富集地地质条件复杂"]
+        answer: D
+        analysis: 根据能源生产结构判断①为四川，综合比较，四川水能富集地地质条件复杂是制约其进一步开发水能的地理条件。（解析原文：mp.weixin.qq.com）
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "3"
+        type: 单项选择题
+        score: 4
+        material_ref: M2
+        stem: 据图反映的变化趋势，对下列各地最大降温高度的推断，正确的是（ ）
+        options:
+          - "A. 合肥小于南宁"
+          - "B. 株洲大于石家庄"
+          - "C. 辽河平原大于洞庭湖平原"
+          - "D. 长江三角洲小于珠江三角洲"
+        answer: C
+        analysis: 图中显示整体上纬度高的地方最大降温高度偏大；辽河平原在图中可代表的城市是沈阳，洞庭湖平原可借鉴 30°N 附近的长江中下游平原城市，故 C 正确。（解析原文：mp.weixin.qq.com）
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "4"
+        type: 单项选择题
+        score: 4
+        material_ref: M2
+        stem: 形成图示趋势的主要影响因素是（ ）
+        options: ["A. 获得太阳辐射多少", "B. 距冬季风源地远近", "C. 下垫面性质的差异", "D. 对流层厚度的不同"]
+        answer: B
+        analysis: 最大降温高度是连续 3 年中最强的 15 次冷空气影响的平均值，结合其南北变化趋势，主要影响因素是距冬季风源地的远近。（解析原文：mp.weixin.qq.com）
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "5"
+        type: 单项选择题
+        score: 4
+        material_ref: M3
+        stem: 图中虚线范围内的地貌是（ ）
+        options: ["A. 风蚀谷", "B. 冰蚀谷", "C. 张裂谷", "D. 断层谷"]
+        answer: D
+        analysis: 根据图中经纬度可判断该区为台湾，位于亚欧板块和太平洋板块碰撞边界，地壳活跃、地震频繁，虚线范围内地貌属于地震造成的断层谷。（解析原文：mp.weixin.qq.com）
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "6"
+        type: 单项选择题
+        score: 4
+        material_ref: M3
+        stem: 虚线范围内的地势特征，从图中可推测出的是（ ）
+        options:
+          - "A. 花莲溪西侧平缓、东侧陡峻"
+          - "B. 花莲溪西侧陡峻、东侧平缓"
+          - "C. 大富以南，北部高、南部低"
+          - "D. 大富以南，北部低、南部高"
+        answer: A
+        analysis: 根据图中河流的分布可以判断花莲溪西侧平缓、东侧陡峻，因为西侧河流较长、东侧河流短促。（解析原文：mp.weixin.qq.com）
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "7"
+        type: 单项选择题
+        score: 4
+        material_ref: M3
+        stem: 下列关于图示地区的叙述，正确的是（ ）
+        options:
+          - "A. 河流众多，内河航运便利"
+          - "B. 暖流流经，渔业资源丰富"
+          - "C. 海岸平直，建港条件优越"
+          - "D. 地处低纬，利于海盐晒制"
+        answer: B
+        analysis: 台湾河流众多但短促，不便发展内河航运；海岸线曲折，利于建港；处于迎风坡降水多、光照差，不利于晒盐。（解析原文：mp.weixin.qq.com）
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "8"
+        type: 单项选择题
+        score: 4
+        material_ref: M4
+        stem: 图所示的这类气候条件容易诱发的地理现象是（ ）
+        options: ["A. 寒潮", "B. 泥石流", "C. 凌汛", "D. 沙尘暴"]
+        answer: B
+        analysis: 图示气温最低在 0℃以上，不具备凌汛条件，一般少受寒潮影响；降水主要集中在 6—9 月，雨水较充足，少受沙尘影响，最容易诱发的是泥石流。（解析原文：mp.weixin.qq.com）
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "9"
+        type: 单项选择题
+        score: 4
+        material_ref: M4
+        stem: 下列城市所在地域，与图所示的气候类型相同、海拔相近的是（ ）
+        options: ["A. 天津", "B. 昆明", "C. 新奥尔良", "D. 加尔各答"]
+        answer: C
+        analysis: 以温定带，最低温 0℃以上为亚热带气候，锁定昆明和新奥尔良；图示潜水水位在 5 米左右，昆明在云贵高原上，新奥尔良在墨西哥沿岸，潜水水位浅说明是新奥尔良。（解析原文：mp.weixin.qq.com）
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "10"
+        type: 单项选择题
+        score: 4
+        material_ref: M5
+        stem: 若图表示 6 月 22 日状况，则南纬 40°—50°地区的夜长约为（ ）
+        options:
+          - "A. 15 小时～16 小时 20 分"
+          - "B. 17 小时～19 小时 20 分"
+          - "C. 19 小时 20 分～21 小时 20 分"
+          - "D. 22 小时 40 分～23 小时 20 分"
+        answer: A
+        analysis: 图中三条曲线右面一条正确。6 月 22 日北纬 40°—50°昼长约 15 小时～16 小时 20 分，南北半球关于赤道对称，北半球昼长即南半球夜长，故选 A。（解析原文：mp.weixin.qq.com）
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "11"
+        type: 单项选择题
+        score: 4
+        material_ref: M5
+        stem: 若图表示南半球的状况，当北京时间 12 点时，下列四图与之相符的是（原卷为图形选项，见图 6）
+        options: ["A. 图 A", "B. 图 B", "C. 图 C", "D. 图 D"]
+        answer: D
+        analysis: 根据曲线随纬度变化可知此时为北半球冬季；北京时间 12 点时，30°E 为 6 点、150°W 为 18 点，据此判断 D 正确。（解析原文：mp.weixin.qq.com）
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+  - name: 综合题
+    note: 本部分为原卷文综综合题中的地理部分：第 36 题 36 分 + 第 39 题地理小问(1)(2)20 分，共 56 分。
+    questions:
+      - id: "36"
+        type: 综合题
+        score: 36
+        material: |
+          图 10 为我国东北地区某月等温线分布图（含①河流、甲地、乙地），图 11 为中亚地区某区域图（含②河流、丙地），图 12 为水循环模式图。（原图见试卷，本库无页面图）
+        stem: 读以下两幅区域图，完成下列要求。
+        sub_questions:
+          - id: "36(1)"
+            type: 简答题
+            score: 8
+            stem: 图中①河流与②河流补给的差异是：①河流____，②河流____。与①河流域相比，②河流域农业气候资源条件的明显优势是____。
+            answer: ①河流夏季以雨水补给为主；②河流夏季以冰川融水补给为主。优势：光照充足（或太阳辐射强），气温日较差大。
+            analysis: 根据两图经纬度，左图为我国东北地区（①为松花江），右图为中亚地区（②为锡尔河）。②河地处内陆降水少，光照充足、气温日较差大，利于农作物糖分积累。（解析原文：mp.weixin.qq.com）
+            rubric: |
+              (8分)差异：①河流夏季以雨水补给为主(2分)，②河流夏季以冰川融水补给为主(2分)。优势：光照充足（或太阳辐射强）(2分)，气温日较差大(2分)。
+            rubric_source: 二手：樊勇地理工作室《2010年四川卷高清解析版》、yeyulingfeng.com《2010年高考地理试卷（四川）（解析卷）》
+            rubric_status: found
+            verified: true
+
+          - id: "36(2)"
+            type: 简答题
+            score: 10
+            stem: 简述 130°经线以东地区气温分布的显著特点，并运用大气运动的相关知识，解释甲地等温线沿虚线方向弯曲的原因。
+            answer: 气温由东南向西北（或由南向北）递减；单位距离气温差沿海大于内陆（或东南部大于西北部）；低温中心位于图示区域的东北角。甲地位于大兴安岭东侧，冬季风越过大兴安岭下沉（背风坡）增温，气温高于同纬度两侧，致使等温线向北弯曲。
+            analysis: 根据等温线数值变化可看出气温由东南向西北递减；根据等温线疏密可看出单位距离气温差沿海大于内陆；根据闭合等温线位置可看出低温中心在东北角。（解析原文：mp.weixin.qq.com）
+            rubric: |
+              (10分)气温分布特点：气温由东南向西北（或由南向北）递减(2分)，单位距离气温差沿海大于内陆（或东南部大于西北部）(2分)，低温中心位于图示区域的东北角(2分)。等温线弯曲的原因：甲地位于大兴安岭东侧，冬季风越过大兴安岭，下沉（或背风坡）增温(2分)，甲地气温高于同纬度两侧(2分)，致使等温线向北弯曲。
+            rubric_source: 二手：樊勇地理工作室《2010年四川卷高清解析版》、yeyulingfeng.com《2010年高考地理试卷（四川）（解析卷）》
+            rubric_status: found
+            verified: true
+
+          - id: "36(3)"
+            type: 简答题
+            score: 8
+            stem: 分析图中乙地的湿地形成原因，并指出湿地改善和保护生态环境的作用。
+            answer: 形成原因：气温低，地表水蒸发弱；地势低平，排水不畅；冻土阻隔，水分下渗少，地面长期潮湿、积水。作用：调节气候（或调节河、湖水量），保护生物多样性（或保护生态系统）。
+            analysis: 乙地为三江平原，有我国最大的沼泽区。该地纬度高、气温低，地表水蒸发弱；地势低平、排水不畅；冻土阻隔、水分下渗少，致使地表长期积水。湿地具有调节气候、保护水源、保护生物多样性等生态作用。（解析原文：mp.weixin.qq.com）
+            rubric: |
+              (8分)形成原因：气温低，地表水蒸发弱(2分)；地势低平，排水不畅(2分)；冻土阻隔，水分下渗少(2分)。故地面长期潮湿、积水。作用：调节气候（或调节河、湖水量），保护生物多样性（或保护生态系统）(2分)。
+            rubric_source: 二手：樊勇地理工作室《2010年四川卷高清解析版》、yeyulingfeng.com《2010年高考地理试卷（四川）（解析卷）》
+            rubric_status: found
+            verified: true
+
+          - id: "36(4)"
+            type: 简答题
+            score: 6
+            stem: 七月，当你乘坐热气球在丙地上空遨游时，请把可以俯瞰到的主要自然景观描述出来。
+            answer: 平原广阔，地形坦荡；河流纵横，沼泽广布；亚寒带针叶林绵延不断（或狐、熊穿行）。
+            analysis: 丙地地处亚欧大陆内部，纬度较高，多沼泽，地势平坦，分布有广大的亚寒带针叶林。（解析原文：mp.weixin.qq.com）
+            rubric: |
+              (6分)平原广阔，地形坦荡(2分)；河流纵横，沼泽广布(2分)；亚寒带针叶林绵延不断（或狐、熊穿行）(2分)。
+            rubric_source: 二手：樊勇地理工作室《2010年四川卷高清解析版》、yeyulingfeng.com《2010年高考地理试卷（四川）（解析卷）》
+            rubric_status: found
+            verified: true
+
+          - id: "36(5)"
+            type: 简答题
+            score: 4
+            stem: 请在模式图中选择两条路线，画上箭头并注明水循环环节名称，以正确表示丙地区大气与地面之间的水分交换。（原卷需在图 12 模式图上作答，本库无原图）
+            answer: 按原卷模式图画两条路线，箭头与所注水循环环节名称正确即可（如蒸发、降水等）。
+            rubric: |
+              (4分)所画箭头与环节名称注记如下图所示，每画正确一个箭头给1分，注记正确一个给1分。画两个以上箭头者，该题不给分。
+            rubric_source: 二手：樊勇地理工作室《2010年四川卷高清解析版》、yeyulingfeng.com《2010年高考地理试卷（四川）（解析卷）》
+            rubric_status: found
+            verified: true
+
+      - id: "39"
+        type: 综合题
+        score: 20
+        material: |
+          材料一：城市职能是指一个城市在国家和区域中所起的作用。随着社会经济的发展，区位条件的变化，城市的职能是可变的。如著名旅游城市杭州，在历史上曾是南宋的都城（临安）。
+          材料二：南宋时期临安地理位置图（图 16）。（原图见试卷，本库无页面图）
+          材料三：某城市热中心与郊区下午 4 时的气温差表：时间 1 月/4 月/7 月/10 月/全年，气温差(℃) 5.2/6.0/5.4/6.0/5.5。
+        stem: 阅读图文材料，完成下列要求（地理部分为第(1)(2)问）。
+        sub_questions:
+          - id: "39(1)"
+            type: 简答题
+            score: 10
+            stem: 分析杭州历史上成为都城的区位优势，并评价杭州作为现代旅游城市的旅游资源集群状况和铁路交通条件。
+            answer: |
+              都城区位优势：位于太湖平原地区，气候温暖湿润，农业发达；位于京杭运河南端，水运方便，利于对外联系；北部大江天堑，有利于安全防卫。
+              旅游资源集群状况：西湖山水、钱塘江大潮、古运河和现代都市风光，构成了自然与人文和谐的景观群，集群状况好。
+              铁路交通条件：位于沪杭、浙赣铁路交汇处，交通便捷，旅游通达性好。
+            analysis: 杭州作为我国七大古都之一，气候适宜、地形平坦、农业发达、交通便利；拥有西湖、钱塘江大潮，且位于京杭大运河上，旅游资源集群状况好；位于沪杭、浙赣铁路交会处，旅游通达性好。（解析原文：mp.weixin.qq.com）
+            rubric: |
+              (10分)都城的区位优势：位于太湖平原地区，气候温暖湿润，农业发达(2分)；位于京杭运河南端，水运方便，利于对外联系，北部大江（或长江）天堑，有利于安全防卫(2分)。旅游资源集群状况：西湖山水、钱塘江大潮、古运河（或众多的历史文化古迹）和现代都市风光(2分)，构成了自然与人文和谐的景观群，集群状况好(2分)。铁路交通条件：位于沪杭、浙赣铁路交会处，交通便捷，旅游通达性好(2分)。
+            rubric_source: 二手：yeyulingfeng.com《2010年高考地理试卷（四川）（解析卷）》
+            rubric_status: found
+            verified: true
+
+          - id: "39(2)"
+            type: 简答题
+            score: 10
+            stem: 据表中数据，分析该城市城、郊之间污染物迁移的原因与方向，并提出改善城区空气质量、在郊区应采取的有效措施。
+            answer: |
+              原因与方向：城郊气温差产生了城郊之间的热力环流（城市热岛效应），上空污染物由城市向郊区扩散，近地面污染物由郊区流向城市。
+              措施：在郊区布局有大气污染的工业时，应布局在热力环流下沉气流之外的区域；提高郊区绿化率。
+            analysis: 城市比郊区气温高形成热岛，与郊区间形成城乡风；城市气流上升，污染物到达城市上空并向郊区扩散，再随热力环流由郊区流向城市。改善城区空气质量需在郊区把有大气污染的工业布局在热力环流下沉气流之外，并提高郊区绿化率。（解析原文：mp.weixin.qq.com）
+            rubric: |
+              (10分)原因与方向：城、郊气温差产生了城、郊之间的热力环流（或城市热岛效应）(2分)；上空污染物由城市向郊区扩散(2分)，近地面污染物由郊区流向城市(2分)。措施：在郊区布局有大气污染的工业时，应布局在热力环流下沉气流之外的区域(2分)；提高郊区绿化率(2分)。
+            rubric_source: 二手：yeyulingfeng.com《2010年高考地理试卷（四川）（解析卷）》
+            rubric_status: found
+            verified: true

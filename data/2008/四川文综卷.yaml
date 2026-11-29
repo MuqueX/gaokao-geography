@@ -1,0 +1,307 @@
+meta:
+  year: 2008
+  paper: 四川文综卷
+  region: 四川
+  subject: 地理
+  exam_type: 普通高考
+  total_score: 100
+  source:
+    name: 新都网教育频道 2008 四川卷地理部分（主卷，非延考区）
+    url: http://edu.newdu.com/NECE/Tutorship/202306/397450.html
+    accessed: 2026-11-30
+  completeness: full
+  notes: |
+    仅收录 2008 年四川卷（主卷，非延考区）文科综合中的地理部分。该年文综第Ⅰ卷地理题为第 1～11 题，
+    11 题×4 分=44 分；第Ⅱ卷地理题为 36 题（36 分）与 39 题（20 分，选考题），满分 100 分。
+    题号按地理原卷（1～11、36、39）录入。
+    题干、题号、选项经 newdu.com 与 zy.21cnjy.com 逐题核对一致；答案经 doc88.com、新浪博客复核。
+    注意：2008 年另有“四川延考区卷”（题目为低压槽线、野骆驼等），与本卷不同，本文件不收录该卷。
+    综合题参考答案来自 newdu.com 解析版，该版未逐点列分值，故 rubric_status 均记 not_found。
+    原始网页文本见 papers/2008/四川文综卷/。
+
+verification:
+  method: dual_domain
+  status: verified
+  checked_at: 2026-11-30
+  rule: 两个不同注册域名来源的同名试卷，题干、题号、选项逐题一致即判定试卷真实；答案另行多源比对。
+  sources:
+    - domain: newdu.com
+      title: 2008年普通高等学校招生全国统一考试（四川卷）地理部分
+      url: http://edu.newdu.com/NECE/Tutorship/202306/397450.html
+      format: 网页文字版（含答案）
+      used_for: 题干、题号、选项、答案
+    - domain: 21cnjy.com
+      title: 2008年高考试题-文综（四川卷）
+      url: https://zy.21cnjy.com/703816
+      format: 网页文字版（含答案与解析）
+      used_for: 题干、题号、选项比对（1～11 题）、答案复核
+    - domain: doc88.com
+      title: 2008年普通高等学校招生全国统一考试(四川卷)文综--地理试题参考答案
+      url: https://www.doc88.com/p-1116888722029.html
+      format: 网页文字版
+      used_for: 1～11 题答案与 36、39 题答案复核
+  question_text: 逐题一致（newdu.com 与 zy.21cnjy.com，1～11 题题干、题号、选项一致）
+  answer_key: 1 A、2 C、3 D、4 A、5 B、6 D、7 C、8 A、9 C、10 D、11 C
+  discrepancies: |
+    newdu.com 第 1 题 A 项原写作「并半球、气旋」（错别字），zy.21cnjy.com 作「北半球、气旋」，以后者为准。
+    未发现题干、题号、选项的实质冲突。
+  rubric_note: |
+    未检索到四川省考试院官方评分细则原件。newdu.com、doc88.com 解析版仅给出各小问参考答案要点，
+    未逐点列出分值，按规范不得由解析反推细则，故 36、39 题各小问 rubric_status 均记 not_found、rubric 为 null。
+
+sections:
+  - name: 选择题
+    note: 本题共 11 小题，每小题 4 分，共 44 分。在每小题给出的四个选项中，只有一项是最符合题目要求的。
+    materials:
+      M1: 图 1 示意海平面两条闭合等压线。读图 1，回答 1～2 题。
+      M2: 图 2 示意我国北方农牧交错带生产与生态定位。读图 2，回答 3～4 题。
+      M3: 图 3 示意某国城镇人口和乡村人口的变化。读图 3，回答 5～7 题。
+      M4: 图 4 各线示意不同纬度①～⑤地的白昼长度变化。读图 4，回答 8～9 题。
+      M5: 图 5 示意某地区的地貌类型。读图 5，完成 10～11 题。
+    questions:
+      - id: "1"
+        type: 单项选择题
+        score: 4
+        material_ref: M1
+        stem: 若 M 点吹东南风，则该天气系统所处的位置和性质分别为
+        options: ["A. 北半球、气旋", "B. 北半球、反气旋", "C. 南半球、气旋", "D. 南半球、反气旋"]
+        answer: A
+        analysis: M 点吹东南风，可判断为北半球气旋。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "2"
+        type: 单项选择题
+        score: 4
+        material_ref: M1
+        stem: 若该天气系统生成于太平洋海域，则其中心移动的方向通常为 ①南 ②西 ③北 ④东南 ⑤西北
+        options:
+          - "A. ①②③"
+          - "B. ②③④"
+          - "C. ②③⑤"
+          - "D. ③④⑤"
+        answer: C
+        analysis: 北半球气旋生成于太平洋海域（台风），中心通常向西、向北、向西北方向移动。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "3"
+        type: 单项选择题
+        score: 4
+        material_ref: M2
+        stem: 北方农牧交错带农业发展方向是
+        options:
+          - "A. 增大坡耕地面积，提高粮食产量"
+          - "B. 大量开垦荒地，提高人均耕地面积"
+          - "C. 大规模机械化，建成商品粮基地"
+          - "D. 退耕还林（草），发展舍饲养殖"
+        answer: D
+        analysis: 农牧交错带生态脆弱，应退耕还林（草），发展舍饲养殖。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "4"
+        type: 单项选择题
+        score: 4
+        material_ref: M2
+        stem: 北方农牧交错带的生态与生产功能是 ①东部农耕区的生态屏障和畜产品供应基地 ②东部农耕区的生态屏障和重要粮食供应基地 ③西部牧区的水源涵养带和饲草料供应基地 ④西部牧区的水源涵养带和重要粮食供应基地
+        options: ["A. ①③", "B. ②③", "C. ①④", "D. ②④"]
+        answer: A
+        analysis: 该带是东部农耕区的生态屏障和畜产品供应基地，也是西部牧区的水源涵养带和饲草料供应基地。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "5"
+        type: 单项选择题
+        score: 4
+        material_ref: M3
+        stem: 1982 年该国城镇化水平约为
+        options: ["A. 10％", "B. 20％", "C. 30％", "D. 40％"]
+        answer: B
+        analysis: 据图读出 1982 年城镇人口约占总人口的 20%。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "6"
+        type: 单项选择题
+        score: 4
+        material_ref: M3
+        stem: 20 世纪该国城镇人口比重增长最快的时期是
+        options:
+          - "A. 60 年代初期"
+          - "B. 70 年代中期"
+          - "C. 80 年代中期"
+          - "D. 90 年代后期"
+        answer: D
+        analysis: 图中 90 年代后期城镇人口曲线斜率最大，比重增长最快。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "7"
+        type: 单项选择题
+        score: 4
+        material_ref: M3
+        stem: 1961～2007 年，该国城镇化总体趋势表现为
+        options:
+          - "A. 乡村人口持续增加"
+          - "B. 城镇人口缓慢减少"
+          - "C. 进入加速发展阶段"
+          - "D. 进入郊区化阶段"
+        answer: C
+        analysis: 城镇人口上升、乡村人口下降，城镇化进入加速发展阶段。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "8"
+        type: 单项选择题
+        score: 4
+        material_ref: M4
+        stem: 若图中①地位于北半球，则 a 点时刻应为
+        options: ["A. 春分", "B. 夏至", "C. 秋分", "D. 冬至"]
+        answer: A
+        analysis: ①地位于北半球，a 点时各地昼夜平分，为春分日。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "9"
+        type: 单项选择题
+        score: 4
+        material_ref: M4
+        stem: 图 4 五地中
+        options:
+          - "A. ③地纬度高于②地纬度"
+          - "B. ④地位于赤道附近"
+          - "C. ①地、⑤地白昼长度变幅最大"
+          - "D. ②地位于极圈之内"
+        answer: C
+        analysis: ①地、⑤地白昼长度变化幅度最大，纬度最高。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "10"
+        type: 单项选择题
+        score: 4
+        material_ref: M5
+        stem: 适宜发展海水养殖业的地区是
+        options: ["A. ①", "B. ②", "C. ③", "D. ④"]
+        answer: D
+        analysis: ④地为靠近海洋的浅滩，地形平坦、水源充足，适宜海水养殖。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "11"
+        type: 单项选择题
+        score: 4
+        material_ref: M5
+        stem: 若在甲、乙两地新建居民点，则甲地应特别注意防范
+        options: ["A. 地震破坏", "B. 滑坡", "C. 海潮侵袭", "D. 暴雨"]
+        answer: C
+        analysis: 甲地地势较低、离海洋较近，应特别注意防范海潮侵袭。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+  - name: 非选择题
+    note: 第 36 题 36 分、第 39 题 20 分（地理选考题），共 56 分。
+    questions:
+      - id: "36"
+        type: 综合题
+        score: 36
+        stem: |
+          图 7 所示国家人口稠密，经济以传统农牧业为主，森林覆盖率为 29%。完成下列要求。
+        sub_questions:
+          - id: "36(1)"
+            type: 简答题
+            score: 4
+            stem: 简述该国地形、地势特点。
+            answer: （绝大部分为）高山地区（山地），北高南低，地表高差悬殊（山高坡陡）。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            verified: false
+            rubric_note: 来源仅给答案要点，未逐点列分值，检索未得官方细则。
+
+          - id: "36(2)"
+            type: 简答题
+            score: 10
+            stem: 推测该国降水特点及成因。
+            answer: 特点：（除北部高山地区外）年降水丰富，集中于夏（雨）季。成因：夏季西南季风从印度洋带来丰沛水汽，受地形抬升形成丰富降水；冬季受东北季风影响，降水较少。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            verified: false
+            rubric_note: 来源仅给答案要点，未逐点列分值，检索未得官方细则。
+
+          - id: "36(3)"
+            type: 简答题
+            score: 12
+            stem: 分析该国水能资源的开发条件。
+            answer: 山高谷深，河流多，水量大，落差大，水能资源丰富；经济落后，经济投入不足，技术力量缺乏。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            verified: false
+            rubric_note: 来源仅给答案要点，未逐点列分值，检索未得官方细则。
+
+          - id: "36(4)"
+            type: 简答题
+            score: 10
+            stem: 说明该国面临的主要生态环境问题及人为原因。
+            answer: 主要生态环境问题：森林破坏和水土流失。人为原因：人多地少（人均耕地少），经济落后，传统农牧业发展，生活能源需求大，对生态环境压力很大。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            verified: false
+            rubric_note: 来源仅给答案要点，未逐点列分值，检索未得官方细则。
+
+      - id: "39"
+        type: 综合题
+        score: 20
+        stem: |
+          根据相关资料完成下列要求（本卷收录其中的地理选考部分，第 3～4 问，共 20 分）。
+          材料四：田纳西河流域位于美国东南部，气候温暖湿润，山青水秀，森林繁茂。19 世纪后期起，流域内人口激增，
+          开发利用强度加大，致使环境恶化，水旱灾害频发，生产成本不断攀升。1933 年开始，在田纳西河流域管理局的
+          统一协调和严格管理下，实施了以治理田纳西河为核心的流域综合整治和开发，取得了一系列效益。
+        sub_questions:
+          - id: "39(3)"
+            type: 简答题
+            score: 10
+            stem: 分析图 8，说明田纳西河流域早期开发利用对环境的影响。
+            answer: 扩大种植面积、开矿乱开滥采、用木炭炼铜导致森林砍伐、植被破坏，造成水土流失加重；高强度利用耕地导致土地退化；大量排出含 SO2 的废气，不仅污染大气，还会形成酸雨污染土壤和水体，影响生物生长。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            verified: false
+            rubric_note: 来源仅给答案要点，未逐点列分值，检索未得官方细则。
+
+          - id: "39(4)"
+            type: 简答题
+            score: 10
+            stem: 依据资料和图 9 信息，指出对田纳西河治理采取了哪些措施，并说明其效益。
+            answer: 修筑了（多座）水坝、（多处）船闸和港口；取得了防洪、改善通航条件、提高运输能力的效益；实现了对全流域的统一管理和梯级开发。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            verified: false
+            rubric_note: 来源仅给答案要点，未逐点列分值，检索未得官方细则。

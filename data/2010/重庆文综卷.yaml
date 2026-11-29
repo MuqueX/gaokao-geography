@@ -1,0 +1,307 @@
+meta:
+  year: 2010
+  paper: 重庆文综卷
+  region: 重庆
+  subject: 地理
+  exam_type: 普通高考
+  total_score: 100
+  source:
+    name: 樊勇地理工作室（高考题汇编2010重庆卷高清解析版）
+    url: http://mp.weixin.qq.com/s?__biz=MzI1MzkxMzc0OA==&mid=2247544821&idx=6&sn=1b6b31214a7c8426b168aa4564fd597a
+    accessed: 2026-11-30
+  completeness: partial
+  notes: |
+    仅收录 2010 年重庆卷文科综合中的地理部分。该年重庆卷地理结构与近年模板不同：
+    选择题为第 1～11 题（11 题×4 分=44 分，第 12 题起为历史题），
+    综合题为第 36 题（36 分）与第 39 题的地理小问(4)(5)（共 20 分），合计 56 分，地理满分 100 分。
+    题号采用原卷文综地理题号，非网络重排版把政治题算入的 25～35 题号。
+    题干、题号、选项经 mp.weixin.qq.com、zy.21cnjy.com、file.koolearn.com、blog.sina.com.cn
+    四个不同域名逐题核对一致；答案与解析取自 mp.weixin.qq.com 樊勇地理工作室版（非官方）。
+    未找到可直接下载的原卷 PDF 文字版，故未生成页面图，原图中图 1～图 5、图 8～图 10
+    以文字描述随材料保留，figures 字段留空，completeness 记为 partial。
+    综合题各小问均只找到参考答案与解析，未找到含得分点与分值的官方评分细则，标 not_found。
+
+verification:
+  method: dual_domain
+  status: verified
+  checked_at: 2026-11-30
+  rule: 四个不同注册域名的同名试卷，题干、题号、选项、分值逐题一致，答案相互印证，即判定试卷真实。
+  sources:
+    - domain: mp.weixin.qq.com
+      title: 【地理题库】高考题汇编：2010年重庆卷（高清解析版）
+      url: http://mp.weixin.qq.com/s?__biz=MzI1MzkxMzc0OA==&mid=2247544821&idx=6&sn=1b6b31214a7c8426b168aa4564fd597a
+      format: 网页文字版（含答案与解析）
+      used_for: 题干、题号、选项、分值、参考答案、解析
+    - domain: zy.21cnjy.com
+      title: 2010年高考试题-文综（重庆卷）word版无答案
+      url: https://zy.21cnjy.com/704218
+      format: 网页文字版（原卷转录）
+      used_for: 题干、题号、选项、分值独立复核
+    - domain: file.koolearn.com
+      title: 2010年普通高等学校招生全国统一考试（重庆卷）
+      url: http://file.koolearn.com/20150326/14273432814389.doc
+      format: DOC 文档
+      used_for: 题干、题号、选项复核
+    - domain: blog.sina.com.cn
+      title: 2010年高考文综试题解析（重庆卷地理部分）
+      url: https://blog.sina.com.cn/s/blog_62a81d8d0100kgne.html
+      format: 网页文字版
+      used_for: 第 5～10 题答案独立复核
+  question_text: |
+    逐题一致。第 1 题"该地区面临的主要人口问题"、第 3 题"下列朝阳能使室内冬暖夏凉的是（A.南 B.东南 C.北 D.东北）"、
+    第 8 题"图中高速公路隧道穿过（A.向斜谷 B.背斜谷 C.向斜山 D.背斜山）"、第 11 题"该区域海拔最可能位于（A.四川盆地 B.长江下游 C.东北平原 D.黄河下游）"
+    在四源中题干、选项与分值完全相同；综合题 36、39 题材料与小问分值亦一致。
+  answer_key: 1 B、2 B、3 A、4 D、5 A、6 C、7 C、8 D、9 C、10 A、11 D
+  discrepancies: |
+    各来源题干、题号、选项与分值一致，未发现实质冲突。
+    zy.21cnjy.com 转录存在个别 OCR 错字（如"熟语图示人口在生产类型"应为"属于图示人口再生产类型"），
+    按 mp.weixin.qq.com 与 file.koolearn.com 原文订正。
+    www.qingsuyun.com 版把"该地区面临的主要人口问题"漏排，导致题号整体错位，未采用其题号，仅作参考。
+  rubric_note: |
+    已检索 mp.weixin.qq.com、zy.21cnjy.com、blog.sina.com.cn、1010jiajiao.com 等来源，
+    仅见参考答案与解析，未找到含得分点与分值的官方评分细则原文。
+    第 36、39 题各小问一律标 rubric_status: not_found，不以解析或答案冒充评分细则。
+
+sections:
+  - name: 选择题
+    note: 本部分为原卷文综选择题第 1～11 题（地理部分），每题 4 分，共 44 分。第 12 题起为历史题，不属地理。
+    materials:
+      M1: |
+        图 1 是某地区人口数量变化图。读图 1，回答 1～2 题。（原图见试卷，本库无页面图）
+      M2: |
+        图 2 是 30°N 地区几种朝向的窗户每天可能受到太阳直接照射的时间曲线图。读图 2，回答 3～4 题。（原图见试卷，本库无页面图）
+      M3: |
+        图 3 为四位同学分别绘制的某局部海域 8 月表面水温图（单位：℃）。读图 3，回答 5～7 题。（原图见试卷，本库无页面图）
+      M4: |
+        图 4 是某区域地质地貌剖面图。读图 4，回答 8～10 题。（原图见试卷，本库无页面图）
+      M5: |
+        地理学中常用方格网法来研究各种问题。如图 5 中将某区域划分为九个方格，数字"1"、"2"、"3"分别表示农业用地、建设用地、水域，则可能通过这些数据来分析该区域的土地利用状况。根据图 5、表 1，回答 11 题。（原图见试卷，本库无页面图）
+    questions:
+      - id: "1"
+        type: 单项选择题
+        score: 4
+        material_ref: M1
+        stem: 该地区面临的主要人口问题是（ ）
+        options: ["A. 人口素质低", "B. 人口老龄化", "C. 就业压力大", "D. 人口增长快"]
+        answer: B
+        analysis: 从图中可以看出该地区 65 岁以上的老年人口比例较大，存在严重的人口老龄化问题。选 B。（解析原文：mp.weixin.qq.com）
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "2"
+        type: 单项选择题
+        score: 4
+        material_ref: M1
+        stem: 与俄罗斯相比，属于图示人口生产类型的亚洲某国家，突出的资源环境问题是（ ）
+        options: ["A. 大气污染", "B. 能源短缺", "C. 水土流失", "D. 淡水匮乏"]
+        answer: B
+        analysis: 根据图中信息可以判断该地区属于发达国家，在亚洲的发达国家是日本，日本严重缺乏能源。选 B。（解析原文：mp.weixin.qq.com）
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "3"
+        type: 单项选择题
+        score: 4
+        material_ref: M2
+        stem: 该地区住宅窗户的下列朝阳能使室内冬暖夏凉的是（ ）
+        options: ["A. 南", "B. 东南", "C. 北", "D. 东北"]
+        answer: A
+        analysis: 北纬 30°一年之内正午太阳都位于该地南边，所以能使室内冬暖夏凉的只能是南。选 A。（解析原文：mp.weixin.qq.com）
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "4"
+        type: 单项选择题
+        score: 4
+        material_ref: M2
+        stem: 如果该地区住宅窗户朝向西北，室内受到太阳直接照射时间最短的季节，游客可在（ ）
+        options: ["A. 新疆摘葡萄", "B. 浙江采梅子", "C. 江西观桃花", "D. 重庆赏腊梅"]
+        answer: D
+        analysis: 住宅窗户向西北，室内受到太阳直接照射时间最短的季节为冬季，只有 D 选项（重庆赏腊梅）的季节符合。选 D。（解析原文：mp.weixin.qq.com）
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "5"
+        type: 单项选择题
+        score: 4
+        material_ref: M3
+        stem: 四位同学绘制的图中，正确的是（ ）
+        options: ["A. ①", "B. ②", "C. ③", "D. ④"]
+        answer: A
+        analysis: 根据图示经纬度可以判断该地位于美国西海岸，沿岸有加利福尼亚寒流经过，水温线应该向南弯曲，A 选项正确。（解析原文：mp.weixin.qq.com）
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "6"
+        type: 单项选择题
+        score: 4
+        material_ref: M3
+        stem: 当新疆喀什（39°24′N，75°54′E）区时为 6 月 10 日 8:00 时，甲地的景象可能是（ ）
+        options: ["A. 旭日东升", "B. 艳阳当空", "C. 夕阳西下", "D. 夜阑人静"]
+        answer: C
+        analysis: 喀什位于东五区，甲地位于西八区，相差 13 小时，喀什为 6 月 10 日 8 时，甲地为 6 月 9 日 19 时。C 选项正确。（解析原文：mp.weixin.qq.com）
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "7"
+        type: 单项选择题
+        score: 4
+        material_ref: M3
+        stem: 乙地所属气候类型分布范围最广的大洲是（ ）
+        options: ["A. 亚洲", "B. 非洲", "C. 欧洲", "D. 南美洲"]
+        answer: C
+        analysis: 根据乙地的纬度可以知道为温带海洋气候，此气候在欧洲分布范围最广。C 正确。（解析原文：mp.weixin.qq.com）
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "8"
+        type: 单项选择题
+        score: 4
+        material_ref: M4
+        stem: 图中高速公路隧道穿过（ ）
+        options: ["A. 向斜谷", "B. 背斜谷", "C. 向斜山", "D. 背斜山"]
+        answer: D
+        analysis: 从图中高速公路隧道穿过岩石弯曲状况可以看出，岩石向上隆起，为背斜山，选 D。（解析原文：mp.weixin.qq.com）
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "9"
+        type: 单项选择题
+        score: 4
+        material_ref: M4
+        stem: 图中甲地多见石芽、溶洞等地形，推断可知岩层应为（ ）
+        options: ["A. 页岩", "B. 板岩", "C. 石灰岩", "D. 花岗岩"]
+        answer: C
+        analysis: 石芽、溶洞等地形为喀斯特地貌区，喀斯特地貌是石灰岩受到流水侵蚀作用的结果。C 选项正确。（解析原文：mp.weixin.qq.com）
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "10"
+        type: 单项选择题
+        score: 4
+        material_ref: M4
+        stem: 若河流沿岸地区柑橘分布广泛，则图中乙地常见植被类型最可能为（ ）
+        options: ["A. 常绿阔叶林", "B. 落叶阔叶林", "C. 针阔混交林", "D. 针叶林"]
+        answer: A
+        analysis: 河流沿岸地区柑橘分布广泛，可以判断该地位于亚热带地区，所以常见植被类型最可能为常绿阔叶林。选 A。（解析原文：mp.weixin.qq.com）
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "11"
+        type: 单项选择题
+        score: 4
+        material_ref: M5
+        stem: 若通过这种方法获得的该区域海拔（米）如表 1 所示，则此地最可能位于（ ）
+        options: ["A. 四川盆地", "B. 长江下游", "C. 东北平原", "D. 黄河下游"]
+        answer: D
+        analysis: 根据表 1 数据可以看出该区河流的海拔高于两岸，为地上"悬河"，因此可以判断此地位于黄河下游。（解析原文：mp.weixin.qq.com）
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+  - name: 综合题
+    note: 本部分为原卷文综综合题中的地理部分：第 36 题 36 分 + 第 39 题地理小问(4)(5)20 分，共 56 分。
+    questions:
+      - id: "36"
+        type: 综合题
+        score: 36
+        material: |
+          图 8 中甲省为我国重要中药材基地之一。根据图 8 和表 3 资料，结合所学知识，回答下列问题。
+          表 3 2007 年甲省和全国的几项社会经济指标：
+          地区 / ≥6 岁人口中受教育程度在高中及以上人口比重(%) / 有效灌溉面积占耕地面积比重(%) / 中药材播种面积(万公顷) / 加工而成的中成药产量(万吨)
+          甲省 10.92 / 24.98 / 3.68 / 1.37；全国 19.97 / 46.43 / 96.07 / 112.89。
+          （原图见试卷，本库无页面图）
+        stem: 根据图文材料，完成下列要求。
+        sub_questions:
+          - id: "36(1)"
+            type: 简答题
+            score: 18
+            stem: |
+              从地理位置、地形因素分析该省的主要气候特征。（16 分）并指出在此气候条件下中药材资源的突出特征。（2 分）
+            answer: |
+              主要气候特征：纬度位置较低，地跨热带、亚热带，热量丰富；地处我国西南部，夏季风影响大，降水丰沛，干湿季分明，雨热同期；东部高原地形，光热充足，气温年较差小；西部地势高差悬殊，气候垂直分异明显，气候类型多样。
+              中药材资源的突出特征：种类繁多。
+            analysis: |
+              根据图中经纬线和省区轮廓，可以判断出该省为云南。云南南部位于北回归线以南，属于热带，大部分为亚热带，纬度位置较低，热量丰富；地处我国西南部，夏季风影响大，雨热同期；东部属于云贵高原，西部属于横断山区。（解析原文：mp.weixin.qq.com）
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索多个来源，仅见参考答案与解析，未见含得分点与分值的官方评分细则。
+            verified: true
+
+          - id: "36(2)"
+            type: 简答题
+            score: 10
+            stem: 简述 A 地发展中药材加工业的有利社会经济条件。
+            answer: 原材料丰富；土地、劳动力成本低；民族传统方药丰富；靠近国际国内市场；优惠的政策。
+            analysis: 考查工业的区位条件，影响工业的社会经济条件有原材料、土地、劳动力、市场、政策等。（解析原文：mp.weixin.qq.com）
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索多个来源，仅见参考答案与解析，未见含得分点与分值的官方评分细则。
+            verified: true
+
+          - id: "36(3)"
+            type: 简答题
+            score: 8
+            stem: 根据表 3，提出促进该省中药材生产的措施。
+            answer: 发展教育、提高劳动力素质；兴修水利，扩大灌溉面积；调整农业产业结构、扩大中药材播种面积；大力发展中药材加工业，扩大对中药材的需求。
+            analysis: 考查工业改善的措施，包括发展教育（科技）、改善水源条件、调整农业结构、发展中药材加工业等。（解析原文：mp.weixin.qq.com）
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索多个来源，仅见参考答案与解析，未见含得分点与分值的官方评分细则。
+            verified: true
+
+      - id: "39"
+        type: 综合题
+        score: 20
+        material: |
+          孔子学院是以传播中国语言文化为基本任务的非营利性教育。图 9 是 A 国孔子学院（堂）分布图，图 10 是 A 国局部地区河流分布示意图。
+          注：第 39 题(1)(2)(3)(6)(7)问为历史、政治内容，本库仅收录地理小问(4)(5)。（原图见试卷，本库无页面图）
+        stem: 阅读图文材料，完成下列要求（地理部分）。
+        sub_questions:
+          - id: "39(4)"
+            type: 简答题
+            score: 12
+            stem: 图 9 中，孔子学院（堂）集中分布在 A 国的_________地区（2 分），分析形成该分布特点的主要社会经济原因。（10 分）
+            answer: 东南沿海。城市人口集中；教育繁荣；交通便利；经济发达；文化交流需求大。
+            analysis: 根据 A 国所处的经纬度和轮廓，判断为澳大利亚。从图中可以看出孔子学院集中分布在东南沿海。由于澳大利亚的东南沿海城市人口集中、交通便利、经济发达等，促使孔子学院的形成。（解析原文：mp.weixin.qq.com）
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索多个来源，仅见参考答案与解析，未见含得分点与分值的官方评分细则。
+            verified: true
+
+          - id: "39(5)"
+            type: 简答题
+            score: 8
+            stem: A 国孔子学院（堂）拟在图 10 所示区域的某条河流举办活动以弘扬中国文化，概述该区域河流的水文特征。
+            answer: 流量较大，流速较快；水位季节变化大，汛期在夏季；含沙量小；无结冰期。
+            analysis: 澳大利亚著名的河流为墨累河，河流的水文特征主要有流量、汛期、含沙量、有无结冰期等，结合澳大利亚的自然地理特征叙述。（解析原文：mp.weixin.qq.com）
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索多个来源，仅见参考答案与解析，未见含得分点与分值的官方评分细则。
+            verified: true

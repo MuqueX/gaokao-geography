@@ -1,0 +1,359 @@
+meta:
+  year: 2011
+  paper: 四川文综卷
+  region: 四川
+  subject: 地理
+  exam_type: 普通高考
+  total_score: 100
+  source:
+    name: 新都网教育频道 2011 四川卷文科综合地理部分
+    url: https://edu.newdu.com/NECE/Tutorship/202306/397480.html
+    accessed: 2026-11-30
+  completeness: full
+  notes: |
+    仅收录 2011 年四川卷文科综合中的地理部分。该年文综第Ⅰ卷地理题为第 1～11 题，11 题×4 分=44 分；
+    第Ⅱ卷地理题为 36 题（36 分）与 39 题中的地理选考题（第 3～5 问，共 20 分），满分 100 分。
+    题号按地理原卷（1～11、36、39）录入。
+    题干、选项经 newdu.com 与 qingsuyun.com 逐题核对一致；newdu 原文答案行漏列第 7 题，
+    经 zy.21cnjy.com 与 qingsuyun.com 复核为 D。
+    36、39 题中来源逐点列有分值的按二手规则标 found；36(1)(2) 来源未逐点列分值，标 not_found。
+    原始网页文本见 papers/2011/四川文综卷/。
+
+verification:
+  method: dual_domain
+  status: verified
+  checked_at: 2026-11-30
+  rule: 两个不同注册域名来源的同名试卷，题干、题号、选项逐题一致即判定试卷真实；答案另行多源比对。
+  sources:
+    - domain: newdu.com
+      title: 2011年普通高等学校招生全国统一考试（四川卷）文科综合地理部分
+      url: https://edu.newdu.com/NECE/Tutorship/202306/397480.html
+      format: 网页文字版（含答案与解析）
+      used_for: 题干、题号、选项、答案、解析
+    - domain: qingsuyun.com
+      title: 2011年高考文科综合能力(地理部分)(四川卷)
+      url: https://www.qingsuyun.com/lib/d/600120370003000500120278/
+      format: 网页文字版（含答案）
+      used_for: 1～11 题答案逐题比对、第 7 题答案补全
+    - domain: 21cnjy.com
+      title: 2011年高考地理真题汇编05（含四川卷表1题组）
+      url: https://zy.21cnjy.com/839342
+      format: 网页文字版
+      used_for: 第 7 题答案与解析复核
+  question_text: 逐题一致（newdu.com 与 qingsuyun.com，1～11 题题干、题号、选项一致）
+  answer_key: 1 A、2 D、3 C、4 A、5 C、6 C、7 D、8 D、9 B、10 B、11 D
+  discrepancies: |
+    newdu.com 原文在表 1 题组后仅列「答案：8.D 9.B」，漏列第 7 题；经 zy.21cnjy.com/839342 与 qingsuyun.com 复核，
+    第 7 题答案为 D（④——西经 130 度附近），本库据此补全。
+  rubric_note: |
+    未检索到四川省考试院官方评分细则原件。newdu.com 解析版对 36(3)(4)(5)、39(3)(4)(5) 逐点列出分值，
+    按二手来源规则标 found；36(1)(2) 仅给答案要点未列分值，标 not_found。
+
+sections:
+  - name: 选择题
+    note: 本题共 11 小题，每小题 4 分，共 44 分。在每小题给出的四个选项中，只有一项是最符合题目要求的。
+    materials:
+      M1: |
+        图 1 为我国西部某省人口数据统计图。近年全国人口自然增长率为 0.5% 左右。据此回答 1～2 题。
+      M2: |
+        图 2 为某大洲地形剖面示意图。读图回答 3～4 题。
+      M3: |
+        图 3 为我国部分地区地表年蒸发量等值线图。读图回答 5～6 题。
+      M4: |
+        表 1 为四地气温、降水统计资料。读表回答 7～9 题。
+        地点／纬度／1 月气温／7 月气温／1 月降水／7 月降水／全年降水（mm）：
+        ① 23°08′ / 13.3℃ / 28.4℃ / 40.0 / 210.0 / 1614.1；
+        ② 39°48′ / -4.7℃ / 26.0℃ / 2.6 / 196.0 / 682.9；
+        ③ 48°58′ / 3.5℃ / 18.4℃ / 54.3 / 53.6 / 647.4；
+        ④ 54°17′ / 1.8℃ / 13.4℃ / 225.0 / 117.0 / 2399.0。
+      M5: |
+        图 4 为经纬网图。图中 A 点位于南纬 68 度，AB 为晨昏线的一段；此刻，北京处于白昼；
+        近期，C 地日出时刻越来越早。据题设条件回答 10～11 题。
+    questions:
+      - id: "1"
+        type: 单项选择题
+        score: 4
+        material_ref: M1
+        stem: 关于该省人口状况的叙述，正确的是
+        options:
+          - "A. 目前出生率低、死亡率低"
+          - "B. 人口密度十年来大幅减小"
+          - "C. 城市人口比重提高依靠人口自然增长"
+          - "D. 城市人口数量十年来增长 50% 以上"
+        answer: A
+        analysis: 自然增长率由 0.51% 降到 0.23%，属低出生率、低死亡率的现代型。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "2"
+        type: 单项选择题
+        score: 4
+        material_ref: M1
+        stem: 该省十年来常住人口（指实际居住在当地半年以上的人口）数量减少，其主要原因是
+        options:
+          - "A. 人口自然增长率下降"
+          - "B. 水利工程移民增多"
+          - "C. 省级行政区域缩小"
+          - "D. 劳务输出数量增加"
+        answer: D
+        analysis: 该省常住人口减少主要因劳务输出数量增加。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "3"
+        type: 单项选择题
+        score: 4
+        material_ref: M2
+        stem: 下列叙述正确的是
+        options:
+          - "A. 该剖面穿过的地形以山地为主"
+          - "B. 乙地所在国家工业集中分布在该国西部"
+          - "C. 该剖面走向为西北—东南向"
+          - "D. 乙地所在国农业集中分布在该国北部"
+        answer: C
+        analysis: 剖面穿过的地形以高原和平原相间为主，巴西工业集中在东南沿海，剖面走向为西北—东南向。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "4"
+        type: 单项选择题
+        score: 4
+        material_ref: M2
+        stem: 关于甲地与所在大洋对岸（同纬度）的叙述，正确的是
+        options:
+          - "A. 甲地海水的盐度比对岸海域更高"
+          - "B. 甲地上升流比对岸海域更显著"
+          - "C. 甲地大陆沿岸一派油橄榄林风光"
+          - "D. 甲地对岸的沿岸一片草原景观"
+        answer: A
+        analysis: 甲地受巴西暖流影响，盐度比对岸本格拉寒流海域更高；对岸为热带沙漠景观。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "5"
+        type: 单项选择题
+        score: 4
+        material_ref: M3
+        stem: 据图中的等值线，下列判断正确的是
+        options:
+          - "A. 丙地年蒸发量小于 500 毫米"
+          - "B. 图幅南部地区年蒸发量由东向西递减"
+          - "C. 单位距离年蒸发量变化甲地区大于乙地区"
+          - "D. 400 毫米等值线同内、外流区分界线基本一致"
+        answer: C
+        analysis: 甲地区等值线密集、乙地稀疏，单位距离年蒸发量变化甲大于乙。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "6"
+        type: 单项选择题
+        score: 4
+        material_ref: M3
+        stem: 在乙地区土壤中水盐运动表现为淋盐特征的时期，丁区域可出现的地理现象是
+        options:
+          - "A. 油菜花黄蜜蜂忙"
+          - "B. 阴雨绵绵面梅子黄"
+          - "C. 稻田受旱暑骄阳"
+          - "D. 落叶遍地球疯狂"
+        answer: C
+        analysis: 乙地淋盐期为夏季 7～8 月，长江流域受副热带高压控制，稻田受旱。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "7"
+        type: 单项选择题
+        score: 4
+        material_ref: M4
+        stem: 表中四地位置，可能的是
+        options:
+          - "A. ①——澳大利亚大陆东南部"
+          - "B. ②——亚欧大陆桥西端附近"
+          - "C. ③——大兴安岭西侧"
+          - "D. ④——西经 130 度附近"
+        answer: D
+        analysis: ④地冬温 1.8℃、年降水 2399mm，为北美洲西海岸温带海洋性气候（西风受山地抬升形成地形雨），约在西经 130°附近。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "8"
+        type: 单项选择题
+        score: 4
+        material_ref: M4
+        stem: ④地降水特别丰沛的主要原因是
+        options:
+          - "A. 来自海洋的暖湿气流受地形阻挡抬升"
+          - "B. 位于中纬度地区，台风活跃"
+          - "C. 海陆热力差异形成的季风环流显著"
+          - "D. 受暖流影响，大气中水汽含量丰富"
+        answer: D
+        analysis: ④地位于北美洲西海岸，受暖流影响，大气中水汽含量丰富。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "9"
+        type: 单项选择题
+        score: 4
+        material_ref: M4
+        stem: 下列关于②、③两地地理现象的叙述，正确的是
+        options:
+          - "A. 两地冬、夏风向都有明显转换"
+          - "B. 两地自然带均属温带落叶阔叶林带"
+          - "C. ③地较②地更容易发生旱灾"
+          - "D. ②地较③地更适宜多汁牧草生长"
+        answer: B
+        analysis: ②为温带季风气候、③为温带海洋性气候，自然带均属温带落叶阔叶林带；③地更适宜多汁牧草生长。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "10"
+        type: 单项选择题
+        score: 4
+        material_ref: M5
+        stem: 此刻，与北京日期不相同的是
+        options: ["A. 圣保罗", "B. 华盛顿", "C. 开普敦", "D. 莫斯科"]
+        answer: B
+        analysis: 华盛顿约为西五区区时 23 时，不在与北京同一日期的经度范围内。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "11"
+        type: 单项选择题
+        score: 4
+        material_ref: M5
+        stem: 下列推断正确的是
+        options:
+          - "A. 该日，大约在 7 月中旬"
+          - "B. 该日，C 地太阳从东南方向升起"
+          - "C. 该季节，正值尼罗河枯水期"
+          - "D. 该季节，马达加斯加岛白昼比塔斯马尼亚岛长"
+        answer: D
+        analysis: 太阳直射约 22°N，北半球夏季；马达加斯加岛白昼比南半球塔斯马尼亚岛长。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+  - name: 非选择题
+    note: 第 36 题 36 分、第 39 题地理选考部分（第 3～5 问）20 分，共 56 分。
+    questions:
+      - id: "36"
+        type: 综合题
+        score: 36
+        stem: 下图为北半球某区域图（北起中亚，经新疆、青藏高原、横断山区至中南半岛，东部有河西走廊、渭河平原、华北平原等）。读图完成下列要求。
+        sub_questions:
+          - id: "36(1)"
+            type: 简答题
+            score: 6
+            stem: 据图示有关地理要素，结合所学地理知识分析，图幅范围内：①地表高低起伏的总趋势是______；②冬季气温分布的总体特点是______。
+            answer: ①中部高，东南部、西北部低；②东南暖（高），西北寒（低），南北温差大。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            verified: false
+            rubric_note: 来源仅给答案要点，未逐点列分值，检索未得官方细则。
+
+          - id: "36(2)"
+            type: 简答题
+            score: 6
+            stem: 根据环境条件，说明甲盆地内城市间交通联系适宜发展航空运输的理由。
+            answer: 甲盆地（塔里木盆地）内沙漠戈壁广布，建设地面交通不便；盆地面积广大、城市分散，航空运输速度快，适宜长距离运输；盆地内无高大山脉，且多晴天、少云雾，有利于飞机飞行。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            verified: false
+            rubric_note: 来源仅给答案要点，未逐点列分值，检索未得官方细则。
+
+          - id: "36(3)"
+            type: 简答题
+            score: 8
+            stem: 乙城市在国内最大粮食批发市场基础上，建立了国家粮食交易中心。试分析乙城市布局国家粮食交易中心的有利区位条件。
+            answer: 位于华北平原，邻长江中下游平原、近东北平原等粮食主产区，粮食商品来源丰富；位于东部人口密集区，粮食消费量大；地处东西、南北交通枢纽（京广、陇海铁路交会），交通运输便利；是省会，信息、金融、仓储等服务条件好。
+            rubric: |
+              (8分)粮食商品来源丰富(2分);粮食消费量大(2分);交通运输便利(2分);信息、金融、仓储等服务条件好(2分)。
+            rubric_source: 二手：新都网（edu.newdu.com）2011 四川卷解析版
+            rubric_status: found
+            verified: true
+
+          - id: "36(4)"
+            type: 简答题
+            score: 8
+            stem: 用所学地理知识，分析丙地所在的大地形区对我国夏季降水的影响。
+            answer: 青藏高原阻挡东南季风、西南季风深入内陆，使西北内陆地区降水稀少；在青藏高原边缘形成丰富的降水，在青藏高原西北部降水稀少。
+            rubric: |
+              (8分)青藏高原阻挡东南季风、西南季风深入内陆(2分),使西北内陆地区降水稀少(2分);在青藏高原边缘形成丰富的降水(2分),在青藏高原西北部降水稀少(2分)。
+            rubric_source: 二手：新都网（edu.newdu.com）2011 四川卷解析版
+            rubric_status: found
+            verified: true
+
+          - id: "36(5)"
+            type: 简答题
+            score: 8
+            stem: 图幅最南与最北地区农业气候资源差异明显，试比较两地区在发展种植业方面的不同。
+            answer: 最南地区：水田农业，熟制一年两熟或三熟，粮食作物以水稻为主、热带经济作物。最北地区：绿洲农业，熟制一年一熟，粮食作物以小麦为主，经济作物棉花。
+            rubric: |
+              (8分)最南地区:水田农业,熟制一年两熟或三熟(2分),粮食作物水稻为主、热带经济作物(2分)。最北地区:绿洲农业熟制一年一熟(2分),粮食作物小麦为主,经济作物棉花(2分)。
+            rubric_source: 二手：新都网（edu.newdu.com）2011 四川卷解析版
+            rubric_status: found
+            verified: true
+
+      - id: "39"
+        type: 综合题
+        score: 20
+        stem: |
+          读下列材料和图表，回答问题（本卷收录其中的地理选考部分，第 3～5 问，共 20 分）。
+          材料三：燃烧煤、石油、天然气等化石能源产生的废气，影响气候、危及人体健康。
+          据测算，全球可开发风能总量比水能总量大十倍，我国沿海地区也蕴藏着丰富的风能资源。
+          材料四：亚马孙河河口位置（图 13）。
+        sub_questions:
+          - id: "39(3)"
+            type: 简答题
+            score: 6
+            stem: 请在答题卡数码代号的横线上，回答图 12 相应数码框中的内容，显示燃烧化石能源对人体危害的过程，以反映开发新能源的必要性。
+            answer: 二氧化硫、氮氧化物；酸化；呼吸。
+            rubric: |
+              (6分)二氧化硫、氮氧化物(2分),酸化(2分),呼吸(2分)。
+            rubric_source: 二手：新都网（edu.newdu.com）2011 四川卷解析版
+            rubric_status: found
+            verified: true
+
+          - id: "39(4)"
+            type: 简答题
+            score: 6
+            stem: 许多大河河口地区有丰富的潮汐能资源。据材料四，分析亚马孙河河口潮汐潮位高的原因。
+            answer: 河口为三角洲或喇叭形，潮水涌入由宽变窄，潮位被推高；河口受东北信风影响，风助潮势；河流年径流量大，入海口河水逆潮流顶托抬高潮位。
+            rubric: |
+              (6分)河口为三角洲或喇叭形潮水涌入由宽变窄,潮位被推高(2分);河口受东北信风的影响,信风顺潮流方向推高潮位(或风助潮势)(2分);该河流年径流量大,入海口河水逆潮流顶托抬高潮位(2分)。
+            rubric_source: 二手：新都网（edu.newdu.com）2011 四川卷解析版
+            rubric_status: found
+            verified: true
+
+          - id: "39(5)"
+            type: 简答题
+            score: 8
+            stem: 简述我国东南沿海地区风能资源丰富的自然条件。
+            answer: 亚欧大陆与太平洋之间的热力差异显著，冬夏季风交替影响；纬度低，热带气旋频繁；滨海地区昼夜海陆热力差异形成海陆风；下垫面平坦，摩擦力小，对风力削弱作用小。
+            rubric: |
+              (8分)亚欧大陆与太平洋之间的热力差异显著,冬夏季风交替影响(2分);纬度低,热带气旋频繁(2分);滨海地区昼夜海陆热力差异形成海陆风(2分);下垫面平坦,阻力(摩擦力)小(2分),对风力削弱作用小因此风能资源丰富。
+            rubric_source: 二手：新都网（edu.newdu.com）2011 四川卷解析版
+            rubric_status: found
+            verified: true

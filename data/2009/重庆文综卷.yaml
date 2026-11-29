@@ -1,0 +1,312 @@
+meta:
+  year: 2009
+  paper: 重庆文综卷
+  region: 重庆
+  subject: 地理
+  exam_type: 普通高考
+  total_score: 100
+  source:
+    name: 二一教育（21世纪教育网）
+    url: https://zy.21cnjy.com/702089
+    accessed: 2026-11-30
+  completeness: partial
+  notes: |
+    仅收录 2009 年重庆卷文科综合中的地理部分。按原卷文综题号：选择题第 1～11 题（每题 4 分，共 44 分）；
+    综合题第 36 题（36 分）与第 39 题中属地理的 (4)(5)(6) 小问（8+6+6=20 分），共 56 分，满分 100 分。
+    第 39 题在文综原卷为 60 分（(1)(2)(3) 属其他学科），本库只收录其地理部分。
+    题干、题号、选项、答案经 zy.21cnjy.com、renrendoc.com、qingsuyun.com 三个不同域名逐题核对一致。
+    未找到可直接下载的原卷 PDF，故未生成页面图；图中信息以文字随材料保留，figures 留空。
+    综合题各小问仅见参考答案与解析，未见含得分点与分值的官方评分细则，一律标 not_found。
+
+verification:
+  method: dual_domain
+  status: verified
+  checked_at: 2026-11-30
+  rule: 三个不同注册域名的同名试卷文本，题干、题号、选项、分值逐题一致，答案相互印证，即判定试卷真实。
+  sources:
+    - domain: zy.21cnjy.com
+      title: 2009普通高等学校招生全国统一考试文综（重庆卷）（全国卷I）解析版
+      url: https://zy.21cnjy.com/702089
+      format: 网页文本（curl 500，WebFetch 渲染成功）
+      used_for: 题干、题号、选项、分值、参考答案与解析（主源）
+    - domain: renrendoc.com
+      title: 2009年高考文综（重庆市）地理部分及答案
+      url: https://m.renrendoc.com/paper/309851274.html
+      format: 网页文本
+      used_for: 题干比对、综合题 36(4) 答案、分值结构
+    - domain: qingsuyun.com
+      title: 2009年普通高等学校招生全国统一考试(重庆卷)文科综合能力测试试题卷
+      url: https://www.qingsuyun.com/lib/d/600120370003000500060075/
+      format: 网页文本
+      used_for: 第 1～11 题答案独立复核
+  question_text: |
+    逐题一致。第 1～2 题地球公转轨道图、第 3～5 题气温降水图、第 6～7 题旅游景观图、
+    第 8～9 题城镇用地规划图、第 10～11 题盆地地形剖面图，三源题干、选项、题号、答案完全相同；
+    综合题 36（36 分）与 39(4)(5)(6)（8+6+6=20 分）的小问与分值一致。
+  answer_key: 1 B、2 C、3 B、4 A、5 A、6 B、7 C、8 D、9 A、10 C、11 D
+  discrepancies: |
+    1. 第 1 题：zy.21cnjy.com、qingsuyun.com 及 dili.chazidian.com、zy.21cnjy.com/650175 的教学解析均为 B
+       （甲位于近日点，至乙期间太阳直射点北移，重庆正午太阳高度逐渐增大）；
+       renrendoc.com（及 book118.com）的"参考答案"栏写 D，但同页解析结论为"逐渐增大"（即 B），
+       判定为录入错误，按 B 收录。
+    2. 36 题第 (4) 小问答案：21cnjy 原文为空缺，据 renrendoc.com 补入"甲区域市场需求更大、劳动力丰富；
+       乙区域工业高度发达、劳动力素质高"。
+    3. 第 39 题在文综原卷为 60 分，renrendoc.com 标"共 2 题、56 分"的地理部分只含 36 题与 39 题地理小问。
+  rubric_note: |
+    已检索 zy.21cnjy.com、renrendoc.com、qingsuyun.com 等来源，仅见参考答案与解析，
+    未找到含得分点与分值的官方评分细则原文。综合题 36、39 各小问一律标 rubric_status: not_found。
+
+sections:
+  - name: 选择题
+    note: 本大题为文综第一部分选择题中的地理部分，共 11 小题，每小题 4 分，共 44 分。
+    materials:
+      M1: |
+        图 1 为地球公转轨道示意图，标注甲、乙两处位置（甲位于近日点附近）。读图回答 1～2 题。（原图见试卷，本库无页面图）
+      M2: |
+        图 2 为甲、乙两地气温曲线与降水量柱状图：甲地月均温均在 15℃ 以上、降水季节分配不均，属南半球热带草原气候；乙地最冷月气温在 0℃ 以上、终年湿润多雨，属温带海洋性气候。读图回答 3～5 题。（原图见试卷，本库无页面图）
+      M3: |
+        图 3 中，甲、乙两处景观所在地是我国著名旅游胜地（甲为云南路南石林景观，乙为岩石地貌景观）。读图回答 6～7 题。（原图见试卷，本库无页面图）
+      M4: |
+        图 4 是某城镇用地布局规划方案示意图，图中标有旧城、居住区、工业区、防护带、铁路、河流与低山丘陵。读图回答 8～9 题。（原图见试卷，本库无页面图）
+      M5: |
+        图 5 是我国某盆地的局部地形剖面示意图，沿剖面由山地至沙漠依次标注①、②、③、④四个地带（②为砂、④为粉砂、③为粘土）。读图回答 10～11 题。（原图见试卷，本库无页面图）
+    questions:
+      - id: "1"
+        type: 单项选择题
+        score: 4
+        material_ref: M1
+        stem: 地球从甲运行到乙期间，重庆的正午太阳高度（ ）
+        options: ["A. 逐渐减小", "B. 逐渐增大", "C. 先减小后增大", "D. 先增大后减小"]
+        answer: B
+        analysis: 甲处位于近日点附近（1 月初），从甲运行到乙期间太阳直射点逐渐北移，重庆的正午太阳高度逐渐增大。（解析原文：zy.21cnjy.com）
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "2"
+        type: 单项选择题
+        score: 4
+        material_ref: M1
+        stem: 当地球在甲位置时（ ）
+        options: ["A. 黄河流域进入汛期", "B. 南极昆仑站正值极夜", "C. 三峡水库处于蓄清期", "D. 潘帕斯草原处于枯黄期"]
+        answer: C
+        analysis: 甲为近日点、北半球冬季：黄河流域为枯水期，南极昆仑站正值极昼，潘帕斯草原草木茂盛；三峡水库冬季处于"蓄清"期。（解析原文：zy.21cnjy.com）
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "3"
+        type: 单项选择题
+        score: 4
+        material_ref: M2
+        stem: 下列地区气候类型与甲地相同的是（ ）
+        options: ["A. 德干高原", "B. 巴西高原", "C. 黄土高原", "D. 伊朗高原"]
+        answer: B
+        analysis: 甲地全年高温、降水季节分配不均，且 5—9 月少雨、10 月至次年 4 月多雨，为南半球热带草原气候，对应巴西高原。（解析原文：renrendoc.com）
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "4"
+        type: 单项选择题
+        score: 4
+        material_ref: M2
+        stem: 乙气候类型区的地带性土壤是（ ）
+        options: ["A. 棕壤", "B. 黑土", "C. 黄壤", "D. 红壤"]
+        answer: A
+        analysis: 乙地终年湿润多雨、最冷月气温在 0℃ 以上，属温带海洋性气候，其典型土壤为棕壤。（解析原文：renrendoc.com）
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "5"
+        type: 单项选择题
+        score: 4
+        material_ref: M2
+        stem: 甲、乙两地可能种植的主要经济作物分别是（ ）
+        options: ["A. 咖啡、甜菜", "B. 花生、咖啡", "C. 甜菜、亚麻", "D. 亚麻、花生"]
+        answer: A
+        analysis: 咖啡属热带经济作物，适宜甲地；甜菜属温带作物，适宜乙地。（解析原文：renrendoc.com）
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "6"
+        type: 单项选择题
+        score: 4
+        material_ref: M3
+        stem: 游客在甲景观地可普遍观赏到（ ）
+        options: ["A. 奇松、云海", "B. 石林、石芽", "C. 椰林、孤峰", "D. 森林、冰川"]
+        answer: B
+        analysis: 甲为云南路南石林，属喀斯特地貌，可观赏石林、石芽。（解析原文：renrendoc.com）
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "7"
+        type: 单项选择题
+        score: 4
+        material_ref: M3
+        stem: 两地地貌形成主导外力作用与岩石组合正确的是（ ）
+        options:
+          - A. 甲——物理风化-风力侵蚀-砂岩
+          - B. 乙——物理风化-风力侵蚀-砂岩
+          - C. 甲——化学风化-流水侵蚀-石灰岩
+          - D. 乙——化学风化-流水侵蚀-石灰岩
+        answer: C
+        analysis: 甲地为云南路南石林，属喀斯特地貌，由流水对石灰岩的溶蚀与冲刷形成。（解析原文：renrendoc.com）
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "8"
+        type: 单项选择题
+        score: 4
+        material_ref: M4
+        stem: 该方案突出优点是规划中的（ ）
+        options:
+          - A. 居住区紧靠旧城、临近铁路
+          - B. 居住区环境好、建筑工程量小
+          - C. 工业区靠近水源、铁路交通方便
+          - D. 工业区地势平坦、位于主导风下风向
+        answer: D
+        analysis: 工业区位于地势平坦处、主导风向下风向，与居住区之间有防护带隔开；居住区建筑工程量变大，工业区远离铁路。（解析原文：renrendoc.com）
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "9"
+        type: 单项选择题
+        score: 4
+        material_ref: M4
+        stem: 适合布局在防护带的是（ ）
+        options: ["A. 停车场、日用品仓库", "B. 幼儿园、日用品仓库", "C. 幼儿园、医院", "D. 医院、停车场"]
+        answer: A
+        analysis: 卫生防护带内可布置少数人使用、非长期停留的建筑，如停车场、仓库等，不宜布局幼儿园、医院。（解析原文：zy.21cnjy.com）
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "10"
+        type: 单项选择题
+        score: 4
+        material_ref: M5
+        stem: 最适合形成天然绿洲的地带是（ ）
+        options: ["A. ①", "B. ②", "C. ③", "D. ④"]
+        answer: C
+        analysis: ②④处颗粒较粗、地表径流下渗严重；③处为颗粒较细的粘土，地表水分较充足，利于绿洲形成。（解析原文：renrendoc.com）
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "11"
+        type: 单项选择题
+        score: 4
+        material_ref: M5
+        stem: 该区域河流水文特征是（ ）
+        options: ["A. 夏季流量小", "B. 补给以降水为主", "C. 水量向下游增大", "D. 径流年际变化小"]
+        answer: D
+        analysis: 该区河流以高山冰雪融水补给为主，夏季流量大，季节变化大；流量主要取决于气温，年际变化小；中上游大量用水使下游水量减少。（解析原文：renrendoc.com）
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+  - name: 综合题
+    note: 本大题收录文综原卷第 36 题（36 分）与第 39 题中属地理的 (4)(5)(6) 小问（共 20 分），合计 56 分。
+    questions:
+      - id: "36"
+        type: 综合题
+        score: 36
+        material: |
+          图 8 和图 9 是某两国跨流域调水工程局部示意图，图 9 中饼图是 C 城市的工业结构图，A、B 是两个水资源调入区代表性城市。表 2 为 A、B 两城市多年月均温。（原图见试卷，本库无页面图）
+        stem: 读图表，回答下列问题。
+        sub_questions:
+          - id: "36(1)"
+            type: 简答题
+            score: 4
+            stem: 与 A 相比，B 的气温有何特点？
+            answer: 年均温高；年较差小。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索多来源，仅见参考答案，未见含得分点与分值的官方评分细则。
+            verified: true
+          - id: "36(2)"
+            type: 简答题
+            score: 12
+            stem: 分析图中的两个水资源调入区缺水自然原因的异同点。
+            answer: 共同点：年降水总量较少；降水季节分配不均。不同点：图 8 调入区春季升温快，蒸发强烈；春季降水少；降水年际变化大。图 9 调入区夏季降水少；地处背风坡，加剧干旱。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索多来源，仅见参考答案，未见含得分点与分值的官方评分细则。
+            verified: true
+          - id: "36(3)"
+            type: 简答题
+            score: 4
+            stem: 甲区域是玉米和______（粮食作物）生产基地，乙区域是以生产______和蔬菜为主的农业专业化地带。
+            answer: 小麦；水果。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索多来源，仅见参考答案，未见含得分点与分值的官方评分细则。
+            verified: true
+          - id: "36(4)"
+            type: 简答题
+            score: 8
+            stem: 从经济、劳动力因素分析甲、乙两区域作为农产品商品基地不同的有利条件。
+            answer: 甲区域：市场需求更大，劳动力丰富。乙区域：工业高度发达，劳动力素质高。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 21cnjy 答案栏为空，据 renrendoc.com 参考答案补入；未见含得分点与分值的官方评分细则。
+            verified: false
+          - id: "36(5)"
+            type: 简答题
+            score: 8
+            stem: 根据图 9 分析 C 城市最大工业部门发展的有利条件。
+            answer: ①靠近能源、原材料基地；②工业协作条件好；③科技力量雄厚；④海运发达。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索多来源，仅见参考答案，未见含得分点与分值的官方评分细则。
+            verified: true
+      - id: "39"
+        type: 综合题
+        score: 20
+        note: 原卷文综第 39 题共 60 分；(1)(2)(3) 属其他学科，本库仅收录地理部分 (4)(5)(6)，共 20 分。
+        material: |
+          图 10 是全球风电装机容量和发电成本变化图，图 11 是某区域风能资源分布图（甲地位于内陆、乙地位于盆地）。（原图见试卷，本库无页面图）
+        stem: 读图和材料，回答问题（仅收录原卷地理小问）。
+        sub_questions:
+          - id: "39(4)"
+            type: 简答题
+            score: 8
+            stem: 进入 21 世纪，世界各国更加重视新能源的开发和利用。结合图 10 说明全球风电装机容量的变化特点，并从矿物能源供需状况、技术和环境因素分析其主要原因。
+            answer: 变化特点：快速增长。主要原因：①矿物能源逐渐枯竭，能源需求增大，供需矛盾加剧；②技术进步使发电成本下降；③开发风能资源，减轻环境污染和破坏。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索多来源，仅见参考答案，未见含得分点与分值的官方评分细则。
+            verified: true
+          - id: "39(5)"
+            type: 简答题
+            score: 6
+            stem: 从自然和市场条件分析甲地建设风力发电基地的不利因素。
+            answer: ①夏季风力相对较小；②易受冰冻、雪灾、沙尘暴等气象灾害影响；③远离消费市场，输电距离远。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索多来源，仅见参考答案，未见含得分点与分值的官方评分细则。
+            verified: true
+          - id: "39(6)"
+            type: 简答题
+            score: 6
+            stem: 分析乙地风能资源贫乏的原因。该地正在开发的可再生常规能源是什么？
+            answer: 原因：①离冬季风源地远；②受盆周山地及高原影响，风力减弱。可再生常规能源：水能。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索多来源，仅见参考答案，未见含得分点与分值的官方评分细则。
+            verified: true

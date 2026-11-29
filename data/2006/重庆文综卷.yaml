@@ -1,0 +1,314 @@
+meta:
+  year: 2006
+  paper: 重庆文综卷
+  region: 重庆
+  subject: 地理
+  exam_type: 普通高考
+  total_score: 100
+  source:
+    name: 二一教育（2006年重庆卷文综真题）
+    url: https://zy.21cnjy.com/703901
+    accessed: 2026-11-30
+  completeness: partial
+  notes: |
+    2006 年为重庆文综自主命题首年。仅收录该卷文科综合中的地理部分：
+    选择题第 1～11 题（11×4=44 分），综合题第 36 题（36 分）与第 39 题地理小问(1)(2)（20 分），地理满分 100 分。
+    题号采用原卷文综地理题号，非网络重排版把政治题算入的 25～35 题号。
+    题干、题号、选项、分值、答案以 zy.21cnjy.com 原卷转录为准，
+    经 yeyulingfeng.com、doc88.com、max.book118.com、sjds.net、1010jiajiao.com 等不同域名来源逐题核对一致。
+    未找到可直接下载的文字版原卷 PDF，故未生成页面图，原图以文字描述随材料保留，figures 留空，
+    completeness 记为 partial。综合题各小问仅找到答案要点，未找到含得分点与分值的官方评分细则，标 not_found。
+
+verification:
+  method: dual_domain
+  status: verified
+  checked_at: 2026-11-30
+  rule: 多个不同注册域名的同名试卷，题干、题号、选项、分值逐题一致，答案相互印证，即判定试卷真实。
+  sources:
+    - domain: zy.21cnjy.com
+      title: 2006年高考试题-文综(重庆卷)
+      url: https://zy.21cnjy.com/703901
+      format: 网页文字版（含答案）
+      used_for: 题干、题号、选项、分值、参考答案
+    - domain: yeyulingfeng.com
+      title: 2006年重庆高考文综真题及答案（PDF 预览）
+      url: https://www.yeyulingfeng.com/wendang/281397.html
+      format: 网页预览文字版
+      used_for: 题干、题号、选项、答案独立复核
+    - domain: doc88.com
+      title: 2006年高考文科综合能力测试地理部分试题全解全析(重庆卷)
+      url: https://www.doc88.com/p-357263131105.html
+      format: 网页预览文字版
+      used_for: 第 1～3 题题干、答案与解析复核
+    - domain: sjds.net
+      title: 打卡真题|黄河中下游地区(Day 139)——2006年重庆卷综合题
+      url: https://sjds.net/761992.html
+      format: 网页文字版
+      used_for: 第 39 题题干、答案独立复核
+  question_text: |
+    逐题一致。第 1 题"此时北京时间为（A.4月18日1时50分 B.4月18日18时50分 C.4月19日1时50分 D.4月19日2时50分）"、
+    第 4 题"甲图中能反映气温受地势影响较大的曲线是（A.① B.② C.③ D.④）"、
+    第 7 题"甲大陆北端地处两大板块交界地带，这两大板块是（A.亚欧板块、非洲板块 B.亚欧板块、印度洋板块 C.美洲板块、非洲板块 D.美洲板块、印度洋板块）"、
+    第 36 题 A、B 高原比较材料与各小问分值在多源中完全一致。
+  answer_key: 1 C、2 A、3 B、4 C、5 C、6 D、7 A、8 C、9 A、10 D、11 B
+  discrepancies: |
+    各来源题干、题号、选项与分值一致，未发现实质冲突。
+    第 36 题(3)答案中"煤、铁、锰资源"在部分 OCR 转录中误作"煤、铁、猛资源"，本库按化学元素名订正为"锰"。
+    yeyulingfeng.com 该卷 PDF 共 10 页，正文题干与本库一致（含文综政治、历史部分，本库仅取地理部分）。
+  rubric_note: |
+    已检索 zy.21cnjy.com、yeyulingfeng.com、doc88.com、docin.com、1010jiajiao.com 等来源，
+    仅见参考答案、解析与试题点评，未找到含得分点与分值的官方评分细则原文。
+    第 36、39 题各小问一律标 rubric_status: not_found，不以解析或答案冒充评分细则。
+
+sections:
+  - name: 选择题
+    note: 本大题共 11 小题，每小题 4 分，共 44 分。在每题给出的四个选项中，只有一项是最符合题目要求的。
+    materials:
+      M1: |
+        国家主席胡锦涛于当地时间 2006 年 4 月 18 日 10 时 50 分左右（以 10 时 50 分计）到达西雅图（西八区。当地采用夏令时，即比区时提早 1 小时的时间），开始了为期 12 天的对美国等国的国事访问。据此回答 1～3 题。
+      M2: |
+        图 1 是乌鲁木齐（43°47′N）、拉萨（29°40′N）、重庆（29°31′N）和海口（20°02′N）四城市的气温、日照年变化曲线图。读图回答 4～6 题。（原图见试卷，本库无页面图）
+      M3: |
+        图 2 中数码①－⑦代表陆地自然带，"干"、"湿"表示水分状况。读图回答 7～9 题。（原图见试卷，本库无页面图）
+      M4: |
+        图 3 为三个区域的人口统计图。读图回答 10～11 题。（原图见试卷，本库无页面图）
+    questions:
+      - id: "1"
+        type: 单项选择题
+        score: 4
+        material_ref: M1
+        stem: 此时北京时间为（ ）
+        options: ["A. 4 月 18 日 1 时 50 分", "B. 4 月 18 日 18 时 50 分", "C. 4 月 19 日 1 时 50 分", "D. 4 月 19 日 2 时 50 分"]
+        answer: C
+        analysis: 西雅图位于西八区并采用夏令时，当地 10 时 50 分减 1 小时即西八区区时 4 月 18 日 9 时 50 分；北京位于东八区，比西八区早 16 小时，即 4 月 19 日 1 时 50 分。（解析原文：doc88.com）
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "2"
+        type: 单项选择题
+        score: 4
+        material_ref: M1
+        stem: 此时在赤道上，属于东半球并与西雅图在同一日期的白昼范围是（ ）
+        options:
+          - "A. 20°W 向东到 2°30′E"
+          - "B. 20°W 向东到 92°30′E"
+          - "C. 2°30′E 向东到 92°30′E"
+          - "D. 92°30′E 向东到 160°E"
+        answer: A
+        analysis: 东半球为 20°W 向东到 160°E。此时北京时间 1:50，0 时经线在 92°30′E，其以西与西雅图同为 18 日；赤道上 6 时才日出为白昼，2°30′E 到 92°30′E 仍为黑夜，故符合题意的范围是 20°W 向东到 2°30′E。（解析原文：doc88.com）
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "3"
+        type: 单项选择题
+        score: 4
+        material_ref: M1
+        stem: 访问期间（ ）
+        options:
+          - "A. 曾母暗沙正午日影为长—短—长变化"
+          - "B. 高雄正午日影由长变短"
+          - "C. 夏威夷正午日影为长—短—长变化"
+          - "D. 西雅图正午日影由短变长"
+        answer: B
+        analysis: 访问期间太阳直射点在北半球且向北运动，太阳直射点以北正午日影都由长变短，高雄在北回归线附近，此时在太阳直射点以北，所以 B 正确。（解析原文：doc88.com）
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "4"
+        type: 单项选择题
+        score: 4
+        material_ref: M2
+        stem: 甲图中能反映气温受地势影响较大的曲线是（ ）
+        options: ["A. ①", "B. ②", "C. ③", "D. ④"]
+        answer: C
+        analysis: 四地纬度由低到高为海口、重庆、拉萨、乌鲁木齐。1 月④温度最低为乌鲁木齐，①最高为海口；重庆与拉萨纬度相近，但拉萨海拔高，1 月温度更低，故③代表拉萨，气温受地势影响较大。选 C。（解析原文：1010jiajiao.com）
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "5"
+        type: 单项选择题
+        score: 4
+        material_ref: M2
+        stem: 乙图中代表重庆、拉萨日照年变化的曲线是（ ）
+        options: ["A. Ⅱ、Ⅰ", "B. Ⅱ、Ⅲ", "C. Ⅳ、Ⅰ", "D. Ⅳ、Ⅲ"]
+        answer: C
+        analysis: 重庆降水较多、有雾城之称，日照时数最小，对应Ⅳ；拉萨有日光城之称，日照时数较多，对应Ⅰ。选 C。（解析原文：1010jiajiao.com）
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "6"
+        type: 单项选择题
+        score: 4
+        material_ref: M2
+        stem: 四城市中气温曲线与日照曲线组合正确的是（ ）
+        options: ["A. ①－Ⅲ", "B. ②－Ⅱ", "C. ③－Ⅳ", "D. ④－Ⅲ"]
+        answer: D
+        analysis: 乌鲁木齐在甲图中对应④，在乙图中对应Ⅲ（纬度高、夏季白昼长、晴天多，日照时数长），故④－Ⅲ组合正确。选 D。（解析原文：1010jiajiao.com）
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "7"
+        type: 单项选择题
+        score: 4
+        material_ref: M3
+        stem: 甲大陆北端地处两大板块交界地带，这两大板块是（ ）
+        options:
+          - "A. 亚欧板块、非洲板块"
+          - "B. 亚欧板块、印度洋板块"
+          - "C. 美洲板块、非洲板块"
+          - "D. 美洲板块、印度洋板块"
+        answer: A
+        analysis: 沿某经线甲大陆自然带以①为中心南北对称分布，可判断甲为非洲大陆，其北端为亚欧板块与非洲板块交界。选 A。（解析原文：1010jiajiao.com）
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "8"
+        type: 单项选择题
+        score: 4
+        material_ref: M3
+        stem: 两大陆陆地自然带类型相同的是（ ）
+        options: ["A. ①与⑤", "B. ①与⑥", "C. ③与⑤", "D. ③与⑥"]
+        answer: C
+        analysis: 甲大陆为非洲，①为热带雨林带、③为热带荒漠带；乙大陆为澳大利亚，⑤气候干旱，与甲大陆③同为热带荒漠带。选 C。（解析原文：1010jiajiao.com）
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "9"
+        type: 单项选择题
+        score: 4
+        material_ref: M3
+        stem: 与①所处纬度相当的表层海域相对于⑦东侧表层海域（ ）
+        options: ["A. 温度高、盐度低", "B. 温度高、盐度高", "C. 温度低、盐度高", "D. 温度低、盐度低"]
+        answer: A
+        analysis: 乙大陆为澳大利亚，⑦东侧为副热带海区，与①相比温度低、盐度高，故①比⑦温度高、盐度低。选 A。（解析原文：1010jiajiao.com）
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "10"
+        type: 单项选择题
+        score: 4
+        material_ref: M4
+        stem: a、b 区域的人口再生产类型分别属于（ ）
+        options: ["A. 现代型和过渡型", "B. 原始型和传统型", "C. 现代型和传统型", "D. 传统型和过渡型"]
+        answer: D
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "11"
+        type: 单项选择题
+        score: 4
+        material_ref: M4
+        stem: 影响 c 区域人口自然增长率的主要因素有（ ）①经济发展水平较高 ②人口受教育水平较低 ③医疗卫生水平较低 ④人们的生育意愿较低
+        options: ["A. ①②", "B. ①④", "C. ②③", "D. ③④"]
+        answer: B
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+  - name: 综合题
+    note: 本部分为原卷文综综合题中的地理部分：第 36 题 36 分 + 第 39 题地理小问(1)(2)20 分，共 56 分。
+    questions:
+      - id: "36"
+        type: 综合题
+        score: 36
+        material: |
+          图 4 中 A、B 地区为高原（A 为德干高原，B 为云贵高原）。（原图见试卷，本库无页面图）
+        stem: 读图回答下列问题。
+        sub_questions:
+          - id: "36(1)"
+            type: 简答题
+            score: 6
+            stem: 简要说明 A、B 高原地形的差异。
+            answer: A（德干）高原海拔较低，起伏和缓。B（云贵）高原海拔较高，地面崎岖。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索多个来源，仅见答案要点与试题点评，未见含得分点与分值的官方评分细则。
+            verified: true
+
+          - id: "36(2)"
+            type: 简答题
+            score: 12
+            stem: A、B 高原同属季风气候区，比较两高原夏季风的异同。
+            answer: |
+              A、B 高原都受西南季风影响，并带来丰沛的降水。B 高原除受西南季风影响外，还受东南季风影响；西南季风对 A 高原的影响大于 B 高原。东南季风的形成主要受海陆热力差异影响；西南季风的形成主要受气压带和风带季节移动影响。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索多个来源，仅见答案要点与试题点评，未见含得分点与分值的官方评分细则。
+            verified: true
+
+          - id: "36(3)"
+            type: 简答题
+            score: 12
+            stem: 简述 A、B 高原能源、矿产资源及工业部门的主要差异。
+            answer: |
+              资源差异：A 高原煤、铁、锰资源丰富，煤与铁资源组合具有优势；B 高原有色金属、磷、水能、煤资源丰富，能源与有色金属资源组合优势明显。
+              工业部门差异：A 高原以钢铁、机械工业为主；B 高原以有色金属冶炼、化学、能源工业为主。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索多个来源，仅见答案要点与试题点评，未见含得分点与分值的官方评分细则。
+            verified: true
+
+          - id: "36(4)"
+            type: 简答题
+            score: 6
+            stem: 地下水污染是 B 高原的环境问题之一，简要分析其形成的主要原因。
+            answer: 石灰岩地区渗漏强（地表水向地下水转化迅速）；工业废水、生活污水的直接排放，化肥、农药的不合理使用。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索多个来源，仅见答案要点与试题点评，未见含得分点与分值的官方评分细则。
+            verified: true
+
+      - id: "39"
+        type: 综合题
+        score: 20
+        material: |
+          根据图 5 和材料回答问题。图 5 为黄河中下游地区示意图，图中标注 A 水利枢纽、B 区域油料作物区、C 商品棉基地。（原图见试卷，本库无页面图）
+        stem: 阅读图文材料，完成下列要求（地理部分为第(1)(2)问）。
+        sub_questions:
+          - id: "39(1)"
+            type: 简答题
+            score: 7
+            stem: |
+              填空：图中 A 是________水利枢纽。（2 分）B 区域的油料作物主要是________。（2 分）影响 C 所在平原农业发展的三大障碍是________。（3 分）
+            answer: 小浪底。花生。旱涝、盐碱、风沙危害。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索多个来源，仅见答案要点，未见含得分点与分值的官方评分细则。
+            verified: true
+
+          - id: "39(2)"
+            type: 简答题
+            score: 13
+            stem: 简要分析 C 商品棉基地发展的区位优势。
+            answer: 地形平坦；土层深厚、土壤肥沃；光、热资源丰富，降水适中；劳动力丰富，植棉历史悠久；交通便利；市场广阔（棉纺织工业基础好）。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索多个来源，仅见答案要点，未见含得分点与分值的官方评分细则。
+            verified: true

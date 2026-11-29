@@ -1,0 +1,287 @@
+meta:
+  year: 2007
+  paper: 重庆文综卷
+  region: 重庆
+  subject: 地理
+  exam_type: 普通高考
+  total_score: 100
+  source:
+    name: 组卷网（学科网）
+    url: https://zujuan.xkw.com/18p19890.html
+    accessed: 2026-11-30
+  completeness: partial
+  notes: |
+    仅收录 2007 年重庆卷文科综合中的地理部分。按原卷文综题号：选择题第 1～11 题（每题 4 分，共 44 分）；
+    综合题第 36 题（36 分）与第 39 题中属地理的 (1)(2)(3) 小问（4+8+8=20 分），共 56 分，满分 100 分。
+    第 39 题在文综原卷为 60 分（(4)～(7) 属历史、政治），本库只收录其地理部分。
+    组卷网页面按题型重新编排（题号非原卷题号），已据 21cnjy 原卷还原题号与分值；
+    两源题干、选项经逐题核对，并参考人人文库 2007 重庆文综答案页的答案表。
+    未找到可直接下载的原卷 PDF，故未生成页面图；图中信息以文字随材料保留，figures 留空。
+    综合题各小问仅见参考答案与解析，未见含得分点与分值的官方评分细则，一律标 not_found。
+
+verification:
+  method: dual_domain
+  status: verified
+  checked_at: 2026-11-30
+  rule: 两个以上不同注册域名的同名试卷文本，题干、题号、选项、分值逐题一致，答案相互印证，即判定试卷真实。
+  sources:
+    - domain: zujuan.xkw.com
+      title: 2007年普通高等学校招生全国统一考试文综地理卷（重庆卷）
+      url: https://zujuan.xkw.com/18p19890.html
+      format: 网页文本（按题型重排，题号非原卷题号）
+      used_for: 题干、选项比对（主源）
+    - domain: zy.21cnjy.com
+      title: 2007年高考试题-文综（重庆卷）
+      url: https://zy.21cnjy.com/703886
+      format: 网页文本
+      used_for: 原卷题号、分值、参考答案与解析
+    - domain: renrendoc.com
+      title: 2007年重庆高考文科综合真题及答案
+      url: https://m.renrendoc.com/paper/349585621.html
+      format: 搜索结果摘要（原页需滑块验证，未取得全文）
+      used_for: 选择题答案表与综合题答案的独立复核
+  question_text: |
+    逐题一致。第 1～3 题七大洲与四大洋图、第 4～5 题冰川分布图、第 6～8 题河流水温图、
+    第 9～11 题高速公路选线图，在组卷网与 21cnjy 中题干与选项完全相同（组卷网仅按题型重排题号）；
+    综合题 36（36 分，6+6+10+14）与 39(1)(2)(3)（4+8+8=20 分）的小问与分值一致。
+  answer_key: 1 B、2 D、3 A、4 A、5 C、6 C、7 A、8 B、9 D、10 D、11 B
+  discrepancies: |
+    1. 第 2 题目的地：21cnjy 作"B 大洲最大港口至 C 大洲最大港口"，组卷网作"至 G 大洲最大港口"；
+       按 21cnjy 原卷文本录入，差异不影响选项与答案。
+    2. 第 9 题材料中的乙方案长度：组卷网与 21cnjy 均作 58.5 千米，1010jiajiao.com 页面作 58.8 千米；按多数来源取 58.5 千米。
+    3. 36 题第 (1) 小问：21cnjy 作"从乙省会到甲省经最短铁路线"，组卷网作"从乙省会到甲省会"；按组卷网语义录为"到甲省会"。
+  rubric_note: |
+    已检索 zujuan.xkw.com、zy.21cnjy.com、renrendoc.com 等来源，仅见参考答案与解析，
+    未找到含得分点与分值的官方评分细则原文。综合题 36、39 各小问一律标 rubric_status: not_found。
+
+sections:
+  - name: 选择题
+    note: 本大题为文综第一部分选择题中的地理部分，共 11 小题，每小题 4 分，共 44 分。
+    materials:
+      M1: |
+        图 1 为七大洲（A—G）面积和平均海拔高度示意图，图 1 乙为四大洋（H—K）面积和平均深度示意图；图 2 为世界四大海峡略图（①②③④）。读图回答 1～3 题。（原图见试卷，本库无页面图）
+      M2: |
+        图 3 为亚欧大陆局部地区冰川分布略图，图中标注甲地。读图回答 4～5 题。（原图见试卷，本库无页面图）
+      M3: |
+        图 4 为中国最长两条河流（长江、黄河）部分河段沿程水温变化图，曲线为 X1、Y1、X2、Y2，图中另标有 Y 河甲河段。读图回答 6～8 题。（原图见试卷，本库无页面图）
+      M4: |
+        图 5 为 a 城到 d 城之间的高速公路建设规划示意图。规划设计走向有甲、乙两个方案，最终选择乙方案：线路总长 58.5 千米，建设费用 31 亿元，比甲方案多 5 亿元、长 7 千米。图中另标有 b 城、c 地与重点风景名胜区。读图回答 9～11 题。（原图见试卷，本库无页面图）
+    questions:
+      - id: "1"
+        type: 单项选择题
+        score: 4
+        material_ref: M1
+        stem: 某两洲面积之和与某大洋面积十分接近，它们是（ ）
+        options: ["A. 亚洲、北美洲与大西洋", "B. 亚洲、非洲与印度洋", "C. 欧洲、北美洲与大西洋", "D. 欧洲、非洲与印度洋"]
+        answer: B
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "2"
+        type: 单项选择题
+        score: 4
+        material_ref: M1
+        stem: 从 B 大洲最大港口至 C 大洲最大港口，沿最短海上航线所经过的海峡依次是图 2 中的（ ）
+        options: ["A. ①②③④", "B. ①②④③", "C. ②①③④", "D. ②①④③"]
+        answer: D
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "3"
+        type: 单项选择题
+        score: 4
+        material_ref: M1
+        stem: 春分日重庆太阳高度角最大时，H 大洋某岛屿正好日出。此时，两架飞机从该岛同时起飞，甲沿经线向南飞行至南极点，乙沿纬线飞行一圈，则甲比乙穿越六大板块的数目（ ）
+        options: ["A. 多 1 个", "B. 多 2 个", "C. 少 1 个", "D. 少 2 个"]
+        answer: A
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "4"
+        type: 单项选择题
+        score: 4
+        material_ref: M2
+        stem: 近百年来，图示区域冰川面积快速减少的主要原因是（ ）
+        options: ["A. 温室气体增加", "B. 太阳辐射增强", "C. 臭氧空洞扩大", "D. 酸雨危害严重"]
+        answer: A
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "5"
+        type: 单项选择题
+        score: 4
+        material_ref: M2
+        stem: 当甲地一年中雪线最低的时候（ ）
+        options:
+          - A. 澳大利亚东南牧场牧民正忙于剪羊毛
+          - B. 北印度洋的洋流呈顺时针流动
+          - C. 美国北部森林内地面光照为最强的季节
+          - D. 巴西高原正值干季草木枯黄
+        answer: C
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "6"
+        type: 单项选择题
+        score: 4
+        material_ref: M3
+        stem: 图示黄河段沿程年平均水温线是（ ）
+        options: ["A. X1", "B. Y1", "C. X2", "D. Y2"]
+        answer: C
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "7"
+        type: 单项选择题
+        score: 4
+        material_ref: M3
+        stem: 两河海拔 2000—1000 米河段水温变化幅度（ ）
+        options: ["A. 2 月长江大于黄河", "B. 2 月长江小于黄河", "C. 7 月长江大于黄河", "D. 7 月长江与黄河相近"]
+        answer: A
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "8"
+        type: 单项选择题
+        score: 4
+        material_ref: M3
+        stem: 河流水温变化与其流经地区的气候相关，Y 河甲河段冬夏水温差异小，因其穿行在（ ）
+        options: ["A. 横断山区", "B. 四川盆地", "C. 黄土高原", "D. 太行山区"]
+        answer: B
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "9"
+        type: 单项选择题
+        score: 4
+        material_ref: M4
+        stem: 图中高速公路建设选择乙方案，其原因可能是（ ）①单位距离建设成本低 ②沿河谷走向自然障碍小 ③促进沿线地区城镇发展 ④保护重点风景名胜区
+        options: ["A. ①②", "B. ①④", "C. ②③", "D. ③④"]
+        answer: D
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "10"
+        type: 单项选择题
+        score: 4
+        material_ref: M4
+        stem: c 地建休闲度假地最有利的区位条件是（ ）
+        options:
+          - A. 环境承载量大，旅游配套设施好
+          - B. 环境优美，旅游配套设施好
+          - C. 环境承载量大，交通便捷，靠近市场
+          - D. 环境优美，交通便捷，靠近市场
+        answer: D
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "11"
+        type: 单项选择题
+        score: 4
+        material_ref: M4
+        stem: 最适宜在 b 城发展的工业部门是（ ）
+        options: ["A. 建材工业", "B. 仪表工业", "C. 造纸工业", "D. 森林工业"]
+        answer: B
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+  - name: 综合题
+    note: 本大题收录文综原卷第 36 题（36 分）与第 39 题中属地理的 (1)(2)(3) 小问（共 20 分），合计 56 分。
+    questions:
+      - id: "36"
+        type: 综合题
+        score: 36
+        material: |
+          图 8 是我国甲、乙两省 2005 年农业产值结构图，图 9 是两省耕地面积变化图。甲省为江苏省、乙省为青海省。（原图见试卷，本库无页面图）
+        stem: 按图回答下列问题。
+        sub_questions:
+          - id: "36(1)"
+            type: 简答题
+            score: 6
+            stem: 说出从乙省会到甲省会最短铁路线年降水量的变化规律及其原因。
+            answer: 变化规律：由少到多。原因：距海越来越近，夏季风影响越来越强。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索各来源，仅见参考答案，未见含得分点与分值的官方评分细则。
+            verified: true
+          - id: "36(2)"
+            type: 简答题
+            score: 6
+            stem: 2000—2005 年期间，两省耕地变化的共同趋势是______。两省耕地变化绝对量较大的省是______（省名）。变化率较大的省是______（省名）。
+            answer: 耕地总量下降；江苏；青海。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索各来源，仅见参考答案，未见含得分点与分值的官方评分细则。
+            verified: true
+          - id: "36(3)"
+            type: 简答题
+            score: 10
+            stem: 分别说明导致两省耕地变化的主要原因。指出甲省在耕地保护中应采取的最主要措施。
+            answer: 原因：甲省因人口增加、工业化和城市化的不断推进，城乡建设占用大量耕地；乙省为防治生态环境退化，实施退耕还草还林使耕地减少。措施：严格控制城乡建设占用耕地，科学合理地利用耕地。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索各来源，仅见参考答案，未见含得分点与分值的官方评分细则。
+            verified: true
+          - id: "36(4)"
+            type: 简答题
+            score: 14
+            stem: 简要说明两省农业结构的差异，并分析形成差异的自然原因。
+            answer: 差异：甲省以种植为主，畜牧业和渔业也占重要地位；乙省以畜牧业为主，种植业也占重要地位，渔业比重低。原因：甲省平原地形为主、气候温暖湿润、土壤肥沃、水源充足、水域面积广；乙省地处青藏高原、气候寒冷干燥、土壤贫瘠、草原面积大、耕地主要分布在河谷地区。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索各来源，仅见参考答案，未见含得分点与分值的官方评分细则。
+            verified: true
+      - id: "39"
+        type: 综合题
+        score: 20
+        note: 原卷文综第 39 题共 60 分；(4)～(7) 属历史、政治学科，本库仅收录地理部分 (1)(2)(3)，共 20 分。
+        material: |
+          2007 年 1 月 30 日至 2 月 10 日，国家主席胡锦涛对非洲八国进行了友好访问。图 10 为非洲八国位置图，图 11 为非洲某区域地形与年降水量分布图，图中标注甲、乙两湖及 A、B 两区域。（原图见试卷，本库无页面图）
+        stem: 根据图 10、图 11 和材料回答问题（仅收录原卷地理小问）。
+        sub_questions:
+          - id: "39(1)"
+            type: 简答题
+            score: 4
+            stem: 访问首日，八国首都中正午太阳高度角最大的是______。甲、乙两湖为世界著名深水湖，其形成原因是______。
+            answer: 卢萨卡；地壳断裂下落（或地处东非大裂谷带内）。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索各来源，仅见参考答案，未见含得分点与分值的官方评分细则。
+            verified: true
+          - id: "39(2)"
+            type: 简答题
+            score: 8
+            stem: 分析图 11 中 A、B 区域年降水量特别丰沛的主要原因。
+            answer: 地处赤道低压带；受西南暖湿气流影响，西南风与海岸线垂直；沿岸（几内亚）暖流经过；高原山地抬升。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索各来源，仅见参考答案，未见含得分点与分值的官方评分细则。
+            verified: true
+          - id: "39(3)"
+            type: 简答题
+            score: 8
+            stem: 说出北非地区主要的矿产资源，并分析矿产资源开发的有利与不利区位因素。
+            answer: 石油和磷矿。有利因素：石油和磷矿资源丰富；靠近世界重要航线，与世界主要市场联系方便；国际市场需求量大。不利因素：技术落后，劳动力素质低，气候干燥。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索各来源，仅见参考答案，未见含得分点与分值的官方评分细则。
+            verified: true

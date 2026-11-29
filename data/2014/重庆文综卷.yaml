@@ -1,0 +1,284 @@
+meta:
+  year: 2014
+  paper: 重庆文综卷
+  region: 重庆
+  subject: 地理
+  exam_type: 普通高考
+  total_score: 100
+  source:
+    name: 二一教育（21世纪教育网）
+    url: https://zy.21cnjy.com/1563062
+    accessed: 2026-11-30
+  completeness: partial
+  notes: |
+    仅收录 2014 年重庆卷文科综合中的地理部分：第 1～12 题（选择题，每题 4 分，共 48 分）
+    与第 13～14 题（综合题，每题 26 分，共 52 分），满分 100 分。
+    题干、题号、选项经 zy.21cnjy.com 与 gzdl.cooco.net.cn 两个不同域名逐题核对一致；
+    参考答案与综合题答案取自 gzdl.cooco.net.cn（学科网试题解析版转载），非官方发布。
+    未找到可直接下载的原卷 PDF，故未生成页面图；图中信息以文字随材料保留，figures 留空。
+    综合题各小问仅见参考答案，未见含得分点与分值的官方评分细则，一律标 not_found。
+
+verification:
+  method: dual_domain
+  status: verified
+  checked_at: 2026-11-30
+  rule: 两个不同注册域名的同名试卷文本，题干、题号、选项、分值逐题一致，答案相互印证，即判定试卷真实。
+  sources:
+    - domain: zy.21cnjy.com
+      title: 2014年高考真题重庆卷—文综试题（word版含答案）
+      url: https://zy.21cnjy.com/1563062
+      format: 网页文本
+      used_for: 题干、题号、选项、分值
+    - domain: gzdl.cooco.net.cn
+      title: 高中地理2014年高考真题 重庆卷 Word解析版 试题及答案
+      url: http://gzdl.cooco.net.cn/paper/2534209
+      format: 网页文本
+      used_for: 题干、选项、参考答案、综合题答案
+  question_text: |
+    逐题一致。第 1 题"城市个头"、第 3 题乌克兰耕地、第 5～7 题三峡库区滑坡、
+    第 8～10 题砾石滩、第 11～12 题 GIS 等题干、题号、选项在两源中完全相同；
+    综合题 13、14 的材料、小问与分值（4+8+8+6、6+8+12）亦一致。
+  answer_key: 1 C、2 A、3 A、4 A、5 B、6 C、7 D、8 B、9 C、10 D、11 D、12 B
+  discrepancies: |
+    两源均写作"今年来重庆'城市个头'不断长高"（应为"近年来"）、"耕地的变化标明"（应为"表明"），
+    系同一原卷的录入文字，按原文保留，不作改写。
+  rubric_note: |
+    已检索 zy.21cnjy.com、gzdl.cooco.net.cn 等来源，仅见参考答案与解析，
+    未找到含得分点与分值的官方评分细则原文。第 13、14 题各小问一律标 rubric_status: not_found。
+
+sections:
+  - name: 选择题
+    note: 本大题共 12 小题，每小题 4 分，共 48 分。在每小题列出的四个选项中，只有一项是符合题目要求的。
+    materials:
+      M1: |
+        有人把城市楼房超过 90m 部分的高度之和称为"城市个头"。2011 年香港和重庆"城市个头"在中国排名靠前。据此完成 1～2 题。
+      M2: |
+        素有"欧洲粮仓"之称的乌克兰在 1992—2007 年期间耕地总量减少 2.78%，但人均耕地增加 8.32%。据此完成 3～4 题。
+      M3: |
+        图 1 示意三峡库区滑坡频率（月滑坡次数占全年滑坡次数的百分比）与月均降水量关系。读图 1，完成 5～7 题。（原图见试卷，本库无页面图）
+      M4: |
+        野外考察是发现和解决地理问题的重要方法。图 2 是某地理兴趣小组在野外考察中拍摄的砾石滩照片。读图 2，完成 8～10 题。（原图见试卷，本库无页面图）
+      M5: |
+        图 3 示意某 GIS 软件显示的某校部分建筑分布的地图窗口及其属性（如用途、建筑面积、建筑高度等）的浏览窗口（面积单位：m²；高度单位：m）。读图 3，完成 11～12 题。（原图见试卷，本库无页面图）
+    questions:
+      - id: "1"
+        type: 单项选择题
+        score: 4
+        material_ref: M1
+        stem: 香港"城市个头"比重庆高，下列原因更合理的是香港（ ）
+        options: ["A. 洪涝灾害更少", "B. 淡水资源更多", "C. 经济水平更高", "D. 土地成本更低"]
+        answer: C
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "2"
+        type: 单项选择题
+        score: 4
+        material_ref: M1
+        stem: 今年来重庆"城市个头"不断长高，其主要积极影响是（ ）
+        options: ["A. 节约建筑用地", "B. 缓解交通压力", "C. 降低建筑耗能", "D. 扩大用地规模"]
+        answer: A
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "3"
+        type: 单项选择题
+        score: 4
+        material_ref: M2
+        stem: 1992—2007 年乌克兰耕地的变化标明这一时期该国（ ）
+        options: ["A. 人口数量减少", "B. 城市化率提高", "C. 土壤质量下降", "D. 粮食单产提高"]
+        answer: A
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "4"
+        type: 单项选择题
+        score: 4
+        material_ref: M2
+        stem: 1992—2007 年乌克兰耕地增加最可能引起该国（ ）
+        options: ["A. 人均粮食产量增加", "B. 农业生产投入增加", "C. 粮食进口总量增加", "D. 亩均农业产值增加"]
+        answer: A
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "5"
+        type: 单项选择题
+        score: 4
+        material_ref: M3
+        stem: 图 1 表明该区滑坡多发的诱因是（ ）
+        options: ["A. 年降水量少", "B. 夏季降水多", "C. 冬季降水少", "D. 降水季节分配均匀"]
+        answer: B
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "6"
+        type: 单项选择题
+        score: 4
+        material_ref: M3
+        stem: 三峡水库蓄水后库岸滑坡几率增大，主要是因为水库水体的（ ）
+        options: ["A. 流速减小", "B. 流速增大", "C. 水位涨落", "D. 水位稳定"]
+        answer: C
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "7"
+        type: 单项选择题
+        score: 4
+        material_ref: M3
+        stem: 三峡水库蓄水后库区渔业天然捕捞量增加，其主要原因是（ ）
+        options: ["A. 水生植物增加", "B. 水体富营养化", "C. 鱼的种类增加", "D. 水面面积扩大"]
+        answer: D
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "8"
+        type: 单项选择题
+        score: 4
+        material_ref: M4
+        stem: 图 2 中砾石滩常见于大河的（ ）
+        options: ["A. 河源", "B. 凸岸", "C. 凹岸", "D. 入海口"]
+        answer: B
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "9"
+        type: 单项选择题
+        score: 4
+        material_ref: M4
+        stem: 下列地貌形态的形成作用中，有与图 2 中使砾石变圆的作用类似的是（ ）
+        options: ["A. 石笋", "B. 冰斗", "C. 风蚀蘑菇", "D. 花岗岩风化球"]
+        answer: C
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "10"
+        type: 单项选择题
+        score: 4
+        material_ref: M4
+        stem: 粒径分布是分析河流沉积物特性的重要指标。同学们绘制了四幅直径 2cm 以上的砾石粒径统计图，其中能反应图 2 中粒径分布特征的是（ ）
+        options: ["A. 图 A", "B. 图 B", "C. 图 C", "D. 图 D"]
+        answer: D
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "11"
+        type: 单项选择题
+        score: 4
+        material_ref: M5
+        stem: 若图 3 浏览窗口中的建筑物属性与地图窗口中的图形对应，此时浏览窗口中选中的对象对应的图形是（ ）
+        options: ["A. ①", "B. ②", "C. ③", "D. ④"]
+        answer: D
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "12"
+        type: 单项选择题
+        score: 4
+        material_ref: M5
+        stem: 若在该 GIS 软件中量算到学校局部用地的长为 300m，宽为 220m，要将此用地的平面图用 1:1000 的比例输出，则选用纸张幅面最小的是（ ）
+        options: ["A. A4纸（29.7cm×21cm）", "B. B4纸（36.4cm×25.7cm）", "C. A3纸（42cm×29.7cm）", "D. B3纸（51.5cm×36.4cm）"]
+        answer: B
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+  - name: 综合题
+    note: 本大题共 2 小题，每小题 26 分，共 52 分。
+    questions:
+      - id: "13"
+        type: 综合题
+        score: 26
+        material: |
+          材料一：移民城市洛杉矶通过三次产业结构调整，成为美国的"科技之都"和全球性经济中心，其电影产业也久负盛名。图 4 是洛杉矶主导产业演进示意图。
+          材料二：洛杉矶及周边地区晴天较多，海滩、沙漠等多样的景观为电影拍摄提供了良好的自然条件。图 5 是该地区盛行风作用下形成的某一新月形沙丘局部图，图 6 是沙丘所在地风频图。（原图见试卷，本库无页面图）
+        stem: 阅读图文材料并结合所学知识，完成下列要求。
+        sub_questions:
+          - id: "13(1)"
+            type: 简答题
+            score: 4
+            stem: 读图 4，填出 A、B 表示的经济发展主导驱动因素。
+            answer: A：资源；B：知识（技术）。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索两来源，仅见参考答案，未见含得分点与分值的官方评分细则。
+            verified: true
+          - id: "13(2)"
+            type: 简答题
+            score: 8
+            stem: 从人口数量和素质分析外来移民对洛杉矶高科技产业发展的积极影响。
+            answer: 提供了更多的劳动力资源，有利于扩大产业规模；提供了高素质人才，有利于促进技术创新。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索两来源，仅见参考答案，未见含得分点与分值的官方评分细则。
+            verified: true
+          - id: "13(3)"
+            type: 简答题
+            score: 8
+            stem: 从洋流和大气环流分析该地区晴天较多的原因。
+            answer: 沿岸有加利福尼亚寒流经过，近地面降温，大气稳定。夏季受副热带高压控制，气流下沉，天气晴朗。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索两来源，仅见参考答案，未见含得分点与分值的官方评分细则。
+            verified: true
+          - id: "13(4)"
+            type: 简答题
+            score: 6
+            stem: 结合图 6，判断图 5 中箭头所指方向并说明理由。
+            answer: 方向：南（偏南）；理由：盛行风向为西风（偏西风），沙丘缓坡为迎风坡（沙丘两翼顺着风向延伸），缓坡坡向为西（偏西）。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索两来源，仅见参考答案，未见含得分点与分值的官方评分细则。
+            verified: true
+      - id: "14"
+        type: 综合题
+        score: 26
+        material: |
+          咖啡是世界主要饮品之一。世界某咖啡连锁企业的原料实行全球化采购，我国云南的小粒种咖啡也是其原料之一。小粒种咖啡树适宜生长在海拔 800—1800m、年均温 19—20℃、土壤排水良好等环境中。图 7 是某城区用地示意图，图 8 是云南某区域示意图。（原图见试卷，本库无页面图）
+        stem: 阅读图文材料并结合所学知识，完成下列要求。
+        sub_questions:
+          - id: "14(1)"
+            type: 简答题
+            score: 6
+            stem: 该企业原料全球化采购提高了产品市场竞争力，分析其原因。
+            answer: 降低产品成本；保证产品质量；增加产品品种。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索两来源，仅见参考答案，未见含得分点与分值的官方评分细则。
+            verified: true
+          - id: "14(2)"
+            type: 简答题
+            score: 8
+            stem: 该企业拟将图 7 中 A、B 两处作为咖啡店的备选地，请分别说出 A、B 处的两点区位优势。（要求：两处回答的区位优势不重复，每处回答超过两点的按前两点计分）
+            answer: A 处：交通便利；人流量大；消费能力强。B 处：租金便宜；环境优美；交通便利。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索两来源，仅见参考答案，未见含得分点与分值的官方评分细则。
+            verified: true
+          - id: "14(3)"
+            type: 简答题
+            score: 12
+            stem: 分析图 8 所示区域地形起伏、地势高低及变化对咖啡树生长的有利影响。
+            answer: 地形起伏大，土壤排水良好；地势总体较高（海拔较高），满足咖啡树生长的温度（海拔）要求；地势北高南低（北部山地高），阻挡寒冷气流南下，使咖啡树少受低温冻害。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索两来源，仅见参考答案，未见含得分点与分值的官方评分细则。
+            verified: true

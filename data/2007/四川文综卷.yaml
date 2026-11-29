@@ -1,0 +1,347 @@
+meta:
+  year: 2007
+  paper: 四川文综卷
+  region: 四川
+  subject: 地理
+  exam_type: 普通高考
+  total_score: 100
+  source:
+    name: 二一教育（2007年四川省文综试卷）
+    url: https://zy.21cnjy.com/700234
+    accessed: 2026-11-30
+  completeness: partial
+  notes: |
+    仅收录 2007 年四川卷文科综合中的地理部分：选择题第 1～11 题（11×4=44 分），
+    综合题第 36 题（36 分）与第 39 题地理小问(1)(2)(3)（20 分），地理满分 100 分。
+    题号采用原卷文综地理题号。组卷网 zujuan.xkw.com/18p19888.html 为专题重排版，
+    题号与原卷不同（漏排原卷第 1～2 题地质剖面图题），本库仅用其题干内容比对，不采其题号。
+    题干、题号、选项、分值、答案以 zy.21cnjy.com 原卷为准，
+    经 zujuan.xkw.com、edu.newdu.com、wenku.baidu.com 等不同域名来源逐题核对一致。
+    未找到可直接下载的文字版原卷 PDF，故未生成页面图，原图以文字描述随材料保留，figures 留空，
+    completeness 记为 partial。综合题各小问仅找到答案要点与解析，未找到含得分点与分值的官方评分细则，标 not_found。
+
+verification:
+  method: dual_domain
+  status: verified
+  checked_at: 2026-11-30
+  rule: 多个不同注册域名的同名试卷，题干、题号、选项、分值逐题一致，答案相互印证，即判定试卷真实。
+  sources:
+    - domain: zy.21cnjy.com
+      title: 2007年四川省普通高等学校招生考试试卷文科综合能力测试 / 2007年全国各地高考地理试题汇集
+      url: https://zy.21cnjy.com/700234
+      format: 网页文字版（含答案）
+      used_for: 题干、题号、选项、分值、参考答案
+    - domain: zujuan.xkw.com
+      title: 2007年普通高等学校招生全国统一考试文综地理卷（四川卷）
+      url: https://zujuan.xkw.com/18p19888.html
+      format: 网页文字版（专题重排）
+      used_for: 题干内容比对（自然带、区域模式图、城市化题）
+    - domain: edu.newdu.com
+      title: 2007年高考四川文综试题（含答案）
+      url: http://edu.newdu.com/NECE/Tutorship/202306/397448.html
+      format: 网页文字版
+      used_for: 第 36、39 题题干、分值、答案复核
+    - domain: wenku.baidu.com
+      title: 2007年普通高等学校招生全国统一考试（四川卷）参考答案 / 等值线图的判读
+      url: https://wenku.baidu.com/view/d9f4a542e45c3b3567ec8ba6.html
+      format: 网页文字版
+      used_for: 选择题答案、第 39 题答案与解析复核
+  question_text: |
+    逐题一致（按原卷题号）。第 5 题"下列选项中，数码代号、自然带、农作物的正确组合是（A.①—亚热带和温带阔叶林带—水稻 B.②—高山针叶林带—玉米 C.③—高山针阔混交林带—花生 D.④—高山草地带—小麦）"、
+    第 8 题"图 3 中所示区域的数码代号与文化景观描述连线正确的是（A.①—梯田层层稻花香 B.②—草原茫茫牧牛羊 C.③—翠竹青青有人家 D.④—山歌阵阵采茶忙）"、
+    第 10 题"由图 2 可作出的正确判断是（……D.人均国民生产总值高的国家，一般城市化水平高）"
+    在四源中题干、选项与分值完全相同；第 36、39 题材料与小问分值亦一致。
+  answer_key: 1 C、2 C、3 D、4 C、5 A、6 A、7 B、8 D、9 B、10 C、11 B
+  discrepancies: |
+    zujuan.xkw.com 为专题重排版，题号与原卷不同且漏排原卷第 1～2 题（山脉地质剖面图题），
+    本库只比对题干内容，题号以 zy.21cnjy.com 原卷为准。
+    zy.21cnjy.com 转录存在 OCR 错字（如"沮带"应为"温带"、"汾坡"应为"滑坡"、"盐演化"应为"盐渍化"、
+    "春讯"应为"汛期"、"哥德坚号"应为"哥德堡号"、"各尔工业区"应为"鲁尔工业区"、
+    第 39 题答案"1012 , 5"应为"1012.5"、"山东向西"应为"由东向西"、"观赏位皿"应为"观赏位置"），
+    已按第二来源与学科常识订正。
+  rubric_note: |
+    已检索 zy.21cnjy.com、zujuan.xkw.com、edu.newdu.com、wenku.baidu.com 等来源，
+    仅见参考答案与解析，未找到含得分点与分值的官方评分细则原文。
+    第 36、39 题各小问一律标 rubric_status: not_found，不以解析或答案冒充评分细则。
+
+sections:
+  - name: 选择题
+    note: 本大题共 11 小题，每小题 4 分，共 44 分。在每题给出的四个选项中，只有一项是最符合题目要求的。
+    materials:
+      M1: |
+        图 1 是我国某山脉东、西坡地质剖面图。读图回答 1～2 题。（原图见试卷，本库无页面图）
+      M2: |
+        图 2 是世界各国城市人口比重与人均国民生产总值关系图。回答 3～4 题。（原图见试卷，本库无页面图）
+      M3: |
+        根据表 1 资料，回答 5～7 题。表 1 97°W 附近某山东坡年均温、自然带垂直分布：
+        海拔（m）<640 / 640～1800 / 1800～3420 / 3420～4100 / 4100～5700；
+        年均温（℃）28～24 / 24～18 / 18～12 / 12～6 / <6；自然带 热带雨林带 / ① / ② / ③ / ④。
+      M4: |
+        图 3 为某区域模式图，读图回答 8～11 题。（原图见试卷，本库无页面图）
+    questions:
+      - id: "1"
+        type: 单项选择题
+        score: 4
+        material_ref: M1
+        stem: 结合图例，推断甲处岩石形成时的古地理环境是（ ）
+        options: ["A. 沙漠", "B. 沼泽", "C. 海洋", "D. 苔原"]
+        answer: C
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "2"
+        type: 单项选择题
+        score: 4
+        material_ref: M1
+        stem: 由图 1 得出的推断，正确的是（ ）
+        options:
+          - "A. 东坡有丰富的水能资源"
+          - "B. 山麓气温比山顶气温约高 21℃"
+          - "C. 该山以西绿洲农业特色突出"
+          - "D. 该山为种植业与畜牧业的分界线"
+        answer: C
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "3"
+        type: 单项选择题
+        score: 4
+        material_ref: M2
+        stem: 由图 2 可作出的正确判断是（ ）
+        options:
+          - "A. 中国城市化进程可以用曲线 MN 段表示"
+          - "B. a 线表示发达国家目前的城市化平均水平"
+          - "C. 人均国民生产总值高的国家，通常城市化速度也快"
+          - "D. 人均国民生产总值高的国家，一般城市化水平也高"
+        answer: D
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "4"
+        type: 单项选择题
+        score: 4
+        material_ref: M2
+        stem: 现阶段中国城市化进程表现为（ ）
+        options:
+          - "A. 城市人口老龄化加快"
+          - "B. 东、西部城市化速度同步"
+          - "C. 大城市周围卫星城发展较快"
+          - "D. 大城市人口开始向乡村回流"
+        answer: C
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "5"
+        type: 单项选择题
+        score: 4
+        material_ref: M3
+        stem: 下列选项中，数码代号、自然带、农作物的正确组合是（ ）
+        options:
+          - "A. ①—亚热带和温带阔叶林带—水稻"
+          - "B. ②—高山针叶林带—玉米"
+          - "C. ③—高山针阔混交林带—花生"
+          - "D. ④—高山草地带—小麦"
+        answer: A
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "6"
+        type: 单项选择题
+        score: 4
+        material_ref: M3
+        stem: 该山地最适宜人类聚居的地带是（ ）
+        options: ["A. ①", "B. ②", "C. ③", "D. ④"]
+        answer: A
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "7"
+        type: 单项选择题
+        score: 4
+        material_ref: M3
+        stem: 对该山所在地的叙述，正确的是（ ）
+        options:
+          - "A. 终年受赤道暖流影响"
+          - "B. 东北信风对自然带基带的形成有影响"
+          - "C. 位于板块生长边界"
+          - "D. 河流源远流长"
+        answer: B
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "8"
+        type: 单项选择题
+        score: 4
+        material_ref: M4
+        stem: 图 3 中所示区域的数码代号与文化景观描述连线正确的是（ ）
+        options:
+          - "A. ①—梯田层层稻花香"
+          - "B. ②—草原茫茫牧牛羊"
+          - "C. ③—翠竹青青有人家"
+          - "D. ④—山歌阵阵采茶忙"
+        answer: D
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "9"
+        type: 单项选择题
+        score: 4
+        material_ref: M4
+        stem: 关于图 3 中各区域突出环境问题的叙述，正确的是（ ）
+        options:
+          - "A. ①区常绿阔叶林破坏严重"
+          - "B. ②区水土流失面积广大"
+          - "C. ③区泥石流、滑坡灾害频发"
+          - "D. ⑤区土壤盐渍化普遍"
+        answer: B
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "10"
+        type: 单项选择题
+        score: 4
+        material_ref: M4
+        stem: 关于图 3 中各区域河流水文特征的叙述，正确的是（ ）
+        options:
+          - "A. ①区河流水位季节变化小"
+          - "B. ②区河流春汛长于夏汛"
+          - "C. ③区河流含沙量大，有结冰期"
+          - "D. ⑥区河流汛期短，径流量季节变化小"
+        answer: C
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "11"
+        type: 单项选择题
+        score: 4
+        material_ref: M4
+        stem: 深秋时节一旅游者从图 3 某区域乘火车外出旅游。出发时落叶纷飞，满目金黄，穿越重重隧道后，蓦然树木葱郁，山清水秀。火车经过的区域是（ ）
+        options: ["A. 从①到②", "B. 从②到④", "C. 从③到⑤", "D. 从⑤到⑥"]
+        answer: B
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+  - name: 综合题
+    note: 本部分为原卷文综综合题中的地理部分：第 36 题 36 分 + 第 39 题地理小问(1)(2)(3)20 分，共 56 分。
+    questions:
+      - id: "36"
+        type: 综合题
+        score: 36
+        material: |
+          材料二：2005 年 10 月 2 日 13 时 30 分（当地区时），"和平之旅"使者哥德堡号仿古木帆船于图 9 中 A 港启航，经大西洋、印度洋、太平洋，于 2006 年 8 月 29 日 10 时 30 分（抵达地区时）抵达图 10 中 B 港。
+          图 9、图 10 分别为 A 港所在区域（西欧北海沿岸）与 B 港所在区域（中国东南沿海）示意图，甲、乙为两阴影区。（原图见试卷，本库无页面图）
+        stem: 根据材料，回答下列问题。
+        sub_questions:
+          - id: "36(1)"
+            type: 简答题
+            score: 8
+            stem: 哥德堡号从 A 港至 B 港，共航行了____天____小时。航行期间，A 港白昼长短的变化依次是____。
+            answer: 330 天 14 小时。逐渐变短到逐渐变长，再逐渐变短。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索多个来源，仅见答案要点，未见含得分点与分值的官方评分细则。
+            verified: true
+
+          - id: "36(2)"
+            type: 简答题
+            score: 8
+            stem: 位于 C 港西南方向且距离最近的世界著名海峡名称是____。试分析 C 港成为世界著名大港的重要交通位置条件。
+            answer: 英吉利海峡（多佛尔海峡）。扼北海航线要冲；位于莱茵河入海口；地处亚欧大陆桥西端。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索多个来源，仅见答案要点，未见含得分点与分值的官方评分细则。
+            verified: true
+
+          - id: "36(3)"
+            type: 简答题
+            score: 8
+            stem: 指出图 9 中甲阴影区与图 10 中乙阴影区农业结构的不同，并分析其形成的主要自然原因。
+            answer: 甲区以畜牧业、园艺业为主，乙区以种植业为主。甲区为温带海洋性气候，温和多雨（温凉湿润），适宜多汁牧草生长；乙区为亚热带季风气候，雨热同期（同季），适宜谷物生长。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索多个来源，仅见答案要点，未见含得分点与分值的官方评分细则。
+            verified: true
+
+          - id: "36(4)"
+            type: 简答题
+            score: 12
+            stem: |
+              甲区以加工、组装工业为主；油气开采和化工、机械设备、食品工业为其三大主导部门；该区工业主要集中在西部。试用你所学地理知识对上述工业特点的成因分别给予合理解释。
+              以加工、组装工业为主：____；油气开采和化工、机械设备、食品工业为其三大主导部门：____；该区工业主要集中在西部：____。
+            answer: |
+              以加工、组装工业为主：劳动力资源丰富（有较多熟练劳动力和技术人才），区内市场狭小，对外经济联系方便（临海）。
+              油气开采和化工：临近北海油田，邻近世界重要煤产地。机械设备：近钢铁产地（鲁尔工业区），科技力量雄厚。食品工业：乳畜业发达，消费市场广阔。
+              该区工业主要集中在西部：西部城市密集（有城市群），海运条件便利，政治、经济、文化中心所在地。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索多个来源，仅见答案要点，未见含得分点与分值的官方评分细则。
+            verified: true
+
+      - id: "39"
+        type: 综合题
+        score: 20
+        material: |
+          阅读下列材料，回答相关问题。图 12 为某区域海平面等压线与年降水量分布图，图 13 为风力侵蚀作用形成的自然景观图。（原图见试卷，本库无页面图）
+        stem: 阅读图文材料，完成下列要求（地理部分为第(1)(2)(3)问）。
+        sub_questions:
+          - id: "39(1)"
+            type: 简答题
+            score: 8
+            stem: |
+              在图 12 所示气压形势下，a 等压线的数值为____百帕，①地可能出现的风向是____。若甲天气系统中心气压值增大，几天后长江中下游地区出现寒潮天气，在此期间，②地的气压和天气变化状况是____。随着季节变化，当甲天气系统消失时，控制澳大利亚大陆西南角的气压带或风带是____。
+            answer: 1012.5；西北风（偏北风）；气压升高、气温降低、天气转晴；西风带。
+            analysis: 由等压线数值递变规律可看出等压线间距为 2.5 百帕，a 等压线为 1012.5 百帕；①地处于低压西部偏北，风向为西北风；甲天气系统中心气压值增大时为北半球冬季，②地气压升高、气温降低、天气转晴；甲天气系统消失时为南半球冬季，澳大利亚大陆西南角属地中海气候，受西风带控制。（解析原文：wenku.baidu.com《等值线图的判读》）
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索多个来源，仅见答案要点与解析，未见含得分点与分值的官方评分细则。
+            verified: true
+
+          - id: "39(2)"
+            type: 简答题
+            score: 8
+            stem: 图 12 中 A—B—C 一线年降水量大致呈现"由 A 至 B 逐渐减少、由 C 至 B 逐渐减少"的变化特点，试分析其成因。
+            answer: 由 A 至 B，降水主要受西风气流影响，西端的山口有利于西风气流深入，在山地迎风坡形成降水（地形雨），水汽含量由西向东逐渐减少；由 C 至 B，主要受东南季风（夏季风）影响，由于海陆位置的差异（距海远近不同），来自太平洋的水汽由沿海向内陆（由东向西）逐步减少。
+            analysis: A—B—C 一线年降水量的差异可从东侧距海远近与夏季风影响大小，以及西侧地形与西风影响的差异方面考虑。（解析原文：wenku.baidu.com《等值线图的判读》）
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索多个来源，仅见答案要点与解析，未见含得分点与分值的官方评分细则。
+            verified: true
+
+          - id: "39(3)"
+            type: 简答题
+            score: 4
+            stem: 图 13 所示为风力侵蚀作用形成的自然景观。在图 12 中的①、②、③、④四地，可能见到这种景观的是____地。观赏该景观时，为了获得特定的形态美感，从旅游景观欣赏的角度看，关键在于____。
+            answer: ③；选择观赏位置（距离或角度或观赏点）。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索多个来源，仅见答案要点，未见含得分点与分值的官方评分细则。
+            verified: true
