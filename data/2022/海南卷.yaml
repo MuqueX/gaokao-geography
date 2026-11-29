@@ -1,0 +1,379 @@
+meta:
+  year: 2022
+  paper: 海南卷
+  region: 海南
+  subject: 地理
+  exam_type: 新高考
+  total_score: 100
+  source:
+    name: 北京高考在线（原卷扫描版 PDF）；夜雨聆风（解析卷全文预览）
+    url: https://cdn.gaokzx.com/zixunzhan/202403/4113fbfd-fc8d-4056-b05d-8627e784694d.pdf
+    accessed: 2026-11-29
+  completeness: full
+  notes: |
+    卷头原文（扫描版）：2022 年海南省普通高中学业水平选择性考试 地理；本试卷共 6 页，19 小题，
+    试卷满分 100 分，考试时间 90 分钟。选择题本题共 15 小题，每小题 3 分，共 45 分；
+    非选择题本题共 4 小题，共 55 分。
+    扫描版为图片 PDF（无文本层），题干、题号、选项以夜雨聆风解析卷全文为准，并用北京高考在线扫描版
+    第 1 页逐题核对第 1—5 题；答案键与二一教育网（zy.21cnjy.com）同卷解析文本逐题一致。
+    卷面（两源）均未标注非选择题各小题分值，故不填非选择题 score；不为凑满分人为分配，
+    因此 validate 会对“声明满分 100、已录分值合计 45”给出 1 条告警。
+    未找到含得分点与分值的官方评分细则，综合题各小问一律 not_found + rubric: null。
+    注意：book118.com 上题名为“2022 年海南省普通高中学业水平选择性考试地理试题（剖析版）”的文档
+    实际为 20 小题的改写材料，与本卷不符，未采用。
+
+verification:
+  method: dual_domain
+  status: verified
+  checked_at: 2026-11-29
+  rule: 两个不同注册域名的同卷来源，卷头、题号、题干、选项与分值逐题一致，即判定试卷真实；答案另行多源比对。
+  sources:
+    - domain: gaokzx.com
+      title: 2022 海南高考真题 地理
+      url: https://cdn.gaokzx.com/zixunzhan/202403/4113fbfd-fc8d-4056-b05d-8627e784694d.pdf
+      format: 扫描版 PDF（9 页，无文本层）
+      used_for: 卷头、第 1—5 题题干与选项核对
+    - domain: yeyulingfeng.com
+      title: 2022 年高考地理真题（海南）（解析卷）
+      url: https://www.yeyulingfeng.com/wendang/73624.html
+      format: 网页全文预览（解析卷文本）
+      used_for: 题干、题号、选项、参考答案
+    - domain: 21cnjy.com
+      title: 2021-2022 学年海南省普通高中学业水平选择性考试地理试题（含答案）
+      url: https://zy.21cnjy.com/14326305
+      format: 网页文本（试题与答案）
+      used_for: 选择题答案键与非选择题答案核对
+  question_text: |
+    扫描版与夜雨聆风文本核对：卷头“本试卷共 6 页，19 小题，试卷满分 100 分，考试时间 90 分钟”
+    “选择题：本题共 15 小题，每小题 3 分，共 45 分”一致；第 1 题（撒哈拉沙漠南缘某国城镇化图）、
+    第 2 题（该国该时期）、第 3 题（春季露天苗圃最大困难）、第 4 题（引种失败植物来源）、
+    第 5 题（建设植物园主要目的）题干与四个选项逐字一致，题号与分值一致。
+  answer_key: 1 D、2 D、3 A、4 B、5 A、6 A、7 C、8 D、9 B、10 C、11 A、12 B、13 B、14 C、15 D。夜雨聆风解析卷与 21cnjy 同卷文本逐题一致。
+  discrepancies: |
+    未发现题干分歧。
+    book118.com 有一份题名为“2022 年海南省普通高中学业水平选择性考试地理试题（剖析版）”的文档，
+    内容为“海南长臂猿/首届中国国际消费品博览会”等 20 小题的选择题，与本卷（15 小题选择题＋4 小题非选择题、
+    撒哈拉城镇化图开头）不符，判定为同源套名的模拟/改写材料，未采用。
+  rubric_note: |
+    检索范围：cdn.gaokzx.com、yeyulingfeng.com、zy.21cnjy.com、tthaoke.com、renrendoc.com、book118.com。
+    所得仅为参考答案与解析，未获得给出得分点与分值的官方评分细则，按 DATA_SPEC 一律 not_found。
+
+sections:
+  - name: 选择题
+    note: 本大题共 15 小题，每小题 3 分，共 45 分。在每小题给出的四个选项中，只有一项是符合题目要求的。
+    materials:
+      M1: |
+        下图示意撒哈拉沙漠南缘某国 1965—2005 年间的城镇化发展状况。
+      M2: |
+        在治理吐鲁番风沙的过程中，中国科学院的科研人员克服各种困难，建设了吐鲁番沙漠植物园，引种和收集荒漠区的植物，
+        开展繁殖培育工作。除了小部分植物因气候等原因引种失败外，目前已成功引种栽培 500 多种植物。
+      M3: |
+        下图为 2022 年 4 月 20 日 20 时亚洲部分地区海平面等压线分布图（单位：百帕）。
+      M4: |
+        在阿尔卑斯山脉南侧某些狭窄、少风的河谷上，分布着一种独特的石顶泥柱景观。它是由夹杂石块的堆积物在外力作用下形成的。
+        泥柱由坚固的泥土组成，高度多在 6—30 米之间，其顶端盖有一个石块，往往顶端石块越大，泥柱越高。
+        表层无石块覆盖的地方，泥土易受侵蚀，难以形成泥柱。
+      M5: |
+        1909 年 5 月，广东水师提督李准率领水师官兵乘伏波舰、琛航舰巡查南海诸岛。在今三沙市西沙区测绘地图，
+        勘察岛屿，勒石竖旗，逐一命名，其中琛航岛（16°27′N，111°42′E）以琛航舰命名。
+        李准滩（7°48′N，110°28′E）位于三沙市南沙区，是为了纪念李准当年巡查南海诸岛而命名。
+      M6: |
+        地处黄土高原的延安市经过几十年生态建设，生态环境得到极大的改善。某研究团队对延安市安塞区不同土地利用类型的
+        土壤碳固存量进行了抽样调查。
+      M7: |
+        经济全球化背景下，越来越多的中国企业响应国家“一带一路”倡议，到海外投资设厂。
+        下图分别为中国鞋服类企业在埃塞俄比亚和柬埔寨投资建设的工厂。
+    questions:
+      - id: "1"
+        type: 单项选择题
+        score: 3
+        material_ref: M1
+        stem: 下列关于该国 1965—2005 年间城镇化发展状况的描述，正确的是（ ）
+        options: ["A. 第一产业产值高", "B. 第一产业从业人口比重低", "C. 第二、三产业产值比重增速快", "D. 城镇人口占总人口比重低"]
+        answer: D
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "2"
+        type: 单项选择题
+        score: 3
+        material_ref: M1
+        stem: 该国该时期（ ）
+        options: ["A. 工业基础雄厚", "B. 服务业水平高", "C. 就业机会充足", "D. 农业生产落后"]
+        answer: D
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "3"
+        type: 单项选择题
+        score: 3
+        material_ref: M2
+        stem: 春季露天苗圃栽培中面临的最大困难是（ ）
+        options: ["A. 大风", "B. 严寒", "C. 干旱", "D. 雨雪"]
+        answer: A
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "4"
+        type: 单项选择题
+        score: 3
+        material_ref: M2
+        stem: 引种栽培失败的荒漠植物最有可能源于（ ）
+        options: ["A. 哈萨克斯坦", "B. 沙特阿拉伯", "C. 阿根廷", "D. 蒙古"]
+        answer: B
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "5"
+        type: 单项选择题
+        score: 3
+        material_ref: M2
+        stem: 建设吐鲁番沙漠植物园的主要目的是（ ）
+        options: ["A. ①③", "B. ①④", "C. ②③", "D. ②④"]
+        answer: A
+        note: 原卷列项为：①繁殖培育固沙植物，促进荒漠化防治；②繁殖培育观赏植物，发展沙漠旅游业；③繁殖培育药用植物，发展沙漠产业；④提取抗病耐寒基因，丰富青藏地区作物品种。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "6"
+        type: 单项选择题
+        score: 3
+        material_ref: M3
+        stem: 据图，此时（ ）
+        options: ["A. 甲地大风降温", "B. 乙地北风劲吹", "C. 丙地阴雨连绵", "D. 丁地风大浪高"]
+        answer: A
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "7"
+        type: 单项选择题
+        score: 3
+        material_ref: M3
+        stem: 4 月 21 日上午，北京地面能见度较高，高空出现浮尘。浮尘升空的动力来源是（ ）
+        options: ["A. 冷锋", "B. 反气旋", "C. 低压", "D. 西北风"]
+        answer: C
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "8"
+        type: 单项选择题
+        score: 3
+        material_ref: M4
+        stem: 石顶泥柱的石块在其形成所起的作用主要是减弱（ ）
+        options: ["A. 风力侵蚀", "B. 流水侵蚀", "C. 冰川侵蚀", "D. 雨水侵蚀"]
+        answer: D
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "9"
+        type: 单项选择题
+        score: 3
+        material_ref: M4
+        stem: 最有可能破坏此地石顶泥柱景观的是（ ）
+        options: ["A. 寒潮", "B. 地震", "C. 洪水", "D. 虫蛀"]
+        answer: B
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "10"
+        type: 单项选择题
+        score: 3
+        material_ref: M5
+        stem: 一年内李准滩的正午太阳高度与琛航岛相比，正确的是（ ）
+        options: ["A. 夏至日都达到最大值", "B. 始终大于琛航岛", "C. 冬至日都达到最小值", "D. 达到 90° 的次数多"]
+        answer: C
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "11"
+        type: 单项选择题
+        score: 3
+        material_ref: M5
+        stem: 依据所学地理知识推断（ ）
+        options: ["A. 琛航岛的昼夜长短变化幅度比李准滩大", "B. 琛航岛与李准滩的直线距离约 1200 千米", "C. 李准滩较琛航岛更易受台风影响", "D. 李准滩附近海域表层海水盐度较琛航岛高"]
+        answer: A
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "12"
+        type: 单项选择题
+        score: 3
+        material_ref: M6
+        stem: 左图中信息制图、右图中数据的获取分别利用（ ）
+        options: ["A. ①②", "B. ①④", "C. ②③", "D. ③④"]
+        answer: B
+        note: 原卷列项为：①地理信息系统 ②遥感 ③全球卫星导航系统 ④实验。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "13"
+        type: 单项选择题
+        score: 3
+        material_ref: M6
+        stem: 据图判断，对该地土壤固碳效果最好的是（ ）
+        options: ["A. 梯田建设", "B. 退耕还林", "C. 打坝淤地", "D. 退耕还草"]
+        answer: B
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "14"
+        type: 单项选择题
+        score: 3
+        material_ref: M7
+        stem: 图中企业到海外投资设厂，主要原因是国内（ ）
+        options: ["A. 原材料成本上升", "B. 出口政策调整", "C. 劳动力成本上升", "D. 运输成本上升"]
+        answer: C
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "15"
+        type: 单项选择题
+        score: 3
+        material_ref: M7
+        stem: 图中工厂生产初期面对的首要问题是（ ）
+        options: ["A. 语言交流", "B. 资金筹措", "C. 政策变化", "D. 技能培训"]
+        answer: D
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+  - name: 非选择题
+    note: 本大题共 4 小题，共 55 分。卷面未标注各小题分值，故本文件不填非选择题 score。
+    materials:
+      M16: |
+        在雷州半岛龙门河流域的河床上，分布着一种火山凝灰岩河流壶穴。火山凝灰岩是由火山灰及火山碎屑物质等形成的岩石，
+        往往夹杂着火山弹。由于火山弹和周围岩石的性质差异，在流水作用下，河床上形成深浅不一的壶穴。
+        右图示意该地河流壶穴形成过程。
+      M17: |
+        重庆市是成渝城市群的中心城市、国家物流枢纽、长江经济带的核心城市之一，发挥着通江达海、连接亚欧的节点作用。
+        截至 2021 年底，重庆经西部陆海新通道累计运输量超过 27 万标箱，货值 480 亿元；成渝两地累计开行中欧班列超 1.8 万列，
+        实现进出口贸易额超 7000 亿元。
+      M18: |
+        习近平总书记在海南考察时强调：“中国人的饭碗要牢牢端在自己手中，就必须把种子牢牢攥在自己手里”
+        “实现种业科技自立自强、种源自主可控。用中国种子保障中国粮食安全”。建成不到一年的海南省崖州湾种子实验室，
+        依托南繁科技城正在加快精准设计育种中心等 12 个科研平台，已建成投入使用生物育种专区等多个实验平台，
+        正在成为世界种业的科研高地。
+        耕地安全与种子安全同等重要，2022 年 5 月颁发的《海南省关于进一步加强耕地保护工作的若干措施》明确提出：
+        海南要进一步强化耕地保护监督，严守耕地保护红线，确保粮食安全，坚决遏制耕地“非农化”，严格管控耕地“非粮化”，
+        切实落实永久基本农田特殊保护制度。
+      M19: |
+        图 1 为意大利那波利和美国蒙特雷的地理位置。图 2 为意大利那波利和美国蒙特雷的气候资料。
+    questions:
+      - id: "16"
+        type: 综合题
+        material_ref: M16
+        stem: 阅读图文材料，完成下列要求。
+        sub_questions:
+          - id: "16(1)"
+            type: 简答题
+            stem: 描述该地河流壶穴的形成过程。
+            answer: |
+              火山喷发的火山灰与火山碎屑物质形成含有火山弹的火山凝灰岩，并覆盖河床；
+              流水侵蚀导致河床面下降，火山弹出露河床面，由于火山弹和周围岩石的岩性差异，流水受到火山弹阻挡，
+              在火山弹迎水面侵蚀围岩形成刻槽；流水侵蚀导致刻槽逐渐扩大变深，并扩展到火山弹的四周，形成壶穴雏形；
+              随侵蚀发展，凹坑变深，在漩涡水流产生的搬运作用下，火山弹完全脱离围岩并被河床面流水带走；
+              流水挟带砾石对凹坑进一步磨蚀，从而形成口小肚大的典型壶穴。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索 cdn.gaokzx.com、yeyulingfeng.com、zy.21cnjy.com、tthaoke.com，仅见参考答案与解析，无含得分点的官方细则。
+            verified: false
+      - id: "17"
+        type: 综合题
+        material_ref: M17
+        stem: 阅读图文材料，完成下列要求。
+        sub_questions:
+          - id: "17(1)"
+            type: 简答题
+            stem: 从物流枢纽的角度，说明重庆在不同尺度区域发展中所发挥的作用。
+            answer: |
+              重庆是成渝城市群的中心城市，与周边城市和地区之间的沟通交流频繁，带动周边地区的发展；
+              重庆是长江经济带的核心城市之一，依托沿江通道，通江达海，促进长江经济带的发展；
+              重庆为国家物流枢纽，通过便利的公路、铁路及航空等完善的交通运输网及发达的信息网络，
+              促进了物资等全国范围内的流动；重庆为连接亚欧的节点，通过中欧班列、中缅输油管道、西部陆海新通道等交通通道，
+              联通亚欧，通达世界，成为全球的物流枢纽和信息中心，发挥着重要的节点作用。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索上述来源，仅见参考答案与解析，无含得分点的官方细则。
+            verified: false
+      - id: "18"
+        type: 综合题
+        material_ref: M18
+        stem: 阅读材料，完成下列要求。
+        sub_questions:
+          - id: "18(1)"
+            type: 简答题
+            stem: 从政策和技术的角度，说出崖州湾种子实验室建设的优势。
+            answer: |
+              政策：国家为保障粮食安全，需优先实现中国种子安全，国家大力支持种子实验室建设。
+              技术：实验室依托南繁科技城提供的多个科研平台，建成生物育种专区等多个实验平台，科技实力强，正在成为种业科研高地。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索上述来源，仅见参考答案与解析，无含得分点的官方细则。
+            verified: false
+          - id: "18(2)"
+            type: 简答题
+            stem: 列举严格管控耕地“非粮化”的主要措施。
+            answer: |
+              加强耕地保护监督，严守耕地红线，落实监管责任人；建立耕地“非粮化”的管理制度；
+              严肃查处、严厉打击违法占用耕地和永久基本农田的行为；清晰划分粮食和非粮基本农田范围并进行专门保护；
+              严格落实国家粮食最低收购价政策，保证种粮积极性。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索上述来源，仅见参考答案与解析，无含得分点的官方细则。
+            verified: false
+      - id: "19"
+        type: 综合题
+        material_ref: M19
+        stem: 阅读图文材料，完成下列要求。
+        sub_questions:
+          - id: "19(1)"
+            type: 简答题
+            stem: 比较那波利和蒙特雷气候特点的不同，并分析其原因。
+            answer: |
+              特点：那波利比蒙特雷夏季气温更高，气温年较差更大；那波利比蒙特雷年降水总量大，且降水时间长。
+              原因：蒙特雷受（加利福尼亚）寒流降温减湿影响；两地都地处中纬度大陆西岸，降水主要受西风影响，
+              但那波利纬度高于蒙特雷，受西风影响时间长，降水时间长，年降水量大。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索上述来源，仅见参考答案与解析，无含得分点的官方细则。
+            verified: false
+          - id: "19(2)"
+            type: 简答题
+            stem: 两地所在区域均位于泥石流灾害高风险区，分析其自然原因。
+            answer: |
+              那波利和蒙特雷所在区域地处板块交界附近，有地势起伏较大的沟谷地形；有大量松散的冲积物；山地降水集中。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索上述来源，仅见参考答案与解析，无含得分点的官方细则。
+            verified: false
+          - id: "19(3)"
+            type: 简答题
+            stem: 分别说出那波利及其同纬度亚欧大陆东岸的陆地自然带。
+            answer: |
+              那波利自然带为亚热带常绿硬叶林带；那波利同纬度亚欧大陆东岸自然带为温带落叶阔叶林带。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索上述来源，仅见参考答案与解析，无含得分点的官方细则。
+            verified: false

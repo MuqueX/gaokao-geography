@@ -1,0 +1,530 @@
+meta:
+  year: 2024
+  paper: 上海卷
+  region: 上海
+  subject: 地理
+  exam_type: 学业水平考试
+  total_score: 100
+  source:
+    name: 高考直通车（2024上海等级考地理网络回忆版全文与参考答案）
+    url: https://app.gaokaozhitongche.com/newsexam/pc/zwJZEbew
+    accessed: 2026-11-29
+  completeness: partial
+  notes: |
+    卷头原文（据高考直通车页面）：“上海市 2024 年普通高中学业水平等级性考试地理（网络回忆版）
+    （分值：100 分  时间：60 分钟）”。五大题依次为“探究城市行道树（19 分）”“清平镇的乡村振兴（21 分）”
+    “‘聚宝盆’再开发（21 分）”“变暖中的格陵兰（20 分）”“长江口的河海交互作用（19 分）”合计 100 分。
+    本卷为网络回忆版，非考试院原件：gaokaozhitongche.com 与 renrendoc.com 两版在分值与题号上不一致
+    （后者第一题 18 分、第二题 19 分，且题干编号方式不同），故 verification.status: partial。
+    题干、选项与分值按 gaokaozhitongche.com 版录入；参考答案多源比对后有分歧的题目标 verified: false。
+    未检索到含得分点与分值的官方评分细则，综合题各小问一律 rubric_status: not_found。
+
+verification:
+  method: dual_domain
+  status: partial
+  checked_at: 2026-11-29
+  rule: 两个不同注册域名的同名试卷，题干、题号、选项与分值逐题一致，才判定 verified；分值或题号不同则降级 partial 并记录差异。
+  sources:
+    - domain: gaokaozhitongche.com
+      title: 2024上海普通高中学业水平等级性考试地理试题及参考答案
+      url: https://app.gaokaozhitongche.com/newsexam/pc/zwJZEbew
+      format: 网页全文（含逐题分值、参考答案与解析）
+      used_for: 卷头、题干、题号、分值、参考答案
+    - domain: renrendoc.com
+      title: 2024年上海市普通高中学业水平等级性考试地理试卷（含答案解析）
+      url: https://renrendoc.com/paper/332657398.html
+      format: 网页文档预览（32 页 DOCX）
+      used_for: 卷头、题干异文与分值异文核对
+  question_text: |
+    逐题比对 gaokaozhitongche.com 与 renrendoc.com：五大题的材料主题、设问内容一致
+    （行道树与街景、清平镇与大熊猫国家公园、柴达木盆地与水光互补、格陵兰冰盖与太阳视运动、
+    长江口青草沙水库与咸潮）；但两版题号体系不同（前者按“（1）（2）…”连续编号，后者全卷连续编号 1—30），
+    第一题分值 19 分 vs 18 分、第二题 21 分 vs 19 分、第三题 21 分 vs 19 分，
+    第六小题分值 8 分 vs 7 分，因此仅判定 partial，不标 verified。
+  answer_key: |
+    一：(1) 从低纬向高纬的地带性／从沿海到内陆的地带性；(2) AD；(3) A；(4) C；(5) D；(6) 交通价值、社会价值及对应二级指标。
+    二：(1) 地形、水源（河流）；(2) D；(3) B；(4) AC；(5) 第二产业比重下降、第三产业比重上升；(6)(7) 见题目。
+    三：(1) CD；(2) BC；(3) 沉积岩／乙／泥岩；(4)(5)(6) 见题目。
+    四：(1) 西南／下沉；(2) AC；(3) ABC；(4) 绘图；(5)(6) 见题目。
+    五：(1) 长期沉积／高潮小于五米；(2) 亚热带季风／降水／季节；(3) 低／北支有咸水入侵／越来越低；
+    (4) 减慢／3:25；(5) 部分融合／枯水期；(6) 见题目。
+  discrepancies: |
+    1. 第一题第(4)小题：gaokaozhitongche.com 答案作 C（珠江三角洲城市群），renrendoc.com 与 21cnjy.com 解析作 D
+       （美国东北部大西洋沿岸城市群）；第(5)小题：前者作 D（防热岛效应），后两者作 B（防飓风灾害）。两说并存，按主源采用，均标 verified: false。
+    2. 第一题第(6)小题分值：gaokaozhitongche.com 作 8 分，21cnjy.com（mip 版）作 7 分；按主源 8 分录入。
+    3. 第二题第(2)小题：gaokaozhitongche.com 作 D（③①②），21cnjy.com 回忆版答案作 D，一致；
+       第(3)小题前者作 B（①②⑤），21cnjy.com 回忆版作答 A，存在分歧，标 verified: false。
+    4. 第四题第(5)小题“风向”等填空，各回忆版文字略有出入，按 gaokaozhitongche.com 原文录入。
+  rubric_note: |
+    检索范围：gaokaozhitongche.com、renrendoc.com、21cnjy.com、zxxk.com、51jiaoxi.com、86doc.com。
+    所获为网络回忆版参考答案与解析；renrendoc.com 的部分小题以“【答案与评分】地形（1 分）”形式逐点标注，
+    但该站非考试院官方发布，且各站分值互相冲突，无法确认为官方评分细则，故全部综合题小问
+    rubric_status: not_found，rubric: null，不以解析冒充细则。
+
+sections:
+  - name: 综合题
+    note: |
+      上海市 2024 年普通高中学业水平等级性考试地理（网络回忆版），分值 100 分，时间 60 分钟。
+      以下按原卷五大题组织，每小问独立列出；标注“不定项选择”者漏选得部分分，错选、多选不得分。
+    materials:
+      M1: |
+        研究员研究行道树，提出了行道树对环境的作用，改善城市景观，然后利用街景（街景地图是一种实景地图服务，
+        为用户提供城市、街道或其他环境的 360 度全景图像）进行研究和分析，分析了北美洲 36 个城市的行道树，
+        研究行道树品种与不同城市的适合程度。图 1 湖北省潜江市体育馆附近的街景地图；图 2 北美洲简图。
+      M2: |
+        材料一  清平镇位于四川省绵竹市西北部山区，目前当地居民约 5000 人，因磷矿储备丰富，是典型的资源开发区，
+        上世纪八十年代以来，磷矿产业一直是清平镇域经济的主要支撑。但清平镇先后经历“2008 年的 5·12”特大地震
+        和“2010 年 8·13”特大山洪泥石流两次自然灾害，传统支柱产业遭到重创，加之资源约束日益趋紧，环境压力持续增大。
+        2017 年后，清平镇禁止开采矿产，开发旅游业，向第三产业转型。2020 年 10 月，大熊猫国家公园清平入口社区
+        正式揭牌，清平镇走出了一条从“产业转型”到“共同富裕”的特色发展之路。
+        材料二  图 1 为清平镇简图，图 2 为清平镇在大熊猫国家公园的位置图。
+      M3: |
+        柴达木盆地是青藏高原隆升而逐渐成为一个高原盆地，在其地质演化过程中，形成了丰富的油气和盐类等矿产资源，
+        被誉为我国的“聚宝盆”。近年来，当地加强能源基地建设，积极开发太阳能。太阳能清洁可再生但不稳定，
+        目前格尔木地区采取水（能）光（能）互补，保障绿电稳定供应。
+      M4: |
+        材料一  格陵兰岛为世界第一大岛屿，80% 的面积被冰盖覆盖。冰盖是面积超过五万平方千米的冰川体，
+        通常为穹形，冰盖会缓慢移动。冰盖对全球气候、大气环流、海平面产生重大影响。近年来，格陵兰岛冰川加速融化，
+        引起了全球各地的注意。材料二  图 1、图 2（格陵兰岛简图）。
+      M5: |
+        材料一  长江在入海口分为南支和北支，大约 95% 的径流量从南支入海，南支又分为北港和南港。长江口河海相互作用明显，
+        枯水期潮汐作用大于径流作用，淡水和海水充分混合，河海交互作用强，垂直方向上的盐度几乎无变化。丰水期时，
+        径流作用大于潮汐作用，淡水和海水部分混合，垂直方向盐度变化明显。
+        材料二  2006 年，上海市政府决定将青草沙建设成上海新的水源地。2011 年，青草沙水库全面建成通水。
+        为避免咸潮入侵对上海市居民用水的影响，青草沙水库采取了“避咸蓄淡”的措施，并取得了较好成效。
+        材料三  图 1 为青草沙水库位置及某次咸潮入侵路径图，图 2 为长江口某日 7 点—21 点盐度与河水相对水位变化曲线图，
+        图 3 为某日长江口 T1、T2 时刻盐度空间分布图。
+    questions:
+      - id: "1"
+        type: 综合题
+        material_ref: M1
+        stem: 一、探究城市行道树（19 分）
+        sub_questions:
+          - id: "1(1)"
+            type: 简答题
+            score: 2
+            stem: 从新奥尔良到芝加哥，再到魁北克，反映了____分异规律。由纽约到芝加哥，再到林肯，反映了____分异规律。（2 分）
+            answer: ①从低纬向高纬的地带性；②从沿海到内陆的地带性。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 网络回忆版只有参考答案与解析，未获官方评分细则。
+            verified: true
+
+          - id: "1(2)"
+            type: 简答题
+            score: 3
+            stem: |
+              利用街景系统来观察树，可以看出树的哪些属性（ ）（不定项选择题 3 分）
+              A. 树的科属  B. 树的蒸腾量  C. 树的根深  D. 树干的直径
+            answer: AD
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 网络回忆版只有参考答案与解析，未获官方评分细则。
+            verified: true
+
+          - id: "1(3)"
+            type: 简答题
+            score: 2
+            stem: |
+              探究叶片叶绿素的多少和叶片的大小，然后测定植物旁的干洁空气成分，可以说明道旁林的哪个功能（ ）（单选 2 分）
+              A. 固碳释氧  B. 调节气候  C. 美化环境  D. 净化空气
+            answer: A
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 网络回忆版只有参考答案与解析，未获官方评分细则。
+            verified: true
+
+          - id: "1(4)"
+            type: 简答题
+            score: 2
+            stem: |
+              下列哪个城市群行道树可选择林种类最多（ ）（单选 2 分）
+              A. 欧洲西北部城市群  B. 北美五大湖城市群  C. 中国珠江三角洲城市群  D. 美国东北部大西洋沿岸城市群
+            answer: C
+            answer_note: gaokaozhitongche.com 作 C，renrendoc.com 与 21cnjy.com 解析作 D，回忆版分歧未决。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 网络回忆版只有参考答案与解析，未获官方评分细则。
+            verified: false
+
+          - id: "1(5)"
+            type: 简答题
+            score: 2
+            stem: |
+              新奥尔良种植枝叶茂密的树种是为了（ ）（单选 2 分）
+              A. 防酸雨问题  B. 防飓风灾害  C. 防城市内涝  D. 防热岛效应
+            answer: D
+            answer_note: gaokaozhitongche.com 作 D，renrendoc.com 与 21cnjy.com 解析作 B，回忆版分歧未决。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 网络回忆版只有参考答案与解析，未获官方评分细则。
+            verified: false
+
+          - id: "1(6)"
+            type: 简答题
+            score: 8
+            stem: |
+              现在洛杉矶正在评估新的市树，请你补充评估的表格。（8 分）
+              洛杉矶欲拟种某一行道树，现要对行道树进行多个指标的功能分析，请你写两个一级指标，每个一级指标对应两个二级指标。
+              一级指标/二级指标：标准一“生态环境”——①固碳增氧 ②净化空气 ③调节气候；标准二：①____ ②____；标准三：①____ ②____。
+            answer: |
+              交通价值：分隔车道、引导交通（其他如防灯光干扰、安全围栏）；
+              社会价值：遮阴蔽阳、休闲游憩（其他如美化市容、植被科普、减弱噪音）。
+            note: 该小题分值 gaokaozhitongche.com 作 8 分，21cnjy.com 回忆版作 7 分，按主源录入。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 网络回忆版只有参考答案与解析，未获官方评分细则。
+            verified: true
+
+      - id: "2"
+        type: 综合题
+        material_ref: M2
+        stem: 二、清平镇的乡村振兴（21 分）
+        sub_questions:
+          - id: "2(1)"
+            type: 简答题
+            score: 2
+            stem: 影响清平镇村庄分布的自然因素有____和____。（2 分）
+            answer: 地形；水源（河流）。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 网络回忆版只有参考答案与解析，未获官方评分细则。
+            verified: true
+
+          - id: "2(2)"
+            type: 简答题
+            score: 2
+            stem: |
+              根据材料信息，推测清平镇不同年份生态环境脆弱程度变化，选择 2007、2009 和 2011 年各年份的正确排序（ ）（单选 2 分）
+              A. ①③②  B. ①②③  C. ②③①  D. ③①②
+            answer: D
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 网络回忆版只有参考答案与解析，未获官方评分细则。
+            verified: true
+
+          - id: "2(3)"
+            type: 简答题
+            score: 2
+            stem: |
+              分析清平镇 2010 年泥石流成因，需要使用的资料有（ ）（单选 2 分）
+              ①气象资料 ②地质地貌 ③居民点位置 ④野生动物栖息地位置 ⑤灾前灾后遥感影像
+              A. ①②③  B. ①②⑤  C. ②③④  D. ①②④
+            answer: B
+            answer_note: gaokaozhitongche.com 作 B，21cnjy.com 回忆版答案作 A，回忆版分歧未决。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 网络回忆版只有参考答案与解析，未获官方评分细则。
+            verified: false
+
+          - id: "2(4)"
+            type: 简答题
+            score: 3
+            stem: |
+              保障清平镇耕地面积不会减少的对策有（ ）（不定项 3 分）
+              A. 推广矿区复耕  B. 实行退耕还林  C. 实行耕地占补平衡制度  D. 进行陡坡开垦
+            answer: AC
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 网络回忆版只有参考答案与解析，未获官方评分细则。
+            verified: true
+
+          - id: "2(5)"
+            type: 简答题
+            stem: 推断近年来清平镇产业变化趋势：第二产业____，第三产业____。
+            answer: 第二产业比重下降；第三产业比重上升。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 网络回忆版未标该小问分值，不填 score；未获官方评分细则。
+            verified: true
+
+          - id: "2(6)"
+            type: 简答题
+            stem: 大都市对周边地区有很大影响，分析成都市发展对清平镇人口结构的积极影响与原因。
+            answer: |
+              成都市的辐射带动使清平镇吸纳资金、技术、文化，发展旅游业；第三产业就业机会超过第二产业，改善人口就业结构；
+              吸引青壮年返乡就业创业，缓解人口老龄化，改善人口年龄结构；接受科技文化教育，提高民众受教育程度，改善人口文化结构。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 网络回忆版未标该小问分值，不填 score；未获官方评分细则。
+            verified: true
+
+          - id: "2(7)"
+            type: 简答题
+            stem: 2020 年大熊猫国家公园在清平镇设立入口，说明该举措对清平镇经济发展和生态建设的促进作用。
+            answer: |
+              经济发展：利用大熊猫国家公园入口的区位，吸引游客与科研专家，带动旅游、交通、通信、餐饮等产业，
+              推动产业转型升级，促进就业、提高收入。
+              生态建设：可获得政府资金与技术支持，提高民众生态保护意识，促进生态环境持续保护与建设。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 网络回忆版未标该小问分值，不填 score；未获官方评分细则。
+            verified: true
+
+      - id: "3"
+        type: 综合题
+        material_ref: M3
+        stem: 三、“聚宝盆”再开发（21 分）
+        sub_questions:
+          - id: "3(1)"
+            type: 简答题
+            score: 3
+            stem: |
+              柴达木盆地年降水不足 100 毫米，造成其气候干旱的原因（ ）（不定项选择 3 分）
+              A. 沙漠广布  B. 地处中纬  C. 高山环抱  D. 身居内陆
+            answer: CD
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 网络回忆版只有参考答案与解析，未获官方评分细则。
+            verified: true
+
+          - id: "3(2)"
+            type: 简答题
+            score: 3
+            stem: |
+              柴达木盆地本是湿润的陆地地理环境，下列哪些化石可以提供证据（ ）（不定项选择 3 分）
+              A. 珊瑚  B. 常绿阔叶林  C. 大象和犀牛  D. 沙葱
+            answer: BC
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 网络回忆版只有参考答案与解析，未获官方评分细则。
+            verified: true
+
+          - id: "3(3)"
+            type: 简答题
+            score: 3
+            stem: |
+              石油储存在____（单选：A 岩浆岩 B 变质岩 C 沉积岩）岩石里面，右图中大型的油田应该存储在____
+              （单选：A 甲 B 乙 C 丙）区域，该地油气生成在____（单选：A 泥岩 B 砂岩）。（3 分）
+            answer: ①C（沉积岩）；②B（乙）；③A（泥岩）。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 网络回忆版只有参考答案与解析，未获官方评分细则。
+            verified: true
+
+          - id: "3(4)"
+            type: 简答题
+            score: 2
+            stem: 右图区域中上侏罗纪和古近纪之间的白垩纪地层缺少，请分析其地质过程。（2 分）
+            answer: |
+              白垩纪之前地壳下沉，各地质年代沉积物依次沉积；后随青藏高原隆升，受风力、流水等外力侵蚀，
+              白垩纪地层被剥蚀殆尽；古近纪开始地壳再次下沉，后续地层依次沉积，形成现有地层分布。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 网络回忆版只有参考答案与解析，未获官方评分细则。
+            verified: true
+
+          - id: "3(5)"
+            type: 简答题
+            score: 4
+            stem: |
+              2023 年 8 月 19 日，柴达木盆地格尔木市南山口抽水蓄能电站开工建设，建成后主要服务当地可再生能源基地开发，
+              并兼顾青海电网的调峰、调频、调相和紧急事故备用等任务。分析气候变化对该水电站抽水蓄能的影响。（4 分）
+            answer: |
+              该水电站的水主要来自昆仑山冰雪融水，全球变暖使冰川融化加速，短期内水量增加，可提升发电量；
+              长期看冰川体积进一步减少，来水量减少，水电站可能面临无水发电状况。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 网络回忆版只有参考答案与解析，未获官方评分细则。
+            verified: true
+
+          - id: "3(6)"
+            type: 简答题
+            score: 6
+            stem: 柴达木盆地太阳能丰富，但是不稳定，分析其原因，并说明水光互补的必要性。（6 分）
+            answer: |
+              太阳能丰富：地处内陆高原，海拔高、大气稀薄，降水稀少、多晴天，光照强。
+              不稳定：受天气变化与昼夜、季节变化影响。
+              水光互补：水能相对稳定，可弥补太阳能总量小、出力波动的不足，保障绿电稳定供应，提高能源利用效率。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 网络回忆版只有参考答案与解析，未获官方评分细则。
+            verified: true
+
+      - id: "4"
+        type: 综合题
+        material_ref: M4
+        stem: 四、变暖中的格陵兰（20 分）
+        sub_questions:
+          - id: "4(1)"
+            type: 简答题
+            score: 2
+            stem: 格陵兰岛南部主要盛行____风（填风向），北部主要盛行____气流（选填：上升/下沉），因此南部降水量大于北部。（2 分）
+            answer: ①西南风；②下沉气流。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 网络回忆版只有参考答案与解析，未获官方评分细则。
+            verified: true
+
+          - id: "4(2)"
+            type: 简答题
+            score: 3
+            stem: |
+              关于格陵兰岛冰盖融化速度区域差异的描述，正确的是（ ）（不定项选择 3 分）
+              A. 边缘融化比中心快  B. 中心融化比边缘快  C. 南部融化比北部快  D. 北部融化比南部快
+            answer: AC
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 网络回忆版只有参考答案与解析，未获官方评分细则。
+            verified: true
+
+          - id: "4(3)"
+            type: 简答题
+            score: 3
+            stem: |
+              对格陵兰岛冰盖进行监测，全球导航卫星系统（GNSS）可以（ ）（不定项选择 3 分）
+              A. 冰盖的移动速度  B. 冰盖的海拔高度  C. 海岸线的变化  D. 冰盖消融量
+            answer: ABC
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 网络回忆版只有参考答案与解析，未获官方评分细则。
+            verified: true
+
+          - id: "4(4)"
+            type: 简答题
+            score: 2
+            stem: 下左图为上海（31°N）夏至日的太阳视运动图，据此在下右图绘制该日格陵兰岛卡纳克（78°N）小镇的太阳视运动轨迹。（2 分）
+            answer: |
+              夏至日 78°N 出现极昼，太阳终日在地平线以上，子夜 0 时位于正北方、太阳高度约 11°，
+              正午 12 时位于正南方、太阳高度约 35°，视运动方向为顺时针。
+            note: 原卷为作图题，文字答案为图形要素描述。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 网络回忆版只有参考答案与解析，未获官方评分细则。
+            verified: true
+
+          - id: "4(5)"
+            type: 简答题
+            score: 4
+            stem: 格陵兰岛西部城镇明显多于东部，简述城镇主要分布在西部地区的原因。（4 分）
+            answer: |
+              自然原因：西部沿海地势较平坦，无永冻区，适宜居住；沿岸有暖流经过，气候较温和；封冻期短，
+              食物来源充足，处于寒冷东北风的背风坡，风速较小。
+              社会经济原因：距加拿大近，便于交流与人口迁入；西部沿海结冰期短，通航时间长，交通便利。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 网络回忆版只有参考答案与解析，未获官方评分细则。
+            verified: true
+
+          - id: "4(6)"
+            type: 简答题
+            score: 6
+            stem: |
+              格陵兰岛冰盖有约 10 万年的历史，格陵兰岛的一家公司将格陵兰岛上的冰卖往远在几千公里外的迪拜特许餐厅
+              用来制作鸡尾酒，遭到了人们的反对。从生态和资源的角度解释人们反对的原因。（6 分）
+            answer: |
+              生态：开采冰块消耗能源、排放废弃物，污染环境，减少极地动物栖息地，影响生物多样性；
+              海运过程中消耗能源、排放废弃物，威胁沿线海域生态安全；古老冰块融化可能激活地质时期病毒，带来生态灾难。
+              资源：运输和保存冰块消耗大量能源，造成资源、能源浪费；冰川资源应妥善保护而非随意用于商业用途。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 网络回忆版只有参考答案与解析，未获官方评分细则。
+            verified: true
+
+      - id: "5"
+        type: 综合题
+        material_ref: M5
+        stem: 五、长江口的河海交互作用（19 分）
+        sub_questions:
+          - id: "5(1)"
+            type: 简答题
+            score: 2
+            stem: |
+              崇明岛受流水____（单选：A. 长期受到侵蚀 B. 长期受到沉积）作用而成。历史上，崇明岛最高海拔小于五米，
+              可以反映海水____（单选：A. 高潮小于五米 B. 低潮小于五米）。（2 分）
+            answer: ①B（长期受到沉积）；②A（高潮小于五米）。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 网络回忆版只有参考答案与解析，未获官方评分细则。
+            verified: true
+
+          - id: "5(2)"
+            type: 简答题
+            score: 3
+            stem: 长江流域大部分属于____气候区，长江主要补给类型是____，径流量有明显的____变化。（3 分）
+            answer: 亚热带季风气候；降水（雨水）补给；季节变化。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 网络回忆版只有参考答案与解析，未获官方评分细则。
+            verified: true
+
+          - id: "5(3)"
+            type: 简答题
+            score: 4
+            stem: |
+              长江水位比高时，长江口水体盐度总体偏____（单选：A. 高 B. 低）。当长江水位比低、出现较强咸潮入侵，
+              甲监测站河水盐度出现 0.5%—2% 的主要原因是____（单选：A. 北支有咸水入侵 B. 南支有咸水入侵
+              C. 北港有咸水入侵 D. 南港有咸水入侵），此时从甲监测站到乙监测站盐度变化状况是____。（4 分）
+            answer: ①B（低）；②A（北支有咸水入侵）；③越来越低。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 网络回忆版只有参考答案与解析，未获官方评分细则。
+            verified: true
+
+          - id: "5(4)"
+            type: 简答题
+            score: 2
+            stem: |
+              长江口河海相互作用受潮汐影响大，高潮的时候长江径流流速____（单选：A. 加快 B. 减慢）。
+              若今日低潮出现在 15:00 左右，次日首次低潮出现在____。（2 分）
+            answer: ①B（减慢）；②3:25。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 网络回忆版只有参考答案与解析，未获官方评分细则。
+            verified: true
+
+          - id: "5(5)"
+            type: 简答题
+            score: 4
+            stem: |
+              根据盐度空间分布状况，可以了解河海相互作用状况。图 3 T1 时期体现河海____
+              （单选：A. 充分融合 B. 部分融合）状况，T2 发生在长江的____（单选：A. 洪水期 B. 枯水期）。（4 分）
+            answer: ①B（部分融合）；②B（枯水期）。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 网络回忆版只有参考答案与解析，未获官方评分细则。
+            verified: true
+
+          - id: "5(6)"
+            type: 简答题
+            score: 4
+            stem: 伏旱和台风给青草沙水库“蓄淡避咸”增加压力，从河海相互作用的角度，说明其影响过程。（4 分）
+            answer: |
+              长江口水域盐度受河流与海洋相互作用影响，进而影响水库水质。伏旱期间长江中下游降水少、蒸发旺盛，
+              入海径流量小，径流作用小于潮汐作用，咸水入侵，水库需避咸；台风引发风暴潮，抬高潮水位，
+              海水倒灌严重，潮汐作用大于径流作用，水库也需避咸蓄淡，保障水质。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 网络回忆版只有参考答案与解析，未获官方评分细则。
+            verified: true

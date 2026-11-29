@@ -1,0 +1,522 @@
+meta:
+  year: 2024
+  paper: 江苏卷
+  region: 江苏
+  subject: 地理
+  exam_type: 新高考
+  total_score: 100
+  source:
+    name: 教习网（试卷全文）；掌上高考（官方答案 PDF）
+    url: https://www.51jiaoxi.com/doc-18847977.html
+    accessed: 2026-11-29
+  completeness: full
+  notes: |
+    卷头原文（据 static-gkcx.gaokao.cn 答案 PDF）：
+    “江苏省 2024 年普通高中学业水平选择性考试 地理”；
+    “一、单项选择题：共 22 题，每题 2 分，共 44 分。每题只有一个选项最符合题意。”
+    “二、非选择题：共 3 题，共 56 分。”23 题 18 分、24 题 20 分、25 题 18 分。
+    题干、题号、选项、分值在 51jiaoxi.com、985ks.com 两站逐题一致；答案以
+    static-gkcx.gaokao.cn（掌上高考，gaokao.cn）答案 PDF 为准并与 985ks 解析比对。
+    第 2、6 题两站答案存在分歧，已按多数来源采用并在 verification.discrepancies 与题目 answer_note 中记录。
+    综合题只有参考答案与解析，未检索到含得分点与分值的官方评分细则，全部标 not_found。
+
+verification:
+  method: dual_domain
+  status: verified
+  checked_at: 2026-11-29
+  rule: 两个不同注册域名的同名试卷，题干、题号、选项与分值逐题一致，即判定试卷真实；答案另行多源比对。
+  sources:
+    - domain: 51jiaoxi.com
+      title: 2024年江苏省新高考地理试卷（选择性）
+      url: https://www.51jiaoxi.com/doc-18847977.html
+      format: 网页全文（含参考答案与解析）
+      used_for: 题干、题号、选项、分值、答案
+    - domain: 985ks.com
+      title: 2024年江苏普通高中学业水平选择性考试地理真题及答案
+      url: http://www.985ks.com/show/186878.html
+      format: 网页全文（含参考答案与解析）
+      used_for: 题干、题号、选项、分值、答案核对
+    - domain: gaokao.cn
+      title: 江苏省 2024 年普通高中学业水平选择性考试 地理（参考答案）
+      url: https://static-gkcx.gaokao.cn/upload/zhenti/20240820/1724117410_4400.pdf
+      format: PDF 文字版（2 页答案）
+      used_for: 卷头、题型分值说明、参考答案
+  question_text: |
+    51jiaoxi.com 与 985ks.com 逐题核对：卷头题型说明、第 1—22 题题干与四个选项、
+    第 23—25 题材料与各小问全部一致；23 题 18 分、24 题 20 分、25 题 18 分，
+    与 gaokao.cn 答案 PDF 的“共 3 题，共 56 分”吻合。个别来源把“棱米”误写作“棱米”，
+    按原文保留为“AI 棱米生成的喀斯特地貌景观图”。
+  answer_key: 1 A、2 D、3 D、4 C、5 A、6 C、7 C、8 B、9 B、10 D、11 D、12 B、13 D、14 C、15 A、16 B、17 A、18 C、19 B、20 A、21 C、22 A
+  discrepancies: |
+    第 2 题：51jiaoxi.com 解析与 gaokao.cn 答案页为 D（残丘为主），985ks.com 为 C（峰林为主，
+    并有解析论证），两说并存，按两源一致采用 D，该题 verified: false。
+    第 6 题：gaokao.cn 与 985ks.com 为 C（风向转变），51jiaoxi.com 解析为 B（气温降低），
+    按两源一致采用 C，该题 verified: false。
+    非选择题答案在各站文字略有出入（如 24 题第 3 问“北送/北运”），按 gaokao.cn 答案 PDF 原文录入。
+  rubric_note: |
+    检索范围：51jiaoxi.com、985ks.com、static-gkcx.gaokao.cn、21cnjy.com、学科网。
+    所获均为参考答案与解析，未见载有得分点与分值的官方评分细则，故 23—25 题各小问
+    rubric_status: not_found，rubric: null；不以解析反推细则。
+
+sections:
+  - name: 选择题
+    note: 一、单项选择题：共 22 题，每题 2 分，共 44 分。每题只有一个选项最符合题意。
+    materials:
+      M1: 人工智能（AI）广泛应用于场景生成，如图为“AI 棱米生成的喀斯特地貌景观图”。
+      M2: 如图为“2024 年某月 1 日地球昼夜状况图”。
+      M3: 干线是干气团与温度相近的湿气团交汇而形成的天气系统，其形成与特定下垫面有关，常引发强对流天气。如图为“河套地区某日干线位置移动图”。
+      M4: 重庆奉节的小寨天坑是世界最大的喀斯特天坑，底部有堆积体和暗河。如图为“小寨天坑剖面图”。
+      M5: 巴尔喀什湖为中亚大型湖泊，风景宜人，湖泊以乌泽那拉尔水道为界，分为特征差异显著的东西两部分，沿湖中小城市发展各具特色。如图为“巴尔喀什湖周边城市分布示意图”。
+      M6: 始建于上世纪 20 年代的泛美公路干线总长 26000km，但在巴拿马与哥伦比亚两国交界处的达连隘口段至今尚未连通。如图为“泛美公路达连隘口段示意图”。
+      M7: 上世纪 90 年代以前，普洱景迈山古茶林广泛分布于海拔 1000m 以上的山地。2023 年 9 月，“普洱景迈山古茶林文化景观”被列入世界遗产名录。如图为“景迈山土地利用结构示意图”。
+      M8: “条田”是法国古代平均分配土地的结果，其目的是为了使每户得到质量大致相当的土地，并能够均衡使用公共资源。美国南部地区早期的法国移民也沿袭这一做法。如图为“美国南部密西西比河流域农业区遥感影像图”。
+      M9: 城镇化主要表现为人口在城乡间的迁移，一般分为集中城市化、郊区化、逆城市化和再城市化 4 个阶段。如图为“城镇化阶段模式图”。
+    questions:
+      - id: "1"
+        type: 单项选择题
+        score: 2
+        material_ref: M1
+        stem: 图中最能体现喀斯特地貌景观特征的是（ ）
+        options: ["A. 山体格局", "B. 水系结构", "C. 农田分布", "D. 村落布局"]
+        answer: A
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "2"
+        type: 单项选择题
+        score: 2
+        material_ref: M1
+        stem: 该景观处于（ ）
+        options: ["A. 石芽为主的时期", "B. 石林为主的时期", "C. 峰林为主的时期", "D. 残丘为主的时期"]
+        answer: D
+        answer_note: 51jiaoxi.com 与 gaokao.cn 为 D，985ks.com 为 C 并附解析，两说并存，按两源一致采用 D。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: false
+
+      - id: "3"
+        type: 单项选择题
+        score: 2
+        material_ref: M2
+        stem: 据图推断，该日是（ ）
+        options: ["A. 2月1日", "B. 3月1日", "C. 4月1日", "D. 5月1日"]
+        answer: D
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "4"
+        type: 单项选择题
+        score: 2
+        material_ref: M2
+        stem: 图示时刻，北京时间大约是（ ）
+        options: ["A. 6：00", "B. 12：00", "C. 18：00", "D. 24：00"]
+        answer: C
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "5"
+        type: 单项选择题
+        score: 2
+        material_ref: M2
+        stem: 经过 6 小时，昼夜状况是（ ）
+        options: ["A. 图A", "B. 图B", "C. 图C", "D. 图D"]
+        note: 原卷四个选项为昼夜状况示意图，纯文本来源无法还原图形，选项以图号代替。
+        answer: A
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "6"
+        type: 单项选择题
+        score: 2
+        material_ref: M3
+        stem: 此次天气过程中，20 时干线位置向西移动，主要是由于（ ）
+        options: ["A. 气压降低", "B. 气温降低", "C. 风向转变", "D. 风速减小"]
+        answer: C
+        answer_note: gaokao.cn 与 985ks.com 为 C，51jiaoxi.com 解析为 B，按两源一致采用 C。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: false
+
+      - id: "7"
+        type: 单项选择题
+        score: 2
+        material_ref: M3
+        stem: 推测此次天气过程引发的对流，在夜晚将（ ）
+        options: ["A. 稳定不变", "B. 不断增强", "C. 逐渐减弱", "D. 波动变化"]
+        answer: C
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "8"
+        type: 单项选择题
+        score: 2
+        material_ref: M4
+        stem: 天坑底部的堆积体总体上（ ）
+        options: ["A. 沉积层理清晰", "B. 砾石大小混杂", "C. 颗粒形状规整", "D. 物质分选良好"]
+        answer: B
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "9"
+        type: 单项选择题
+        score: 2
+        material_ref: M4
+        stem: 天坑底部生境独特，生态价值高，得益于（ ）
+        options: ["A. 暗河交织", "B. 地形封闭", "C. 面积狭小", "D. 土壤肥沃"]
+        answer: B
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "10"
+        type: 单项选择题
+        score: 2
+        material_ref: M5
+        stem: 巴尔喀什湖沿湖城市大多分布于西部，主要取决于湖泊的（ ）
+        options: ["A. 面积大小", "B. 形态特征", "C. 容量多少", "D. 水体性质"]
+        answer: D
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "11"
+        type: 单项选择题
+        score: 2
+        material_ref: M5
+        stem: 奎甘市位于伊犁河入湖口，该地区农业发展特色是（ ）
+        options: ["A. 畜牧业", "B. 园艺业", "C. 都市农业", "D. 灌溉农业"]
+        answer: D
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "12"
+        type: 单项选择题
+        score: 2
+        material_ref: M5
+        stem: 当前沿湖城市宜鼓励发展的产业是（ ）
+        options: ["A. 金属冶炼", "B. 生态旅游", "C. 船舶制造", "D. 盐湖化工"]
+        answer: B
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "13"
+        type: 单项选择题
+        score: 2
+        material_ref: M6
+        stem: 泛美公路建设初期，达连隘口段公路未修建的主要自然原因是（ ）
+        options:
+          - "A. 地震频繁，地质灾害多"
+          - "B. 隘口狭窄，可用土地少"
+          - "C. 两侧临海，风暴影响大"
+          - "D. 雨林密布，地势起伏大"
+        answer: D
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "14"
+        type: 单项选择题
+        score: 2
+        material_ref: M6
+        stem: 达连隘口段公路至今尚未连通，除生态环境因素外，还受到的主要影响因素是（ ）
+        options: ["A. 建设资金", "B. 工程技术", "C. 地缘政治", "D. 人口数量"]
+        answer: C
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "15"
+        type: 单项选择题
+        score: 2
+        material_ref: M7
+        stem: 农业社会时期，景迈山的经济发展模式属于（ ）
+        options: ["A. 生态经济", "B. 规模经济", "C. 集聚经济", "D. 轮作经济"]
+        answer: A
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "16"
+        type: 单项选择题
+        score: 2
+        material_ref: M7
+        stem: 上世纪 90 年代，景迈山部分古茶林被改为现代茶园的主要原因是古树茶（ ）
+        options: ["A. 种植成本高", "B. 生产加工难", "C. 运输难度大", "D. 市场需求小"]
+        answer: B
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "17"
+        type: 单项选择题
+        score: 2
+        material_ref: M7
+        stem: 景迈山文化遗产保护面临的最大困难在于（ ）
+        options: ["A. 生活方式传承", "B. 珍稀茶树保护", "C. 基础设施建设", "D. 人居环境改善"]
+        answer: A
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "18"
+        type: 单项选择题
+        score: 2
+        material_ref: M8
+        stem: 图示区域大部分地块呈条块状垂直于河道，这种布局主要考虑（ ）
+        options: ["A. 耕作便利", "B. 节水灌溉", "C. 河道共享", "D. 农田管理"]
+        answer: C
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "19"
+        type: 单项选择题
+        score: 2
+        material_ref: M8
+        stem: 图中甲处地块平行于主河道，主要由于（ ）
+        options: ["A. 河岸侵蚀", "B. 河道变迁", "C. 河床抬升", "D. 河谷加深"]
+        answer: B
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "20"
+        type: 单项选择题
+        score: 2
+        material_ref: M9
+        stem: 城镇化进入郊区化阶段时，郊区的人口（ ）
+        options:
+          - "A. 增长数量高于城市核心区"
+          - "B. 迁出规模大于城市核心区"
+          - "C. 主要来自于乡村人口迁入"
+          - "D. 大量向周边乡村地区迁移"
+        answer: A
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "21"
+        type: 单项选择题
+        score: 2
+        material_ref: M9
+        stem: 通过再城市化，可判断出（ ）
+        options:
+          - "A. 城市与乡村的人口数量基本相等"
+          - "B. 乡村人口的数量再次大规模减少"
+          - "C. 城市核心区的人口数量恢复增加"
+          - "D. 城市的郊区人口规模进一步扩大"
+        answer: C
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "22"
+        type: 单项选择题
+        score: 2
+        material_ref: M9
+        stem: 经历 4 个阶段后，城镇化带来了（ ）
+        options:
+          - "A. 社会流动性不断增加"
+          - "B. 乡村生产生活单一化"
+          - "C. 地域景观多样性增加"
+          - "D. 区域文化逐渐差异化"
+        answer: A
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+  - name: 非选择题
+    note: 二、非选择题：共 3 题，共 56 分。
+    materials:
+      M23: |
+        材料一  莱斯岛位于卡特加特海峡，面积仅 118km²。中世纪以来，该岛开采地下卤水煮盐。随着制盐业的发展，
+        人们逐渐利用漂浮来的大量海草替代易朽易燃的木材，传统木屋慢慢演变为独具特色的海草房。
+        材料二  图 1 为“莱斯岛周围海域表层盐度分布及海草房景观图”，图 2 为“莱斯岛地下卤水形成与储存地质剖面示意图”。
+      M24: |
+        材料一  江苏、安徽两省因区域内部差异，通常分为北、中、南三区域。如图为“江苏、安徽两省略图”。
+        材料二  为加强南北联系，安徽修建引江济淮工程，于 2023 年建成通水通航。
+        材料三  都市圈是以特大或大城市为中心，以一定距离为基本范围的城镇化空间形态。2019 年，国家印发
+        《长江三角洲区域一体化发展规划纲要》，提出加快都市圈建设。
+      M25: |
+        材料一  人类活动形成的民族交往交流交融对铸牢中华民族共同体意识具有重要作用。近 3000 年以来，
+        气候变化对我国北方地区的人类活动产生了深刻影响。第一个 1000 年时期，气候总体温暖湿润，
+        人类活动促进了以东西向为主的民族交融。第二个 1000 年时期，气候多次发生暖湿、冷干交替，
+        人类活动推动了以南北向为主的民族交融。第三个 1000 年时期，人类活动范围扩大，巩固壮大了中华民族。
+        材料二  如图为“我国北方地区民族交融的空间示意图”。
+    questions:
+      - id: "23"
+        type: 综合题
+        score: 18
+        material_ref: M23
+        stem: 阅读材料，回答下列问题。（18 分）
+        sub_questions:
+          - id: "23(1)"
+            type: 简答题
+            stem: 分析莱斯岛所在海域海水盐度较北海低的主要原因。
+            answer: 莱斯岛入海径流量较多，注入海水可稀释海水盐度；该海域是波罗的海低盐度海水流入北海的通道。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 未检索到载有得分点与分值的官方评分细则，仅有参考答案与解析。
+            verified: true
+
+          - id: "23(2)"
+            type: 简答题
+            stem: 描述莱斯岛地下卤水储存的地质条件。
+            answer: 上砂砾层有利于海水入侵，卤水下渗；下黏土层有利于阻断下渗，形成卤水层。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 未检索到载有得分点与分值的官方评分细则，仅有参考答案与解析。
+            verified: true
+
+          - id: "23(3)"
+            type: 简答题
+            stem: 解释莱斯岛地下卤水的形成过程。
+            answer: 海水入侵增加卤水来源；水分蒸发以及植物蒸腾，盐度升高；卤水下渗经过砂土过滤，堆积在黏土层上，形成卤水层。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 未检索到载有得分点与分值的官方评分细则，仅有参考答案与解析。
+            verified: true
+
+          - id: "23(4)"
+            type: 简答题
+            stem: 结合莱斯岛制盐方式和海草特点，说明岛内民居由木屋演变为海草房的原因。
+            answer: |
+              常年受盛行西风控制，降水多，木材易腐，海草不易腐；制盐在高温条件下，木材易燃，海草不易燃；
+              岛屿面积狭小，木材资源少，海峡处，海草漂浮量大，便于取材。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 未检索到载有得分点与分值的官方评分细则，仅有参考答案与解析。
+            verified: true
+
+      - id: "24"
+        type: 综合题
+        score: 20
+        material_ref: M24
+        stem: 阅读材料，回答下列问题。（20 分）
+        sub_questions:
+          - id: "24(1)"
+            type: 简答题
+            stem: 写出将安徽划分为北、中、南三区域参考的自然界线。
+            answer: 长江、淮河。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 未检索到载有得分点与分值的官方评分细则，仅有参考答案与解析。
+            verified: true
+
+          - id: "24(2)"
+            type: 简答题
+            stem: 与安徽相比，从图示信息归纳江苏区域内部差异较小的主要条件。
+            answer: 安徽多山地，江苏多平原；安徽水系多以东西方向为主，江苏水网密布，南北有京杭大运河贯通。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 未检索到载有得分点与分值的官方评分细则，仅有参考答案与解析。
+            verified: true
+
+          - id: "24(3)"
+            type: 简答题
+            stem: 从引江济淮三段工程的命名，分别解读“济巢”“沟通”“北送”所指的功能。
+            answer: |
+              北运：跨流域调水，增加华北地区农业、工业水源供给；济巢：调节水量平衡，缓解巢湖流域水量不足，
+              改善水环境。沟通：完善水运交通网，促进航运发展。
+            note: 答案原文作“北运”，题干作“北送”，按 gaokao.cn 答案页保留，不臆改。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 未检索到载有得分点与分值的官方评分细则，仅有参考答案与解析。
+            verified: true
+
+          - id: "24(4)"
+            type: 简答题
+            stem: 概述建设跨省的都市圈对江苏和安徽协同发展的作用。
+            answer: |
+              把安徽的资源优势转变为经济优势；促进当地就业；通过产业分工协作促进江苏产业结构优化升级。
+              调整产业布局，实现城市功能互补，避免同质化竞争。完善交通等基础设施，加快经济要素流动。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 未检索到载有得分点与分值的官方评分细则，仅有参考答案与解析。
+            verified: true
+
+      - id: "25"
+        type: 综合题
+        score: 18
+        material_ref: M25
+        stem: 阅读材料，回答下列问题。（18 分）
+        sub_questions:
+          - id: "25(1)"
+            type: 简答题
+            stem: 分析第一个 1000 年时期我国北方地区人类活动以东西向为主的地理条件。
+            answer: 气候温暖湿润，向西迁移主要为躲避洪灾，躲避战乱；向东迁移主要为开发土地。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 未检索到载有得分点与分值的官方评分细则，仅有参考答案与解析。
+            verified: true
+
+          - id: "25(2)"
+            type: 简答题
+            stem: 结合主要农业生产方式，简述第二个 1000 年时期气候变化对人类活动空间变化的影响。
+            answer: 气候变暖变湿，南北交融带界限向北移动，农进牧退。气候变冷变干，南北交融带界限向南移动，农退牧进。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 未检索到载有得分点与分值的官方评分细则，仅有参考答案与解析。
+            verified: true
+
+          - id: "25(3)"
+            type: 简答题
+            stem: 归纳南北交融带长期存在的主要生态环境问题。
+            answer: 水土流失、土地荒漠化、土地盐碱化、水资源短缺等。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 未检索到载有得分点与分值的官方评分细则，仅有参考答案与解析。
+            verified: true
+
+          - id: "25(4)"
+            type: 简答题
+            stem: 遵从生态安全思想，列举南北交融带生态环境不受或少受破坏与威胁的措施。
+            answer: |
+              采取植树种草、退耕还林还草、改进牧业方式、调整农业种植结构、改良草场等措施，恢复和提高草原的
+              生产能力和生态功能。通过封山（沙）育林（草）、人工造林（种草）等措施，扩大林草植被面积。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 未检索到载有得分点与分值的官方评分细则，仅有参考答案与解析。
+            verified: true

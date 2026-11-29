@@ -1,0 +1,712 @@
+meta:
+  year: 2023
+  paper: 浙江卷（1月）
+  region: 浙江
+  subject: 地理
+  exam_type: 新高考
+  total_score: 100
+  source:
+    name: 浙江省教育考试院（试题）；21世纪教育网解析版；985考试网试题与答案
+    url: https://mip.21cnjy.com/P/23405973.html
+    accessed: 2026-11-29
+  completeness: full
+  notes: |
+    卷头：2023 年 1 月浙江省普通高校招生选考科目考试 地理（首考）。
+    选择题Ⅰ 20 小题×2 分＝40 分；选择题Ⅱ 5 小题×3 分＝15 分；非选择题 26（12 分）、27（13 分）、
+    28（20 分）共 45 分，合计 100 分。
+    题干、题号、分值、选项以 985ks.com 网页全文与 21cnjy.com 解析版双向核对，
+    并以 zizzs.com 原卷扫描 PDF 核对卷头与配图（渲染于 papers/2023/浙江卷（1月）/pages/）。
+    选择题答案两源一致。非选择题的逐点分值出自 21cnjy.com 解析版 [答案] 部分，
+    属二手教辅整理的评分参考，已在 rubric_source 注明，不等同于浙江省教育考试院原始评分细则。
+    21cnjy.com 解析版标题写「普通高等学校招生选考科目考试(浙江卷)」，按其正文与 zizzs.com 扫描卷头
+    确定为 2023 年 1 月浙江选考地理，并非新课标卷。
+
+verification:
+  method: dual_domain
+  status: verified
+  checked_at: 2026-11-29
+  rule: 两个不同注册域名（21cnjy.com、985ks.com）的同名试卷，题干、题号、选项与分值逐题一致，即判定试卷真实；答案另行多源比对。
+  sources:
+    - domain: 21cnjy.com
+      title: 2023年1月普通高等学校招生选考科目考试(浙江卷)地理（解析版）
+      url: https://mip.21cnjy.com/P/23405973.html
+      format: 网页解析版文本（18 页）
+      used_for: 题干、题号、分值、参考答案、逐点分值
+    - domain: 985ks.com
+      title: 2023年1月浙江普通高校招生选考地理试题及答案
+      url: http://www.985ks.com/show/140217.html
+      format: 网页文本
+      used_for: 题干、选项、选择题答案键、非选择题参考答案
+    - domain: zizzs.com
+      title: 浙江省2023年1月高三普通高校招生选考地理试题
+      url: https://cdn.zizzs.com/zixunzhan/202310/b7e68c41-9075-4d58-9a73-95a747616c44.pdf
+      format: 原卷扫描版 PDF（8 页）
+      used_for: 卷头、题组配图核对
+  question_text: |
+    21cnjy.com 解析版与 985ks.com 网页全文逐题核对：选择题Ⅰ导语（20 小题×2 分＝40 分）、
+    选择题Ⅱ导语（5 小题×3 分＝15 分）、非选择题导语（3 小题共 45 分），以及第 1—2 题（中亚人口）、
+    第 3—4 题（雅丹地貌“小蘑菇”）、第 19—20 题（月相观测）、第 26—28 题材料与设问，
+    题干、题号、选项、分值一致。zizzs.com 扫描版第 1 页卷头与第 1—6 题图文亦一致。
+  answer_key: 1 B、2 C、3 C、4 B、5 D、6 C、7 D、8 D、9 A、10 D、11 D、12 A、13 A、14 C、15 B、16 A、17 D、18 C、19 B、20 A、21 B、22 B、23 C、24 D、25 A
+  discrepancies: |
+    1) 985ks.com 第 5 题题干作「其它项目」，21cnjy.com 作「其他项目」，为同义异写，按 21cnjy 解析版录为「其他」。
+    2) 985ks.com 答案键第 24 题处夹有图片占位符，但紧随字母 D，与 21cnjy.com 解析版「24.D」一致，采用 D。
+    3) 21cnjy.com 解析版第 28 题材料一有 OCR 讹字「洪积、冲积」，与 985ks.com「洪积、冲积」一致；
+       正文「洪积—冲积扇」按原卷图题录为「洪积—冲积扇」。
+    4) 未发现题干、题号或分值冲突。
+  rubric_note: |
+    检索范围：21cnjy.com 解析版、985ks.com、zizzs.com、ksft.cn（仅下载页）、通用搜索
+    「2023 浙江 1 月 地理 评分细则/采分点/阅卷标准」。结果：未获得浙江省教育考试院原始评分细则；
+    21cnjy.com 解析版 [答案] 部分逐点标注分值（如「地形以高原、山地为主(1分)」），按 DATA_SPEC 第 5 节
+    以二手评分参考收录（found），并在 rubric_source 注明「二手：21cnjy.com 解析版参考答案（含逐点分值）」。
+
+sections:
+  - name: 选择题Ⅰ
+    note: 本大题共 20 小题，每小题 2 分，共 40 分。每小题列出的四个备选项中只有一个是符合题目要求的，不选、多选、错选均不得分。
+    materials:
+      M1: |
+        中亚是“丝绸之路经济带”的重要节点。近年来经济发展迅速，人口增长明显，但人口分布的空间格局基本不变。
+        下图为中亚五国地形及各国人口、面积柱状图。据此完成 1、2 题。
+      M2: |
+        新疆东部某雅丹地貌区，环境恶劣，被视为“畏途”。某同学随科考人员在该地研学旅行时，
+        拍摄了布满“小蘑菇”的残丘岩壁照片（下图所示）。据此完成 3、4 题。
+      M3: |
+        生态系统生产总值（GEP）是指生态系统能够为人类生活和社会发展提供的最终产品与服务价值的总和，
+        由物质产品、调节服务和文化服务构成。2019 年海南热带雨林国家公园 GEP 高达 2045 亿元，
+        其各项价值量占比如图所示。据此完成 5、6 题。
+      M4: |
+        读 8 月世界局部海洋表层盐度分布图，完成 7、8 题。
+      M5: |
+        为让广大消费者吃上放心菜，以地理信息技术为依托搭建的某网络平台，吸引了众多菜农加入。
+        消费者扫描二维码就可获取蔬菜的播种、施肥、采摘和运送等信息。下图示意菜农、物流公司、
+        消费者与网络平台的关系。据此完成 9、10 题。
+      M6: |
+        建设大型清洁能源基地是我国“十四五”规划的重要目标之一。下图为部分清洁能源基地分布示意图。
+        据此完成 11、12 题。
+      M7: |
+        下图为某地地质图。据此完成 13、14 题。
+      M8: |
+        盐土是排水不畅或蒸发强烈地区具有明显积盐过程的土壤。下图为我国某内陆盆地山前冲积平原断面图，
+        沿坡分布多种盐土。据此完成 15、16 题。
+      M9: |
+        辽河口湿地生长着一种耐盐碱的一年生草本植物——翅碱蓬。翅碱蓬在维护湿地生态系统方面具有重要作用，
+        其生长与潮滩湿地水体盐度显著相关。下图为辽河口潮滩植被分布示意图。据此完成 17、18 题。
+      M10: |
+        某中学地理社团组织成员开展月相观测。2021 年 2 月 19 日农历正月初八，有同学用肉眼在湛蓝的天空中
+        观测到了日、月同天景象，并作记录。同时，部分同学还从网上查到，位于（0°，105°W）的地点
+        可观测到月球正在地平线落下。据此完成 19、20 题。
+    questions:
+      - id: "1"
+        type: 单项选择题
+        score: 2
+        material_ref: M1
+        stem: 下列中亚国家中，人口密度最小的是（ ）
+        options:
+          - "A. 土库曼斯坦"
+          - "B. 哈萨克斯坦"
+          - "C. 吉尔吉斯斯坦"
+          - "D. 塔吉克斯坦"
+        answer: B
+        figures:
+          - id: 图1
+            image: papers/2023/浙江卷（1月）/pages/page-1.jpg
+            note: 中亚五国地形及各国人口、面积柱状图，扫描版整页影印
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "2"
+        type: 单项选择题
+        score: 2
+        material_ref: M1
+        stem: 影响中亚东南部地区人口较密集的主要自然因素是（ ）
+        options: ["A. 热量", "B. 矿产", "C. 水源", "D. 土壤"]
+        answer: C
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "3"
+        type: 单项选择题
+        score: 2
+        material_ref: M2
+        stem: 岩壁上“小蘑菇”形成的主要外力作用为（ ）
+        options:
+          - "A. 沉积　搬运"
+          - "B. 搬运　风化"
+          - "C. 风化　侵蚀"
+          - "D. 侵蚀　沉积"
+        answer: C
+        figures:
+          - id: 图2
+            image: papers/2023/浙江卷（1月）/pages/page-1.jpg
+            note: 布满“小蘑菇”的残丘岩壁照片，扫描版整页影印
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "4"
+        type: 单项选择题
+        score: 2
+        material_ref: M2
+        stem: 该雅丹地貌区被视为“畏途”的主要原因是（ ）
+        note: 原卷题干后附列项：①空气稀薄 ②风沙强劲 ③气候极度干旱 ④滑坡分布广。
+        options: ["A. ①②", "B. ②③", "C. ③④", "D. ①④"]
+        answer: B
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "5"
+        type: 单项选择题
+        score: 2
+        material_ref: M3
+        stem: 属于图中“其他”项目的是（ ）
+        options:
+          - "A. 农林产品"
+          - "B. 科普教育"
+          - "C. 休闲旅游"
+          - "D. 净化空气"
+        answer: D
+        note: 985ks.com 题干作「其它」，按 21cnjy.com 解析版录为「其他」。
+        figures:
+          - id: 图3
+            image: papers/2023/浙江卷（1月）/pages/page-1.jpg
+            note: 海南热带雨林国家公园 GEP 各项价值量占比图，扫描版整页影印
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "6"
+        type: 单项选择题
+        score: 2
+        material_ref: M3
+        stem: 该公园 GEP 高的主要原因是（ ）
+        options:
+          - "A. 土壤肥力高"
+          - "B. 科研价值高"
+          - "C. 森林面积大"
+          - "D. 纬度跨度大"
+        answer: C
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "7"
+        type: 单项选择题
+        score: 2
+        material_ref: M4
+        stem: P、Q 附近洋流对流经地区的影响是（ ）
+        options:
+          - "A. P 沿岸降水增多"
+          - "B. Q 附近海水温度降低"
+          - "C. Q 沿岸降水减少"
+          - "D. P 附近海水温度降低"
+        answer: D
+        figures:
+          - id: 图4
+            image: papers/2023/浙江卷（1月）/pages/page-2.jpg
+            note: 8 月世界局部海洋表层盐度分布图，扫描版整页影印
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "8"
+        type: 单项选择题
+        score: 2
+        material_ref: M4
+        stem: 导致 P、Q 海域等盐度线向高值方向凸出的主要因素分别是（ ）
+        options:
+          - "A. 洋流、洋流"
+          - "B. 纬度、洋流"
+          - "C. 径流、纬度"
+          - "D. 洋流、径流"
+        answer: D
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "9"
+        type: 单项选择题
+        score: 2
+        material_ref: M5
+        stem: 与传统产销相比，该蔬菜产销模式中显著变化的区位因素是（ ）
+        options:
+          - "A. 市场、技术"
+          - "B. 交通、劳动力"
+          - "C. 政策、技术"
+          - "D. 政策、劳动力"
+        answer: A
+        figures:
+          - id: 图5
+            image: papers/2023/浙江卷（1月）/pages/page-2.jpg
+            note: 菜农、物流公司、消费者与网络平台关系示意图，扫描版整页影印
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "10"
+        type: 单项选择题
+        score: 2
+        material_ref: M5
+        stem: 该网络平台高效运行主要得益于（ ）
+        options:
+          - "A. 遥感技术为物流公司提供蔬菜品质信息"
+          - "B. 地理信息系统为菜农提供蔬菜长势信息"
+          - "C. 遥感技术为网络平台提供蔬菜种子来源信息"
+          - "D. 北斗卫星导航系统为消费者提供蔬菜运送信息"
+        answer: D
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "11"
+        type: 单项选择题
+        score: 2
+        material_ref: M6
+        stem: 图中三大能源基地共同的主要清洁能源是（ ）
+        options:
+          - "A. 核能　水能"
+          - "B. 风能　火电"
+          - "C. 水能　地热"
+          - "D. 风能　太阳能"
+        answer: D
+        figures:
+          - id: 图6
+            image: papers/2023/浙江卷（1月）/pages/page-3.jpg
+            note: 部分清洁能源基地分布示意图，扫描版整页影印
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "12"
+        type: 单项选择题
+        score: 2
+        material_ref: M6
+        stem: 我国建设大型清洁能源基地可以（ ）
+        options:
+          - "A. 促进低碳能源发展"
+          - "B. 改变能源资源分布"
+          - "C. 控制能源消费总量"
+          - "D. 缩短能源输送距离"
+        answer: A
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "13"
+        type: 单项选择题
+        score: 2
+        material_ref: M7
+        stem: 图中岩浆岩（ ）
+        note: 原卷题干后附列项：①沿断层 F 侵入 ②切穿背斜轴部 ③切穿向斜轴部 ④早于寒武纪形成。
+        options: ["A. ①②", "B. ②③", "C. ③④", "D. ①④"]
+        answer: A
+        figures:
+          - id: 图7
+            image: papers/2023/浙江卷（1月）/pages/page-3.jpg
+            note: 某地地质图，扫描版整页影印
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "14"
+        type: 单项选择题
+        score: 2
+        material_ref: M7
+        stem: 该地区经历的地质过程是（ ）
+        options:
+          - "A. 褶皱隆升—固结成岩—断层错位"
+          - "B. 固结成岩—断层错位—褶皱隆升"
+          - "C. 固结成岩—褶皱隆升—断层错位"
+          - "D. 褶皱隆升—断层错位—固结成岩"
+        answer: C
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "15"
+        type: 单项选择题
+        score: 2
+        material_ref: M8
+        stem: 该区域盐土地域分布呈现（ ）
+        options:
+          - "A. 垂直分异规律"
+          - "B. 地方性分异规律"
+          - "C. 由低纬向高纬带状分异"
+          - "D. 由沿海向内陆带状分异"
+        answer: B
+        figures:
+          - id: 图8
+            image: papers/2023/浙江卷（1月）/pages/page-4.jpg
+            note: 内陆盆地山前冲积平原断面图与盐土分布，扫描版整页影印
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "16"
+        type: 单项选择题
+        score: 2
+        material_ref: M8
+        stem: 符合甲地盐土盐分垂直变化的是（ ）
+        options: ["A. ①", "B. ②", "C. ③", "D. ④"]
+        answer: A
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "17"
+        type: 单项选择题
+        score: 2
+        material_ref: M9
+        stem: 辽河口潮滩植被演替的总体趋势是（ ）
+        options:
+          - "A. 翅碱蓬—芦苇—光滩"
+          - "B. 翅碱蓬—光滩—芦苇"
+          - "C. 光滩—芦苇—翅碱蓬"
+          - "D. 光滩—翅碱蓬—芦苇"
+        answer: D
+        figures:
+          - id: 图9
+            image: papers/2023/浙江卷（1月）/pages/page-4.jpg
+            note: 辽河口潮滩植被分布示意图，扫描版整页影印
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "18"
+        type: 单项选择题
+        score: 2
+        material_ref: M9
+        stem: 针对辽河口翅碱蓬退化，较可行的生态修复措施是（ ）
+        options:
+          - "A. 潮滩上建水库蓄淡水"
+          - "B. 修建防潮大坝围垦潮滩"
+          - "C. 调控辽河入海径流量"
+          - "D. 人工大面积种植翅碱蓬"
+        answer: C
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "19"
+        type: 单项选择题
+        score: 2
+        material_ref: M10
+        stem: 同学记录的日、月位置和月相正确的是（ ）
+        options: ["A. ①", "B. ②", "C. ③", "D. ④"]
+        answer: B
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "20"
+        type: 单项选择题
+        score: 2
+        material_ref: M10
+        stem: 此时，赤道与晨、昏线交点的经度最接近的分别是（ ）
+        options:
+          - "A. 15°W、165°E"
+          - "B. 105°W、75°E"
+          - "C. 165°E、15°W"
+          - "D. 75°E、105°W"
+        answer: A
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+  - name: 选择题Ⅱ
+    note: 本大题共 5 小题，每小题 3 分，共 15 分。每小题列出的四个备选项中只有一个是符合题目要求的，不选、多选、错选均不得分。
+    materials:
+      M11: |
+        距陆地 5 千米以外、水深 200 米以下的深层海水，因其独特性质而备受关注，已被广泛开发利用。
+        下图为深层海水部分应用领域示意图。
+      M12: |
+        近年来，我国多地积极实施“小田变大田”土地综合整治工作，将“一户多块地”改造为“一户一块地”，
+        并通过土地流转，促进土地向种粮大户集中。
+      M13: |
+        当空气经过较暖的下垫面时，底部的大气增温形成比周边温度高的“热泡”，并不断向上运动，
+        这是一切对流现象的基础。“热泡”超过凝结高度就会形成云层，海面上的云层在夜间常常会发生强烈对流，
+        形成雷雨天气。下图为甲地下垫面附近“热泡”上升运动示意图。
+    questions:
+      - id: "21"
+        type: 单项选择题
+        score: 3
+        material_ref: M11
+        stem: 深层海水深受水产、食品等产业青睐是因其（ ）
+        note: 原卷题干后附列项：①氧气充足 ②清洁少菌 ③矿物营养多 ④光合作用强。
+        options: ["A. ①②", "B. ②③", "C. ③④", "D. ①④"]
+        answer: B
+        figures:
+          - id: 图10
+            image: papers/2023/浙江卷（1月）/pages/page-5.jpg
+            note: 深层海水部分应用领域示意图，扫描版整页影印
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "22"
+        type: 单项选择题
+        score: 3
+        material_ref: M12
+        stem: “小田变大田”土地整治的主要原因是（ ）
+        options:
+          - "A. 耕地流转费用上涨"
+          - "B. 劳动力成本上升"
+          - "C. 饮食消费结构升级"
+          - "D. 耕地分布不平衡"
+        answer: B
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "23"
+        type: 单项选择题
+        score: 3
+        material_ref: M12
+        stem: 该项土地整治可以（ ）
+        options:
+          - "A. 增加农业经营主体数量"
+          - "B. 提高农业生产多样化水平"
+          - "C. 缓解耕地非粮化的倾向"
+          - "D. 减少农村劳动力流出数量"
+        answer: C
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "24"
+        type: 单项选择题
+        score: 3
+        material_ref: M13
+        stem: 若甲地上空 1000 米以下受到相同气压系统控制，则符合图示“热泡”运动的等压线分布是（ ）
+        options: ["A. ①", "B. ②", "C. ③", "D. ④"]
+        answer: D
+        figures:
+          - id: 图11
+            image: papers/2023/浙江卷（1月）/pages/page-5.jpg
+            note: 甲地下垫面附近“热泡”上升运动与四幅等压线分布图，扫描版整页影印
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "25"
+        type: 单项选择题
+        score: 3
+        material_ref: M13
+        stem: 造成夜间海面上云强烈对流的原因有（ ）
+        note: 原卷题干后附列项：①云底接受海面辐射，降温慢 ②云顶长波辐射，冷却剧烈 ③云底向下垫面辐射，降温慢 ④云顶水汽蒸发，冷却剧烈。
+        options: ["A. ①②", "B. ②③", "C. ③④", "D. ①④"]
+        answer: A
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+  - name: 非选择题
+    note: 本大题共 3 小题，共 45 分。
+    materials:
+      M26: |
+        材料一  墨西哥是拉美地区重要的发展中国家，国内资金缺乏，高速公路等基础设施建设滞后。
+        20 世纪 90 年代以来，墨西哥大量吸引外资，现已发展成为拉美地区重要的外国投资目的地和贸易大国。
+        汽车产业是墨西哥国民经济的支柱产业，通过进口零部件，在国内装配后出口，其中 80% 的汽车出口到美国，
+        形成特色显著的汽车产业发展模式。目前，墨西哥拟利用本国丰富的锂矿资源发展电动汽车产业，
+        推动汽车产业转型升级。
+        材料二  下图为墨西哥略图。
+      M27: |
+        材料一  一个特定区域的大气降水主要由水汽输入与水汽输出决定。长江流域多年平均水汽输入、
+        输出和径流量之间基本平衡。长江流域受季风影响，降水变率较大。2022 年长江流域出现了
+        “主汛期反枯”、长期高温少雨的大面积干旱现象，中下游的许多支流和湖泊干涸。
+        材料二  下图为长江流域水循环简图及长江流域示意图。
+      M28: |
+        材料一  昆仑山地区岩浆岩含钾较高，其北部察尔汗盐湖有丰富的钾、镁等资源。察尔汗盐湖是我国最大的
+        钾盐、钾肥生产基地，该基地通过对盐湖卤水自然蒸发析盐的选矿方法来进行钾盐生产。近年来随着钾肥产量
+        的逐年攀升，钾资源尤其是高品位钾资源卤水矿已被逐渐开发殆尽。
+        材料二  图 1 为察尔汗及周边地区略图，图 2 为察尔汗多年月平均气象要素图。
+        材料三  世界主要钾盐储量国、生产国和我国钾盐主要进口国表。
+
+        | 钾盐主要储量国 | 储量（亿吨） | 储量世界占比（%） | 钾盐主要生产国 | 年产量（万吨） | 年产量世界占比（%） | 我国主要进口国 | 年进口量（万吨） | 年进口量占比（%） |
+        | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+        | 俄罗斯 | 49.1 | 38.2 | 加拿大 | 1399 | 32 | 加拿大 | 191 | 40 |
+        | 加拿大 | 32.6 | 25.4 | 白俄罗斯 | 726 | 17 | 俄罗斯 | 98 | 21 |
+        | 白俄罗斯 | 12.9 | 10.0 | 俄罗斯 | 705 | 16 | 白俄罗斯 | 89 | 19 |
+        | 中国 | 3.2 | 2.5 | 中国 | 541 | 12 | 其他 | 93 | 20 |
+
+        注：储量为 2020 年数据，产量和进口量为 2018 年数据。
+    questions:
+      - id: "26"
+        type: 综合题
+        score: 12
+        material_ref: M26
+        stem: 阅读材料，完成下列问题。（12 分）
+        figures:
+          - id: 图12
+            image: papers/2023/浙江卷（1月）/pages/page-6.jpg
+            note: 墨西哥略图，扫描版整页影印
+        sub_questions:
+          - id: "26(1)"
+            type: 简答题
+            score: 3
+            stem: 说出制约该国高速公路建设的地形条件。（3 分）
+            answer: 地形以高原、山地为主，崎岖不平；沿海狭窄平原上多河谷。
+            rubric: |
+              (1)地形以高原、山地为主(1分)，崎岖不平(1分)；沿海狭窄平原上多河谷(1分)。
+            rubric_source: 二手：21cnjy.com《2023年1月普通高等学校招生选考科目考试(浙江卷)地理（解析版）》参考答案（逐点标注分值）
+            rubric_status: found
+            verified: true
+
+          - id: "26(2)"
+            type: 简答题
+            score: 3
+            stem: 简述该国汽车产业发展模式的劣势。（3 分）
+            answer: 依赖美国市场，出口市场单一；产业链短，吸纳就业少；附加值低。
+            rubric: |
+              (2)依赖美国市场，出口市场单一(1分)；产业链短，吸纳就业少(1分)；附加值低(1分)。
+            rubric_source: 二手：21cnjy.com《2023年1月普通高等学校招生选考科目考试(浙江卷)地理（解析版）》参考答案（逐点标注分值）
+            rubric_status: found
+            verified: true
+
+          - id: "26(3)"
+            type: 简答题
+            score: 6
+            stem: 分析该国电动汽车产业发展的基本思路。（6 分）
+            answer: |
+              吸引外资；开采锂矿，提炼锂；研发技术，制造零部件，装配整车；出口市场多元化。
+            rubric: |
+              (3)吸引外资；开采锂矿，提炼锂；研发技术，制造零部件，装配整车；出口市场多元化。(每点2分，任答三点得6分)
+            rubric_source: 二手：21cnjy.com《2023年1月普通高等学校招生选考科目考试(浙江卷)地理（解析版）》参考答案（逐点标注分值）
+            rubric_status: found
+            verified: true
+
+      - id: "27"
+        type: 综合题
+        score: 13
+        material_ref: M27
+        stem: 阅读材料，完成下列问题。（13 分）
+        figures:
+          - id: 图13
+            image: papers/2023/浙江卷（1月）/pages/page-7.jpg
+            note: 长江流域水循环简图及长江流域示意图，扫描版整页影印
+        sub_questions:
+          - id: "27(1)"
+            type: 简答题
+            score: 4
+            stem: 分析长江下游地区 8 月降水年际变率大的原因。（4 分）
+            answer: |
+              副热带高气压带控制位置、强度变化大；夏季风不稳定；台风雨占比高，年变率大。
+            rubric: |
+              (1)副热带高气压带控制位置、强度变化大(2分)；夏季风不稳定(1分)；台风雨占比高，年变率大(1分)。
+            rubric_source: 二手：21cnjy.com《2023年1月普通高等学校招生选考科目考试(浙江卷)地理（解析版）》参考答案（逐点标注分值）
+            rubric_status: found
+            verified: true
+
+          - id: "27(2)"
+            type: 简答题
+            score: 3
+            stem: 图中长江流域入海径流占比为________。说出长江沿江城市在工业高质量发展中合理利用水资源的策略。（3 分）
+            answer: |
+              13.3%；控制高耗水工业布局；循环利用水资源。
+            rubric: |
+              (2)13.3%(1分) 控制高耗水工业布局(1分)；循环利用水资源(1分)。
+            rubric_source: 二手：21cnjy.com《2023年1月普通高等学校招生选考科目考试(浙江卷)地理（解析版）》参考答案（逐点标注分值）
+            rubric_status: found
+            verified: true
+
+          - id: "27(3)"
+            type: 简答题
+            score: 6
+            stem: 针对 2022 年长江流域干旱状况，专家认为仅调长江上游水库的水无法有效解决中下游农业缺水问题，试从水循环角度分析原因。（6 分）
+            answer: |
+              汛期降水少，上游水库蓄水量少；输水距离远，沿途蒸发、下渗多；支流灌区农田海拔高，地表水无法自流灌溉；
+              河口海水倒灌，可供灌溉地表径流减少。
+            rubric: |
+              (3)汛期降水少，上游水库蓄水量少；输水距离远，沿途蒸发、下渗多；支流灌区农田海拔高，地表水无法自流灌溉；
+              河口海水倒灌，可供灌溉地表径流减少。(每点2分，任答三点得6分)
+            rubric_source: 二手：21cnjy.com《2023年1月普通高等学校招生选考科目考试(浙江卷)地理（解析版）》参考答案（逐点标注分值）
+            rubric_status: found
+            verified: true
+
+      - id: "28"
+        type: 综合题
+        score: 20
+        material_ref: M28
+        stem: 阅读材料，完成下列问题。（20 分）
+        figures:
+          - id: 图14
+            image: papers/2023/浙江卷（1月）/pages/page-8.jpg
+            note: 察尔汗及周边地区略图与多年月平均气象要素图，扫描版整页影印
+        sub_questions:
+          - id: "28(1)"
+            type: 简答题
+            score: 4
+            stem: 根据图 2 信息，说出察尔汗主要气候特征。（4 分）
+            answer: 相对湿度小；降水量少；蒸发强烈；气温年较差大。
+            rubric: |
+              (1)相对湿度小(1分)；降水量少(1分)；蒸发强烈(1分)；气温年较差大(1分)。
+            rubric_source: 二手：21cnjy.com《2023年1月普通高等学校招生选考科目考试(浙江卷)地理（解析版）》参考答案（逐点标注分值）
+            rubric_status: found
+            verified: true
+
+          - id: "28(2)"
+            type: 简答题
+            score: 4
+            stem: 指出格尔木河乙至甲河段含钾量的变化趋势，并分析该地理现象的形成过程。（4 分）
+            answer: |
+              增加。南部山地的钾盐随流水进入河流；无支流注入，流速减缓，蒸发量逐渐增加。
+            rubric: |
+              (2)增加。(2分)南部山地的钾盐随流水进入河流(1分)；无支流注入，流速减缓，蒸发量逐渐增加(1分)。
+            rubric_source: 二手：21cnjy.com《2023年1月普通高等学校招生选考科目考试(浙江卷)地理（解析版）》参考答案（逐点标注分值）
+            rubric_status: found
+            verified: true
+
+          - id: "28(3)"
+            type: 简答题
+            score: 6
+            stem: 指出钾盐生产对盐湖环境的不利影响。（6 分）
+            answer: |
+              镁等资源富集，打破了盐湖资源的平衡；卤水水位下降，盐湖萎缩；废弃卤水排放，污染环境；
+              卤水资源枯竭，影响固体钾盐开采。
+            rubric: |
+              (3)镁等资源富集，打破了盐湖资源的平衡；卤水水位下降，盐湖萎缩；废弃卤水排放，污染环境；
+              卤水资源枯竭，影响固体钾盐开采。(每点2分，任答三点得6分)
+            rubric_source: 二手：21cnjy.com《2023年1月普通高等学校招生选考科目考试(浙江卷)地理（解析版）》参考答案（逐点标注分值）
+            rubric_status: found
+            verified: true
+
+          - id: "28(4)"
+            type: 简答题
+            score: 6
+            stem: 分析我国钾盐供应安全风险较高的原因。（6 分）
+            answer: |
+              国内钾盐储量少，自给率低；国外钾盐资源分布和生产集中；进口国单一、集中度过高；
+              对外依存度高，受国际关系影响大。
+            rubric: |
+              (4)国内钾盐储量少，自给率低；国外钾盐资源分布和生产集中；进口国单一、集中度过高；
+              对外依存度高，受国际关系影响大。(每点2分，任答三点得6分)
+            rubric_source: 二手：21cnjy.com《2023年1月普通高等学校招生选考科目考试(浙江卷)地理（解析版）》参考答案（逐点标注分值）
+            rubric_status: found
+            verified: true

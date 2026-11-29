@@ -1,0 +1,511 @@
+meta:
+  year: 2025
+  paper: 上海卷
+  region: 上海
+  subject: 地理
+  exam_type: 学业水平考试
+  total_score: 100
+  source:
+    name: 我爱高考（2025上海等级考地理网络回忆版全文）；教习网（参考答案）
+    url: https://www.woaigaokao.com/dili/1089.html
+    accessed: 2026-11-29
+  completeness: partial
+  notes: |
+    卷头原文（据回忆版）：“2025 年上海市普通高中学业水平等级性考试 地理试题（网络回忆版）
+    考试时间 60 分钟，满分 100 分，已回忆 93 分（试卷共 10 页，答题纸共 1 页）”。
+    特别提示：“标注‘单选’的试题，选对得全部分；标注‘不定项’的试题，漏选得部分分，错选、多选不得分。”
+    本卷为网络回忆版，非考试院原件，且仅回忆 93 分；另有一份 12 页、按 1—31 连续编号的版本及多份互相冲突的
+    “标答”在网络流传（部分微信公众号作者明确指出市面上存在 AI 生成的假试题与假答案），故
+    verification.status: partial、completeness: partial。
+    卷面未标各小题具体分值，不填 score；答案按与题目编号一致的回忆版来源录入，冲突题目 verified: false。
+    未检索到可确认为官方的评分细则，所有综合题小问 rubric_status: not_found。
+
+verification:
+  method: dual_domain
+  status: partial
+  checked_at: 2026-11-29
+  rule: 两个不同注册域名的同名试卷，题干、题号、选项与分值逐题一致才判定 verified；回忆版之间题号与答案冲突则降级 partial 并记录差异。
+  sources:
+    - domain: woaigaokao.com
+      title: 2025年上海高考地理真题：试卷及答案
+      url: https://www.woaigaokao.com/dili/1089.html
+      format: 网页全文（网络回忆版试卷，五大题）
+      used_for: 卷头、题干、题号、选项
+    - domain: 51jiaoxi.com
+      title: 精品解析:2025年5月上海普通高中学业水平等级性考试地理试题(参考版)(含答案)
+      url: https://m.51jiaoxi.com/doc-17082748.html
+      format: 网页全文（含参考答案与解析）
+      used_for: 题干与答案核对
+    - domain: 86doc.com
+      title: 2025年上海市地理高考真题带答案带解析带分值文字版
+      url: http://www.86doc.com/edu/shijuan/62/62215.html
+      format: 网页预览（16 页 DOCX）
+      used_for: 题干与答案核对
+    - domain: qq.com
+      title: 2025年上海市普通高中学业水平等级性考试地理试卷和答案（微信公众号）
+      url: http://mp.weixin.qq.com/s?__biz=MzA3OTI3NDg2Nw==&mid=2247551766&idx=4&sn=d97dec9f7ad7ee19d4a8bcb2ff24e542&chksm=9e1ff78d56cbaad5f19c89b804c19386f642d9dde6896cd8aad9c758acf45b1f3890fc554097#rd
+      format: 微信公众号全文（回忆版试卷与答案）
+      used_for: 题干与答案核对
+  question_text: |
+    woaigaokao.com、51jiaoxi.com、86doc.com 与微信公众号回忆版逐题核对：五大题主题一致
+    （小岗村的蜕变、荒漠化的综合治理、苏格兰新能源、热带气旋登陆昆士兰、河流含沙量），
+    各题选项与设问文字大体一致；但另有一份 1—31 连续编号的 12 页版本，题干措辞、选项顺序、
+    甚至题目内容（如“小岗村受哪一城市群/哪一重大战略辐射”）均不同，分值体系也不同，故判定 partial。
+  answer_key: |
+    一：(1) A；(2) B；(3) B；(4) C；(5) C；(6) 人口结构多元化、素质提高；产业由传统农业向现代农业、旅游业转型并集聚。
+    二：(1) C；(2) AC；(3) D；(4) 气温年较差增大、土壤粒径变粗、有机质/水分减少等；(5) 草地净增最多、林地最小及原因。
+    三：(1) 不可再生／供热；(2) D；(3) B；(4) B；(5) BCD；(6) 保暖材料与太阳能板的原因及作用；(7) 氢能优势与挑战。
+    四：(1) C；(2) 90°／46°34′／6 月 22 日；(3) ACD；(4) ABC；(5) 见题目；(6) 风暴潮侵蚀、沙体崩塌形成陡崖。
+    五：(1) A／B；(2) C／A／A 及原因；(3) B；(4) C；(5) 自然与人文原因；(6) 遥感误差与其他误差。
+  discrepancies: |
+    1. 题号体系冲突：woaigaokao 等“回忆版”按五大题内（1）（2）…编号并声明“已回忆 93 分”；
+       微信公众号另一版本按 1—31 连续编号（12 页），并附“答案要点及评分标准”。两版题目内容不同，
+       无法逐题对应，故不将后者评分标准作为本卷 rubric。
+    2. 第一题第(5)小题：51jiaoxi.com/86doc.com 回忆版作 C（推拉效应图示），12 页版第 5 题作 D（长江经济带发展战略），
+       系不同题目，按回忆版录 C。
+    3. 第四题第(5)小题：微信公众号回忆版作 B/B/A，21cnjy.com 摘要作 A/A/A，12 页版标答作 A/A/B，三说冲突，
+       按回忆版全文录 B/B/A，并标 verified: false。
+    4. 第四题第(2)小题最小正午太阳高度：回忆版作 46°34′，12 页版标答作 38°，两说并存，按回忆版录 46°34′，verified: false。
+    5. 多个微信公众号“标答”互称对方为假答案，且作者提示市面存在 AI 生成的假试卷与假答案，官方评分细则无法确认。
+  rubric_note: |
+    检索范围：woaigaokao.com、51jiaoxi.com、86doc.com、21cnjy.com、ksft.cn、微信公众号（两份“标答”）。
+    虽找到带“（2 分）”“漏选得 1.5 分”字样的网络流传评分标准，但其依附于与回忆版题号冲突的另一版本，
+    且来源自述“哪个是标答，有水平的人看一眼就明白”、明确提示存在假答案，无法确认为官方细则；
+    按“宁缺勿编”全部标 not_found，rubric: null。
+
+sections:
+  - name: 综合题
+    note: |
+      2025 年上海市普通高中学业水平等级性考试 地理试题（网络回忆版），考试时间 60 分钟，满分 100 分，
+      已回忆 93 分。卷面未标各小题具体分值，故不填 score。
+    materials:
+      M1: |
+        位于江淮平原的安徽凤阳县小岗村，曾经土地盐碱化严重，交通阻塞，在改革开放后交通基础设施的完善，
+        使得小岗村成为现代化农村，是全国乡村改革的模范代表。（另有“小岗村布局简图”“四种树土壤含盐量随深度变化图”）
+      M2: |
+        土地荒漠化是影响人类生存和发展的全球性重大生态问题，我国也是世界上荒漠化最严重的国家之一。
+        材料：内蒙古荒漠化潜在发生区域分布广泛，当地近年来大力开展生态恢复荒漠化治理，大有成效，
+        植被碳储量大幅上升。注：碳储量指一个碳库（森林、海洋、土地等）中碳的数量。
+        附“内蒙古不同植被类型碳储量变化表”（林地、草地、耕地、其他，增加/减少/净增）。
+      M3: |
+        材料一：阿伯丁被称为“欧洲石油之城”。东边海洋油气资源丰富，石油化工起家，现在面临石油枯竭，
+        开采难度加大，每桶石油开采成本比原先增加了 50%。
+        材料二：苏格兰现在面临着能源转型，苏格兰政府发布转型规划，发展制氢业，上游用其他能源制氢能，
+        中游涉及到氢能的液化、纯化、运输和储存，下游涉及到氢能发电。（附苏格兰新能源产业分布图与能源结构图）
+      M4: |
+        半个多世纪来首个将在澳大利亚东南部沿海地区登陆的热带气旋“阿尔弗雷德”正在逼近该国第三大城市
+        布里斯班和旅游胜地黄金海岸。（附热带气旋位置、等压线与移动方向图，以及黄金海岸气旋登陆前后坡面对比图）
+      M5: |
+        材料一：悬浮泥沙浓度是指单位体积河水中所含悬浮泥沙的质量。受大气降水、土壤侵蚀、大坝建设以及气候变化等因素共同影响。
+        材料二：科研人员利用 1985 年至 2020 年期间的卫星图像，研究出全球河流通道和陆地—海洋沉积物通量中悬浮沉积物浓度变化规律，
+        发现全球 67.8% 的河流悬浮泥沙浓度出现显著变化，其中 43.4% 的河流呈增加趋势，24.4% 呈减少趋势。
+        材料三：河流悬浮泥沙浓度在时间和空间方面表现出较大差异。（附全球变化分布图与某河流水沙季节变化图）
+    questions:
+      - id: "1"
+        type: 综合题
+        material_ref: M1
+        stem: 一、小岗村的蜕变
+        sub_questions:
+          - id: "1(1)"
+            type: 简答题
+            stem: |
+              小岗村过去村落零散，如今村落集聚。村落集聚的好处是（ ）（单选）
+              ①土地利用效率提升 ②防止村庄空废化 ③社区集聚力提升 ④防止农村老弱化
+              A. ①③  B. ②④  C. ①④  D. ②③
+            answer: A
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 网络回忆版，未获官方评分细则。
+            verified: true
+
+          - id: "1(2)"
+            type: 简答题
+            stem: |
+              随着小岗村旅游业不断繁荣发展，当地市政府欲选择一条路作为商旅步行街，最适合的是（ ）（单选）
+              A. 改革大道  B. 友谊大道  C. 创新大道  D. 大包干大道
+            answer: B
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 网络回忆版，未获官方评分细则。
+            verified: true
+
+          - id: "1(3)"
+            type: 简答题
+            stem: |
+              科研人员利用生物治理当地盐碱化，种植了 A、B、C、D 四种树，用哪种树效果最好（ ）（单选）
+              A. A  B. B  C. C  D. D
+            answer: B
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 网络回忆版，未获官方评分细则。
+            verified: true
+
+          - id: "1(4)"
+            type: 简答题
+            stem: |
+              在小岗村的经济发展过程中，主要受到哪个城市群的辐射（ ）（单选）
+              A. 京津冀城市群  B. 辽中南城市群  C. 长三角城市群  D. 珠三角城市群
+            answer: C
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 网络回忆版，未获官方评分细则。
+            verified: true
+
+          - id: "1(5)"
+            type: 简答题
+            stem: |
+              在小岗村发展改革的过程中，根据推拉效应，以下示意图可以代表当时的人员流动情况，〇、□、△分别代表什么（ ）（单选）
+              A. 推力因素、拉力因素、中间阻力  B. 推力因素、中间阻力、拉力因素
+              C. 拉力因素、推力因素、中间阻力  D. 拉力因素、中间阻力、推力因素
+            answer: C
+            answer_note: 与本题编号对应的 12 页版第 5 题为不同题目（重大发展战略），无法直接比对，按回忆版来源录 C。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 网络回忆版，未获官方评分细则。
+            verified: false
+
+          - id: "1(6)"
+            type: 简答题
+            stem: |
+              根据材料和本卡片，说明小岗村人口、产业的转型变化特征。
+              卡片：称号“现代化农村，世界最适合旅游的乡村”；人口“村民、工人、技术人员、博士生”；
+              土地“聚落更集中……”；产业特征“……产业园区”；产业“5G 智慧农业……”。
+            answer: |
+              人口：由过去的单一村民向村民、工人、技术人员、博士生转变，人口结构更加多样化，人口素质不断提高。
+              产业：从传统种植业向现代农业、旅游业转变，产业由低形态向高形态、由低附加值向高附加值转变，
+              且产业出现集聚，形成产业园区。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 网络回忆版，未获官方评分细则。
+            verified: true
+
+      - id: "2"
+        type: 综合题
+        material_ref: M2
+        stem: 二、荒漠化的综合治理
+        sub_questions:
+          - id: "2(1)"
+            type: 简答题
+            stem: |
+              以下哪个省份荒漠化潜在发生风险遍布全省（ ）（单选）
+              A. 新疆  B. 青海  C. 宁夏  D. 甘肃
+            answer: C
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 网络回忆版，未获官方评分细则。
+            verified: true
+
+          - id: "2(2)"
+            type: 简答题
+            stem: |
+              除了温带荒漠、高寒山地等植被类型，我国荒漠化潜在发生区域还有____植被类型。（不定项）
+              A. 温带落叶阔叶林  B. 亚热带常绿硬叶林  C. 温带草原  D. 亚热带常绿阔叶林
+            answer: AC
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 网络回忆版，未获官方评分细则。
+            verified: true
+
+          - id: "2(3)"
+            type: 简答题
+            stem: |
+              某地的降水量与蒸发量之比反映此地荒漠化潜在发生风险程度，下列对甲、乙、丙三地荒漠化潜在发生风险
+              由强到弱的排序正确的一项是（ ）（单选）
+              A. 丙、乙、甲  B. 乙、丙、甲  C. 乙、甲、丙  D. 丙、甲、乙
+            answer: D
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 网络回忆版，未获官方评分细则。
+            verified: true
+
+          - id: "2(4)"
+            type: 简答题
+            stem: |
+              研究人员欲对不同区域的土地荒漠化潜在发生风险进行评估，填表。
+              角度/因素/因素如何变化导致荒漠化潜在风险上升：气候—降水量（降水量减少）、气温年较差（____）；
+              土壤—质地（____、____）、成分（____、____）。
+            answer: |
+              气温年较差增大；土壤粒径（土壤颗粒比例），土壤粒径变粗／土壤沙化、砂土比例提高；
+              土壤有机质／水分，有机质减少／水分减少。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 网络回忆版，未获官方评分细则。
+            verified: true
+
+          - id: "2(5)"
+            type: 简答题
+            stem: 请分析内蒙古不同植被类型碳储量增长差异，并分析原因。
+            answer: |
+              差异：草地碳储量增长最多，耕地次之，林地增长最小。
+              原因：内蒙古深居内陆、气候干旱，林地面积少，故碳储量增长最小；温带大陆性气候下降水少，
+              植被以温带草原为主，草地面积大，碳储量增长最大；人口增长、过度开垦使耕地面积增加，碳储量亦增加。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 网络回忆版，未获官方评分细则。
+            verified: true
+
+      - id: "3"
+        type: 综合题
+        material_ref: M3
+        stem: 三、苏格兰新能源
+        sub_questions:
+          - id: "3(1)"
+            type: 简答题
+            stem: 根据资源的再生能力分类，苏格兰目前使用最多的资源属于____资源；苏格兰地区的能源消费结构中，____部门的碳减排压力最大。
+            answer: 不可再生资源；供热部门。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 网络回忆版，未获官方评分细则。
+            verified: true
+
+          - id: "3(2)"
+            type: 简答题
+            stem: |
+              苏格兰风电产业以陆上风电为主，海上风电发展不足，其原因为（ ）（单选）
+              A. 海上储能困难  B. 西风资源匮乏  C. 距离市场较近  D. 海上交通不便
+            answer: D
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 网络回忆版，未获官方评分细则。
+            verified: true
+
+          - id: "3(3)"
+            type: 简答题
+            stem: |
+              苏格兰某个滩涂湾区潮汐能丰富，但对建设潮汐能发电设施与对潮汐能的开发进行了限制，其原因主要是（ ）（单选）
+              A. 影响海运交通  B. 破坏沿岸生态  C. 加剧海水侵蚀  D. 加剧土壤盐碱化
+            answer: B
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 网络回忆版，未获官方评分细则。
+            verified: true
+
+          - id: "3(4)"
+            type: 简答题
+            stem: |
+              某个地方在侏罗系地层中发现了丰富的油气资源，其生成原因是（ ）（单选）
+              A. 被子植物繁盛  B. 发生地层下陷  C. 海平面下降  D. 海水盐度增加
+            answer: B
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 网络回忆版，未获官方评分细则。
+            verified: true
+
+          - id: "3(5)"
+            type: 简答题
+            stem: |
+              苏格兰在能源转型过程中，当下可以立即发展的产业为（ ）（不定项）
+              A. 石油勘探  B. 工业遗迹旅游  C. 水产加工  D. 能源数据处理共享
+            answer: BCD
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 网络回忆版，未获官方评分细则。
+            verified: true
+
+          - id: "3(6)"
+            type: 简答题
+            stem: |
+              在建筑师给苏格兰当地居民住房建设的要求中，建筑师提出了以下提议，结合苏格兰的纬度位置分析原因及对能源转型的作用。
+              提议 1：修建屋顶与外墙使用保暖材料；提议 2：在屋顶铺设太阳能能源板（主要为夏季供能）。
+            answer: |
+              提议 1：苏格兰纬度高，冬季漫长寒冷，保暖材料可减少室内热量散失；有助于降低供暖需求，
+              减少对化石燃料的依赖，推动能源转型。
+              提议 2：苏格兰纬度高，夏季白昼时间长，光照充足，太阳能资源丰富；可缓解夏季用电高峰紧张状况，
+              优化能源消费结构，推动能源转型。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 网络回忆版，未获官方评分细则。
+            verified: true
+
+          - id: "3(7)"
+            type: 简答题
+            stem: 如果未来氢能成为主导产业，分析苏格兰的优势区位条件和面临的挑战。
+            answer: |
+              优势：苏格兰风能、水能丰富，为制氢提供能源；位于欧洲西北部、靠近北海，便于氢能存储与输出；
+              政府发布能源转型规划，政策支持；经济发达，高校与科研机构众多，人才、技术与资金充足；能源转型需求大，市场广阔。
+              挑战：氢能开发难度大，资金与技术投入高，生产成本高；产业链对基础设施要求高，配套尚不完善；
+              制取、液化、储运安全性要求高，技术复杂。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 网络回忆版，未获官方评分细则。
+            verified: true
+
+      - id: "4"
+        type: 综合题
+        material_ref: M4
+        stem: 四、热带气旋登陆昆士兰
+        sub_questions:
+          - id: "4(1)"
+            type: 简答题
+            stem: |
+              某学校研学小组，从上海乘坐飞机到昆士兰州。已知飞机在平流层底部飞行，则飞机高度（ ）（单选）
+              A. 一直上升  B. 一直下降  C. 先上升后下降  D. 先下降后上升
+            answer: C
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 网络回忆版，未获官方评分细则。
+            verified: true
+
+          - id: "4(2)"
+            type: 简答题
+            stem: 昆士兰州一年中最大正午太阳高度角____度；最小的正午太阳高度角____度；____日（日期）前后，此处正午太阳高度角最小。
+            answer: 90°；46°34′；6 月 22 日。
+            answer_note: 另一 12 页版本标答作 90°／38°／6 月 21 日，两说冲突，按回忆版录 90°／46°34′／6 月 22 日。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 网络回忆版，未获官方评分细则。
+            verified: false
+
+          - id: "4(3)"
+            type: 简答题
+            stem: |
+              昆士兰州气候类型丰富多样，有（ ）（不定项）
+              A. 热带雨林气候  B. 地中海气候  C. 热带稀树草原气候  D. 亚热带湿润气候
+            answer: ACD
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 网络回忆版，未获官方评分细则。
+            verified: true
+
+          - id: "4(4)"
+            type: 简答题
+            stem: |
+              昆士兰州的东北部气候呈非地带性分异的规律，最有可能的成因（ ）（不定项）
+              A. 地形  B. 洋流  C. 信风  D. 海陆热力性质
+            answer: ABC
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 网络回忆版，未获官方评分细则。
+            verified: true
+
+          - id: "4(5)"
+            type: 简答题
+            stem: |
+              在航行危险半圆内，风速较大，海浪较强，航行危险；在可航半圆内，风速较小，海浪较弱，航行安全。
+              判断此时甲处风向与气旋前进方向____（A. 相同 B. 相反），判断此时甲处处于____（A. 航行危险半圆 B. 可航半圆），
+              判断甲处一段时间内风向的变化____（A. 顺时针 B. 逆时针 C. 先顺时针后逆时针）。
+            answer: B（相反）；B（可航半圆）；A（顺时针）。
+            answer_note: 微信公众号回忆版作 B/B/A，21cnjy.com 作 A/A/A，12 页版标答作 A/A/B，三说冲突，按回忆版全文录 B/B/A。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 网络回忆版，未获官方评分细则。
+            verified: false
+
+          - id: "4(6)"
+            type: 简答题
+            stem: 下图为昆士兰黄金海岸在气旋登陆前后两张示意图。从平缓坡面变成“陡峭断崖”，请推测和分析陡峭断崖的形成过程。
+            answer: |
+              推测为风暴潮导致海水对海岸的侵蚀作用。气旋携带强大风力与水汽，抵达海岸时受地形抬升形成风暴潮，
+              风暴潮加剧海水对海岸的侵蚀；同时在雨水下渗和重力作用下部分岩体发生塌陷，形成陡峭断崖。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 网络回忆版，未获官方评分细则。
+            verified: true
+
+      - id: "5"
+        type: 综合题
+        material_ref: M5
+        stem: 五、河流含沙量
+        sub_questions:
+          - id: "5(1)"
+            type: 简答题
+            stem: |
+              在下列岩石中，受流水作用最易发生侵蚀的是____（A. 页岩 B. 花岗岩 C. 片麻岩 D. 石英岩）；
+              当河道由窄变宽时，河流的输沙量____（A. 增大 B. 减小）。
+            answer: ①A（页岩）；②B（减小）。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 网络回忆版，未获官方评分细则。
+            verified: true
+
+          - id: "5(2)"
+            type: 简答题
+            stem: |
+              如图，该河流 5 月径流量大，原因是____补给（A. 降水 B. 冰川融水 C. 积雪融水），
+              8 月径流量更大，原因是____补给（A. 降水 B. 冰川融水 C. 积雪融水），该河流可能位于____（A. 甲 B. 乙 C. 丙 D. 丁），
+              分析该河流 5 月悬浮泥沙含量高的原因。
+            answer: |
+              ①C（积雪融水）；②A（降水）；③A（甲）。
+              原因：5 月地表植被覆盖率低，积雪融水导致表土侵蚀加剧，泥沙搬运作用强，流入河流的泥沙增多。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 网络回忆版，未获官方评分细则。
+            verified: true
+
+          - id: "5(3)"
+            type: 简答题
+            stem: |
+              对于一条河流，当河流悬浮泥沙量上升，河流会（ ）（不定项）
+              A. 河谷后退减缓  B. 河漫滩面积增大  C. 河口三角洲发育减弱
+            answer: B
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 网络回忆版，未获官方评分细则。
+            verified: true
+
+          - id: "5(4)"
+            type: 简答题
+            stem: |
+              长江上游含沙量上升，下游含沙量下降，揭示出在同一河流的不同河段空间异质性，可能的原因是（ ）（单选）
+              ①上游植树造林 ②上游建堤坝 ③下游退耕还湖 ④下游建护岸工程
+              A. ①②③  B. ①③④  C. ②③④  D. ①②④
+            answer: C
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 网络回忆版，未获官方评分细则。
+            verified: true
+
+          - id: "5(5)"
+            type: 简答题
+            stem: 经监测，亚马孙河输沙量近年来逐年递增，请分析原因。
+            answer: |
+              自然原因：全球变暖导致流域气候异常，极端天气增多，暴雨冲刷地表使土壤侵蚀加大，入河含沙量增多。
+              人文原因：当地对雨林的开发、森林砍伐导致植被覆盖减少，地表裸露，雨水直接冲刷表层土壤；
+              流域综合治理措施不足，水土流失难以遏制。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 网络回忆版，未获官方评分细则。
+            verified: true
+
+          - id: "5(6)"
+            type: 简答题
+            stem: 科研人员通过遥感技术探究河流悬浮泥沙浓度，测得数据与实际数据有比较大的差异，请你推测具体原因。遥感：____；其他：____。
+            answer: |
+              遥感：传感器对地物的感知多为大范围粗略反馈，难以精确感知动态、细小物体；不同卫星传感器类型与精度不同，
+              几何畸变与地理定位存在差异；光学影像与雷达成像原理不同，地物表现差异显著。
+              其他：大气中气体、气溶胶与云层对电磁波的散射、吸收和折射；水面折射与反射造成偏差；
+              地形起伏导致影像几何变形；遥感平台不同（航天/航空）带来偏差；遥感与实测时间不一致、采样点有限等。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 网络回忆版，未获官方评分细则。
+            verified: true

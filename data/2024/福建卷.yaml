@@ -1,0 +1,420 @@
+meta:
+  year: 2024
+  paper: 福建卷
+  region: 福建
+  subject: 地理
+  exam_type: 新高考
+  total_score: 100
+  source:
+    name: 福建省 2024 年普通高中学业水平选择性考试 地理（原创力文档转载试题 PDF）
+    url: https://max.book118.com/try_down/998057116031006102.pdf
+    accessed: 2026-11-29
+  completeness: full
+  notes: |
+    卷头原文：绝密★本学科试卷启用前 福建省 2024 年普通高中学业水平选择性考试 地理；本场考试 75 分钟，满分 100 分。
+    一、选择题：本题共 16 小题，每小题 3 分，共 48 分。二、非选择题：共 52 分。
+    题干以 book118.com 文字版 PDF 为准，与 985ks.com 网页逐题核对；高考直通车图片版 PDF 亦经检索文字比对。
+    答案以 985ks.com、book118.com（解析版前 7 题）与 21cnjy.com 转载版交叉核对；第 11、12 题存在答案分歧，
+    按 VERIFICATION.md 记录冲突并将相关题目标 verified: false。
+    非选择题分值：17 题 10 分（单题无编号小问）、18 题 6+8+6＝20 分、19 题 6+6+6+4＝22 分，
+    合计 52 分；分值来自高考直通车 PDF 文字摘录与《选择性考试试题分析》转载（微信公众号）。
+    未检索到福建省教育考试院评分细则原件，综合题各小问全部 not_found。
+
+verification:
+  method: dual_domain
+  status: verified
+  checked_at: 2026-11-29
+  rule: 两个不同注册域名的同卷，逐题核对卷头、题号、题干、选项与分值一致；答案另行多源比对。
+  sources:
+    - domain: book118.com
+      title: 福建省 2024 年普通高中学业水平选择性考试 地理
+      url: https://max.book118.com/try_down/998057116031006102.pdf
+      format: PDF 文字版（试题＋解析版前 4 页）
+      used_for: 卷头、题干、题号、分值、第 1—7 题答案
+    - domain: 985ks.com
+      title: 2024年福建高考选考地理试题及答案
+      url: http://www.985ks.com/show/172825.html
+      format: 网页文本（GB18030）
+      used_for: 题干、题号、选项、参考答案核对
+    - domain: gaokaozhitongche.com
+      title: 2024年福建省普通高中学业水平选择性考试 地理试题
+      url: http://imgs.app.gaokaozhitongche.com/resource/pdf/paper/202410/20241023083510_et4Qh0.pdf
+      format: 图片版 PDF（7 页，经搜索引擎文字索引摘录）
+      used_for: 卷头、非选择题分值与题干旁证
+    - domain: mp.weixin.qq.com
+      title: 2024年福建卷地理高考真题：第19题——《选择性考试试题分析》官方答案与解析
+      url: http://mp.weixin.qq.com/s?__biz=MzE5OTA4MjcyNA==&mid=2247484033&idx=1&sn=de5453f8a5cf8e90384d1b92f0dc1d13&chksm=97961fb9c27d3e3bbb5037812ae171e26e3f3214f493a3c4186364b07c7a3a8d799a432585d7#rd
+      format: 网页文本（微信，WebFetch 摘录）
+      used_for: 第 19 题各小问分值、参考答案旁证
+  question_text: |
+    book118.com 文字版 PDF 与 985ks.com 网页的卷头“福建省 2024 年普通高中学业水平选择性考试 地理”
+    “本场考试 75 分钟，满分 100 分”、选择题导语“共 16 小题，每小题 3 分，共 48 分”一致。
+    第 1—2 题（乡村振兴区位等级 L/C/I）、第 4—5 题（中法产业协作要素流动）、第 11—13 题（波士顿太阳视位置）、
+    第 14—16 题（水稻土铁元素与剖面）的题干、选项与题号逐字一致；17—19 题材料与小问一致。
+    图片版 gaokaozhitongche.com PDF 的检索文字与上述两源一致，并给出 18、19 题的分值标注。
+  answer_key: 1 B、2 C、3 D、4 B、5 A、6 B、7 C、8 A、9 C、10 C、11 A、12 C、13 D、14 D、15 B、16 D（第 11、12 题有分歧，见 discrepancies）
+  discrepancies: |
+    1. 第 11、12 题答案分歧：21cnjy.com 转载版与高考直通车图片版 PDF 所附评析给出 11 A、12 C；
+       985ks.com 网页答案表给出 11 B、12 A，但该页所附评析文字论证“第 11 题……因此 A 选项正确”，
+       自身答案表与评析不一致。YAML 采用 11 A、12 C，并保留冲突记录，题目 11、12 标 verified: false。
+    2. 第 17 题在 book118.com 与 985ks.com 版题干作“阅读下列图文材料，回答下列问题”，
+       高考直通车图片版检索文字作“阅读图文材料，完成下列要求”，属转录差异，设问实质一致。
+    3. 非选择题分值未出现在 book118.com 原卷文字版，取自高考直通车图片版检索文字与《选择性考试试题分析》转载。
+  rubric_note: |
+    检索 book118.com、985ks.com、21cnjy.com、mp.weixin.qq.com（含《选择性考试试题分析》转载）等，
+    可得参考答案、逐题解析与试题评析，但未发现按采分点逐点给分的官方评分细则原件，
+    故综合题全部 not_found、rubric: null。
+
+sections:
+  - name: 选择题
+    note: 本题共 16 小题，每小题 3 分，共 48 分。图见来源 PDF。
+    materials:
+      M1: |
+        因地制宜发展是乡村振兴中的必由之路。现将不同错落的区位条件划分等级。
+
+        | 要素 | 等级 | 含义 |
+        | --- | --- | --- |
+        | 劳动力 | L | 劳动力数量不足 |
+        | 劳动力 | L⁺ | 劳动力数量充足 |
+        | 交通条件 | C | 交通系统不完善 |
+        | 交通条件 | C⁺ | 交通系统完善 |
+        | 第一产业 | I | 第一产业发展为主 |
+        | 第一产业 | I⁺ | 以第一产业为基础，发展旅游业 |
+      M2: |
+        2024 年是中法建交 60 周年。产业协作与经济全球化是世界经济发展的必然方向。近年来，我国和欧洲产业协作不断加深，
+        商品、服务要素、生产要素和信息跨国流动的规模与形式不断扩大与增加，下图示意我国和欧洲地区产业协作要素流动。
+        其中，△代表高端科研零部件或低级零部件中的一种，▲代表另一种；□代表中等零部件，◯代表代理组装的厂。
+      M3: |
+        研究人员在海南岛东侧大陆架水下 38 米处放置了传感器，检测底层海水温度与海平面变化，记录了由 7 月 1 日至 7 月 31 日的数据，
+        不考虑天文潮汐。（开头高的为海水温度，低的为海平面高度，作图趋势更为准确）
+      M4: |
+        某城区有甲乙两种类型的市场，到甲乙两类市场的家庭数量相当，近五年来比例较稳定。该地人口大幅增长且多在城市外围。
+        甲乙市场服务家庭数量相对固定，均为周边住户，且郊区有很多新增住户。图示意距市中心远近与家庭到市场距离的关系。
+      M5: |
+        每天的日照时长受太阳高度角、建筑物遮挡、树木遮挡影响极大。福建学者小明在美国波士顿访问，6 月 25 日垂直天空中心
+        拍下照片，虚线表示春分日的太阳移动轨迹。
+      M6: |
+        福建省 2024 年调查了水稻土。对于水含量高的土壤，土壤中的铁元素容易被溶解，可以向下渗漏，也可以向两侧渗漏，
+        铁元素容易转化为容易溶解的价态。种植水稻的土壤需要不断翻种，需要周期性排灌。
+    questions:
+      - id: "1"
+        type: 单项选择题
+        score: 3
+        material_ref: M1
+        stem: 某村落要进行传统农业花卉种植，提供鲜切花配送服务，那么这个村落满足的条件最可能是（ ）
+        options: ["A. LCI", "B. L⁺C⁺", "C. LC⁺I⁺", "D. L⁺CI⁺"]
+        answer: B
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "2"
+        type: 单项选择题
+        score: 3
+        material_ref: M1
+        stem: 某村落满足 L⁺CI⁺，为解决人才不足和运营低效等问题，实现旅游业加速发展，最适宜引进（ ）
+        options: ["A. 高新技术业", "B. 食品加工业", "C. 文化创意业", "D. 仓储运输业"]
+        answer: C
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "3"
+        type: 单项选择题
+        score: 3
+        material_ref: M1
+        stem: 某村落在乡村振兴的道路上不断发展，不断挖掘乡村文化并传承保护，下图符合该村经济状况和乡村文化发展趋势的是（实线为文化，虚线为经济）（ ）
+        options: ["A. 图 A", "B. 图 B", "C. 图 C", "D. 图 D"]
+        note: 原卷四选项为四幅曲线图，见来源 PDF；文字来源无法还原图形内容，此处保留选项标号与图形说明。
+        answer: D
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "4"
+        type: 单项选择题
+        score: 3
+        material_ref: M2
+        stem: 图中黑色虚线箭头代表的是（ ）
+        options: ["A. 原材料", "B. 信息", "C. 劳动力", "D. 能源"]
+        answer: B
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "5"
+        type: 单项选择题
+        score: 3
+        material_ref: M2
+        stem: ▲无法形成成规模的产业集群的原因是（ ）
+        options:
+          - "A. 产业分工与技术保护"
+          - "B. 生态环境与土地租金"
+          - "C. 资源禀赋与产业基础"
+          - "D. 人口规模与人口素质"
+        answer: A
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "6"
+        type: 单项选择题
+        score: 3
+        material_ref: M3
+        stem: 7 月 10 日至 7 月 13 日时，海南岛东部海域的风向为（ ）
+        options: ["A. 东北风", "B. 东南风", "C. 西北风", "D. 西南风"]
+        answer: B
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "7"
+        type: 单项选择题
+        score: 3
+        material_ref: M3
+        stem: 7 月 18 日至 7 月 20 日时，海南岛东部海域（ ）
+        options: ["A. 气压增大", "B. 海水流动减缓", "C. 风力加强", "D. 蒸发减弱"]
+        answer: C
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "8"
+        type: 单项选择题
+        score: 3
+        material_ref: M4
+        stem: 甲类市场数量变化的动力是（ ）
+        options: ["A. 市场需求增大", "B. 消费偏好转变", "C. 运输成本降低", "D. 集聚效应减弱"]
+        answer: A
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "9"
+        type: 单项选择题
+        score: 3
+        material_ref: M4
+        stem: 五年来，乙市场的变化趋势是（ ）
+        options:
+          - "A. 总量减少，平均服务范围小于甲市场"
+          - "B. 总量减少，平均服务范围大于甲市场"
+          - "C. 总量增多，平均服务范围小于甲市场"
+          - "D. 总量增多，平均服务范围大于甲市场"
+        answer: C
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "10"
+        type: 单项选择题
+        score: 3
+        material_ref: M4
+        stem: 未来新增乙类市场概率最小的是（ ）
+        options: ["A. 高端康养城", "B. 大学城", "C. 中央商务区", "D. 工业园区"]
+        answer: C
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "11"
+        type: 单项选择题
+        score: 3
+        material_ref: M5
+        stem: 夏至日，最有可能日出的位置是（ ）
+        options: ["A. ①", "B. ②", "C. ③", "D. ④"]
+        answer: A
+        answer_note: 985ks.com 答案表标 B，但该页所附评析论证 A 正确；21cnjy.com 与高考直通车评析均标 A。见 verification.discrepancies。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: false
+      - id: "12"
+        type: 单项选择题
+        score: 3
+        material_ref: M5
+        stem: 6 月 25 日，最有可能在哪个时间段（地方时）看到太阳（ ）
+        options: ["A. 8:30—9:00", "B. 10:30—11:00", "C. 13:00—13:30", "D. 15:00—15:30"]
+        answer: C
+        answer_note: 985ks.com 答案表标 A，21cnjy.com 转载版标 C；来源冲突，见 verification.discrepancies。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: false
+      - id: "13"
+        type: 单项选择题
+        score: 3
+        material_ref: M5
+        stem: 图中行道树为地方树种，在晴朗无云的天气里，哪个日期看到的日照时期最长（ ）
+        options: ["A. 5 月 30 日", "B. 7 月 1 日", "C. 9 月 1 日", "D. 11 月 30 日"]
+        answer: D
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "14"
+        type: 单项选择题
+        score: 3
+        material_ref: M6
+        stem: ①—④含水量较高且大致相同，甲剖面最可能出现在图中①—④地中的哪一个（ ）
+        options: ["A. ①", "B. ②", "C. ③", "D. ④"]
+        answer: D
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "15"
+        type: 单项选择题
+        score: 3
+        material_ref: M6
+        stem: 研究人员想找到乙土层的土壤，除了地形因素之外，还需要考虑（ ）
+        options: ["A. 植物蒸腾", "B. 河流远近", "C. 植被覆盖", "D. 岩层厚度"]
+        answer: B
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "16"
+        type: 单项选择题
+        score: 3
+        material_ref: M6
+        stem: ①—⑤最适合种植水稻的土壤剖面是乙，还需要解决的问题是（ ）
+        options: ["A. 土壤温度较高", "B. 有机质含量少", "C. 底层沙砾较多", "D. 土壤空气不足"]
+        answer: D
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+  - name: 非选择题
+    note: 共 52 分。17 题 10 分（原卷无编号小问），18 题 20 分（6+8+6），19 题 22 分（6+6+6+4）。
+    materials:
+      M17: |
+        福建省某森林公园现已成为了网红打卡地。假定游客一日的活动类型相同。已知各个地点人均碳排放＝日人均碳排放总量×游客密度×
+        不同时段游客占比，日人均碳排放总量为各项活动人均排放之和。
+        小红拟选择餐饮、运动休闲、购物娱乐、一日游客总量，当日不同时段游客进出量，人口迁移量等指标，使用人口迁移量算游客占比。
+      M18: |
+        下图为西班牙南部部分地区的海浪分布。西班牙南部某地有甲乙两个海岸，R 河从甲海岸注入地中海。2004 年，当地政府在
+        R 河上游 19 km 处修建了水坝。R 河全段落差较大。为了抵御海岸侵蚀，当地政府实施了两个工程措施方案：
+        ①从乙海岸堆积引沙回甲海岸；②从水坝冲淤调沙。
+      M19: |
+        南方某丘陵某革命老区因水土流失问题经济发展受限。当地主要采取几种生态治理措施：种草（成本较低）。福建低山丘陵易发生
+        水土流失，采取多种措施，水土流失较轻的地区采取生物措施，严重的地区采取综合措施。当地在三个邻近实验小区采取如下三种
+        措施进行生态治理测试。三个实验小区的坡度均为 15°，面积一致。产水量是降雨量除去各种水损失和损耗的水量，
+        是衡量水土流失程度的重要指标。
+
+        | 实验小区 | 土壤类型 | 工程措施 | 生物措施 | 植被覆盖 | 土壤有种子 | 年产水量/m³ | 年产沙量/kg |
+        | --- | --- | --- | --- | --- | --- | --- | --- |
+        | A | 黏土 | 无 | 无 | 无 | 无 | 92 | 2700 |
+        | B | 砂土 | 无 | 草 | 有 | 有 | 39 | 800 |
+        | C | 黏土 | 建水平沟 | 乔灌草混交 | 有 | 有 | 18 | 150 |
+    questions:
+      - id: "17"
+        type: 综合题
+        score: 10
+        material_ref: M17
+        stem: 阅读下列图文材料，回答下列问题。请指出小红选择不正确的指标，并且你认为还能增加哪些指标？请分别说明理由。
+        answer: |
+          不正确指标：人口迁移量。理由：人口迁移量并不能代表进入公园的人数，本地也会有人数进入园区。
+          增加指标：各个地点自然环境碳排放量；当地环境监测站数据；公园滞留平均时长等。
+          理由：各个地点各个活动的日碳排放量数据包含了自然环境的碳排放，需要剔除；由于数据来自中科院，
+          干扰因素较多，需要当地环境监测站给予数据，提高数据准确性；公园滞留平均时长可以更精准计算人均碳排放。
+        note: 原卷本题只有一个整体设问，无编号小问，故不拆分为 sub_questions。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_found
+        rubric_note: 仅找到参考答案与解析，未获得福建省教育考试院评分细则原件。
+        verified: true
+      - id: "18"
+        type: 综合题
+        score: 20
+        material_ref: M18
+        stem: 阅读图文材料，完成下列要求。
+        sub_questions:
+          - id: "18(1)"
+            type: 简答题
+            score: 6
+            stem: 甲海岸靠近 R 河入海口，泥沙沉积量却比乙地少，试分析其原因。
+            answer: 甲海岸浪高更大，侵蚀作用强，沉积作用弱；甲海岸平直，沉积环境差；乙海岸为海湾构造，利于泥沙沉积。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 仅找到参考答案与解析，未获得福建省教育考试院评分细则原件。
+            verified: true
+          - id: "18(2)"
+            type: 简答题
+            score: 8
+            stem: 判断水坝运行前后，冬季甲海岸侵蚀情况的差别，并说明理由。
+            answer: |
+              水坝运行后，甲海岸侵蚀作用加强。理由：水坝建立后，下游泥沙搬运能力下降；甲处泥沙沉积减少，
+              海水倒灌加强，海岸侵蚀作用加强。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 仅找到参考答案与解析，未获得福建省教育考试院评分细则原件。
+            verified: true
+          - id: "18(3)"
+            type: 简答题
+            score: 6
+            stem: 从泥沙颗粒粗细的角度，谈谈方案②的效果优于方案①的原因。
+            answer: |
+              乙处海浪较小，泥沙颗粒较小；而甲处海浪作用强烈，侵蚀作用显著，颗粒较小的沉积物难以抵御侵蚀，
+              ①方案效果不明显；水坝从上游冲淤调沙，其沉积物颗粒相对较大，且大小颗粒都有沉积，R 河距离甲处近，
+              其大小不同的沉积物易在甲处堆积，对海浪的侵蚀抵御效果比①方案更好。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 仅找到参考答案与解析，未获得福建省教育考试院评分细则原件。
+            verified: true
+      - id: "19"
+        type: 综合题
+        score: 22
+        material_ref: M19
+        stem: 阅读图文材料，完成下列要求。
+        sub_questions:
+          - id: "19(1)"
+            type: 简答题
+            score: 6
+            stem: 若排除蒸腾和蒸发作用因素，试分析 A 区年均产水量比 B 区大的原因。
+            answer: |
+              土壤为黏土，粒径小，地表水不易下渗；地表无植被，缺少植被的涵养水源作用；土壤中无种子，无法吸收水分；
+              导致地表径流量大，年均产水量比 B 区大。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 仅找到参考答案与解析，未获得福建省教育考试院评分细则原件。
+            verified: true
+          - id: "19(2)"
+            type: 简答题
+            score: 6
+            stem: 一般来说，土壤储水可以减少坡面径流，土壤水分越大，水土流失越不明显。但 A 区却使用了造沟排水的方法来保持水土。从自然条件解释排水可以保持水土的原因。
+            answer: |
+              坡面上造沟可以汇集坡面径流，水和泥沙容易在沟道聚集；水平沟中水流速度较慢，侵蚀搬运能力弱；
+              水平沟中水分易下渗，故通过造沟排水能保持水土。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 仅找到参考答案与解析，未获得福建省教育考试院评分细则原件。
+            verified: true
+          - id: "19(3)"
+            type: 简答题
+            score: 6
+            stem: 当地政府对于与 C 区可实施一样措施的部分地区，只进行了种草治理水土流失，请分析其原因。
+            answer: 种草成本较低；C 区为黏土，草类植被根系较浅，种草容易成活；草类植被保持水土效果较好。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 仅找到参考答案与解析，未获得福建省教育考试院评分细则原件。
+            verified: true
+          - id: "19(4)"
+            type: 简答题
+            score: 4
+            stem: 在水土流失治理中如果处理不当就会最终退化为像 A 区一样的情况，从图 9 谈谈必须及时介入水土流失治理的启示。
+            answer: |
+              水土流失较轻时，通过一定的工程措施和生物措施，能起到良好的保持水土效果；若水土流失没有及时治理而加重，
+              则工程措施实施难度大，乔灌草也难以成活，生物措施成本更高，成活难度更大，最终难以治理，
+              土地退化为像 A 区一样的情况。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 仅找到参考答案与解析，未获得福建省教育考试院评分细则原件。
+            verified: true
