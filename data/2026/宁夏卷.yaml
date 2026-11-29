@@ -1,0 +1,392 @@
+meta:
+  year: 2026
+  paper: 宁夏卷
+  region: 宁夏
+  province: [宁夏, 青海, 陕西, 山西]
+  subject: 地理
+  exam_type: 新高考
+  total_score: 100
+  source:
+    name: 人人文库（2026年宁夏普通高中学业水平选择性考试地理试题及答案）
+    url: https://m.renrendoc.com/paper/532473294.html
+    accessed: 2026-11-29
+  completeness: full
+  notes: |
+    宁夏、青海、陕西、山西四省区2026年普通高中学业水平选择性考试地理科目共用同一份试卷（陕晋青宁卷/西北卷），由陕西省负责命制；本文件按宁夏卷收录，青海卷为同卷另存（见同目录 青海卷.yaml）。
+    题型分值：选择题15题×3分=45分；非选择题4题共55分（16题16分、17题16分、18题14分、19题9分），满分100分，考试时长75分钟。
+    题干以 renrendoc.com、mp.weixin.qq.com、sjds.net 三源逐题核对，答案以 renrendoc.com 与 mp.weixin.qq.com 答案汇总交叉比对，两源完全一致。
+    参考答案为非官方网络整理版；未检索到逐点列分值的评分细则，综合题一律标 rubric_status: not_found。
+    试题图片未取得可下载原件，figures 留空。
+
+verification:
+  method: dual_domain
+  status: verified
+  checked_at: 2026-11-29
+  rule: 两个及以上不同注册域名来源的同名试卷，题干、题号、选项与分值逐题比对一致即判定试卷真实；答案两源交叉比对。
+  sources:
+    - domain: renrendoc.com
+      title: 2026年宁夏普通高中学业水平选择性考试地理试题及答案
+      url: https://m.renrendoc.com/paper/532473294.html
+      format: 网页文字版（含试题与参考答案）
+      used_for: 题干、题号、选项、答案
+    - domain: mp.weixin.qq.com
+      title: 2026高考西北(陕晋宁青)地理试卷
+      url: http://mp.weixin.qq.com/s?__biz=Mzg2Mjg2OTI1NA==&mid=2247486625&idx=2&sn=1f8f1280e2a1dbce316245d8dd53f6a1
+      format: 网页文字版（原卷，含各小问分值）
+      used_for: 题干、题号、选项、分值
+    - domain: sjds.net
+      title: 2026年高考西北卷(陕晋宁青卷)地理真题及参考答案
+      url: https://sjds.net/755087.html
+      format: 网页文字版（含答案）
+      used_for: 答案复核
+  question_text: 逐题一致。renrendoc.com、mp.weixin.qq.com、sjds.net 三源的第1~15题题干与四个选项、第16~19题设问完全相同；分值均为选择题每题3分、非选择题共55分。
+  answer_key: 1.A 2.D 3.B 4.C 5.C 6.D 7.B 8.D 9.A 10.D 11.C 12.C 13.D 14.B 15.A
+  discrepancies: 无。renrendoc.com 与 mp.weixin.qq.com / sjds.net 的答案汇总（1-5 ADBCC、6-10 DBDAD、11-15 CCDBA）完全一致。
+  rubric_note: |
+    已检索 renrendoc.com、mp.weixin.qq.com、sjds.net、7cxk.com，均只给出参考答案，未见逐点列分值的评分细则原文。
+    因此第16~19题各小问一律标 rubric_status: not_found，不以解析或答案冒充评分细则。
+
+sections:
+  - name: 选择题
+    note: 本题共15小题，每小题3分，共45分。在每小题给出的四个选项中，只有一项是符合题目要求的。
+    materials:
+      M1: |
+        浙江省安吉县发挥生态资源优势，选育推广珍稀茶树品种“白叶一号”，引入数码溯源技术，保护茶文化品牌，使“安吉白茶”连续多年稳居中国茶叶品牌十强；河北省青龙县依托当地百万亩板栗林，聚焦标准化种植、板栗深加工和品牌化市场拓展，构建线上线下销售网络，推动“青龙板栗”跻身国内休闲食品大众消费市场。两地成为践行“绿水青山就是金山银山”理念的典范。据此完成下面小题。
+      M2: |
+        随着生活水平不断提升，城镇居民愈发向往田园风光游览、趣味农事体验等游憩活动。大都市郊区的农村游憩点凭借其区位优势，成为城镇居民青睐的休闲目的地。下图示意武汉市郊区不同类型农村游憩点空间分布。据此完成下面小题。
+      M3: |
+        城际铁路是连接相邻城市的客运专线铁路。城际铁路网的完善可缩短通勤时长，降低交通出行成本，推动不同城市间分工协作。下图示意2025年大珠三角地区城际铁路网。据此完成下面小题。
+      M4: |
+        阿尔山火山群位于大兴安岭中段西南侧，存在岩浆活动形成的大片熔岩台地。台地内部有多个熔岩隧道，部分隧道后期演化为熔岩峡谷，谷坡堆积着棱角分明的巨大砾石。据此完成下面小题。
+      M5: |
+        砗磲是一种大型浅海贝类，生活在水深20米以内的珊瑚礁盘上，生长所需营养来自与其共生的虫黄藻。砗磲生长较快，其壳体会形成明显的日生长纹层（日纹层）。丰富的纹层信息使砗磲成为揭示环境变化的良好载体，可用其推演台风等极端天气事件，开展古天气研究。据此完成下面小题。
+      M6: |
+        雨滴数浓度是指单位体积空气中所含雨滴的个数，与降雨强度呈正相关。下图示意我国北方T地夏季一次大暴雨过程中近地面雨滴数浓度的时间变化。据此完成下面小题。
+    questions:
+      - id: "1"
+        type: 单项选择题
+        score: 3
+        material_ref: M1
+        stem: 与青龙县相比，安吉县特色产业发展的突出特点是（ ）①依托稀缺资源 ②聚焦文化赋能 ③扩大生产规模 ④拓宽销售渠道
+        options: ["A. ①②", "B. ②③", "C. ①④", "D. ③④"]
+        answer: A
+        analysis: 安吉县选育推广珍稀茶树品种“白叶一号”（依托稀缺资源）、引入数码溯源技术保护茶文化品牌（聚焦文化赋能），①②正确；扩大规模与拓宽渠道是两地共有做法。（据题目材料比对）
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "2"
+        type: 单项选择题
+        score: 3
+        material_ref: M1
+        stem: 两地的发展路径启示我们：在山区乡村振兴过程中应首先注重（ ）
+        options: ["A. 推广实用技术", "B. 打造高端品牌", "C. 延长产业链条", "D. 保护生态环境"]
+        answer: D
+        analysis: 两地均践行“绿水青山就是金山银山”理念，发挥生态资源优势，启示是山区乡村振兴应首先保护生态环境。（据题目材料比对）
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "3"
+        type: 单项选择题
+        score: 3
+        material_ref: M2
+        stem: 随着与市中心距离的增加，数量明显减少的游憩点类型是（ ）
+        options: ["A. 休闲娱乐", "B. 特色餐饮", "C. 传统民宿", "D. 科普研学"]
+        answer: B
+        analysis: 据图中不同类型农村游憩点空间分布，随距市中心距离增加，特色餐饮数量明显减少。（据题目材料比对）
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "4"
+        type: 单项选择题
+        score: 3
+        material_ref: M2
+        stem: 推动该市郊区农村土地功能多样化的首要因素是（ ）
+        options: ["A. 人口密度", "B. 土地供给", "C. 市场需求", "D. 政府决策"]
+        answer: C
+        analysis: 城镇居民对田园风光游览、农事体验等游憩活动的需求增长，市场需求是推动郊区农村土地功能多样化的首要因素。（据题目材料比对）
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "5"
+        type: 单项选择题
+        score: 3
+        material_ref: M2
+        stem: 激活该市郊区农村土地游憩功能更有利于（ ）
+        options: ["A. 提高城镇化率", "B. 提升耕地质量", "C. 推动农旅融合", "D. 疏解城市职能"]
+        answer: C
+        analysis: 游憩功能激活促进农业与第三产业（旅游业）融合，推动农旅融合。（据题目材料比对）
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "6"
+        type: 单项选择题
+        score: 3
+        material_ref: M3
+        stem: 广佛西环城际铁路开通后，对沿线地区最主要的影响是（ ）
+        options: ["A. 人口大量迁出", "B. 产业结构趋同", "C. 职住分离减弱", "D. 同城效应增强"]
+        answer: D
+        analysis: 城际铁路完善缩短通勤时长、降低成本，推动城市间分工协作，同城效应增强。（据题目材料比对）
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "7"
+        type: 单项选择题
+        score: 3
+        material_ref: M3
+        stem: 随着大珠三角地区城际铁路实现互联互通，核心地位更加凸显的城市是（ ）
+        options: ["A. 深圳", "B. 广州", "C. 东莞", "D. 中山"]
+        answer: B
+        analysis: 广州位于大珠三角城际铁路网络的中心位置，互联互通后核心地位更加凸显。（据题目材料比对）
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "8"
+        type: 单项选择题
+        score: 3
+        material_ref: M3
+        stem: 全域交通实现一体化运营后，该区域空间结构进一步演化为（ ）
+        options: ["A. 串珠模式", "B. 多核模式", "C. 均衡散点模式", "D. 层级网络模式"]
+        answer: D
+        analysis: 全域交通一体化运营推动不同等级城市分工协作，区域空间结构演化为层级网络模式。（据题目材料比对）
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "9"
+        type: 单项选择题
+        score: 3
+        material_ref: M4
+        stem: 熔岩隧道形成的原因是岩浆（ ）
+        options: ["A. 表面冷凝结壳，底部流空", "B. 流入地下洞穴，固结成岩", "C. 熔化地表岩石，形成沟槽", "D. 多次喷发漫流，叠加覆盖"]
+        answer: A
+        analysis: 熔岩流表层冷却结壳，底部熔融岩浆继续流空，形成熔岩隧道。（据题目材料比对）
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "10"
+        type: 单项选择题
+        score: 3
+        material_ref: M4
+        stem: 形成该峡谷的地质作用可能是（ ）
+        options: ["A. 冰川侵蚀", "B. 风力剥蚀", "C. 流水下切", "D. 重力崩塌"]
+        answer: D
+        analysis: 熔岩隧道顶部崩塌形成峡谷，谷坡堆积棱角分明的巨大砾石，符合重力崩塌特征。（据题目材料比对）
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "11"
+        type: 单项选择题
+        score: 3
+        material_ref: M5
+        stem: 作为揭示环境变化的信息载体，砗磲（ ）
+        options: ["A. 位置固定便于接受海洋沉积", "B. 多分布于极端天气高发海域", "C. 能够记录海洋气候季节变化", "D. 广泛分布于全球海域易获取"]
+        answer: C
+        analysis: 砗磲日纹层由自身壳体生长形成，不同季节气候条件不同、生长速度不同、纹层特征不同，可记录海洋气候季节变化；其仅生活在热带浅海珊瑚礁区，并非广泛分布。（据高考直通车解析整理）
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "12"
+        type: 单项选择题
+        score: 3
+        material_ref: M5
+        stem: 台风期间砗磲新生的日纹层厚度变薄的主要原因是（ ）
+        options: ["A. 气温下降", "B. 气压降低", "C. 光照减弱", "D. 盐度减小"]
+        answer: C
+        analysis: 台风过境多阴雨、风浪搅动使悬浮物增多，海水透光性下降，共生虫黄藻光合作用减弱，砗磲生长减慢，新生日纹层变薄。（据高考直通车解析整理）
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "13"
+        type: 单项选择题
+        score: 3
+        material_ref: M6
+        stem: 每小时最大降雨量出现的时段是（ ）
+        options: ["A. 07:00—08:00", "B. 08:00—09:00", "C. 11:00—12:00", "D. 12:00—13:00"]
+        answer: D
+        analysis: 雨滴数浓度与降雨强度呈正相关，据图判断12:00—13:00雨滴数浓度最高，每小时最大降雨量出现在该时段。（据题目材料比对）
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "14"
+        type: 单项选择题
+        score: 3
+        material_ref: M6
+        stem: 粒径大于2 mm的雨滴数浓度快速增加的主要原因是（ ）
+        options: ["A. 低层云量增加", "B. 上升气流增强", "C. 相对湿度增加", "D. 地表蒸发增强"]
+        answer: B
+        analysis: 强降雨阶段上升气流增强，托举大粒径雨滴，使其数浓度快速增加。（据题目材料比对）
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "15"
+        type: 单项选择题
+        score: 3
+        material_ref: M6
+        stem: 强降雨阶段T地附近对流层低层最可能的水平风场示意是（ ）
+        options: ["A. A", "B. B", "C. C", "D. D"]
+        answer: A
+        analysis: 据雨滴数浓度变化和风向示意判断，强降雨阶段T地附近对流层低层水平风场为A图所示。（据题目材料比对）
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+  - name: 非选择题
+    note: 本题共4小题，共55分。第16题16分、第17题16分、第18题14分、第19题9分。
+    questions:
+      - id: "16"
+        type: 综合题
+        score: 16
+        stem: 阅读图文材料，完成下列要求。
+        material: |
+          “双碳”背景下，我国新能源汽车产业飞速发展。我国某品牌新能源汽车企业依靠过硬技术与前瞻性的全球化布局，海外市场表现亮眼，在传统汽车工业发达的欧洲亦有不俗表现。2026年，该车企推出“储充一体化”技术。利用高密度电池储存用电低谷时的低价电能，降低了对高质量电网的依赖；高功率闪充技术使充电更加便捷、高效，缓解了用户的“充电焦虑”。这一技术革新将助力该车企从高性价比的“中国制造”向技术驱动的“中国品牌”转型，为全球绿色发展贡献了“中国方案”。下图示意该品牌新能源汽车2024年和2025年海外销量（按大洲统计）。
+        sub_questions:
+          - id: "16(1)"
+            type: 简答题
+            score: 4
+            stem: 概括2025年该品牌新能源汽车海外市场的分布特征。
+            answer: |
+              海外市场总体规模大，除南极洲之外均有分布，各大洲差异显著；亚洲市场销量最大，欧洲、南美洲其次，大洋洲市场最小；欧洲、非洲市场销量增长较快。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索多个来源，未见逐点列分值的评分细则。
+            verified: true
+          - id: "16(2)"
+            type: 简答题
+            score: 6
+            stem: 说明该品牌新能源汽车销量在欧洲市场显著增长的原因。
+            answer: |
+              技术实力雄厚，实用价值高，满足欧洲市场消费者需求；成本较低，产品性价比高；全球化布局策略得当，知名度提高，品牌效应逐渐凸显；低碳环保的设计对标欧洲的准入门槛。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索多个来源，未见逐点列分值的评分细则。
+            verified: true
+          - id: "16(3)"
+            type: 简答题
+            score: 6
+            stem: 分析“储充一体化”技术对该品牌新能源汽车拓展海外市场的积极影响。
+            answer: |
+              储存低谷时期低价电能，降低用电成本；降低对高质量电网的依赖，扩大适用范围；高功率闪充改善用户充电体验，提升消费意愿；错峰使用清洁能源，符合海外市场对低碳的要求。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索多个来源，未见逐点列分值的评分细则。
+            verified: true
+      - id: "17"
+        type: 综合题
+        score: 16
+        stem: 阅读图文材料，完成下列要求。
+        material: |
+          帕诺拉山位于美国佐治亚州，属亚热带湿润气候。在山地海拔240米附近发现裸露花岗岩体，面积约0.04平方千米，其内部存在岩脉和捕虏体（岩脉是沿裂隙发育的侵入体；捕虏体是岩浆侵入过程中捕获的周围岩石碎块）。该区域未经放牧、采石等人为干扰，出露岩脉周围发育了零星植物斑块，形成若干“植被岛”。下图示意“植被岛”形成和演化过程。
+        sub_questions:
+          - id: "17(1)"
+            type: 简答题
+            score: 6
+            stem: 推测花岗岩体、岩脉和捕虏体形成的先后顺序，并说明依据。
+            answer: |
+              捕虏体、花岗岩体、岩脉。依据：捕虏体位于花岗岩体中，是形成花岗岩体的早期岩浆侵入过程中捕获的周围岩石碎块，后期岩浆沿裂隙侵入，切穿花岗岩体，形成形态完整的岩脉。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索多个来源，未见逐点列分值的评分细则。
+            verified: true
+          - id: "17(2)"
+            type: 简答题
+            score: 6
+            stem: 简述“植被岛”的形成和演化过程。
+            answer: |
+              岩脉风化较快，形成风化壳，积累细颗粒物质和养分；外力将草本、苔藓的种子带到风化壳，逐渐萌发生长；植物根系和凋落物加快风化，增加有机质，改良土壤；竞争力更强的灌木和针叶树出现，植被多样性增强，与周边形成鲜明对比的“植被岛”。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索多个来源，未见逐点列分值的评分细则。
+            verified: true
+          - id: "17(3)"
+            type: 简答题
+            score: 4
+            stem: 在自然状态下，“植被岛”未来存在正向、反向或稳定三种演化可能，请任选一种并说明理由。
+            answer: |
+              正向：植被涵养水源，根系改良土壤结构，凋落物补充有机质；高等级植被种间竞争力强，随着条件改善逐渐在群落中占据优势；亚热带湿润气候低海拔地区的地带性植被为阔叶树种，目前仍未演替到地带性植被。
+              反向：岩脉宽度小、体积有限，长期风化产生的养分总量较少；高等级植被对养分的需求更大，土壤有机质和矿质养分逐渐耗竭；亚热带湿润气候降水丰富，土壤侵蚀较强。
+              稳定：土壤养分与植被消耗取得动态平衡；未受人为干扰，保持自然系统的稳定；竞争加剧时，植被自疏，密度降低，又会促进植被生长，形成自我调节。
+            answer_note: 开放性试题，任选一种作答即可，所录为参考答案列出的三种可能。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索多个来源，未见逐点列分值的评分细则。
+            verified: true
+      - id: "18"
+        type: 综合题
+        score: 14
+        stem: 阅读图文材料，完成下列要求。
+        material: |
+          双槐树遗址位于黄河流域，距今约5300年，是具有都邑性质的高规格中心聚落，被誉为“早期中华文明的胚胎”。某校学生赴该遗址进行野外考察。
+          任务一 考察遗址周边环境：同学们发现遗址位于黄土台地，保存良好。图1示意同学们绘制的遗址周边地质剖面。
+          任务二 探究遗址功能分区：同学们对遗址功能分区进行深入考察，发现遗址区地势总体北高南低，并绘制了剖面（图2）。遗址中的三重环形壕沟存在多次人工清淤的痕迹，引起了大家探究的兴趣。
+          任务三 设计遗址保护方案：为更好保护遗址，同学们借助地理信息技术设计了遗址保护方案。
+        sub_questions:
+          - id: "18(1)"
+            type: 简答题
+            score: 6
+            stem: 从地下径流的角度，分析遗址所在地有利于遗址保存的原因。
+            answer: |
+              遗址地势较高，远高于河面，排水顺畅；地表黄土覆盖层较厚，垂直节理发育，下渗快，遗址区不易积水；砾石层和砂层孔隙大、渗透性强，利于地下径流排泄，保持遗址所在的黄土层相对干燥；地下水埋藏较深，难以通过毛细作用上升。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索多个来源，未见逐点列分值的评分细则。
+            verified: true
+          - id: "18(2)"
+            type: 简答题
+            score: 4
+            stem: 推断壕沟在水资源利用和管理方面发挥的作用。
+            answer: |
+              加快排水，减轻洪涝灾害；旱季时提供水源，满足用水需求；沉淀泥沙，人工清淤，维系引水水量和水质；壕沟作为天然物理屏障，具备防卫功能。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索多个来源，未见逐点列分值的评分细则。
+            verified: true
+          - id: "18(3)"
+            type: 简答题
+            score: 4
+            stem: 请将“制作专题地图”“划定保护范围”“北斗系统测量数据”“构建遗址数据库”填写到下面流程图的合适位置。
+            answer: |
+              ①北斗系统测量数据 ②构建遗址数据库 ③制作专题地图 ④划定保护范围。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索多个来源，未见逐点列分值的评分细则。
+            verified: true
+      - id: "19"
+        type: 综合题
+        score: 9
+        stem: 阅读图文材料，完成下列要求。运用材料，阐述你对“擦亮生态底色，统筹粮食安全与生态安全协调发展”的理解。（要求：提炼两个及以上论点，论点明确，论述与论点紧密结合）
+        material: |
+          粮食安全和生态安全都是“国之大者”，两者密不可分。河套灌区位于我国西北干旱半干旱地区，生态脆弱，是我国重要粮食主产区，也是北方防沙带的重要组成部分，发挥着保障粮食供给和生态安全的关键作用。下图示意河套灌区粮食生产和生态环境状况。
+          年降水量150—285毫米，盐碱化耕地占耕地总面积45%。沙漠区开展光伏治沙，草灌植被恢复、土地沙化减轻，清洗光伏板消耗水资源。节水灌溉、水污染治理等措施使乌梁素海面积及生态补水量显著增加，水质改善。防护林体系农田保护率达60%以上，土壤肥力提高、有效含水量增加。2001—2023年灌溉面积从772万亩增至1159万亩，旧渠改造、智慧管控使灌区引水量降低20%。2019—2024年建设高标准农田395万亩，粮食产能提高10%。
+        answer: |
+          论点一：水资源是维护河套灌区生态安全与粮食安全的关键因素。河套灌区地处季风区边缘，降水稀少、水源匮乏，水资源利用不当极易引发土壤盐碱化、湖泊萎缩与土地沙化，威胁粮食生产与生态安全；需通过节水灌溉、旧渠改造与智慧管控提高水资源利用效率，协调生产与生态用水。
+          论点二：生态建设与粮食生产可以协同推进。光伏治沙、草灌植被恢复与防护林体系建设既能防风固沙、改善生态，又能保护农田、提高土壤肥力；高标准农田建设与灌区改造在扩大灌溉面积的同时降低引水量，实现粮食产能提高与生态改善双赢。
+          论点三：统筹粮食安全与生态安全需要因地制宜、系统治理。河套灌区应立足干旱半干旱区资源禀赋，统筹山水林田湖草沙一体化保护修复，将生态底色融入粮食生产全过程，走绿色低碳、协调发展之路，为类似地区提供可借鉴的经验。
+        answer_note: 开放性试题，答案不唯一；所录为依据参考答案与材料整理的参考示例，非官方原文。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_found
+        rubric_note: 已检索多个来源，未见逐点列分值的评分细则。
+        verified: false

@@ -1,0 +1,441 @@
+meta:
+  year: 2026
+  paper: 广西卷
+  region: 广西
+  subject: 地理
+  exam_type: 新高考
+  total_score: 100
+  source:
+    name: 高考直通车（2026广西高考新高考Ⅱ卷地理试题及参考答案）
+    url: https://app.gaokaozhitongche.com/newsexam/pc/mDN8BRqw
+    accessed: 2026-11-29
+  completeness: full
+  notes: |
+    本卷为广西壮族自治区2026年普通高中学业水平选择性考试地理单科卷：选择题16题每题3分共48分，非选择题3题共52分。
+    题干、选项、题号经 app.gaokaozhitongche.com、mp.weixin.qq.com、chujuan.cn、21cnjy.com 逐题比对一致。
+    答案采用高考直通车与微信公众号「质量分析」一致版本；参考答案为网络整理版，非考试院正式发布文本。
+    评分细则未找到，综合题各小问均标 not_found。
+
+verification:
+  method: dual_domain
+  status: verified
+  checked_at: 2026-11-29
+  rule: 两个不同注册域名来源的同名试卷，题干、题号、选项与分值逐题一致即判定试卷真实；答案另行多源比对。
+  sources:
+    - domain: gaokaozhitongche.com
+      title: 2026广西高考（新高考Ⅱ卷）地理试题及参考答案
+      url: https://app.gaokaozhitongche.com/newsexam/pc/mDN8BRqw
+      format: 网页文字版
+      used_for: 题干、选项、参考答案、分值
+    - domain: mp.weixin.qq.com
+      title: 【2026年地理高考真题】广西卷（附官方答案）
+      url: http://mp.weixin.qq.com/s?__biz=MzkxODM4Nzc5NA==&mid=2247487333&idx=1&sn=0d2a27900604a9cdc4adddb04a329a02&chksm=c0e6bfab8c67b643bdd330047eb8bb3ec8b0da19adb36bd8dcf2d0e7bfd4659f269d2c2e5da4#rd
+      format: 网页文字版
+      used_for: 题干、选项、官方答案、分值
+    - domain: chuyuan.cn
+      title: 【高考真题】广西2026年高考地理试题
+      url: https://www.chujuan.cn/paper/view-8014225.shtml
+      format: 网页文字版
+      used_for: 题干、选项、图号
+    - domain: 21cnjy.com
+      title: 【精品解析】【高考真题】广西2026年高考地理试题
+      url: https://zy.21cnjy.com/26773975
+      format: 网页文字版
+      used_for: 答案、解析
+  question_text: 第1～16题题干、选项与第17～19题设问在三个以上不同域名来源逐题一致。
+  answer_key: 1 D、2 C、3 A、4 C、5 C、6 D、7 B、8 A、9 A、10 B、11 D、12 B、13 C、14 D、15 A、16 B
+  discrepancies: 未发现题干、选项、答案或分值的实质性冲突；部分来源有“伦救/伦敦”“特型/转型”等错字，本库采用通顺写法。
+  rubric_note: 已检索高考直通车、微信公众号、出卷网、二一教育等来源，仅见参考答案要点与小问总分，未见逐点给分细则原文，故综合题各小问均标 not_found。
+
+sections:
+  - name: 选择题
+    note: 本题共16小题，每小题3分，共48分。在每小题给出的四个选项中，只有一项是符合题目要求的。
+    materials:
+      M1: |
+        山东安丘是我国农产出口第一县，被誉为“世界菜篮子”。当地建立了农产品国际标准数据库，为农企参与国际贸易提供服务。近几年，随着大众对健康的重视，安丘通过建设生态农场、培育健康食品企业等措施向“健康食品谷”转型。据此完成1～2题。
+      M2: |
+        “灯塔工厂”是代表全球制造业领域智能制造和数字化最高水平的示范性工厂。摩洛哥是非洲的主要汽车生产国。2018年，中国某集团在摩洛哥投资建设汽车配件工厂（图1）。该厂建厂初期，原料多从中国进口，并安排大量人员到中国培训，后来在内部设立“中文工坊”。2025年，该厂获评为非洲第一家灯塔工厂。据此完成3～5题。
+      M3: |
+        伦敦是世界经济贸易中心之一，拥有发达的航空运输系统。图2示意伦敦机场群。各机场为不同类型的航空公司、不同需求的旅客和航空货运商提供服务，已形成市场高度重叠但协同运作的体系。机场群中的城市机场最晚建设，每日22:00至次日4:45禁飞，其余机场均为全天候运行。据此完成6～8题。
+      M4: |
+        叶绿素a浓度是衡量浮游植物生物量的关键指标，可反映水体中营养盐的状况。北部湾（图3）是浅海湾，平均水深46米。表1为北部湾及其中某区域叶绿素a平均浓度的季节变化。据此完成9～10题。
+      M5: |
+        道路铺设材料的成分会对道路周边的土壤产生影响。法国某森林公园土壤贫瘠且呈酸性，植物多样性低，以针叶林为主。该公园有石路和土路两种道路，分别由石灰岩碎石和当地土壤铺设。对公园内乔木、灌木、草本植物的调查发现，与森林内部相比，两种道路周边植物种类的数量发生了变化。据此完成11～13题。
+      M6: |
+        澳大利亚某大型海湾深处，两条指状山脊间隔出两个半封闭内湾。内湾的地形起伏反映了其岩石的抗风化能力。受潮汐影响，海水快速通过山脊中部的峡口，如同水平奔涌的瀑布，故得名“水平瀑布”。潮差最大时的潮汐称为大潮，反之为小潮。若想观赏壮观的水平瀑布，时间选择尤为关键。图4为该地区的地质示意图和水平瀑布景观。据此完成14～16题。
+    questions:
+      - id: "1"
+        type: 单项选择题
+        score: 3
+        material_ref: M1
+        stem: 安丘建立农产品国际标准数据库，旨在帮助农企
+        options: ["A. 明确生产规模", "B. 掌握种植技术", "C. 塑造品牌形象", "D. 了解市场要求"]
+        answer: D
+        analysis: 建立国际标准数据库使农企掌握国际市场标准与要求。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "2"
+        type: 单项选择题
+        score: 3
+        material_ref: M1
+        stem: 安丘从“世界菜篮子”向“健康食品谷”转型的主要原因是
+        options:
+          - "A. 环保要求提高"
+          - "B. 生产成本上升"
+          - "C. 消费需求升级"
+          - "D. 人口老龄化加剧"
+        answer: C
+        analysis: 大众对健康的重视推动消费需求升级，促使产业转型。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "3"
+        type: 单项选择题
+        score: 3
+        material_ref: M2
+        stem: 在发展初期，该厂面临的主要困难是当地
+        options:
+          - "A. 配套产业不全"
+          - "B. 土地资源紧张"
+          - "C. 市场范围狭小"
+          - "D. 交通基础落后"
+        answer: A
+        analysis: 建厂初期原料多从中国进口，说明当地缺少上游配套企业。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "4"
+        type: 单项选择题
+        score: 3
+        material_ref: M2
+        stem: 灯塔工厂对当地产业发展最显著的示范效应是
+        options:
+          - "A. 带动外商来此投资"
+          - "B. 扩大汽车配件的出口规模"
+          - "C. 引领制造技术升级"
+          - "D. 促进制造业向服务业转型"
+        answer: C
+        analysis: 灯塔工厂代表智能制造最高水平，可为当地企业提供生产样板、引领技术升级。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "5"
+        type: 单项选择题
+        score: 3
+        material_ref: M2
+        stem: 中文工坊的设立，有利于该厂①提升产品的国际化水平②促进本土化人才培养③增强员工对企业的认同④创造更多的就业岗位
+        options: ["A. ①②", "B. ①④", "C. ②③", "D. ③④"]
+        answer: C
+        analysis: 中文工坊用于员工培训，促进本土化人才培养并增强员工对企业文化的认同。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "6"
+        type: 单项选择题
+        score: 3
+        material_ref: M3
+        stem: 伦敦机场群实现协同运作的关键条件有①均衡的空间分布特征②差异化的运营分工③重叠的市场覆盖范围④网络化的交通系统
+        options: ["A. ①③", "B. ①④", "C. ②③", "D. ②④"]
+        answer: D
+        analysis: 不同机场差异化运营分工与网络化交通系统是协同运作的关键。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "7"
+        type: 单项选择题
+        score: 3
+        material_ref: M3
+        stem: 城市机场对于伦敦的主要作用是
+        options:
+          - "A. 吸引传统工业集聚"
+          - "B. 促进金融业的发展"
+          - "C. 扩大城市用地面积"
+          - "D. 提高市内通勤效率"
+        answer: B
+        analysis: 临近市中心的机场便于商务人士快速抵达，促进金融、商贸等服务业发展。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "8"
+        type: 单项选择题
+        score: 3
+        material_ref: M3
+        stem: 城市机场实施夜间禁飞制度主要是为了
+        options:
+          - "A. 减少噪声影响"
+          - "B. 降低机场运营成本"
+          - "C. 保障飞行安全"
+          - "D. 节约飞机燃油消耗"
+        answer: A
+        analysis: 城市机场邻近市区，夜间禁飞主要为减少噪声扰民。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "9"
+        type: 单项选择题
+        score: 3
+        material_ref: M4
+        stem: 北部湾叶绿素a平均浓度在冬季达到一年中最高，主要由于该季节
+        options:
+          - "A. 海水垂直混合强"
+          - "B. 表层海水蒸发快"
+          - "C. 海洋表层光照足"
+          - "D. 台风活动频次高"
+        answer: A
+        analysis: 冬季表层水温下降、海水垂直混合强，营养盐上泛使浮游植物繁盛。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "10"
+        type: 单项选择题
+        score: 3
+        material_ref: M4
+        stem: 表1中的北部湾某区域最有可能为图3中的
+        options: ["A. ①", "B. ②", "C. ③", "D. ④"]
+        answer: B
+        analysis: 该区域叶绿素a浓度显著高于北部湾均值，应位于近岸营养盐输入较多的区域。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "11"
+        type: 单项选择题
+        score: 3
+        material_ref: M5
+        stem: 与土路周边相比，石路周边的表层土壤①pH值较低②钙元素含量较低③pH值较高④钙元素含量较高
+        options: ["A. ①②", "B. ①④", "C. ②③", "D. ③④"]
+        answer: D
+        analysis: 石灰岩碎石含钙，使石路周边土壤pH值升高、钙元素含量增加。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "12"
+        type: 单项选择题
+        score: 3
+        material_ref: M5
+        stem: 推测植物种类的数量关系，排序正确的是
+        options:
+          - "A. 土路周边＞石路周边＞森林内部"
+          - "B. 石路周边＞土路周边＞森林内部"
+          - "C. 土路周边＞森林内部＞石路周边"
+          - "D. 石路周边＞森林内部＞土路周边"
+        answer: B
+        analysis: 石路改善酸性贫瘠土壤，植物种类最多；土路次之；森林内部因郁闭度高种类最少。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "13"
+        type: 单项选择题
+        score: 3
+        material_ref: M5
+        stem: 有学者建议将现有石路改为土路，主要目的是
+        options:
+          - "A. 减轻土壤污染"
+          - "B. 降低建设成本"
+          - "C. 减轻生态干扰"
+          - "D. 减少水土流失"
+        answer: C
+        analysis: 石路改变土壤理化性质、影响原有植被，改回土路主要为减轻生态干扰。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "14"
+        type: 单项选择题
+        score: 3
+        material_ref: M6
+        stem: 结合图4，判断该地区存在的地质构造是
+        options: ["A. 地堑", "B. 地垒", "C. 背斜", "D. 向斜"]
+        answer: D
+        analysis: 依据岩层新老关系与弯曲形态判断为向斜。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "15"
+        type: 单项选择题
+        score: 3
+        material_ref: M6
+        stem: 推测内湾岩石的抗风化能力①砂砾岩强于粉砂岩②砂岩强于玄武岩③砂砾岩弱于粉砂岩④砂岩弱于玄武岩
+        options: ["A. ①②", "B. ①④", "C. ②③", "D. ③④"]
+        answer: A
+        analysis: 内湾地形起伏反映岩石抗风化能力差异，据图判断砂砾岩强于粉砂岩、砂岩强于玄武岩。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "16"
+        type: 单项选择题
+        score: 3
+        material_ref: M6
+        stem: 若想观赏由外湾流向内湾的水平瀑布，以下时刻中最适宜的是
+        options:
+          - "A. 小潮的高潮时"
+          - "B. 大潮的高潮时"
+          - "C. 小潮的低潮时"
+          - "D. 大潮的低潮时"
+        answer: B
+        analysis: 大潮时潮差最大，高潮时外湾水位高于内湾，海水快速涌入形成壮观瀑布。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+  - name: 综合题
+    note: 本题共3小题，共52分（17题16分、18题20分、19题16分）。
+    questions:
+      - id: "17"
+        type: 综合题
+        score: 16
+        stem: |
+          阅读图文材料，完成下列要求。（16分）
+          某水泥厂坐落于北京郊区，曾为鸟巢、水立方的建设提供原料。该厂于2015年关停，厂址所在区域被划为承载综合性国家科学中心功能的科学城核心区。2019年，应用数学研究院选址于此。厂区改造项目大量保留原有工业建筑特征，按功能需求优化并融入科学研究文化（表2），如将水泥筒仓改造为十八仓教学研究室（图5）。最终建成集教学科研、会议培训等功能于一体的科学研究基地，实现了空间重构。目前这里已成为全球数学研究高地。
+        sub_questions:
+          - id: "17(1)"
+            type: 简答题
+            score: 6
+            stem: 结合厂址所在区域现承载的功能，分析该水泥厂关停的原因。
+            answer: |
+              承载科研功能，高科技人才对环境质量的要求高；多精密科研设备，水泥厂粉尘污染会干扰仪器运行；科学城核心区土地价值高，水泥厂占地面积大，空间利用率较低；地处北京郊区，为改善首都空气质量需要关停水泥厂。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 仅见参考答案要点与小问总分，未见逐点给分细则原文。
+            verified: false
+          - id: "17(2)"
+            type: 简答题
+            score: 6
+            stem: 简述厂区改造中保留原有工业建筑特征与融入科学研究文化的意义。
+            answer: |
+              保留工业建筑特征：保护工业文化遗产，留存历史记忆，形成标志性景观；利用已有建筑，降低改造成本。
+              融入科学研究文化：营造浓厚的学术科研氛围；满足科学城研发、孵化、展示的配套需求；优化空间结构，提高土地利用率；吸引高新技术产业进驻，助推产业升级。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 仅见参考答案要点与小问总分，未见逐点给分细则原文。
+            verified: false
+          - id: "17(3)"
+            type: 简答题
+            score: 4
+            stem: 说明数学研究院对所在科学城发展的促进作用。
+            answer: |
+              培育基础学科人才，支撑高新技术产业发展；提供基础科学研究成果，促进产学研融合；满足人工智能、大数据等新兴产业发展对算力的需求；搭建协同创新平台，驱动科学城高质量发展。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 仅见参考答案要点与小问总分，未见逐点给分细则原文。
+            verified: false
+
+      - id: "18"
+        type: 综合题
+        score: 20
+        stem: |
+          阅读图文材料，完成下列要求。（20分）
+          冷空气运动遇到地形障碍时，常会出现分流现象。图6示意某日北京时间11时我国台湾岛及周边区域的海平面气压分布和锋线位置。此时岛上存在高、低压中心，冷气团在台湾海峡中部、台湾岛西部平原、台湾岛东部沿海的移动速度分别约为60km/h、40km/h、50km/h。锋面上有一片南北宽约500km的层状云。甲、乙两地在冷锋过境前一日均为晴好天气，最低气温相近。冷、暖气团性质的变化与冷锋过境时刻的差异，使两地民众感受到的气温变化明显不同。
+        sub_questions:
+          - id: "18(1)"
+            type: 简答题
+            score: 6
+            stem: 说明图示时刻台湾岛上高、低压中心的形成原理。
+            answer: |
+              高压：冷气团遇到台湾山脉阻挡，在山前堆积，气压升高；冷气团自身温度低，气流下沉，气压高。
+              低压：冷气团在台湾山脉分流，到达中部的空气较少（相对稀薄），气压降低；位于暖气团中，且中午前后山区升温快，气压低。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 仅见参考答案要点与小问总分，未见逐点给分细则原文。
+            verified: false
+          - id: "18(2)"
+            type: 简答题
+            score: 6
+            stem: 解释此时台湾海峡中部、台湾岛西部平原、台湾岛东部沿海，冷气团移动速度不同的原因。
+            answer: |
+              风向与海峡走向一致，受狭管效应影响，台湾海峡冷气团快速南下；临近山地，且城市密集，摩擦力大，台湾岛西部平原冷气团缓慢南下；台湾岛以东海面摩擦力小，冷气团南下速度居中。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 仅见参考答案要点与小问总分，未见逐点给分细则原文。
+            verified: false
+          - id: "18(3)"
+            type: 简答题
+            score: 8
+            stem: 比较甲、乙两地冷锋过境当日的最低气温较前一日的变化幅度，并推测两地当日白天的气温变化过程。
+            answer: |
+              比较：甲地北部为海域，直面冷空气，乙地北部为山地阻挡，冷锋被削弱，且冷锋经过海域变性增温，因此甲地降温幅度更大；甲地冷锋过境较早，与日最低温时刻接近，因此最低气温降温幅度更大。
+              过程：冷锋过境之前，太阳高度角增大，且暖气团逐渐被挤压，气温持续上升；冷锋过境，气温快速下降；冷锋过境后受层状云影响，逆辐射保温作用较强，叠加太阳高度角减小，气温缓慢下降。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 仅见参考答案要点与小问总分，未见逐点给分细则原文。
+            verified: false
+
+      - id: "19"
+        type: 综合题
+        score: 16
+        stem: |
+          阅读图文材料，完成下列要求。（16分）
+          材料一：塔吉克斯坦有“高山之国”之称。该国共建有近30座水电站，但冬季仍然存在电力缺口。正在建设中的中亚最大水电站——罗贡水电站（图7）地处阿姆河上游，已部分建成并投入使用。阿姆河下游地势低平，建有庞大的灌溉系统。乌兹别克斯坦以火电站发电为主，是电力净出口国。2025年7月，塔、乌两国签署20年电力采购协议。协议约定：罗贡水电站完全建成前，塔吉克斯坦仅在每年灌溉季向乌兹别克斯坦供电；完全建成后，实行全年连续供电。
+          材料二：某研究机构基于河流天然流量，以社会经济效益最大化为优先标准，分别模拟了上游（塔吉克斯坦）效益优先与下游（乌兹别克斯坦与土库曼斯坦）效益优先的水电站运行策略。在两种策略下，罗贡水电站每月下泄水量如图8所示。
+        sub_questions:
+          - id: "19(1)"
+            type: 简答题
+            score: 6
+            stem: 结合图8，分析两种策略下，水电站下泄水量存在季节分配差异的原因。
+            answer: |
+              上游方案：全年稳定较大流量泄水，满足塔吉克斯坦发电效益；冬季下泄水量较大，弥补较高海拔地区取暖带来的电力缺口。
+              下游方案：春、夏季增大下泄流量，满足农作物生长季的灌溉用水；秋冬季停止泄水发电，保障乌兹别克斯坦火电出口市场需求。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 仅见参考答案要点与小问总分，未见逐点给分细则原文。
+            verified: false
+          - id: "19(2)"
+            type: 简答题
+            score: 6
+            stem: 从资源安全的角度，简述电力采购协议对于乌兹别克斯坦的意义。
+            answer: |
+              完全建成前，在灌溉季泄水供电，维持灌溉农业发展，保障粮食安全；发挥乌兹别克斯坦火电资源优势，保障能源安全和经济安全。
+              完全建成后，全年连续泄水供电，保障河流下游水量，维持水资源安全、粮食安全；优化电力结构，增加清洁能源利用，保障生态安全；实现能源输入多样化，保障能源安全。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 仅见参考答案要点与小问总分，未见逐点给分细则原文。
+            verified: false
+          - id: "19(3)"
+            type: 简答题
+            score: 4
+            stem: 结合区域自然环境条件，分析罗贡水电站建成后长期运行的潜在风险。
+            answer: |
+              气候干旱，风沙活动多，大坝易淤积；冰雪融水易产生洪水，威胁大坝稳定；气候变暖，水量减少，长时间持续稳定发电面临挑战；地处板块运动活跃地带，地质灾害多发。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 仅见参考答案要点与小问总分，未见逐点给分细则原文。
+            verified: false

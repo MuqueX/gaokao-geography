@@ -1,0 +1,990 @@
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head id="Head1"><meta content="text/html; charset=utf-8" http-equiv="Content-Type" /><meta http-equiv="Content-Language" content="zh-cn" /><title>
+	2015年重庆市高考地理试卷-资源下载人人文库网
+</title>
+    
+    <link rel="alternate" media="only screen and (max-width: 640px)" href="https://m.renrendoc.com/d-81183762.html"  /> <meta name="keywords" content="2015,重庆市,高考,地理,试卷,人人文库,renrendoc.com" />
+    <meta name="description" content="2015年重庆市高考地理试卷一选择题：本大题共4小题，每小题0分，共48分在每小题列出的四个选项中，只有一项是符合题目要求的二十四节气是我国独有的农业物候历，是我国优秀传统文化之一，寒露节气在每年公历10月8日左右据此回答13题14分露气寒,人人文库,renrendoc.com" />
+    <script>  
+        function captcha_img_verify(){
+            var captcha=document.getElementById("captcha");
+            captcha.src="/renrendoc_v1/Ajax/getSceneCaptcha?scene=login&t="+Math.round(Math.random()*10000);
+        }
+        var isVerifyCode = '0';
+        function Login(){
+            var layerMsgOptions = {time: 1500};
+            var userName = document.getElementById("username").value;
+            var password = document.getElementById("password").value;
+            var code = document.getElementById("yz").value;
+            if (userName == '') {
+                layer.msg('请输入用户名！', layerMsgOptions);
+                return;
+            }
+            if (password == '') {
+                layer.msg('请输入密码！', layerMsgOptions);
+                return;
+            }
+            if(isVerifyCode != 0){
+                if (code == '') {
+                    layer.msg('请输入验证码！', layerMsgOptions);
+                    return;
+                }
+            }
+            $.ajax({
+                type: "POST",
+                url: '/renrendoc_v1/User/loginPwd',
+                data: {
+                    _ajax: 1,
+                    userName: userName,
+                    password: password,
+                    code: code
+                },
+                dataType: "JSON",
+                success: function (res) {
+                    if (res.code == 3001) {
+                        if (typeof loginPageFnc != 'undefined') {
+                            loginPageFnc.loginTip();
+                            return
+                        }
+                    } else if (res.code == 3002) {
+                        if (typeof loginPageFnc != 'undefined') {
+                            loginPageFnc.loginTip(true);
+                            return
+                        }
+                    } else if (res.code == 200) {                        
+                        if(res.data.returl && (res.data.returl.indexOf('RegEmail') != -1)){
+                            layer.msg('您的帐户未激活，请联系管理员或客服！', layerMsgOptions);
+                        }else{
+                            location.reload();
+                        }
+                    } else {
+                        if(isVerifyCode==1 && res.code==204){
+                            captcha_img_verify();
+                            // isVerifyCode=1;
+                        }else if(res.code==501){
+                            captcha_img_verify();
+                            $("#verify-code-view").show();
+                            isVerifyCode=1;
+                        }
+                        layer.msg(res.message, layerMsgOptions);
+                    }
+                },
+                error:function (){
+                    layer.msg('登录失败，请稍后再试！', layerMsgOptions);
+                }
+            });
+        }
+                        
+        function LoginOld() {
+            var username = document.getElementById("username").value;
+            var password = document.getElementById("password").value;
+            var yz = document.getElementById("yz").value;
+            if (username == "") {
+                alert("请输入用户名。");
+                return false;
+            }
+            if (password == "") {
+                alert("请输入密码。");
+                return false;
+            }
+            if ((limitlogin == 0 || havelogin >= limitlogin) && yz == "") {
+                alert("请输入验证码。");
+                return false;
+            }
+            var k = "0";
+            if (document.getElementById("cookietime").checked) k = "1";
+
+            new Ajax.Request("https://www.renrendoc.com/LoginByPost.aspx", {
+                method: "post",
+                parameters: "username=" + encodeURIComponent(username) + "&password=" + encodeURIComponent(password) + "&k=" + k + "&yz=" + yz + "&r=" + ((limitlogin == 0 || havelogin >= limitlogin) ? "1" : "0"),
+                onSuccess: function (transport) {
+                    var response = transport.responseText || "";
+
+                    if (response != "") {
+                        var arr = response.split(";");
+                        if (arr[0] == "0") {
+                            alert(arr[1]);
+                            havelogin += 1;
+
+                            if ((limitlogin == 0 || havelogin >= limitlogin)) {
+                                if ($("#trverifier"))
+                                { 
+                                    $("#BmImageVerifier1").attr('src',$("#Content_ImageVerifier1")[0].src); 
+
+                                    $("#trverifier").show();
+                                }
+                            }
+                            return false;
+                        } else if (arr[0] == "1") {
+                            window.location.href = window.location.href; 
+                        } else if (arr[0] == "2") {
+                            alert(arr[1]);
+                            window.parent.location.href = arr[2];
+                            window.opener.location.href = arr[2];
+                        }else if (arr[0] == "3") { 
+                            window.location.href = arr[1]; 
+                        }else if (arr[0] == "4") { 
+                            ConfirmSetPwd(arr[1]); 
+                        }
+
+                    }
+                },
+                onFailure: function () { }
+            });
+            return false;
+        } 
+    </script><link href="https://www.renrendoc.com/FileUpload/Images/5dede93f-e1a9-4d5b-88af-fa62a70587ff.ico"  rel="shortcut icon" type="image/x-icon" />
+    <link href="https://css.renrendoc.com/css/new/base.css"   rel="stylesheet" type="text/css" />
+    <link href="https://css.renrendoc.com/css/new/style.css" rel="stylesheet" type="text/css" />
+    <link href="https://css.renrendoc.com/css/BookReport.css?v=20250319" rel="stylesheet" type="text/css" />
+    <link href="https://css.renrendoc.com/js/artDialog-5.0.3/skins/default.css" rel="stylesheet" type="text/css" />
+    <script type="text/javascript" src="https://css.renrendoc.com/JS/jquery-1.7.2.min.js"></script> 
+    <script type="text/javascript" src="https://css.renrendoc.com/JS/Prototype.js?v=20230419"></script> 
+    <script type="text/javascript" src="https://css.renrendoc.com/js/artDialog-5.0.3/artDialog.min.js"></script> 
+    <script type="text/javascript" src="https://css.renrendoc.com/js/plugins/layer/layer.js?v=20220906"></script>
+<meta name="copyright"  content="www.renrendoc.com"  />
+<meta name="applicable-device" content="pc" />   
+    <!--IE8只能支持jQuery1.9-->
+<!--[if lte IE 8]>
+<script src="https://css.renrendoc.com/JS/jquery1.9.0.min.js"></script>
+<![endif]--> 
+    <style> .bag {margin: -15px 0px 5px 0px; }.bannerbox{height:85px;} .bannerbox .searchbox{top:20px}  </style>
+    <style>.xxxk_top img{height:55px; margin-top:10px;}          .cmn_search_box {  margin-left: 130px;  margin-top: 10px;}          .cmn_search_box .border {  border: 1px solid #3b3b3b; border-radius: 0px; }  .cmn_search_box .border input[type='submit'] {  background-color: #3b3b3b;  } .cmn_search_box .border input[type='submit']:hover {  background-color: #3b3b3b;  } .hr-wrap{border-bottom:1px solid #3b3b3b;background:#3b3b3b;}          .home_menu{border-bottom: 2px solid #3b3b3b;}.home_menu .feilei{ font-size:16px;             background-color: #3b3b3b; color: #fff;  border-radius:0px 0px 0px 0px;}          .nav_bg, .nav li.over a,.nav li a,.nav #conAll0.over a{background:#3b3b3b;}           .nav li a{ display:block; padding:0px 40px;}.j_menu .hottip { right: -3px; top: 5px; }.hottip { right: 16px;top: 5px;} .nav li a:Hover,.nav li.over a,          .nav #conAll0:hover a:hover,.nav #conz0:hover a:hover{background-color:#3b3b3b;color:#ff4400}          .nav #conAll0 a span{ right:12px; top:14px; } .home_menu .j_menu li.home a{color:#ff4400}          .nav #conAll0.over a,.nav #conz0.over a,          .nav #conAll0:hover a,.nav #conz0:hover a{background-color:#3b3b3b;;color:#ff4400}.cmn_top_r .inner a.upload{ }.camTitle{background-color:#f9f9f9;} .camNavA a{font-size:14px;color:#2d2d2d} .camNavA a.selected{background:#fff;border-top:3px solid #3b3b3b;font-weight:bold;border-left:1px solid #e5e5e5;border-right:1px solid #e5e5e5} .camTitles{background-color:#f5f5f5;} .camNavAs a{font-size:16px;color:#2d2d2d} .camNavAs a.selected{font-weight:bold;border-top:3px solid #3b3b3b;background:#fff;} .cate{background:#5c5c5c;border-top:solid 1px #3b3b3b;} .cate li:hover .category-title{background: #fff} .cate li:hover .category-title a{color: #ff6600} .cate .category-sub{border-color:#3b3b3b;                      filter:alpha(opacity=100); /*IE滤镜，透明度50%*/ -moz-opacity:1; /*Firefox私有，透明度50%*/ opacity:1;/*其他，透明度50%*/} .shop1 a.searchbtn0{ background-color:#ff491f;} .shop1 a.searchbtn0:hover{background-color:#e5411c;} .main-contact .txt{  width:auto; background: url(/images/s.gif) no-repeat -35px 0px;   float: none; margin-top: 0px;} .cssnone{display:none;}footer,.foot_nav_bg{background:#111111;}.camZpSmall .camZpBox dd span,.camZpSmall .camZpBox dd a.selected,.camZpBox dd span,.camZpBox dd a.selected,.farea dd span,.farea dd a.selected,.fareas dd span,.fareas dd a.selected{color:#fff; background-color:#3b3b3b;}.farea dt,.fareas dt{color:#666}             .h-list #conAll,.h-list #conAll2,.dorpmenu2{border:1px solid #3b3b3b; border-radius:0px 0px 0px 0px;}        .catesBox a:hover , .catesBox a.cur { background: #3b3b3b;border:1px solid #3b3b3b;}        .bannerbox .searchbox .searchbtn1{background-color:#189ae5;}              .bannerbox .searchbox .searchbtn1:hover{background-color:#0B8DD6;}      .home_link{height: auto; margin-bottom:20px;}.home_link .link_con{height:auto; min-height:100px;}</style>
+    <script src="https://css.renrendoc.com/JS/dialog.js"></script>
+    <link href="https://css.renrendoc.com/js/dialog.css" rel="stylesheet" /> 
+    <link href="https://css.renrendoc.com/Master/css/download.css"  rel="stylesheet" type="text/css" />  
+    
+    <link href="https://css.renrendoc.com/js/download/css/index.css?v=20221206" rel="stylesheet" type="text/css" />
+    </head>
+<body>  
+    <meta content="IE=7" http-equiv="X-UA-Compatible">
+    
+ 
+<div id="headerplace" style="height: 39px; background-color:#fff; overflow: hidden; width: 100%; min-width:1200px;"> 
+<div class="bg_100 top_bg">
+    <div class="top">
+        <span>
+            <span style="float:left; color:#666;">欢迎来到人人文库网！</span> 
+            <span style="float:left;"  class="headercontent h-login-type not-found-login">
+                               <span class="reg" onclick="detailToLogin('reg')">[免费注册]</span><em>|</em><span class="login" onclick="detailToLogin('login')">[登录]</span>
+               <ul class="list">
+                   <li><span class="wxgzh" title="微信登录" onclick="detailToWeixinLogin_GZH()"></span></li>
+                   <li><span class="wx" title="微信开放平台扫码登录" onclick="detailToLogin('Weixinlogin')"></span></li>
+                   <li><span class="alipay" title="支付宝登录" onclick="detailToLogin('AplipayLogin')"></span></li>
+                   <li><span class="qq" title="QQ登录" onclick="detailToLogin('TencentLogin')"></span></li>
+                   <li><span class="weibo" title="微博登录" onclick="detailToLogin('Weibologin')"></span></li>
+               </ul>
+               <div id="divweixingzh" PCLoginVal="f6e0ad8fafea9608171fd5e8b4f57e3b">
+                   <div class="inner">
+                       <div class="title">微信扫一扫登录<p class="close" title="点击关闭">x</p></div>
+                       <img id="payQRImg" src="https://css.renrendoc.com/images/ajax-loader.gif" alt="二维码" />
+                   </div>
+               </div>
+<script>
+    function toQzoneLogin() {
+        var A = window.open("/oauth/QQlogin.aspx?returl=https%3a%2f%2fwww.renrendoc.com%2fd-81183762.html", "TencentLogin");
+    }
+    function toWeiboLogin() {
+        var A = window.open("/oauth/sinalogin.aspx?returl=https%3a%2f%2fwww.renrendoc.com%2fd-81183762.html", "Weibologin");
+    }
+    function toAplipayLogin() {
+        var A = window.open("/oauth/Alipaydefault.aspx?returl=https%3a%2f%2fwww.renrendoc.com%2fd-81183762.html", "AplipayLogin");
+    }
+    function toWeixinLogin() {
+        var A = window.open("/oauth/weixinlogin.aspx?returl=https%3a%2f%2fwww.renrendoc.com%2fd-81183762.html", "Weixinlogin");
+    }
+    var PCLoginInterval;
+    var PCLoginIntervalTotal = 0;
+    function toWeixinLogin_saoma() {
+        try {
+            if ($("#payQRImg")) {
+                $("#payQRImg").attr('src', payQRImg);
+            }
+        } catch (e) { }
+        try {
+            if ($("#payQRImg2")) {
+                $("#payQRImg2").attr('src', payQRImg);
+            }
+        } catch (e) { }
+        PCLoginIntervalTotal = 0;
+        var PCLoginVal = $("#login0").attr("PCLoginVal");
+        PCLoginInterval = setInterval("GetPCLogin('" + PCLoginVal + "')", 2000);
+    }
+    var isdealing = 0;
+    function GetPCLogin(PCLoginVal) {
+        if (isdealing == 1) return;
+        isdealing = 1;
+        if (PCLoginIntervalTotal > 100) { $("#divweixingzh").hide(); clearInterval(PCLoginInterval); alert('微信扫码超时，请重新操作登录！'); return; }
+        PCLoginIntervalTotal += 1;
+        $.ajax({
+            type: "post",
+            // url: "/Header.aspx/GetPCLogin",
+            // 修改轮询地址链接
+            url: "/renrendoc_v1/User/getPCLogin.html",
+            data: '{"PCLoginVal":"'+PCLoginVal+'"}',
+            contentType: "application/json; charset=utf-8",
+            dataType: "json",
+            success: function (data) {
+                if (data.d == "0") {
+                    location.href = "https://www.renrendoc.com/d-81183762.html";
+                }
+                else if (data.d == "10") {
+                    location.href = "";
+                }
+                else if (data.d == "2"){
+                    alert("微信授权账号存在异常，请联系客服，qq:2881952447");
+                }
+                else isdealing = 0;
+            }
+        });
+    }
+</script> 
+            </span> | 
+            <a rel="nofollow"   target="_blank" href="https://www.renrendoc.com/h-0.html" >帮助中心</a></span>
+            人人文档renrendoc.com美如初恋！
+        </div>
+        <script>
+                        var detail_returl = 'https%3A%2F%2Fwww.renrendoc.com%2Fd-81183762.html', payQRImg='https://www.renrendoc.com/UserManage/MakeQRCode.aspx?data=https%3A%2F%2Fm.renrendoc.com%2Frenrendoc_v1%2FAuthUser%2FuserWx.html%3Fstate%3Dpcloginf6e0ad8fafea9608171fd5e8b4f57e3b';
+                    </script>
+</div>  
+</div> 
+<div style="background-color:#fff; z-index:10; position:relative; min-width:1200px;">  
+  
+<div class="xxxk_top cf">  
+     
+ <a  class="fl" href="https://www.renrendoc.com/" style="height:81px; position:relative; ">
+ <img src="https://image.renrendoc.com/FileUpload/Images/a0ab0b1c-f36a-420d-9a01-8d8a1ea4734d.png"  alt="人人文库网" style="border: 0; " /></a> 
+    <div class="cmn_search_box">
+        <div class="border"><form>
+            <input id="keyword" type="text" value="" name="q" placeholder="在这里搜索">
+            <input type="submit" name="searchBtn" value="" title="点击搜索" onclick="searchWord($(&#39;#keyword&#39;).val()); return false;">
+       </form> </div>
+        <p class="hot" style="margin:0;margin-block-start: 0;margin-block-end: 0; margin-inline-start: 0px; margin-inline-end: 0px;">
+            <span>热门搜索：</span>
+                
+            <a  href="javascript:void(0);" rel="nofollow" onclick="searchWord(&#39;直缝焊接机&#39;)" title="直缝焊接机">直缝焊接机</a>
+
+            <a  href="javascript:void(0);" rel="nofollow" onclick="searchWord(&#39;矿井提升机&#39;)" title="矿井提升机">矿井提升机</a>
+
+            <a  href="javascript:void(0);" rel="nofollow" onclick="searchWord(&#39;循环球式转向器图纸&#39;)" title="循环球式转向器图纸">循环球式转向器图纸</a>
+
+            <a  href="javascript:void(0);" rel="nofollow" onclick="searchWord(&#39;机器人手爪发展史&#39;)" title="机器人手爪发展史">机器人手爪发展史</a>
+
+            <a  href="javascript:void(0);" rel="nofollow" onclick="searchWord(&#39;管道机器人dwg&#39;)" title="管道机器人dwg">管道机器人dwg</a>
+
+            <a  href="javascript:void(0);" rel="nofollow" onclick="searchWord(&#39;动平衡试验台设计&#39;)" title="动平衡试验台设计">动平衡试验台设计</a>
+
+            <a  href="javascript:void(0);" rel="nofollow" onclick="searchWord(&#39;探测机器人&#39;)" title="探测机器人">探测机器人</a>
+
+            <a  href="javascript:void(0);" rel="nofollow" onclick="searchWord(&#39;马铃薯播种机&#39;)" title="马铃薯播种机">马铃薯播种机</a>
+
+            <a  href="javascript:void(0);" rel="nofollow" onclick="searchWord(&#39;自动水箱外文翻译&#39;)" title="自动水箱外文翻译">自动水箱外文翻译</a>
+
+            <a  href="javascript:void(0);" rel="nofollow" onclick="searchWord(&#39;液压冲床图纸&#39;)" title="液压冲床图纸">液压冲床图纸</a>
+
+
+        </p> 
+        <script> 
+            function getcheckedKeyword(s) {
+                if (!s) return "";
+                var pattern = new RegExp("[`~%!@#$^&*()=|{}';',\\[\\]<>/?~！@#￥……&*（）——|{}【】‘；：”“'。，、？]");
+                var rs = "";
+                for (var i = 0; i < s.length; i++) {
+                    rs = rs + s.substr(i, 1).replace(pattern, '');
+                }
+                return rs;
+            } 
+            function searchWord(keyword, aElement) {
+                keyword = getcheckedKeyword(keyword);
+                if (keyword == "在这里搜索") keyword = ""; 
+                var url = "https://www.renrendoc.com/search.html?q=" + encodeURIComponent(keyword);
+                 
+                if (!aElement) {
+                    location.href = url;
+                } else {
+                    aElement.href = url;
+                    return true;
+                } 
+            }
+        </script>
+    </div>
+        
+        <div class="topr" style="top:22px">
+            <a rel="nofollow" class="block upload-link"  href="https://www.renrendoc.com/flexpaper/add.aspx" ><span></span>上传文档赚钱</a> 
+        </div>
+</div> 
+    
+<div class="xxxk_top searchfix" style="height:75px;  z-index:999999; background:#fff; box-shadow: 0 0 5px #ddd;">
+    <div class="searchbox box2" style=" width: 1200px;   margin-top: 0px; 
+     left: 0px;  margin: 0px auto; position:relative;">
+        <a class="fl" href="https://www.renrendoc.com/" style="height:81px;max-width: 200px;">
+ <img src="https://image.renrendoc.com/FileUpload/Images/a0ab0b1c-f36a-420d-9a01-8d8a1ea4734d.png" alt="人人文库网" style="border: 0; max-height:80%; margin:auto 0px; width:auto; " /></a> 
+        <div class="cmn_search_box" style="width:900px; margin-left: 90px;">
+        <div class="border"><form>
+            <input id="keywordfix" type="text" value="" name="q" placeholder="在这里搜索">
+            <input type="submit" name="searchBtn" value="" title="点击搜索" onclick="searchWord($(&#39;#keywordfix&#39;).val()); return false;">
+       </form> </div>  
+            <div style="position: absolute; right: 0px;top:0px;width: 320px;"> 
+                <a rel="nofollow" class="block upload-link" style="position: absolute; top:0px;"  href="https://www.renrendoc.com/flexpaper/add.aspx" ><span></span>上传文档赚钱</a> 
+           
+            </div> 
+        </div> 
+    </div>
+</div> <script>
+           $(window).bind("scroll", function (event) {
+               var Y = $(this).scrollTop();
+               if (Y > 140 && $('.searchfix').css("position") != "fixed") {
+                   $('.searchfix').css({
+                       position: "fixed",
+                       left: "0",
+                       top: "0",
+                       width: "100%",
+                       zIndex: "9999999",
+                       display: "block"
+                   }); 
+               } else if (Y <= 140 && $('.searchfix').css("position") == "fixed") {
+                   $('.searchfix').css({
+                       position: "relative",
+                       zIndex: "1",
+                       display:"none"
+                   }); 
+               }
+           }); 
+    </script> 
+     
+<div class="home_menu">
+    <div class="mcenter">
+
+        <div class="feilei"><a href="https://www.renrendoc.com/list.html" class="fen"><div class="h3">全部分类<span></span></div></a><div class="home_cate hide">
+    <div class="cate" id="wk-all-cate" style='top:0px; *top:0px;height: 351px;' >
+       <li>
+                    <dl  class="category-title limitcount" >
+                    <dt><a href="https://www.renrendoc.com/c-00011.html"
+                        target="_blank">图纸下载<b class="li-aw n-ic"></b></a><span class="right-arrow">></span> </dt></dl> 
+                    </li>  <li>
+                    <dl  class="category-title limitcount" >
+                    <dt><a href="https://www.renrendoc.com/c-00001.html"
+                        target="_blank">教育资料<b class="li-aw n-ic"></b></a><span class="right-arrow">></span> </dt></dl> 
+                    </li>  <li>
+                    <dl  class="category-title limitcount" >
+                    <dt><a href="https://www.renrendoc.com/c-00002.html"
+                        target="_blank">专业文献<b class="li-aw n-ic"></b></a><span class="right-arrow">></span> </dt></dl> 
+                    </li>  <li>
+                    <dl  class="category-title limitcount" >
+                    <dt><a href="https://www.renrendoc.com/c-00004.html"
+                        target="_blank">应用文书<b class="li-aw n-ic"></b></a><span class="right-arrow">></span> </dt></dl> 
+                    </li>  <li>
+                    <dl  class="category-title limitcount" style='border-bottom:0;'>
+                    <dt><a href="https://www.renrendoc.com/c-00010.html"
+                        target="_blank">行业资料<b class="li-aw n-ic"></b></a><span class="right-arrow">></span> </dt></dl> 
+                    </li>  <li>
+                    <dl  class="category-title limitcount" >
+                    <dt><a href="https://www.renrendoc.com/c-00008.html"
+                        target="_blank">生活休闲<b class="li-aw n-ic"></b></a><span class="right-arrow">></span> </dt></dl> 
+                    </li>  <li>
+                    <dl  class="category-title limitcount" >
+                    <dt><a href="https://www.renrendoc.com/c-00013.html"
+                        target="_blank">办公材料<b class="li-aw n-ic"></b></a><span class="right-arrow">></span> </dt></dl> 
+                    </li>  <li>
+                    <dl  class="category-title limitcount" >
+                    <dt><a href="https://www.renrendoc.com/c-00012.html"
+                        target="_blank">毕业设计<b class="li-aw n-ic"></b></a><span class="right-arrow">></span> </dt></dl> 
+                    </li>  
+        <script>  
+            var category_sub_flag = false;
+            $('.home_menu .feilei').hover(function() {
+                if (category_sub_flag) return
+                category_sub_flag = true;
+                if ($(this).find('.category-sub').length == 0) {
+                    var arr = $(".cate");
+                    for (var i = 0; i < arr.length; i++) {
+                        (function (index) {
+                            var url = "https://www.renrendoc.com/header.aspx?getcate=1";
+                            $.get(url + "&t=" + (new Date()).valueOf(), function (d) {
+                                try{arr.eq(index).empty().html(d);
+                                }catch(e){}
+                            });
+                        })(i);
+                    }
+                }
+            });
+        </script>
+        
+    </div></div></div>   <div class="j_menu" > 
+             
+            <li class=''>
+                <a href="https://www.renrendoc.com/" target="_self" >人人首页</a> 
+            </li>
+            </li>
+            
+            <li class=''><a target='_self'    href="https://www.renrendoc.com/free.html">免积分区</a> </li>
+            
+            <li class=''>
+                <a href="https://www.renrendoc.com/info-0-1.html" target="_self">行业资讯</a>
+            </li>
+            
+            <li class=''><a target='_self'    href="https://www.renrendoc.com/custom.aspx">机构入驻</a> </li>
+            
+        </div> 
+    </div>
+</div></div>   
+
+            <form method="post" id="form1" enctype="multipart/form-data">
+<div class="aspNetHidden">
+<input type="hidden" name="__EVENTTARGET" id="__EVENTTARGET" value="" />
+<input type="hidden" name="__EVENTARGUMENT" id="__EVENTARGUMENT" value="" />
+<input type="hidden" name="__VIEWSTATE" id="__VIEWSTATE" value="" />
+</div>
+
+<script type="text/javascript">
+//<![CDATA[
+var theForm = document.forms['form1'];
+if (!theForm) {
+    theForm = document.form1;
+}
+function __doPostBack(eventTarget, eventArgument) {
+    if (!theForm.onsubmit || (theForm.onsubmit() != false)) {
+        theForm.__EVENTTARGET.value = eventTarget;
+        theForm.__EVENTARGUMENT.value = eventArgument;
+        theForm.submit();
+    }
+}
+//]]>
+</script>
+
+
+<script src="https://css.renrendoc.com/static/api/webresource/validate.js" type="text/javascript"></script>
+
+    <!--main-->
+    <div class="bg_100 main_bg clearfix">
+        <div class="main clearfix"> 
+            
+     <span class="cssnone"><img src="" alt="ImageVerifierCode" id="Content_ImageVerifier1" align="absmiddle" onclick="this.src=(this.src + &#39;&amp;code=&#39; + new Date())" style="border: solid 1px #efefef; height: 30px; width: 80px;" /> <a id="Content_HyperLink1" style="text-decoration:underline;">换一换</a></span>
+<input name="ctl00$Content$hiddenID" type="hidden" id="Content_hiddenID" value="81183762" />
+ 
+    <div class="bag" style="border: 0; background-color: Transparent; position:relative;"> 
+        <div style="width: 100%; float: none; margin-top:10px;">
+            <div style="border: solid 0px #ddd;">
+                <table style="width: 100%; font-family: 宋体; line-height: 22px;">
+                    <tr>
+                        <td>
+                <a name="downloadarea"></a>
+                            <a href="https://www.renrendoc.com/"   >
+                                <img src="/images/home.gif" width="16"
+                                    height="16" align="absmiddle" alt="首页" />
+                                人人文库网</a>&nbsp;&gt;&nbsp;<a href="https://www.renrendoc.com/list.html">资源分类</a>&nbsp;&gt;&nbsp;DOC文档下载
+                        </td>
+                        <td align="right" style="width:100px;" valign="top">
+                    <input type="button" class="btn_sc2" onclick="window.location.href='https://www.renrendoc.com/UserManage/CopyrightAppeal.aspx?bid=81183762';return false;" value="版权申诉" />&nbsp;</td>
+                    </tr>
+                </table>
+            </div>
+        </div>
+        
+        <div class="download-main-bd clearfix" style="background-color: #fff; border: solid 1px #ddd; padding: 30px 0px 0px 0px"> 
+            <div class="fl download-img-show" id="showMore" style="height: 100%;position:relative;">   
+                <a href="https://www.renrendoc.com/p-81183762.html" style=" position:relative;">
+                    <img onerror="this.src='/images/filetype/d_word.png'"
+                        src="https://file1.renrendoc.com/fileroot_temp2/2020-5/26/b29090a8-899b-4abc-be4e-01de8fde1273/7ff01890c3f8489a858b4c2ecdd488e5.gif"
+                        alt="2015年重庆市高考地理试卷" title="2015年重庆市高考地理试卷" /></a>
+                <br />
+                <br />
+                <a class="btn_gray" href='https://www.renrendoc.com/p-81183762.html' style="display: block; text-decoration: none; color: #333; margin: 0px auto;">阅读全文</a>
+            </div>
+            <div class="download-img-manage fl">
+                <div class=" word-wrap" style="padding-bottom:5px;"><h1>2015年重庆市高考地理试卷</h1></div>
+                <ul class="download-img-info">
+                  
+                     
+                    <li class="download-img-info-item">
+                        <span>资源ID：<span class="font-tahoma">81183762</span></span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+                        <span>资源大小：<span class="font-tahoma">219KB</span></span>
+                        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 全文页数：17页</li>
+                    
+                    <li class="download-img-info-item"><span itemprop="mode">资源格式：&nbsp;<span class="font-tahoma">DOC</span></span>&nbsp;&nbsp;&nbsp;
+                          
+                        &nbsp;&nbsp;&nbsp; 下载积分：<b class="font-tahoma red1">10</b>积分
+                
+                    </li>
+                    
+                </ul>
+                 
+                <div class="download-pwd-box" style="padding:0px 0px; border:0;background-color:#f7f7f7;"> 
+                    <div style="background-color:#fff; height:40px;overflow:hidden; border-bottom:solid 1px #ddd;">
+                           <div id="log1" class="log1" onclick="selecttype(1)">扫码快捷下载 <img src="/images/hot.gif" alt="游客一键下载" /></div>
+                            <div id="log2" class="log0" onclick="selecttype(2)">会员登录下载</div>
+                         <div id="log3" class="log0" onclick="selecttype(3)">微信登录下载</div>
+                        
+                          <div style=" padding:10px 0px; margin-left:30px; text-align:center; font-size:16px; font-weight:bold;  width:300px;  float:left; cursor:pointer;"> 
+                            <span style="font-size: 15px;">三方登录下载：</span> 
+                            <img src="https://www.renrendoc.com/images/weixin_2f.png" title="微信开放平台登录" alt="微信开放平台登录"
+                                height="20" width="20" style="cursor: pointer; margin-bottom: 3px; margin-right: 10px;" align="absmiddle" onclick="toWeixinLogin()" />
+
+                            <img src="https://www.renrendoc.com/images/alipay_3f.png" title="支付宝登录" alt="支付宝登录"
+                                              height="20" width="20" style="cursor: pointer; margin-bottom: 3px;" align="absmiddle" onclick="toAplipayLogin()" />
+                            &nbsp;
+                            <a href="javascript:void(0)" style="cursor: pointer" onclick="toQzoneLogin()" title="QQ登录">
+                                <img src="https://www.renrendoc.com/images/qq_2f.png" align="absmiddle" height="23"  width="23" style="margin-bottom: 3px;"
+                                    alt="QQ登录" /></a> &nbsp;
+                            
+                            <a href="javascript:void(0)" style="cursor: pointer" onclick="toWeiboLogin()" title="微博登录">
+                                <img src="https://www.renrendoc.com/images/weibo_3f.png" align="absmiddle"  height="23"  width="23" style="margin-bottom: 3px;"
+                                    alt="微博登录" /></a> &nbsp;
+                            
+                          </div>
+                    </div>
+                    
+                    <div id="logdiv3"  class="download-pay-tip cssnone" style="font-size: 14px; padding:20px 20px; ">
+                       <script>var payQRImg = "https://www.renrendoc.com/UserManage/MakeQRCode.aspx?data=https%3A%2F%2Fm.renrendoc.com%2Frenrendoc_v1%2FAuthUser%2FuserWx.html%3Fstate%3Dpcloginf6e0ad8fafea9608171fd5e8b4f57e3b";</script>
+            <div id="login0" PCLoginVal="f6e0ad8fafea9608171fd5e8b4f57e3b" payQRImg="https://www.renrendoc.com/UserManage/MakeQRCode.aspx?data=https%3A%2F%2Fm.renrendoc.com%2Frenrendoc_v1%2FAuthUser%2FuserWx.html%3Fstate%3Dpcloginf6e0ad8fafea9608171fd5e8b4f57e3b"  style=" text-align:center; width:170px; margin-left:60px;  padding-bottom:5px;">
+                <img id="payQRImg2" style="width: 150px; height: 150px; padding: 10px 10px; border:solid 1px #ddd; background:url(/images/ajax-loader.gif) no-repeat center center;"
+                   alt="二维码" style="border-width: 0px;" />
+                <br />微信扫一扫登录
+            </div>
+                        </div>
+                    
+                    <script>function selecttype(type) { 
+                            if($("#login0"))clearInterval(PCLoginInterval);
+                            if($('#log1'))$('#log1').attr('class', 'log0');
+                            if($('#log2'))$('#log2').attr('class', 'log0'); 
+                            if($('#log3'))$('#log3').attr('class', 'log0'); 
+                            if (type == "1")
+                            {
+                                if($('#logdiv1'))$('#logdiv1').show(); 
+                                if($('#logdiv2'))$('#logdiv2').hide();
+                                if($('#logdiv3'))$('#logdiv3').hide();
+                                if($('#log1'))$('#log1').attr('class', 'log1');
+                            }
+                            if (type == "2") {
+                                                                if($('#logdiv2'))$('#logdiv2').show(); 
+                                if($('#logdiv1'))$('#logdiv1').hide();
+                                if($('#logdiv3'))$('#logdiv3').hide();
+                                if($('#log2'))$('#log2').attr('class', 'log1');
+                            }
+                            if (type == "3") {
+                                if($('#logdiv2'))$('#logdiv2').hide(); 
+                                if($('#logdiv1'))$('#logdiv1').hide();
+                                if($('#logdiv3'))$('#logdiv3').show();
+                                if($('#log3'))$('#log3').attr('class', 'log1');
+                                if($("#login0"))
+                                {  
+                                    toWeixinLogin_saoma();
+                                }
+                            }
+                        }</script>
+                    
+                                    <div id="logdiv1"  class="download-pay-tip" style="font-size: 14px; padding:20px 20px;">
+                                        <div class="qrcode_left_div">
+                                            <div id="qrcode_picker">
+                                                <div class="qrcode-container">
+                                                    <div class="scan-wrap">
+                                                        <div class="xiazai_erweima download_qrcode" id="download_qrcode" style="width: 144px;height: 144px;"></div>
+                                                        <div class="loading" style="display: none;"></div>
+                                                        <div class="expire" style="display: none;">
+                                                            <span></span>
+                                                            <a class="refresh" href="javascript:;" title="点击刷新二维码">点击刷新</a>
+                                                        </div>
+                                                        <div class="scanned" style="display: none;">
+                                                            <img src="https://css.renrendoc.com/js/qrcode/images/scanned.png" alt="已扫码" width="70"/>
+                                                            <dl>
+                                                                <dt>扫描成功！<a class="refresh" href="javascript:;" title="点击刷新二维码">重扫</a></dt>
+                                                                <dd>请在手机上确认支付</dd>
+                                                            </dl>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="qrcode_right_div">
+                                            <p class="qr_rd_title">手机扫码下载</p>
+                                            <p class="qr_rd_title2">请使用<i class="icon_weixin"></i>微信 或<i class="icon_alipay"></i>支付宝 扫码支付</p>
+                                            <p class="qr_rd_des qr_rd_des1">• 扫码支付后即可<b>登录</b>、<b>下载</b>文档，同时代表您同意<a href="https://www.renrendoc.com/h-261980.html" title="人人文库网用户协议" target="_blank" rel="nofollow">《人人文库网用户协议》</a></p>
+                                            <p class="qr_rd_des1">• 扫码过程中<b>请勿刷新、关闭</b>本页面，否则会导致文档资源下载失败</p>
+                                            <p class="qr_rd_des1">• 支付成功后，可再次使用<b>当前</b>微信或支付宝扫码<b>免费下载</b>本资源，无需再次付费</p>
+                                        </div>
+                                        <div style="clear: both;"></div>
+                                    </div>
+                                
+                                <div id="logdiv2" class="download-pay-tip  cssnone " style="font-size: 14px; padding:20px 20px; ">  <div style="margin-top: 5px;"> 
+                                    <script>
+                                        var limitlogin = 0;
+                                        var havelogin = 0;
+                                    </script>  
+                                        <div class="bd" style="padding-top: 10px; margin-top:10px;">
+                                            
+                                            <div class='cssnone'> <input name="username1" id="username1" type="text" />
+                                                <input name="password1" id="password1" type="password" /></div>
+                                            <table cellpadding="0" cellspacing="0" style="line-height:30px;">
+                                                <tr>
+                                                    <td style="width:80px;">账号：
+                                                    </td>
+                                                    <td>
+                                                        <input name="username" id="username" type="text" class="textbox" style="width: 250px;"  placeholder="输入昵称、邮箱" />
+                                                    </td>
+                                                </tr>
+                                                <tr>
+                                                    <td style="padding-top:10px;">密码：
+                                                    </td>
+                                                    <td style="padding-top:10px;">
+                                                        <input name="password" id="password" type="password" style="width: 250px;"  class="textbox" />
+                                                    </td>
+                                                </tr>
+                                                <tr id="verify-code-view" style="position:relative;display: none;">
+                                                    <td style="padding-top:10px;">验证码：
+                                                    </td>
+                                                    <td style="padding-top:10px;">
+                                                        <input name="yz" id="yz" type="text" class="textbox" style="width: 100px" />&nbsp;
+<!--                                                        <img src="/images/s.gif" id="BmImageVerifier1" data-init="0" align="absmiddle" onclick="this.src=(this.src + '&code=' + new Date())" style="border: solid 1px #efefef; height: 30px; width: 80px;" />-->
+                                                        <img id="captcha" src="/images/s.gif" data-init="0" align="absmiddle" onclick="captcha_img_verify()" alt="captcha" style="border: solid 1px #efefef; height: 30px; width: 80px;" />
+                                                        
+                                                        <script>//$("#BmImageVerifier1").attr('src',"/ImageVerifier.axd?uid=ad140988-1208-b37f-7d6f-8ea4eb6091d4"); 
+                                                        </script>
+                                                        
+                                                        <a id="ctl00_Content_HyperLink1" onclick="captcha_img_verify();return false;" href="#" style="text-decoration:underline;">换一换</a>
+                                                         
+                                                    </td>
+                                                </tr>
+                                                <tr>
+                                                    <td colspan="2" style="padding-left: 0px; padding-right: 15px; padding-bottom: 15px;padding-top: 5px;">
+                                                        <span style="float: left; width: 150px;">
+                                                            <input type="checkbox" value="1" checked="checked" value="2592000" name="cookietime"
+                                                                id="cookietime" /><label for="cookietime">
+                                                                    当日自动登录</label></span>&nbsp;&nbsp;<a target="_parent" href="https://www.renrendoc.com/GetPwd.aspx">忘记密码？</a>  
+                                                    </td>
+                                                </tr> 
+                                            </table>
+                                        </div>
+
+                            <input class="btn_150_40" type="button" value="会员登录"  onclick="return Login()" />&nbsp;
+                             <input class="btn_118_40 ml10" type="button" value="立即注册" onclick="window.location.href = 'https://www.renrendoc.com/renrendoc_v1/User/reg.html?returl=https%3A%2F%2Fwww.renrendoc.com%2Fd-81183762.html'" /> &nbsp;&nbsp;
+                          
+                        </div>
+                     </div>
+                </div>
+                
+                <div class="download-pwd-box" style="background-color:#f7f7f7; border:solid 1px #eee;">
+                    <table width="100%">
+                        <tr>
+                            <td style="line-height: 30px; font-size: 14px;" valign="top">
+                                  <div>
+                                    <b style="font-size: 16px">友情提示</b>
+                                </div>
+                                <div class="kfdianhua" style="font-weight: bold;color: #ff1100;">
+                                    1、<a href="https://www.renrendoc.com/n-59.html"  style="color: #ff1100; text-decoration:underline;"  target="_blank">下载资料失败解决办法</a>&nbsp;&nbsp;&nbsp;
+                                </div>
+                                <div class="kfdianhua" style="color:blue;">
+                                    2、PDF文件下载后，可能会被浏览器默认打开，此种情况可以点击浏览器菜单，保存网页到桌面，就可以正常下载了。
+                                </div>
+                                <div class="kfdianhua">
+                                    3、本站不支持迅雷下载，请使用电脑自带的IE浏览器，或者360浏览器、谷歌浏览器下载即可。
+                                </div>
+                                <div class="kfdianhua">
+                                    4、本站资源（1积分=1元）下载后的文档和图纸-无水印,预览文档经过压缩，下载后原文更清晰。
+                                </div>
+                                <div class="kfdianhua">
+                                    5、试题试卷类文档，如果标题没有明确说明有答案则都视为没有答案，请知晓。 
+                                </div>
+                                 
+                                <div class="kfqq">
+                                    <a href="http://wpa.qq.com/msgrd?v=3&amp;uin=2881952447&amp;site=qq&amp;menu=yes"
+                                        target="_blank">
+                                        <img border="0" src="/images/12937911459857ef.gif" alt="客服" />网站客服</a><a
+                                            href="http://wpa.qq.com/msgrd?v=3&amp;uin=2881952447&amp;site=qq&amp;menu=yes"
+                                            target="_blank"><img border="0" src="/images/12937911459857ef.gif"  alt="投诉"/>侵权投诉</a>
+                                </div>
+                            </td>
+                            
+                        </tr>
+                    </table>
+                </div>
+                <div class="mt30" style="margin-top: 0px; height: 0px; overflow: hidden;">
+                    <h3 class=" word-wrap">
+                        2015年重庆市高考地理试卷</h3>
+                    <div>
+                        2015年重庆市高考地理试卷一、选择题：本大题共4小题，每小题0分，共48分在每小题列出的四个选项中，只有一项是符合题目要求的二十四节气是我国独有的农业物候历，是我国优秀传统文化之一，寒露节气在每年公历10月8日左右据此回答13题1（4分）“露气寒冷，将凝结”是寒露时节的天气现象，可引起我国这种天气现象的气压系统是（）A蒙古高压B印度低压C阿留申低压D夏威夷高压2（4分）“上午忙麦茬，下午摘棉花”是民间描述寒露时节农事活动的谚语在下列地区中，该谚语描述的农事活动场景最可能出现在（）A珠江三角洲B柴达木盆地C藏南谷地D渭河平原3（4分）地球绕太阳一周为360，以春分日地球在黄道上的位置为0，则寒露日地球在黄道上的位置为（）A15B105C195D285图中的曲线示意中国、日本、意大利和法国四个国家的城镇化率变化情况，曲线上的圆点表示各国不同高铁线路开始运营的年份读图，回答45题4（4分）图中第一条高铁开始运营时，四个国家中乡村人口比重最小的为（）A20%30%B30%40%C40%50%D60%70%5（4分）图中20002010年高铁新运营线路最多的国家在此期间（）A工业化程度提高B人口增长率增大C逆城市化现象明显D经济发展水平最高如图是某地区农业分布示意图，读图回答69题6（4分）区域中果树、蔬菜布局的主要区位优势是（）A地形平坦B气候适宜C临近市场D资金雄厚7（4分）与澳大利亚墨累达令盆地农业地域类型类似的区域是图中的（）ABCD8（4分）图中湖泊对区域农作物生长的有利影响最可能是（）A夏季降水增多B夏季气温降低C冬季降水增多D冬季气温增高9（4分）区域大规模农业生产活动对当地原始自然环境的影响主要是（）A温室气体减少B森林覆盖率减小C入湖泥沙量减低D草原生产量减低马尔代夫是以旅游业为支柱产业的著名岛屿2014年12月4日，马累海水淡化厂设备摧毁导致该岛淡水供应中断应马尔代夫政府请求，中国政府及时向其提供了饮用水等物资和资金援助如图是马尔代夫部分区域示意图读图，回答1012题10（4分）大气降水是该国的淡水来源之一，如图所示区域降水类型多为（）A台风雨B地形雨C对流雨D锋面雨11（4分）该国面临的主要环境问题有（）水土流失 雾霾严重 珊瑚退化 海平面上升ABCD12（4分）中国一架满载饮水用的飞机紧急从广州飞往马累，若北京时间12：00出发，经4小时到达马累，机长身高为1.8m，到达时其在机场地面的身高影长接近于（tan551.43，tan652.14）（）A0.6mB1.2mC1.8mD2.4m二、综合题（本大题共2小题，共52分）13（26分）阅读图文材料，完成下列要求中国古典园林强调人与自然的和谐统一，体现了中华民族对自然和美好生活环境的向往与热爱图为我国某类古典园林的主要分布区域，明清时期该区域经济繁荣，园林建设蔚然成风（1）说明明清时期该区域园林迅速发展的有利社会经济条件（2）湖、池、泉等丰富多样的水景是该区域园林的突出特点之一分析该区域自然条件对营造园林水景的有利影响（3）以木结构为主的亭、台、楼、阁等建筑是我国古典园林的重要组成部分根据图所示区域自然条件对该地古典园林建设可能产生的危害提出两条防护措施14（26分）阅读图文材料，完成下列要求近年来，中非合作稳步前行图是非洲某国局部区域示意图，该国是高度依赖原油出口的发展中国家洛比托大型炼油厂和图所示铁路是我国与该国合作的典范（1）指出图中铁路通车对洛比托港口货物运输可能打来的有利变化（2）图中甲、乙两路段列车设计速度分别为90km/h、40km/h请从地形角度分析甲、乙两路段列车设计速度差异的原因（3）请从工业结构和经济效益两方面，说明洛比托炼油厂建成投产对该国石油工业发展的积极影响2015年重庆市高考地理试卷参考答案与试题解析一、选择题：本大题共4小题，每小题0分，共48分在每小题列出的四个选项中，只有一项是符合题目要求的二十四节气是我国独有的农业物候历，是我国优秀传统文化之一，寒露节气在每年公历10月8日左右据此回答13题1（4分）“露气寒冷，将凝结”是寒露时节的天气现象，可引起我国这种天气现象的气压系统是（）A蒙古高压B印度低压C阿留申低压D夏威夷高压【分析】主要考查了海陆分布对气压带的影响寒露节气出现在秋季，此时蒙古高压势力逐渐增强，受其影响，我国大部分地区吹较为寒冷的偏北风，导致气塭降低，形成寒露【解答】解：寒露节气出现在秋季，此时蒙古高压势力逐渐增强，受其影响，我国大部分地区吹较为寒冷的偏北风，导致气塭降低，形成寒露。故引起我国这种天气现象的气压系统是蒙古高压。故选：A。【点评】本题难度较小，属于基础题，解题的关键是从材料中获取信息和掌握海陆分布对气压带的影响2（4分）“上午忙麦茬，下午摘棉花”是民间描述寒露时节农事活动的谚语在下列地区中，该谚语描述的农事活动场景最可能出现在（）A珠江三角洲B柴达木盆地C藏南谷地D渭河平原【分析】本题考查了农业区位因素中的自然条件对农业的影响，自然条件又分为气候、地形、水源和土壤【解答】解：谚语说明该地区既种植小麦，又种植棉花。选项中珠江三角洲典型的农业地域类型为季风水田农业和基塘农业；柴达木盆地和藏南谷地均位于青藏高原，海拔较高，热量不足，不适宜种植小麦和棉花；渭河平原为温带季风气候，且为平原地形，适宜种植小麦和棉花。故选：D。【点评】既考查农业区位因素，也要有一定的中国地理空间定位和思维能力3（4分）地球绕太阳一周为360，以春分日地球在黄道上的位置为0，则寒露日地球在黄道上的位置为（）A15B105C195D285【分析】主要考查地球公转特点春分日为每年3月21日前后，寒露日为每年10月8日前后，地球绕太阳公转导致地球在黄道上的位置变化【解答】解：春分日为每年3月21日前后，寒露日为每年10月8日前后，地球绕太阳公转导致地球在黄道上的位置变化，根据地球公转一周（约为365天）为360，约为每天公转1，则可计算出寒露日地球在黄道上的位置为195。故选：C。【点评】本题难度适中，属于能力题，试题以二十四节气为切入点，注重考查学生灵活运用地理基础知识解决实际问题的能力图中的曲线示意中国、日本、意大利和法国四个国家的城镇化率变化情况，曲线上的圆点表示各国不同高铁线路开始运营的年份读图，回答45题4（4分）图中第一条高铁开始运营时，四个国家中乡村人口比重最小的为（）A20%30%B30%40%C40%50%D60%70%【分析】主要考查了城市化的标志衡量城市化水平高低的指标是城市人口占总人口的比重，即图中城市化率即城市人口占总人口的比重【解答】解：图中第一条高铁开始运营时，城市化率最高的国家的城市化率约为60%70%，则此时该国乡村人口比重最小，约为30%40%。故选：B。【点评】本题难度较小，属于基础题，解题的关键是从图中获取信息和掌握城市化的标志等相关知识5（4分）图中20002010年高铁新运营线路最多的国家在此期间（）A工业化程度提高B人口增长率增大C逆城市化现象明显D经济发展水平最高【分析】主要考查了城市化该题以地理图表为切入点，将城市化率计算、城市化的表现、城市化的动力等问题联系起来，重点考查教材中城市化这一主干知识采用常见的地理坐标图展示城市化率的变化情况、城市化过程中地铁开始运营的时间等地理信息图中20002010年高铁新运营线路最多的国家城市化率最低，但城市化发展速度最快，说明该国处于城市化快速发展的中期阶段，可能为我国【解答】解：A、此时，我国工业化程度不断提高，是城市化率提升的主要动力，故正确；B、我国人口增长已步入现代型模式，人口增长率较小，故不符合题意；C、逆城市化主要出现在城市化发展的后期阶段，此时我国尚未出现明显的逆城市化现象，故不符合题意；D、和其他三国相比，我国经济发展水平较低，但发展速度较快，故不符合题意。故选：A。【点评】本题难度较小，属于基础题，解题的关键是从材料中获取信息和注重学生读图能力、获取信息能力的考查，体现地理学科多图表、重能力的特点和要求如图是某地区农业分布示意图，读图回答69题6（4分）区域中果树、蔬菜布局的主要区位优势是（）A地形平坦B气候适宜C临近市场D资金雄厚【分析】主要考查了农业区位条件该组以区域农业分布图为切入点，重点考查农业区位因素这一主干知识通过区域农业分布图所展示的信息，将考查重点放在区域问题的分析能力、区域发展条件的比较分析能力等方面【解答】解：从图中可以看出，果树、蔬菜布局在城市附近，该处人口稠密、市场需求量大，主要区位优势是临近市场。故选：C。【点评】本题难度较小，属于基础题，解题的关键是从材料中获取信息和掌握影响农业的区位因素7（4分）与澳大利亚墨累达令盆地农业地域类型类似的区域是图中的（）ABCD【分析】本题目主要是农业问题，包括农业区位条件分析、农业地域类型、湖泊对区域农作物的影响、农业发展对区域自然环境的影响等【解答】解：澳大利亚墨累达令盆地农业地域类型是混合农业，以饲养绵羊和种植小麦为主，图中地区既有种植业又有畜牧业，属于混合农业，和澳大利亚墨累达令盆地农业地域类型类似。故选：B。【点评】该题组以区域农业分布图为切入点，重点考查农业区位因素这一主干知识，内容涵盖农业区位优势、农业地域类型、农业生产活动对自然地理环境的影响等8（4分）图中湖泊对区域农作物生长的有利影响最可能是（）A夏季降水增多B夏季气温降低C冬季降水增多D冬季气温增高【分析】由于水体和陆地的热容量不同，湖泊对沿岸地区的气候具有调节作用，能使湖泊沿岸地区降水增加，气温季节变化减小，夏季气温降低，冬季气温增高【解答】解：根据图中地名等信息可知，该地为北美洲五大湖沿岸地区，湖泊水蒸发增加了大气中水汽含量，使的该地降水增加，有利于夏季农作物生长，而因该地纬度较 高，冬季农作物几乎无法生长；湖泊对沿岸地区气温也具有调节作用，使其气温季节变化较小，夏季气温降低，冬季气温增高，不利于农作物生长。故选：A。【点评】该题以区域农业分布图为切入点，通过区域农业分布图所展示的信息，将考查重点放在区域问题的分析能力、区域发展条件的比较分析能力等方面，并要求学生通过区域自然环境特征的分析，对区域农业发展过程中可能对自然环境产生的影响做出推测判断9（4分）区域大规模农业生产活动对当地原始自然环境的影响主要是（）A温室气体减少B森林覆盖率减小C入湖泥沙量减低D草原生产量减低【分析】主要考查了农业问题，包括农业区位条件分析、农业地域类型、湖泊对区域农作物的影响、农业发展对区域自然环境的影响等该题组以区域农业分布图为切入点，重点考查农业区位因素这一主干知识，内容涵盖农业区位优势、农业地域类型、农业生产活动对自然地理环境的影响等通过区域农业分布图所展示的信息，将考查重点放在区域问题的分析能力、区域发展条件的比较分析能力等方面，并要求学生通过区域自然环境特征的分析，对区域农业发展过程中可能对自然环境产生的影响做出推测判断【解答】解：区域位于北美洲东北部地区，该地区大规模农业生产活动破坏植被，造成森林覆盖率减小；吸收温室气体能力降低，大气中温室气体含量增加；水土流失加剧，河流含沙量增大，入湖泥沙量增加。故选：B。【点评】本题难度适中，属于能力题，解题的关键是从材料中获取信息和掌握区域农业发展过程中可能对自然环境产生的影响马尔代夫是以旅游业为支柱产业的著名岛屿2014年12月4日，马累海水淡化厂设备摧毁导致该岛淡水供应中断应马尔代夫政府请求，中国政府及时向其提供了饮用水等物资和资金援助如图是马尔代夫部分区域示意图读图，回答1012题10（4分）大气降水是该国的淡水来源之一，如图所示区域降水类型多为（）A台风雨B地形雨C对流雨D锋面雨【分析】主要考查了降水类型判断该题以区域地理事件为背景，以区域水资源问题为切入点，采用区域地图的方式展示地理信息，重点考查降水类型，体现了地理学科的综合性、区域性等特征【解答】解：该国位于赤道附近，受赤道低压控制，盛行上升气流，大气垂直运动旺盛，因此对对流雨。故选：C。【点评】本题难度较小，属于基础题，解题的关键是从图中获取信息和掌握降水类型判断11（4分）该国面临的主要环境问题有（）水土流失 雾霾严重 珊瑚退化 海平面上升ABCD【分析】该组题目主要考查区域环境问题类型，环境问题的产生要从自然原因和人为原因考虑【解答】解：、马尔代夫位于热带地区，为热带雨林气候，水热充足，植被覆盖率高，不易发生水土流失。、该国大气对流运动旺盛，且旅游业是支柱产业，环境污染少，基本无雾霭。、该国主要有众多珊瑚岛组织，随着旅游业发展，珊瑚退化成为该国的主要环境问题之一。、由于马尔代夫是岛国（珊瑚岛），海拔低，全球气候变暖，导致海平面上升，使该国面临威胁。故选：D。【点评】该组试题以区域地理事件为背景，用区域地图的方式展示地理信息，将自然特征、人类活动等放到具体区域加以考查，体现了地理学科的综合性、区域性等特征注重学生获取信息能力（区域地理位置）、知识迁移能力（区域自然环境特征、环境问题等）12（4分）中国一架满载饮水用的飞机紧急从广州飞往马累，若北京时间12：00出发，经4小时到达马累，机长身高为1.8m，到达时其在机场地面的身高影长接近于（tan551.43，tan652.14）（）A0.6mB1.2mC1.8mD2.4m【分析】主要考查了时间计算、正午太阳高度计算北京时间即东八区、120E地方时，飞机于北京时间12：00出发，4小时后120E地方时为16：00，此时马累（约75E）地方时约为13：00.12月4日，太阳约直射20S，根据正午太阳高度计算公式可计算出此时马累（约4N）的正午（12：00）太阳高度角约为66，则该日该地13：00市的太阳高度从66减小到0，大约每小时太阳高度减少11）【解答】解：太阳高度角是太阳光线和地平面的夹角，其正切值等于物体长度和其影长的比值，即tan55=1.8m/影长，可计算出影长约为1.2米。故选：B。【点评】本题难度较大，属于能力题，解题的关键是注重学生获取信息能力和地理计算能力（时间计算、正午太阳高度计算等）的考查二、综合题（本大题共2小题，共52分）13（26分）阅读图文材料，完成下列要求中国古典园林强调人与自然的和谐统一，体现了中华民族对自然和美好生活环境的向往与热爱图为我国某类古典园林的主要分布区域，明清时期该区域经济繁荣，园林建设蔚然成风（1）说明明清时期该区域园林迅速发展的有利社会经济条件（2）湖、池、泉等丰富多样的水景是该区域园林的突出特点之一分析该区域自然条件对营造园林水景的有利影响（3）以木结构为主的亭、台、楼、阁等建筑是我国古典园林的重要组成部分根据图所示区域自然条件对该地古典园林建设可能产生的危害提出两条防护措施【分析】本题主要考查园林建设的区位条件分析、地理环境对人类活动的影响等（1）本小题考查园林建设的区位条件，注意题干明确要求写出“社会经济条件”，综合教材中工业区位条件和农业区位条件中的社会经济条件，该题可以从资金、市场需求、交通条件、劳动力、技术等方面分析（2）本小题考查地理环境对人类活动的影响，其实质是考查我国长江中下游地区的自然地理特征，可从气候、地形、水系（河流）、地下水等方面分析，分析时应先说明上述各方面自然环境要素特征，在说明该特征对该地园林水景的有利影响（3）根据图示所在为长江下游地区（长江三角洲）夏季高温，有梅雨、雷暴天气，应从以上几个方面考虑【解答】解：（1）从图中所给出地名等信息可推测出该地位于我国江苏省南部，长江下游地区（长江三角洲）明清时期该地逐渐成为我国经济和文化重心，资金充足、文化繁荣，催生了园林建设；同时，该地（长江等地）水运便利，陆地交通发达，人口稠密，劳动力丰富，园林建设的能工巧匠众多（2）长江中下游地区为亚热带季风气候、降水丰沛，能满足营造园林水景的水量的需求；地处长江三角洲，地势平坦，有利于园林水景水源的汇集；河网稠密，水体类型多样，为营造丰富多样的水景提供资源条件；沉积物松散，地下水丰富且埋藏浅，有利于减少水景营造的工程量和成本（3）该地纬度较低，夏季气温高，木结构为主的亭、台、楼、阁等建筑易发生火灾，因此应注意防火；该地降水丰富，尤其是每年夏初受准静止锋影响，常形成连续性阴雨天气，空气湿度大，应注意防潮；水热充足，易使蚁虫滋生，木结构建筑应注意防蚁虫；该地夏季气温高，大气对流旺盛，易形成雷暴天气，应注意防雷击故答案为：（1）经济发达（资金充足），文化繁荣，市场需求大；水陆交通便利，人口稠密，劳动力丰富，能工巧匠多（2）亚热带季风气候，降水丰沛，能满足营造园林水景的水量需求地处长江三角洲，地势低平，利于园林水景水源的汇集河网稠密（水系发育），水体类型多样，为营造丰富多样的园林水景提供资源条件沉积物松散，地下水丰富且埋藏浅，有利于减少水景营造的工程量和成本（3）防火；防潮；防蚁虫；防雷击等【点评】本题注重区位问题的考查，高该题以古典园林为切入点，采用区域地图展示地理信息，将园林建设的区位条件、区域自然条件对营造园林水景的有利影响、区域自然条件对古典园林建设可能产生的危害的防护措施等问题联系起来，以人地关系为主线，以区域定位为突破点，以区域自然环境特征和社会经济特征的分析为解答的关键点，突出了地理学科的特点，能较好的考查学生区域问题的综合分析能力14（26分）阅读图文材料，完成下列要求近年来，中非合作稳步前行图是非洲某国局部区域示意图，该国是高度依赖原油出口的发展中国家洛比托大型炼油厂和图所示铁路是我国与该国合作的典范（1）指出图中铁路通车对洛比托港口货物运输可能打来的有利变化（2）图中甲、乙两路段列车设计速度分别为90km/h、40km/h请从地形角度分析甲、乙两路段列车设计速度差异的原因（3）请从工业结构和经济效益两方面，说明洛比托炼油厂建成投产对该国石油工业发展的积极影响【分析】本题主要考查港口的区位因素分析、交通建设的影响因素以及工厂建设对区域工业发展的影响等【解答】解：（1）洛比托是大西洋沿岸的港口，经济腹地是影响该港口发展的重要因素，图中铁路的建设使的该港口的经济腹地范围大大扩展，使其货物集散范围扩大，货物种类增加，货物吞吐量（运输量）增大（2）本小题考查交通建设的影响因素，一般可从自然、社会、经济等方面分析，其中对列车速度影响较大的因素是地形以及线路曲直等从图中可以看出，甲路段位于沿海地区，等高线稀疏，说明地势低平；线路较为平直，因此列车设计速度高而乙路段地处沿海平原到高原的过渡地带，等高线密集，地势起伏大，地形破碎；线路弯道多，因此列车设计速度低（3）本小题考查工厂建设对区域工业发展的积极影响，结合题干要求，可从促进产业（或工业）结构调整、提高经济效益两方面分析比托炼油厂建成投产能促进该国石油加工业发展，延长产业链，有利于石油工业结构优化升级；能促进石油资源的综合利用，增加石油产品的附加值，有利于提高石油工业经济效益故答案为：（1）货物集散范围扩大，货物种类增加，货物吞吐量（运输量）增大（2）甲路段位于沿海地区，地势低平；线路较为平直，列车设计速度高乙路段地处沿海地区到高原的过渡地带，地形高差大（地势起伏大），地形破碎；线路弯道多，列车设计速度低（3）能促进石油加工业发展，延长产业链，有利于石油工业结构优化升级能促进石油资源的综合利用，增加石油产品的附加值，有利于提高石油工业经济效益【点评】等值线图综合判读是高考重点，本题以中非合作这一热点问题为切入点，以区域等高线图展示地理信息，将港口的区位因素分析、交通建设的影响因素、工厂建设对区域工业发展的影响等问题联系起来，考查回归教材主干知识“交通建设的区位因素”
+                    </div>
+                </div>
+                
+                <br />
+            </div></div></div>
+            <dl class="download-notice clearfix " 
+                style="background-color: #F8F8FF; border: solid 1px #ddd; margin-top: 5px;">
+                <dt class="left download-notice-title" style="float: left; min-height:80px;">
+                    <span class="inline-block vertical-middle mr5 mb5 download-notice-ico ico"></span>注意事项</dt>
+                <dd class="download-notice-detail"> 
+                     <p>
+                        本文（2015年重庆市高考地理试卷）为本站会员（<span style="color:#01a7c8">窝***</span>）主动上传，人人文库网仅提供信息存储空间，仅对用户上传内容的表现方式做保护处理，对上载内容本身不做任何修改或编辑。
+                       
+                        若此文所含内容侵犯了您的版权或隐私，请立即通知人人文库网（点击联系客服），我们立即给予删除！ 
+                    </p> 
+                    <p>
+                        <b>温馨提示：如果因为网速或其他原因下载失败请重新下载，重复下载不扣分。</b>
+                    </p>
+                </dd>
+            </dl>
+            <!--注意事项 end-->
+        </div> 
+        <script>
+            var obj;
+            function CloseMe() {
+                obj.close();
+            }
+            function RefreshMe() {
+                CloseMe();
+                window.location.href = "https://www.renrendoc.com/d-81183762.html";
+            } 
+            
+            function download_Dialog_d() {
+                var html = '<div style="padding:20px 20px 0px 20px; font-size:14px; width:480px;color:#ff1c00;">正在下载，请耐心等待...</div>';
+                html += '<div style="padding:10px 20px; position:relative; line-height:22px; font-size:14px; width:480px;color:#666;">如果您下载失败，请填写邮箱地址，系统会自动将文件发送到您的邮箱里<br>';
+                
+                html += '<span style="color:blue;">备注：如果文件较大，则可能需要等待一会收到邮件。</span>';
+                
+                html += '<br><br><input type="text" placeholder="请输入您接收文件的邮箱地址" value="" ';
+                html += ' id="txtdown" class="textbox" style="font-size: 12px; height:40px; line-height:40px; width:370px;" /> &nbsp;';
+                html += '<span id="spansend2" onclick="return senddown()" style="';
+                html += 'position: absolute;';
+                html += 'left: 395px; bottom:10px;cursor:pointer;';
+                html += 'display: inline-block;';
+                html += 'background: #b9b9b9;';
+                html += 'line-height: 40px;';
+                html += 'margin-top: 0px;';
+                html += 'text-align: center;';
+                html += 'color: #fff;';
+                html += 'padding: 0 15px;';
+                html += 'border-radius: 5px;';
+                html += 'background-color: #045294;">提交发送</span>';
+                html += '</div>';
+                html += '<div style="padding:20px 20px; font-size:14px; width:480px;color:#666;">如果下次要重新下载：请登录后访问：<a href="https://www.renrendoc.com/FlexPaper/BookDownLoad.aspx" target="_blank" style="color:blue;text-decoration:underline;">我的下载记录</a></div>';
+                
+                obj = art.dialog({
+                    title: '<span>下载提示</span>', content: html,
+                    width: '658', height: '417', skin: 'blue', lock: true, padding: '0px 0px',
+                    background: '#666', opacity: .6,  fixed: true, left: '50%',
+                    top: '38.2%', zIndex: 1987, resize: true, drag: true, cancelValue: '已下载完毕，关闭', cancel: true 
+                });
+            } 
+            function senddown() { 
+                var oCode_btn2 = document.getElementById("spansend2"); 
+                var docId = "81183762";
+                var mobile = $("#txtdown").val();                   
+                if (mobile=="") { 
+                    alert("请输入您接收文件的邮箱地址！");
+                    return false;
+                } 
+
+                oCode_btn2.innerHTML = ('邮件发送中');
+                oCode_btn2.style.background = '#c9c9c9';
+                oCode_btn2.disabled = true; 
+                var sendEmailSuccess1 = function() {
+                        alert("发送成功，请您查收邮件！");  
+                        CloseMe();
+                    },
+                    sendEmailSuccess2 = function() {
+                        alert("邮件提交成功，由于文件较大，发送邮件一般需要5-30分钟，请您稍后查收邮件！"); 
+                        CloseMe();
+                    },
+                    sendEmailFail = function() {
+                        oCode_btn2.innerHTML = ( '提交发送');
+                        oCode_btn2.style.background = '#045294';
+                        oCode_btn2.disabled = false; 
+                    },
+                    oldSendEmail = function() {
+                        $.ajax({
+                            type: "post",
+                            url: "/DownLoad.aspx/senddown",
+                            data: "{'userMobile':'" + mobile + "'}",
+                            contentType: "application/json; charset=utf-8",
+                            dataType: "json",
+                            success: function (data) {
+                                if (data.d == "OK") {
+                                    sendEmailSuccess1();
+                                } else if (data.d == "OK2") {
+                                    sendEmailSuccess2();
+                                } else {
+                                    alert(data.d.replace(".", ""));
+                                    sendEmailFail(); 
+                                }
+                            }
+                        });
+                    };
+                $.ajax({
+                    type: "post",
+                    url: "/renrendoc_v1/send/email",
+                    data: {
+                        book_id: docId,
+                        to_email: mobile
+                    },
+                    contentType: "application/x-www-form-urlencoded; charset=utf-8",
+                    dataType: "json",
+                    success: function (data) {
+                        if (data.code == 200) {
+                            sendEmailSuccess1();
+                        } else if (data.code == 100) {
+                            oldSendEmail();
+                        } else {
+                            alert(data.message);
+                            sendEmailFail();
+                        }
+                    }
+                });
+            }  
+            
+        </script> 
+        
+    <script>
+        function download_Dialog() { 
+            //下载文件
+            $.ajax({
+                type: "post",
+                url: "/renrendoc_v1/Down/download",
+                data: {
+                    id: 81183762,
+                    smscode: $("#Content_TextBoxCode2").val(),
+                    username: $("#Content_hiddenMobile2").val()
+                },
+                contentType: "application/x-www-form-urlencoded; charset=utf-8",
+                dataType: "json",
+                success: function(data) {
+                    if (data.data.status != 1) {
+                        if(data.data.msg !=''){ alert(data.data.msg);}
+                    }else{
+                        // 标准文档下载
+                        if (data.data.press_type == 1) {
+                            prototype_downPageFnc.checkStandardDown({
+                                rootCssPath: 'https://css.renrendoc.com',
+                                order_no: data.data.order_sn
+                            });
+                            return
+                        }
+                        download_Dialog_d();
+                        setTimeout(function() {
+                            location.href=data.data.url;
+                        }, 100);
+                    }
+                }
+            });
+            return false;
+        //download_Dialog_d();
+        } 
+        
+        function getCookie(Name)
+        {
+            var cookieArr = document.cookie.split('; ');
+            for (var i=0;i<cookieArr.length;i++)
+            {
+                var temp = cookieArr[i].split('=');
+                if(Name == temp[0])
+                {
+                    return temp[1].toString();
+                }
+            }
+            return '';
+        }
+
+        function setCookie(Name, Value, expires) {
+            var exdate = new Date();
+            exdate.setDate(exdate.getDate() + expires);
+            document.cookie = Name + "=" + Value + ";expires=" + exdate.toUTCString();
+        }
+        
+        function checkDownloadDialog()
+        {
+            var regAndDown = getCookie('regAndDown');
+            if(regAndDown == 1)
+            {
+                setCookie('regAndDown',0,-1)
+                download_Dialog();
+            }
+        }
+        $(function(){ 
+            checkDownloadDialog();
+        });
+        
+        </script>
+
+        
+    <br /><br /><br />
+    
+
+    <script>
+    var download_notice_params = {
+        isPageFixed: 0    };
+    </script>
+        <script src="https://css.renrendoc.com/js/download/js/notice.js?v=20250319"></script>
+        
+    <script src="https://css.renrendoc.com/js/qrcode/pay.js?v=20230317"></script>
+    <script>
+    var download_params = {
+        rootUrlPath: '/renrendoc_v1',
+        rootApiPath: 'https://openapi.renrendoc.com',
+        rootCssPath: 'https://css.renrendoc.com',
+        docId: "81183762",
+        cost: 10,
+        isLogin: 0    };
+    </script>
+    <script src="https://css.renrendoc.com/js/download/js/index.js?v=20250319"></script>
+            <!-- JiaThis Button END -->
+            <span id="LabelScript"></span>
+        
+        </div>
+    </div></form>
+     
+<script>function popLogin() {
+    window.location.href = 'https://www.renrendoc.com/renrendoc_v1/User/login.html?returl=https%3a%2f%2fwww.renrendoc.com%2fdownload.aspx%3fid%3d81183762'; return;
+}</script>
+  
+<!--foot-->
+<div class="bg_100 foot_nav_bg" style=" min-width:1200px;">
+    <div class="foot_nav"> 
+        
+       <a href="https://www.renrendoc.com/h-33.html" target="_blank" >关于我们</a> - <a href="https://www.renrendoc.com/h-34.html"
+            target="_blank" >网站声明</a> - <a href="https://www.renrendoc.com/h-35.html" target="_blank" >
+                网站地图</a>  - <a href="https://www.renrendoc.com/sitemap.html" target="_blank" >
+                资源地图</a> 
+        - <a href="https://www.renrendoc.com/friend.aspx" target="_blank" >友情链接</a> -
+        <a rel="nofollow"  target="_blank" href="https://wpa.qq.com/msgrd?v=3&uin=2881952447&site=qq&menu=yes" >网站客服</a>
+        
+        - <a  rel="nofollow" href="https://www.renrendoc.com/h-264629.html" target="_blank" >联系我们</a>
+        
+       </div>
+</div>
+
+<div class="bg_100 siteInner_bg" style=" min-width:1200px;">
+    <div class="siteInner">
+    <p><span><span>网站客服QQ：2881952447     </span></span><br/></p><p><span><span>copyright@ 2020-2025  renrendoc.com 人人文库<span>版权所有</span>   联系电话：400-852-1180</span></span></p><p><span><span><a href="https://beian.miit.gov.cn/" target="_blank" title="备案号:蜀ICP备2022000484号-2">备案号:蜀ICP备2022000484号-2</a></span></span>    <span>   <span><a href="https://www.renrendoc.com/h-264634.html#jyxkz" target="_blank" title="经营许可证: 川B2-20220663">经营许可证: 川B2-20220663</a></span></span>    <span>   <span><a href="http://www.beian.gov.cn/portal/registerSystemInfo?recordcode=51019002004831" target="_blank" title="川公网安备: 51019002004831号"><img src="/images/ghs.png" alt="公网安备"/>川公网安备: 51019002004831号</a></span></span></p><p>本站为文档C2C交易模式，即用户上传的文档直接被用户下载，本站只是中间服务平台，本站所有文档下载所得的收益归上传人(含作者)所有。人人文库网仅提供信息存储空间，仅对用户上传内容的表现方式做保护处理，对上载内容本身不做任何修改或编辑。若文档所含内容侵犯了您的版权或隐私，请立即通知人人文库网，我们立即给予删除！</p><p>  <script>var _hmt = _hmt || []; (function() {  var hm = document.createElement("script");  hm.src = "https://hm.baidu.com/hm.js?6a5c78ee0a40875a43251c84c5625146";  var s = document.getElementsByTagName("script")[0];  s.parentNode.insertBefore(hm, s); })();</script></p>
+           
+    </div>
+</div>
+<!--foot end-->
+
+
+ 
+<script  type="text/javascript" src="https://css.renrendoc.com/JS/jquery.lazyload.js?v=20230320"></script>
+<script type="text/javascript" charset="utf-8"> 
+    $("img.lazys").lazyload({
+        threshold: 200,
+        effect: "fadeIn"
+    });
+
+    (function () {
+        var domain = 'renrendoc.com';
+        var hostname = window.location.hostname;
+
+        // 属于 renrendoc.com，并且存在显式端口
+        if (window.location.host.substr(window.location.host.length - 13, 13) !== domain
+        ) {
+            window.location.href =
+                window.location.protocol + '//' +
+                hostname +
+                window.location.pathname +
+                window.location.search +
+                window.location.hash;
+        }
+    })();
+</script>
+<script  type="text/javascript" src="https://css.renrendoc.com/umeditor/xss.js"></script><script type="text/javascript" src="//css.renrendoc.com/static/common/js/contact.js?v=20230320"></script>
+</body>
+</html>

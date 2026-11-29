@@ -1,0 +1,432 @@
+meta:
+  year: 2023
+  paper: 重庆卷
+  region: 重庆
+  subject: 地理
+  exam_type: 新高考
+  source:
+    name: 学科网解析卷（夜雨聆风学习网转录）
+    url: https://www.yeyulingfeng.com/wendang/84966.html
+    accessed: 2026-11-29
+  completeness: partial
+  notes: |
+    重庆市 2023 年普通高等学校招生统一考试地理试卷。本卷满分 100 分，考试时间 75 分钟。
+    结构：选择题 1～15 题，每题 3 分，共 45 分；非选择题 16～18 题共 55 分（原卷只给出整节总分，
+    未找到各小问分值，故各小问不填 score）。
+    题干、选项与答案经 yeyulingfeng.com（学科网解析卷转录）、21cnjy.com、mp.weixin.qq.com（常在巅峰、地理李）多源核对一致。
+    注意：网上有一份题名为“2023 年重庆市高考地理答案及解析”的 PDF（cdn.zizzs.com）及 book118 同源文档，
+    其实际内容为“上海环城游憩带/大气河”试题，与本卷不符，判定为误标，未采用。
+    未找到可直接下载的正确原卷 PDF，故无页面图，图中信息以文字描述随材料保留，completeness: partial。
+
+verification:
+  method: dual_domain
+  status: verified
+  checked_at: 2026-11-29
+  rule: 不同域名来源的同名试卷，题干、题号、选项、答案逐题一致，即判定试卷真实。
+  sources:
+    - domain: yeyulingfeng.com
+      title: 2023年高考地理试卷（重庆）（解析卷）
+      url: https://www.yeyulingfeng.com/wendang/84966.html
+      format: 网页文本（学科网 PDF 解析卷文字转录，共 11 页）
+      used_for: 题干、选项、答案、解析原文
+    - domain: 21cnjy.com
+      title: 2023年重庆市高考地理真题（含答案）
+      url: https://zy.21cnjy.com/21969496
+      format: 网页文本
+      used_for: 题干、答案与综合题小问独立复核
+    - domain: mp.weixin.qq.com
+      title: 2023年高考（重庆卷）地理试题解析（常在巅峰）
+      url: https://mp.weixin.qq.com/s?__biz=MzI0OTQ1MTg5MQ==&mid=2247493591&idx=6&sn=33e5d551ea4bef4f261c52055ce6d077
+      format: 网页文本
+      used_for: 选择题 1～15 答案独立复核、综合题答案复核
+    - domain: mp.weixin.qq.com
+      title: 【高考真题·2023】重庆卷（16-17）智能快递装备制造业、大棚设施农业（地理李）
+      url: http://mp.weixin.qq.com/s?__biz=MzI0OTcxNzg3MQ==&mid=2247531154&idx=1&sn=ea370ff082aa64598ab8f2cb26df0421
+      format: 网页文本
+      used_for: 综合题 16、17 答案复核
+  question_text: |
+    逐题一致。第 1 题“矿产地的储备是保障国家资源安全的重要举措”、第 5 题“推断丰洲市场所在岛屿的成因”、
+    第 14 题“导致台风在甲地移动减缓的原因”在 yeyulingfeng.com、21cnjy.com 与 mp.weixin.qq.com 中题干、选项与答案一致。
+  answer_key: 1 D、2 B、3 A、4 B、5 C、6 A、7 B、8 D、9 D、10 B、11 C、12 C、13 A、14 D、15 C
+  discrepancies: |
+    1. cdn.zizzs.com 的 PDF《2023 年重庆市高考地理答案及解析》与 m.book118.com 的同源文档，标题标注“重庆卷”，
+       但正文为“上海市环城游憩带”“大气河”“高端航运服务业”等试题，与三个独立来源的重庆卷（铁矿储备、浙江货运网络、筑地市场等）完全不同，
+       判定为误标来源，予以剔除。
+    2. 部分来源把 2023 年 4 月重庆市普通高中学业水平选择性考试（黑河 TDS、糜棱岩金矿、黄河下游滩区）标为“2023 重庆高考真题”，
+       与 6 月高考卷不同，未采用。
+    3. 综合题 18 的各小问在部分解析中被顺次编号为 18～21，本库按原卷题号记为 18(1)～18(4)。
+  rubric_note: |
+    已检索 yeyulingfeng.com、21cnjy.com、mp.weixin.qq.com、ksft.cn 等来源，
+    仅见参考答案与解析，未找到含得分点与分值的官方评分细则原文。
+    综合题 16～18 各小问一律标 rubric_status: not_found，不以解析或答案冒充评分细则。
+
+sections:
+  - name: 选择题
+    note: 本题共 15 小题，每小题 3 分，共 45 分。在每小题给出的四个选项中，只有一项是符合题目要求的。
+    materials:
+      M1: |
+        矿产地的储备是保障国家资源安全的重要举措。我国某区域将对辖区内铁矿陆续关停，剩余铁矿资源以矿产地形式进行储备。有专家建议，如有必要，将来可在该区域中选择甲地作为可开采区。图示意该区域铁矿资源分布状况。据此完成 1～2 题。（原图见试卷，本库无页面图）
+      M2: |
+        城市间相互作用通过客货流、信息流等联系实现。城市的货运联系网络可表征区域内城市之间的货运联系强度，图示意浙江省城市主要货运联系网络图。据此完成 3～4 题。（原图见试卷，本库无页面图）
+      M3: |
+        筑地市场曾是日本最大的水产市场，位于东京著名的银座商圈附近，包括场内市场和场外市场。场内市场以水产批发和零售业为主，场外市场依托场内市场发展海鲜餐饮和饮食文化展示等产业。2018 年场内市场向丰洲市场搬迁，而场外市场留在原地，图示意筑地市场和丰洲市场位置。据此完成 5～7 题。（原图见试卷，本库无页面图）
+      M4: |
+        美国夏威夷地区瓦胡岛（21°30′N，157°50′W）大范围连续性降水少，但受岛屿内高大山地影响，夏季阵性降水多。据此完成 8～9 题。
+      M5: |
+        图为在我国西北地区拍摄的某山坡砂岩凹凸不平的景观照片和局部放大图，研究表明，该景观是地质历史时期河流边滩沉积物埋藏固结成岩后，抬升出露地表，经风化、侵蚀、搬运等作用形成。据此完成 10～11 题。（原图见试卷，本库无页面图）
+      M6: |
+        萨列哈尔德（66°58′N，66°56′E）位于西西伯利亚平原北部，自然植被为苔原。该地曾长期施用生物有机肥种植农作物。现已撂荒多年，撂荒初期，撂荒耕地土壤表层有机质分解速度高于自然土壤。据此完成 12～13 题。
+      M7: |
+        台风的移动方向和速度受大尺度天气系统的气流影响。图示意某台风移动过程中的海平面气压分布。在甲地，该台风移动减缓，停留时间长达 4 天，期间表层海水温度下降，台风强度减弱。据此完成 14～15 题。（原图见试卷，本库无页面图）
+    questions:
+      - id: "1"
+        type: 单项选择题
+        score: 3
+        material_ref: M1
+        stem: 该区域将剩余铁矿资源转化为矿产地储备对资源安全的作用是（ ）
+        options: ["A. 提高资源品位", "B. 增加资源数量", "C. 开发替代资源", "D. 保障稳定供给"]
+        answer: D
+        analysis: |
+          剩余铁矿资源转化为矿产地储备，在资源供给不足时可作为开采区，有利于保障资源稳定供给；不能提高资源品位、增加资源数量或开发替代资源。故选 D。（解析原文：yeyulingfeng.com）
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "2"
+        type: 单项选择题
+        score: 3
+        material_ref: M1
+        stem: 甲地作为建议可开采区的优势条件是（ ）
+        options: ["A. 矿区面积大", "B. 位于水库下游", "C. 河流汇集多", "D. 水资源承载力大"]
+        answer: B
+        analysis: |
+          甲地矿区较乙、丙两处小；乙、丙位于水库上游，开发可能污染水库水体，甲处位于水库下游、对水库影响小；甲处河流汇集数量和水资源承载力无明显优势。故选 B。（解析原文：yeyulingfeng.com）
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "3"
+        type: 单项选择题
+        score: 3
+        material_ref: M2
+        stem: 浙江省城市主要货运联系网络的空间分布特征是（ ）
+        options: ["A. 双核结构突出", "B. 南部网络密集", "C. 省内均匀分布", "D. 联系强度相同"]
+        answer: A
+        analysis: |
+          浙江省城市货运联系网络空间分布强度差异明显、分布不均，南部较稀疏、北部较密集，北部有杭州和宁波两个明显核心。故选 A。（解析原文：yeyulingfeng.com）
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "4"
+        type: 单项选择题
+        score: 3
+        material_ref: M2
+        stem: 宁波市港口的发展对浙江省货运联系网络的影响是（ ）
+        options: ["A. 缩短联系距离", "B. 增大联系强度", "C. 提高运输成本", "D. 减少公路运量"]
+        answer: B
+        analysis: |
+          宁波是浙江省货运联系网络的重要核心，港口发展可进一步加强对外联系强度；可增大联系距离、降低运输成本，并增大公路转运量。故选 B。（解析原文：yeyulingfeng.com）
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "5"
+        type: 单项选择题
+        score: 3
+        material_ref: M3
+        stem: 推断丰洲市场所在岛屿的成因是（ ）
+        options: ["A. 火山喷发", "B. 河流冲积", "C. 人工造陆", "D. 海岸堆积"]
+        answer: C
+        analysis: |
+          丰洲市场所在岛屿形状十分规则、海岸线平直，应为人工填海造陆形成；自然因素形成的岛屿不会如此规则。故选 C。（解析原文：yeyulingfeng.com）
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "6"
+        type: 单项选择题
+        score: 3
+        material_ref: M3
+        stem: 筑地场外市场留在原地主要是因为（ ）
+        options: ["A. 接近客源地", "B. 居住区密集", "C. 搬迁成本高", "D. 距离码头近"]
+        answer: A
+        analysis: |
+          场外市场发展海鲜餐饮和饮食文化展示等产业，留在原地靠近银座商圈、人流量大，接近客源地；该地为商业区，搬迁成本不是主要因素，场外市场距码头更近。故选 A。（解析原文：yeyulingfeng.com）
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "7"
+        type: 单项选择题
+        score: 3
+        material_ref: M3
+        stem: 为促进筑地场外市场与丰洲市场协作，需要采取的举措是（ ）
+        options: ["A. 增加居住用地", "B. 加强信息联系", "C. 推进能源共享", "D. 提高环境质量"]
+        answer: B
+        analysis: |
+          两市场有一定距离且位于不同岛屿，需加强基础设施建设与信息联系；增加居住用地、推进能源共享、提高环境质量对促进两市场协作影响不大。故选 B。（解析原文：yeyulingfeng.com）
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "8"
+        type: 单项选择题
+        score: 3
+        material_ref: M4
+        stem: 瓦胡岛阵性降水多发期间，控制该岛的大气环流是（ ）
+        options: ["A. 热带气旋", "B. 西南季风", "C. 盛行西风", "D. 东北信风"]
+        answer: D
+        analysis: |
+          阵性降水多发期为夏季，气压带风带北移，瓦胡岛（21°30′N）位于东北信风带控制区，东北信风从海洋带来水汽受地形抬升形成地形雨；不属于气旋雨，也不受西南季风和盛行西风影响。故选 D。（解析原文：yeyulingfeng.com）
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "9"
+        type: 单项选择题
+        score: 3
+        material_ref: M4
+        stem: 瓦胡岛山体高大是由于（ ）
+        options: ["A. 生物风化较弱", "B. 降水侵蚀强烈", "C. 海水侵蚀较弱", "D. 内力作用剧烈"]
+        answer: D
+        analysis: |
+          瓦胡岛山体高大是板块运动等内力作用强烈的结果；生物风化弱、降水侵蚀强、海水侵蚀弱等外力因素均不是山体高大的原因。故选 D。（解析原文：yeyulingfeng.com）
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "10"
+        type: 单项选择题
+        score: 3
+        material_ref: M5
+        stem: 引起图中砂岩表面凹凸不平的关键因素是（ ）
+        options: ["A. 植被覆盖", "B. 岩石物质组成", "C. 气温变化", "D. 大气水分含量"]
+        answer: B
+        analysis: |
+          岩石因矿物成分、硬度、胶结程度、结构和产状不同，抗风化和抗剥蚀能力差异大；砂岩表面凹凸不平主要受岩石物质组成影响，其余为外部环境因素。故选 B。（解析原文：yeyulingfeng.com）
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "11"
+        type: 单项选择题
+        score: 3
+        material_ref: M5
+        note: 原卷选项为四幅河床横断面示意图，此处以“（图示）”标注；正确选项 C 对应凸岸（堆积岸）一侧。
+        stem: 推测形成该砂岩原始沉积物的沉积部位是（ ）
+        options: ["A.（图示，见原卷）", "B.（图示，见原卷）", "C.（图示，见原卷）", "D.（图示，见原卷）"]
+        answer: C
+        analysis: |
+          河曲处凹岸侵蚀、凸岸堆积，沉积物应位于凸岸；沉积物堆积一侧河床较缓；该沉积物为河流边滩沉积物、位于河岸而非水下；北半球平直河道右岸侵蚀不利于堆积。故选 C。（解析原文：yeyulingfeng.com）
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "12"
+        type: 单项选择题
+        score: 3
+        material_ref: M6
+        stem: 撂荒前该地可种植农作物，是因为种植期间（ ）
+        options: ["A. 地表蒸发弱", "B. 积雪厚度小", "C. 日照时间长", "D. 昼夜温差大"]
+        answer: C
+        analysis: |
+          该地纬度高、热量是农业限制因素，可种植农作物说明种植期在北半球夏季；此时白昼长、有极昼现象，日照时间长、热量条件较好。夏季蒸发较强，积雪厚度影响小，昼夜温差不大。故选 C。（解析原文：yeyulingfeng.com）
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "13"
+        type: 单项选择题
+        score: 3
+        material_ref: M6
+        stem: 撂荒耕地土壤表层有机质分解速度高于自然土壤，是由于撂荒初期（ ）
+        options: ["A. 土壤通气性好", "B. 土壤温度低", "C. 枯枝落叶层厚", "D. 植株高度高"]
+        answer: A
+        analysis: |
+          该地自然土壤为冰沼土、通气性差；耕地经翻松后撂荒初期土壤通气性好，利于有机质分解；土壤温度低不利于分解，当地枯枝落叶层薄、植株高度低。故选 A。（解析原文：yeyulingfeng.com）
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "14"
+        type: 单项选择题
+        score: 3
+        material_ref: M7
+        stem: 导致台风在甲地移动减缓的原因是甲地（ ）
+        options: ["A. 地面摩擦力增大", "B. 高空西风带强度减弱", "C. 下垫面水汽减少", "D. 东西两侧的气流方向相反"]
+        answer: D
+        analysis: |
+          甲地位于海洋，摩擦力小、水汽充足；甲地等压线向高值方向弯曲为低压槽，东西两侧气流向低压槽汇聚、风向相反，导致台风移动减缓。故选 D。（解析原文：yeyulingfeng.com）
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "15"
+        type: 单项选择题
+        score: 3
+        material_ref: M7
+        stem: 该台风在甲地停留期间，表层海水温度下降的主要原因是（ ）
+        options: ["A. 寒流经过", "B. 海水蒸发", "C. 强风扰动", "D. 云层遮挡"]
+        answer: C
+        analysis: |
+          甲地为日本暖流流经区；台风停留期间强风扰动使海水上下混合、热量扩散，表层水温下降；海水蒸发吸热不是主要原因，云层遮挡主要影响昼夜温差。故选 C。（解析原文：yeyulingfeng.com）
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+  - name: 非选择题
+    note: 本题共 3 个小题，共 55 分。原卷未标注各小问分值，故各小问不填写 score。
+    questions:
+      - id: "16"
+        type: 综合题
+        material: |
+          安徽省芜湖市南陵县是农业大县，2019 年人口约 55 万，其中近 15 万人口是县外务工。近年来，该县通过经济技术开发区建立专门的工业园，完善交通路网等措施，吸引了大批智能快递装备制造企业落户，创造了大量就业机会，开始从农业大县向制造业大县迈进。
+        stem: 阅读下列材料，完成下列要求。
+        sub_questions:
+          - id: "16(1)"
+            type: 简答题
+            stem: 分析完善交通路网对智能快递装备制造企业提高运输效率的作用。
+            answer: |
+              完善交通路网，交通路线密度增大，增大运输能力；可缩短运输距离，节省运输时间。
+            analysis: |
+              交通网络织密形成多层次网络，出行条件便利、运输能力增大；有更合适的交通线路可供选择，缩短运输距离、节省时间。（解析原文：yeyulingfeng.com）
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索多个来源，仅见参考答案与解析，未见含得分点与分值的官方评分细则。
+            verified: true
+
+          - id: "16(2)"
+            type: 简答题
+            stem: 指出该县智能快递装备制造企业劳动力的两个主要来源，并说明原因。
+            answer: |
+              示例 1：来源：该县外出务工回流人员。理由：该县外出务工人口多，本地新增就业机会吸引回流。
+              示例 2：来源：县外高素质专业人才。理由：该县是农业大县，智能快递装备制造业专业人才相对不足。
+            analysis: |
+              该县近 15 万人在县外务工，新增就业机会可吸引回流；智能快递装备制造需要高素质劳动力，传统农业大县专业人才不足，需引进县外人才。（解析原文：yeyulingfeng.com）
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索多个来源，仅见参考答案与解析，未见含得分点与分值的官方评分细则。
+            verified: true
+
+      - id: "17"
+        type: 综合题
+        material: |
+          甘肃省中部的永靖县，长期以种植玉米、小麦等传统农作物为主。近年来该县大力发展以种植业为主的大棚设施农业。反季节蔬菜、水果等作物的生产需水量较大，依据“以水而定、量水而行”的原则，当地合理控制农业用水总量，大力推广大棚智能节水装备的应用。图示意该县水浇地分布。（原图见试卷，本库无页面图）
+        stem: 阅读下列材料，完成下列要求。
+        sub_questions:
+          - id: "17(1)"
+            type: 简答题
+            stem: 据图指出该县水浇地的主要分布地区并分析其自然原因。
+            answer: |
+              主要分布地区：主要集中在县域中部，沿河流、水库分布。
+              自然原因：分布地区地形以河流（河漫滩）为主，相对平坦；分布地靠近河流水体，用水便捷。
+            analysis: |
+              图中水浇地主要集中在县城中部、沿河流与水库分布；河流两侧河漫滩地形平坦、靠近水体，水源充足、用水便捷。（解析原文：yeyulingfeng.com）
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索多个来源，仅见参考答案与解析，未见含得分点与分值的官方评分细则。
+            verified: true
+
+          - id: "17(2)"
+            type: 简答题
+            stem: 大棚智能节水装备的应用扩大了该县设施农业的用地规模，简述其原因。
+            answer: |
+              该地农业发展水资源总量受控，大棚作物需水量大；大棚智能节水装备的应用可减少单位面积用水量，扩大设施农业用地规模。
+            analysis: |
+              甘肃降水较少，水源是农业限制因素；大棚作物需水量大，智能节水装备提高水资源利用率、减少单位面积用水量，从而扩大设施农业用地规模。（解析原文：yeyulingfeng.com）
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索多个来源，仅见参考答案与解析，未见含得分点与分值的官方评分细则。
+            verified: true
+
+          - id: "17(3)"
+            type: 简答题
+            stem: 分析大棚设施农业发展对该县种植业的结构变化和经济效益的影响。
+            answer: |
+              结构变化：扩大了蔬菜、水果等经济作物种植面积，经济作物比重上升；减少了玉米、小麦等粮食作物种植面积，粮食作物比重下降。
+              经济效益：提高复种指数，提高农作物单位面积产量和总产量；经济作物附加值高，提高单位面积作物产值和总产值。
+            analysis: |
+              大棚以反季节蔬菜、水果为主，经济作物比重上升、粮食作物比重下降；大棚保温改善热量条件、提高复种指数与单产，经济作物附加值高、产值更高。（解析原文：yeyulingfeng.com）
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索多个来源，仅见参考答案与解析，未见含得分点与分值的官方评分细则。
+            verified: true
+
+      - id: "18"
+        type: 综合题
+        material: |
+          南欧巴尔干半岛的某喀斯特地区年降水量超过 1700 毫米，地下河发育。包括甲、乙两个溶蚀谷地，暴雨期间，甲谷地排水不畅，易发洪灾。拟建人工河缓解洪灾。图示意该喀斯特地区示意图。（原图见试卷，本库无页面图）
+        stem: 阅读下列材料，完成下列要求。
+        sub_questions:
+          - id: "18(1)"
+            type: 简答题
+            stem: 指出甲谷地易发洪涝灾害的季节，并阐述理由。
+            answer: |
+              冬季。理由：甲谷地位于地中海气候区，降水量大且集中在冬季。
+            analysis: |
+              巴尔干半岛位于地中海沿岸，属地中海气候，夏季受副高控制降水少，冬季受盛行西风影响降水多，故冬季易发洪涝。（解析原文：yeyulingfeng.com）
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索多个来源，仅见参考答案与解析，未见含得分点与分值的官方评分细则。
+            verified: true
+
+          - id: "18(2)"
+            type: 简答题
+            stem: 列举导致甲谷地排水不畅的地形特征。
+            answer: |
+              地形平坦；河曲发育；河段中有峡谷；落水洞少。
+            analysis: |
+              溶蚀谷地地势低平，河曲发育使水流慢，下游峡谷不利于下泄，落水洞少不利于地表水下渗。（解析原文：yeyulingfeng.com）
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索多个来源，仅见参考答案与解析，未见含得分点与分值的官方评分细则。
+            verified: true
+
+          - id: "18(3)"
+            type: 简答题
+            stem: 从人工河设计的位置和线路，说明其能有效缓解城镇洪灾的原因。
+            answer: |
+              人工河设置于城市上游，在洪水达到城镇前实现分洪；线路上设置两个分洪口分洪；与原有河道比，人工河道流程短（顺直），泄洪快。
+            analysis: |
+              人工河位于城镇上游，洪水到达城镇前即分流，减少城镇河段水量；两个分洪口调洪能力强；人工河道顺直、流程短，泄洪快。（解析原文：yeyulingfeng.com）
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索多个来源，仅见参考答案与解析，未见含得分点与分值的官方评分细则。
+            verified: true
+
+          - id: "18(4)"
+            type: 简答题
+            stem: 分析落水洞发育对乙谷地地表岩溶作用的影响。
+            answer: |
+              乙谷地落水洞大量分布，地表水进入落水洞；地表水减少，地表岩溶作用弱。
+            analysis: |
+              落水洞是地表通向地下暗河或溶洞的垂直通道，乙谷地落水洞大量分布使地表水转入地下，地表径流减少，对地表岩石的溶蚀作用减弱。（解析原文：yeyulingfeng.com）
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索多个来源，仅见参考答案与解析，未见含得分点与分值的官方评分细则。
+            verified: true

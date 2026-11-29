@@ -1,0 +1,459 @@
+meta:
+  year: 2025
+  paper: 重庆卷
+  region: 重庆
+  subject: 地理
+  exam_type: 新高考
+  source:
+    name: 北京高考在线（gaokzx.com）
+    url: https://cdn.gaokzx.com/zixunzhan/17548932852302025%E9%87%8D%E5%BA%86%E9%AB%98%E8%80%83%E5%9C%B0%E7%90%86%E8%AF%95%E9%A2%98%E5%8F%8A%E7%AD%94%E6%A1%88.pdf
+    accessed: 2026-11-29
+  completeness: full
+  notes: |
+    2025 年普通高中学业水平选择性考试（重庆卷）地理试题。本试卷满分 100 分，考试时间 75 分钟。
+    结构：选择题 1～15 题，每题 3 分，共 45 分；非选择题 16～18 题共 55 分（原卷未标注各小问分值，故小问不填 score）。
+    原卷 PDF（含题干、图与参考答案，共 6 页正文）已从 gaokzx.com 下载，文本经 pdftotext 提取，
+    页面图见 papers/2025/重庆卷/pages/；答案经 renrendoc.com 独立复核一致。
+    参考答案来自网络整理版，非重庆市教育考试院官方发布。
+
+verification:
+  method: dual_domain
+  status: verified
+  checked_at: 2026-11-29
+  rule: 不同域名来源的同名试卷，题干、题号、选项、答案逐题一致，并有原卷 PDF 文字版佐证，即判定试卷真实。
+  sources:
+    - domain: gaokzx.com
+      title: 2025 重庆高考真题 地理（含参考答案）
+      url: https://cdn.gaokzx.com/zixunzhan/17548932852302025%E9%87%8D%E5%BA%86%E9%AB%98%E8%80%83%E5%9C%B0%E7%90%86%E8%AF%95%E9%A2%98%E5%8F%8A%E7%AD%94%E6%A1%88.pdf
+      format: PDF 文字版
+      used_for: 题干、题号、选项、分值、图、参考答案
+    - domain: renrendoc.com
+      title: 2025年重庆市高考地理试卷（含答案与解析）
+      url: https://renrendoc.com/paper/461678483.html
+      format: 网页文本（18 页 PDF 预览）
+      used_for: 选择题 1～15 答案、题干、综合题答案独立复核
+    - domain: m.renrendoc.com
+      title: 2025年高考地理试卷（重庆卷）解析卷
+      url: https://m.renrendoc.com/paper/512985985.html
+      format: 网页文本（13 页 PDF 预览）
+      used_for: 第 1～2 题题干、选项与答案复核
+  question_text: |
+    逐题一致。第 1 题“开通‘中欧快航’航线主要是因为（A.通航条件好 B.运输需求增加 C.运输风险低 D.航运技术先进）”、
+    第 14 题“该建筑物木材所采用的地带性植被还分布于”、第 15 题垂直百叶窗光照时长在 gaokzx PDF 与 renrendoc.com 中题干、选项一致。
+  answer_key: 1 B、2 D、3 C、4 A、5 C、6 D、7 A、8 D、9 C、10 A、11 D、12 C、13 B、14 A、15 B
+  discrepancies: |
+    1. gaokzx PDF 第 18(1) 题文字转录为“甲、两处”，renrendoc.com 为“甲、乙两处”；按语义采用“甲、乙两处”。
+    2. 第 16(1)(2) 题两个来源的参考答案表述不同但要点一致，本库以 gaokzx PDF 原文为准（见各题 answer_note）。
+  rubric_note: |
+    已检索 gaokzx.com、renrendoc.com、m.renrendoc.com 等来源，
+    仅见参考答案与解析，未找到含得分点与分值的官方评分细则原文。
+    综合题 16～18 各小问一律标 rubric_status: not_found，不以解析或答案冒充评分细则。
+
+sections:
+  - name: 选择题
+    note: 本题共 15 小题，每小题 3 分，共 45 分。在每小题给出的四个选项中，只有一项是符合题目要求的。
+    materials:
+      M1: |
+        目前，中国与欧盟互为重要的贸易伙伴，货物运输频繁。2024 年 12 月 30 日，满载货物的“嘉华宁波”号从宁波舟山港起航，点对点直航德国威廉港标志着“中欧快航”航线正式开通。该航线的开通降低了运输成本，提高了运输效率。据此完成 1～2 题。
+      M2: |
+        2024 年，我国完成了第三次土壤普查的野外采样工作。普查发现，河北省南部到东部地区广泛分布某种厚层土壤。该土壤分层明显，保水保肥，通气性好，被当地人称为“蒙金土”。据此完成 3～4 题。
+      M3: |
+        20 世纪 90 年代，“波兰煤都”卡托维兹市的煤炭和钢铁工业走向衰落。2008 年，该市开始以音乐文化产业作为经济转型重点，每年举办 20 多个音乐节，但成效有限。2013 年起，该市以举办世界顶级电竞大赛为契机，围绕节目制作、赛事组织、网络直播等大力发展电竞产业，现已成为欧洲电竞中心。如今，该市正利用音乐文化人才优势，推动电竞音乐创作本土化，促进音乐文化产业和电竞产业的融合发展。据此完成 5～6 题。
+      M4: |
+        龙游县位于浙江省西部，海拔 35～1442 米，地形复杂多样，衢江自西向东流经县城。近年来，该县城镇化水平不断提高。某科研小组收集了该县 15 个气象站（点）的气温资料，在地貌分区图上叠绘了该县多年平均气温等值线（如图）。据此完成 7～8 题。
+      M5: |
+        气象条件是影响大气污染的重要因素之一。2020 年 12 月 11—13 日，长三角及周边地区发生一次空气污染事件。12 日，该区域内部分地区大气颗粒物（PM）浓度达到重度污染标准；13 日，各地污染状况先后缓解。图示意北京时间 12 日 20 时亚洲局部地区海平面气压形势。据此完成 9～10 题。
+      M6: |
+        铍矿是我国紧缺战略性矿产资源之一。2024 年我国在鄂湘赣交界的幕阜山地区发现含铍矿的岩体。该岩体是岩浆多期侵入到上覆岩层中冷却形成，后经剥蚀出露地表。为确定岩体形成时间，研究人员对周边地层进行了详细地质调查。图示意幕阜山局部地区该类岩体及周边地层分布。据此完成 11～13 题。
+      M7: |
+        萨拉文化中心大楼位于瑞典谢莱夫特奥市（64°48′N，21°00′E），是全球第三高的现代木结构建筑。该建筑所用木材全部来自本地地带性植被，在低楼层采用垂直百叶窗以更好满足采光、通风等需要。图为垂直百叶窗示意图。据此完成 14～15 题。
+    questions:
+      - id: "1"
+        type: 单项选择题
+        score: 3
+        material_ref: M1
+        stem: 开通“中欧快航”航线主要是因为（ ）
+        options: ["A. 通航条件好", "B. 运输需求增加", "C. 运输风险低", "D. 航运技术先进"]
+        answer: B
+        analysis: |
+          中国与欧盟互为重要贸易伙伴、货物运输频繁，因贸易往来产生的运输需求增加促使开通“中欧快航”；材料未强调通航条件、运输风险或航运技术。故选 B。（解析原文：renrendoc.com）
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "2"
+        type: 单项选择题
+        score: 3
+        material_ref: M1
+        stem: “中欧快航”能够提高运输效率的主要原因是（ ）
+        options: ["A. 货物种类多", "B. 劳动成本低", "C. 运输距离短", "D. 中转环节少"]
+        answer: D
+        analysis: |
+          “点对点直航”意味着中转环节少，减少货物中转装卸、等待时间，提高运输效率；材料未表明运输距离更短，货物种类、劳动成本与效率无直接关联。故选 D。（解析原文：renrendoc.com）
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "3"
+        type: 单项选择题
+        score: 3
+        material_ref: M2
+        stem: “蒙金土”成土母质的形成主要缘于（ ）
+        options: ["A. 海岸淤积", "B. 黄土沉降", "C. 河流泛滥", "D. 基岩风化"]
+        answer: C
+        analysis: |
+          河北南部到东部属冲积平原，河流泛滥带来的沉积物分层明显，符合“蒙金土”母质特征；海岸淤积多形成盐碱土，黄土沉降主要在黄土高原，基岩风化多见于山地丘陵。故选 C。（解析原文：renrendoc.com）
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "4"
+        type: 单项选择题
+        score: 3
+        material_ref: M2
+        stem: “蒙金土”的质地为（ ）
+        options: ["A. 上砂下黏", "B. 上黏下砂", "C. 上下均砂", "D. 上下均黏"]
+        answer: A
+        analysis: |
+          上层砂质通气性好、下层黏土保水保肥，符合“保水保肥、通气性好”的描述；其余组合均与描述矛盾。故选 A。（解析原文：renrendoc.com）
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "5"
+        type: 单项选择题
+        score: 3
+        material_ref: M3
+        stem: 该市产业转型可利用煤炭和钢铁工业时期的（ ）
+        options: ["A. 自然资源", "B. 技术基础", "C. 交通条件", "D. 市场范围"]
+        answer: C
+        analysis: |
+          自然资源、技术基础、市场范围与音乐、电竞产业关联度低；传统工业时期形成的交通基础设施可被新兴产业继续利用。故选 C。（解析原文：renrendoc.com）
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "6"
+        type: 单项选择题
+        score: 3
+        material_ref: M3
+        stem: 下列产业融合中，与该市产业融合方式最相近的是（ ）
+        options: ["A. 农机制造与粮食种植", "B. 生态农业与观光旅游", "C. 钢铁冶炼与汽车制造", "D. 软件开发与电子商务"]
+        answer: D
+        analysis: |
+          该市是音乐文化产业与电竞产业基于人才优势的跨领域创意融合；软件开发与电子商务基于技术人才与应用场景相互融合，方式最相近。故选 D。（解析原文：renrendoc.com）
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "7"
+        type: 单项选择题
+        score: 3
+        material_ref: M4
+        stem: 图中等温线数值关系是（ ）
+        options: ["A. T1>T3>T5", "B. T3>T1 且 T3>T5", "C. T5>T3>T1", "D. T3<T1 且 T3<T5"]
+        answer: A
+        analysis: |
+          衢江自西向东流经县城，甲位于河流沿岸、海拔较低，为县城所在地、气温较高；向两侧海拔升高、气温降低，故 T1>T2>T3>T4>T5。故选 A。（解析原文：renrendoc.com）
+        figures:
+          - id: "图1"
+            image: papers/2025/重庆卷/pages/page-1.png
+            note: 龙游县地貌分区与多年平均气温等值线图，见该页
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "8"
+        type: 单项选择题
+        score: 3
+        material_ref: M4
+        stem: 近年来，该县域内人口迁移方向最可能是（ ）
+        options: ["A. 甲→丙", "B. 乙→丙", "C. 丙→丁", "D. 丙→甲"]
+        answer: D
+        analysis: |
+          城区（甲地）就业岗位多、工资水平高、教育医疗条件好，是主要人口迁入区；丙地海拔高、气温低，人口大量迁出，故迁移方向为丙→甲。故选 D。（解析原文：renrendoc.com）
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "9"
+        type: 单项选择题
+        score: 3
+        material_ref: M5
+        stem: 北京时间 12 日 20 时前后，长三角地区比图中甲区域（ ）
+        options: ["A. 水汽少", "B. 气温低", "C. 风力弱", "D. 气压高"]
+        answer: C
+        analysis: |
+          甲地等压线密集、风力较大，长三角等压线稀疏、风力较小；长三角距海近水汽更多、纬度更低气温更高、气压低于甲区域。故选 C。（解析原文：renrendoc.com）
+        figures:
+          - id: "图2"
+            image: papers/2025/重庆卷/pages/page-2.png
+            note: 北京时间 12 日 20 时亚洲局部地区海平面气压形势，见该页
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "10"
+        type: 单项选择题
+        score: 3
+        material_ref: M5
+        stem: 该区域内污染状况首先缓解的应是（ ）
+        options: ["A. 江苏北部", "B. 安徽南部", "C. 江西东部", "D. 浙江西部"]
+        answer: A
+        analysis: |
+          蒙古—西伯利亚冷高压驱使冷空气东移南下，污染状况自西北向东南依次缓解；江苏北部最早受冷空气影响，首先缓解。故选 A。（解析原文：renrendoc.com）
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "11"
+        type: 单项选择题
+        score: 3
+        material_ref: M6
+        stem: 该地铍矿所在岩体的类型应是（ ）
+        options: ["A. 砂页岩", "B. 石灰岩", "C. 玄武岩", "D. 花岗岩"]
+        answer: D
+        analysis: |
+          岩体由岩浆侵入上覆岩层冷却形成，为侵入型岩浆岩，即花岗岩；砂页岩、石灰岩为沉积岩，玄武岩为喷出岩。故选 D。（解析原文：renrendoc.com）
+        figures:
+          - id: "图3"
+            image: papers/2025/重庆卷/pages/page-3.png
+            note: 幕阜山局部地区含铍岩体及周边地层分布，见该页
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "12"
+        type: 单项选择题
+        score: 3
+        material_ref: M6
+        stem: 该地铍矿所在岩体形成时间可能是（ ）
+        options: ["A. 早于寒武纪，晚于元古宙", "B. 早于元古宙，晚于太古宙", "C. 早于第四纪，晚于奥陶纪", "D. 早于奥陶纪，晚于寒武纪"]
+        answer: C
+        analysis: |
+          岩体侵入元古宙、寒武纪、奥陶纪地层，说明形成晚于奥陶纪；岩体上部有第四纪地层覆盖，说明早于第四纪。故选 C。（解析原文：renrendoc.com）
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "13"
+        type: 单项选择题
+        score: 3
+        material_ref: M6
+        stem: 该地第四纪地层分布区可能发育的地貌是（ ）
+        options: ["A. 黄土梁", "B. V 形谷", "C. 火山锥", "D. 落水洞"]
+        answer: B
+        analysis: |
+          该地位于鄂湘赣交界、降水丰富，流水侵蚀可形成 V 形谷；黄土梁在黄土高原，火山锥需火山活动，落水洞为石灰岩喀斯特地貌而该地主要为花岗岩。故选 B。（解析原文：renrendoc.com）
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "14"
+        type: 单项选择题
+        score: 3
+        material_ref: M7
+        stem: 该建筑物木材所采用的地带性植被还分布于（ ）
+        options: ["A. 西西伯利亚平原", "B. 亚马孙平原", "C. 长江中下游平原", "D. 美索不达米亚平原"]
+        answer: A
+        analysis: |
+          谢莱夫特奥市约 64°48′N，属亚寒带针叶林气候，木材来自亚寒带针叶林；西西伯利亚平原同为亚寒带针叶林，其余分别为热带雨林、亚热带常绿阔叶林、荒漠或草原。故选 A。（解析原文：renrendoc.com）
+        figures:
+          - id: "图4"
+            image: papers/2025/重庆卷/pages/page-3.png
+            note: 垂直百叶窗示意图，见该页
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "15"
+        type: 单项选择题
+        score: 3
+        material_ref: M7
+        stem: 6 月 22 日，正东朝向的垂直百叶窗在 α=90°时，阳光照射进房间（忽略叶片厚度）的理论时长约为（ ）
+        options: ["A. 3 小时", "B. 6 小时", "C. 12 小时", "D. 21 小时"]
+        answer: B
+        analysis: |
+          α=90°时，太阳方位角在东北—正东—东南范围内阳光可照入。该地接近极昼、昼长约 24 小时，太阳方位角变化约 360°，变化 90°约需 6 小时。故选 B。（解析原文：renrendoc.com）
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+  - name: 非选择题
+    note: 本大题共 3 小题，共 55 分。原卷未标注各小问分值，故各小问不填 score。
+    questions:
+      - id: "16"
+        type: 综合题
+        material: |
+          瑞士小镇瓦尔斯地处阿尔卑斯山峡谷之中，温泉资源丰富，人口约 1000 人，对外交通仅有一条公路。20 世纪末，当地利用废弃采石场，建成洞穴式温泉浴场。该温泉浴场受洪水威胁较小，对场镇居民生产生活影响也小。2009 年瓦尔斯温泉浴场获得世界建筑界最高奖，极大提升了该镇知名度，但至今该镇温泉旅游业规模仍然较小。图为瓦尔斯温泉浴场位置示意图。
+        stem: 阅读图文材料，完成下列要求。
+        figures:
+          - id: "图5"
+            image: papers/2025/重庆卷/pages/page-4.png
+            note: 瓦尔斯温泉浴场位置示意图，见该页
+        sub_questions:
+          - id: "16(1)"
+            type: 简答题
+            stem: 分析瓦尔斯温泉浴场对场镇及周边区域环境影响小的原因。
+            answer: |
+              温泉浴场与场镇有一定距离，规模较小，噪声、垃圾等污染对场镇居住环境影响小；温泉浴场位于流经场镇河流的下游，废水排放对场镇居民用水影响小；温泉浴场选址于废弃采石场，采用洞穴式设计，建设过程中对地表环境破坏较少。
+            analysis: |
+              浴场与场镇有距离、规模小，污染影响小；位于流经场镇河流下游，废水不影响居民用水；利用废弃采石场、洞穴式设计，对地表环境破坏少。（解析原文：gaokzx.com；renrendoc.com 另给出“取自地热资源与地下水、环保理念”等要点）
+            answer_note: 两个来源的参考答案表述不同但要点一致，本库以 gaokzx.com 原卷 PDF 为准。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索多个来源，仅见参考答案与解析，未见含得分点与分值的官方评分细则。
+            verified: true
+
+          - id: "16(2)"
+            type: 简答题
+            stem: 说明瓦尔斯温泉浴场受洪水威胁较小的原因。
+            answer: |
+              温泉浴场所在区域河谷较宽，洪水位相对较低；温泉浴场位置相对于河床有一定高差，受洪水威胁小；距河流较远，受洪水威胁小。
+            analysis: |
+              河谷较宽、洪水位较低；浴场相对河床有一定高差、距河流较远；位于河流西北侧山坡便于排水，洞穴式浴场水源来自地下水、受地表水影响小。（解析原文：gaokzx.com）
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索多个来源，仅见参考答案与解析，未见含得分点与分值的官方评分细则。
+            verified: true
+
+          - id: "16(3)"
+            type: 简答题
+            stem: 指出限制该镇大规模发展温泉旅游业的区位条件。
+            answer: |
+              该镇劳动力相对短缺；对外交通不便；建设用地条件差；远离主要客源地；旅游接待能力有限，旅游环境承载力小。
+            analysis: |
+              人口约 1000 人，劳动力短缺；仅一条公路，交通不便；峡谷地形建设用地条件差；位置偏僻远离客源地；接待能力与环境承载力有限。（解析原文：gaokzx.com）
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索多个来源，仅见参考答案与解析，未见含得分点与分值的官方评分细则。
+            verified: true
+
+      - id: "17"
+        type: 综合题
+        material: |
+          广西南宁市马山县被誉为“中国黑山羊之乡”，黑山羊养殖历史悠久，养殖农户多。该县黑山羊肉质优良，较多销往粤港澳地区。马山县属喀斯特丘陵山区，森林覆盖率超过 70%。当地黑山羊传统养殖方式为就近放养于山岭间，以灌丛和野草等为食，植被被黑山羊啃食之后恢复周期较长。为解决此问题，近年来当地政府积极推广“无土牧草”栽培技术，生态效益明显。
+        stem: 阅读文字材料，完成下列要求。
+        sub_questions:
+          - id: "17(1)"
+            type: 简答题
+            stem: 从合理利用土地角度，分析马山县有较多农户放养黑山羊的原因。
+            answer: |
+              该地属丘陵山区，土地利用类型为林地更合理，林地中灌丛、野草等可作为黑山羊丰富的饲草来源；喀斯特地貌广布，土壤贫瘠，不适合发展种植业；林地多，分布广，山区居民点分散，方便较多农户就近利用林地放养；黑山羊养殖为放养模式，饲料、劳动力等投入少，养殖成本低，经济效益好。
+            analysis: |
+              丘陵山区宜发展林地，灌丛野草提供饲草；喀斯特地貌土壤贫瘠不宜种植业；林地广、居民点分散便于就近放养；放养投入少、成本低、效益好。（解析原文：gaokzx.com）
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索多个来源，仅见参考答案与解析，未见含得分点与分值的官方评分细则。
+            verified: true
+
+          - id: "17(2)"
+            type: 简答题
+            stem: 马山县黑山羊销往粤港澳地区较多，主要是因为：①马山县所在省区与粤港澳地区毗邻，运输距离短，运输成本低；②马山县发展较为滞后，当地黑山羊销售价格与粤港澳地区差异大，将黑山羊销往粤港澳地区____；③粤港澳地区人口众多，____，____。
+            answer: |
+              ②可获得更高的利润；③经济发达（购买力强/消费能力强）；黑山羊的消费市场更为广阔。
+            analysis: |
+              销往粤港澳是为获得更高利润；粤港澳人口众多、经济发达、消费能力强，黑山羊消费市场广阔，完善逻辑链。（解析原文：gaokzx.com）
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索多个来源，仅见参考答案与解析，未见含得分点与分值的官方评分细则。
+            verified: true
+
+          - id: "17(3)"
+            type: 简答题
+            stem: 从地形角度，分析该地被黑山羊啃食后的植被恢复周期较长的原因。
+            answer: |
+              喀斯特地区，岩石裂隙发育，地表水较为缺乏，黑山羊啃食后，植被因水分不足，生长缓慢；丘陵山地地区海拔较高，坡度大，水土易流失，导致土壤瘠薄，黑山羊啃食后，植被因养分缺乏，生长缓慢。
+            analysis: |
+              喀斯特地区岩石裂隙发育、地表水缺乏，植被水分不足生长慢；丘陵山区海拔高、坡度大、水土流失导致土壤瘠薄，植被养分不足生长慢。（解析原文：gaokzx.com）
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索多个来源，仅见参考答案与解析，未见含得分点与分值的官方评分细则。
+            verified: true
+
+      - id: "18"
+        type: 综合题
+        material: |
+          蒙新河狸是国家一级重点保护野生动物，在我国仅栖息于新疆准噶尔盆地乌伦古河（内流河）的河水与近岸。乌伦古河发源于阿尔泰山，近几十年来该流域农牧业发展迅速，蒙新河狸因栖息地减少濒临灭绝。调查表明，在乌伦古河干流河段，下游较上游蒙新河狸更为稀少。2018 年以来，几名青年志愿者发起“河狸食堂”公益活动，克服当地自然条件的限制，在乌伦古河两岸种植河狸喜食的灌木柳。迄今为止，我国蒙新河狸的数量增加到约 750 只。图示意乌伦古河干流下游河段水文地质剖面。
+        stem: 阅读图文材料，完成下列要求。
+        figures:
+          - id: "图6"
+            image: papers/2025/重庆卷/pages/page-5.png
+            note: 乌伦古河干流下游河段水文地质剖面，见该页
+        sub_questions:
+          - id: "18(1)"
+            type: 简答题
+            stem: 在图中选择正确的图案，填入图例中的甲、乙两处，并说明理由。
+            answer: |
+              甲：沙土；乙：粉土。
+              理由：沙土粒径大于粉土，更易沉积在上游河段；河流自西向东注入乌伦古湖，上游颗粒大，甲位于上游，下游颗粒小，乙位于下游（流水沉积具有分选性）。
+            analysis: |
+              流水沉积具有分选性：上游粒径大、下游粒径小。沙土粒径大于粉土，甲位于上游应为沙土，乙位于下游应为粉土。（解析原文：gaokzx.com）
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索多个来源，仅见参考答案与解析，未见含得分点与分值的官方评分细则。
+            verified: true
+
+          - id: "18(2)"
+            type: 简答题
+            stem: 分析乌伦古河干流下游河段蒙新河狸更为稀少的径流量原因。
+            answer: |
+              该河段所在区域降水稀少，地表径流补给少，蒸发与下渗较强，径流量小；农牧业发展迅速，生产生活大量用水，导致下游河段径流量更少；下游径流量季节和年际变化大，易断流，蒙新河狸无法正常生存。因此，蒙新河狸栖息地范围小，食物来源少，活动空间小，蒙新河狸更为稀少。
+            analysis: |
+              气候干旱、补给少、蒸发下渗强，径流量小；农牧业用水使下游径流更少；径流变化大易断流，栖息地、食物与活动空间减少。（解析原文：gaokzx.com）
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索多个来源，仅见参考答案与解析，未见含得分点与分值的官方评分细则。
+            verified: true
+
+          - id: "18(3)"
+            type: 简答题
+            stem: 分析 M 地种植灌木柳的地下水条件。
+            answer: |
+              M 地地表沉积物为沙土，有利于接收大气降水、凝结水下渗；地下水水位较高，能够满足灌木柳对水分的需求；但 M 地地处干旱区，地下水补给主要为河流和上游地下含水层，地下水补给量小；不透水层距地表近，地下含水层薄，储存空间小；地下水水位比下游高，易于流向下游，地下水资源较为贫乏，种植灌木柳时灌溉水源不足。
+            analysis: |
+              沙土利于降水下渗、地下水位较高可满足需求；但补给量小、含水层薄易流向下游，地下水资源贫乏、灌溉水源不足。（解析原文：gaokzx.com）
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索多个来源，仅见参考答案与解析，未见含得分点与分值的官方评分细则。
+            verified: true
+
+          - id: "18(4)"
+            type: 简答题
+            stem: 作为一名青年学生，除到当地植树外，你还能参与哪些蒙新河狸保护行动？请提出一项行动，并写出该行动促进蒙新河狸数量增长的地理过程。
+            answer: |
+              行动：捐款。过程：捐款→增加资金积累→增加灌木柳种植的数量和完善蒙新河狸保护的其他措施→蒙新河狸数量增加。
+              或行动：宣传。过程：宣传→更多人参与保护行动→增加保护的资金、劳动力和技术等投入→增加灌木柳种植的数量和完善蒙新河狸保护的其他措施→蒙新河狸数量增加。
+              或行动：到该地调研。过程：到该地调研→了解蒙新河狸生长习性及环境特点等→为蒙新河狸保护提供合理的决策建议→更好地保护蒙新河狸→蒙新河狸数量增加。
+            analysis: |
+              开放性试题，需给出“行动—投入—措施—数量增长”的完整地理过程链。（解析原文：gaokzx.com）
+            answer_note: 开放性试题，所录为来源提供的三种参考示例，非唯一答案。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 开放性试题，已检索多个来源，未见含得分点与分值的官方评分细则。
+            verified: true

@@ -1,0 +1,473 @@
+meta:
+  year: 2021
+  paper: 重庆卷
+  region: 重庆
+  subject: 地理
+  exam_type: 新高考
+  total_score: 100
+  source:
+    name: 蚂蚁文库（金锄头文库同源DOCX）
+    url: https://www.mayiwenku.com/p-57504886.html
+    accessed: 2026-11-29
+  completeness: partial
+  notes: |
+    重庆市 2021 年普通高等学校招生统一考试地理试卷（新高考首年，地理为自主命题单科卷）。
+    试卷结构：单项选择题 1～15 题，每题 3 分，共 45 分；必考题 16～18 题，共 47 分（14+16+17）；
+    选考题 19 题（A 旅游地理 / B 环境保护，二选一），8 分；满分 100 分。
+    选择题选项顺序按微信公众号文章所附原卷 OCR 图文录入，答案与解析取自金锄头文库/蚂蚁文库同源 DOCX；
+    21cnjy.com 教学资料明确以“2021·重庆卷”引用第 1～2 题，选项与答案一致。
+    存在另一网络版本（kimooc.com、xuexitifen.com）选择题题序与选项顺序不同，本库不予采用，详见 verification.discrepancies。
+    未找到可直接下载的原卷 PDF 及页面图，图中信息以文字描述随材料保留，figures 留空，completeness: partial。
+
+verification:
+  method: dual_domain
+  status: verified
+  checked_at: 2026-11-29
+  rule: 不同域名来源的同名试卷，选项顺序、题号、答案逐题一致，并有原卷 OCR 佐证，即判定试卷真实。
+  sources:
+    - domain: jinchutou.com
+      title: 2021年高考真题——地理（重庆卷）含解析.docx
+      url: https://m.jinchutou.com/shtml/view-600279298.html
+      format: 网页文本（DOCX 预览）
+      used_for: 选择题 1～15 答案与解析、题干
+    - domain: mayiwenku.com
+      title: 2021年高考真题——地理（重庆卷）含解析
+      url: https://www.mayiwenku.com/p-57504886.html
+      format: 网页文本（DOCX 预览）
+      used_for: 选择题 1～10 选项顺序、答案与解析（与 jinchutou 为同源 DOCX，非独立来源）
+    - domain: 21cnjy.com
+      title: 2024届高三地理一轮复习 第27讲 工业区位因素及其变化（真题研析例2：2021·重庆卷）
+      url: https://zy.21cnjy.com/17075135
+      format: 网页文本
+      used_for: 第 1～2 题选项顺序与答案的独立复核
+    - domain: mp.weixin.qq.com
+      title: 从学生做题思路的角度分析2021年重庆地理真题（附原卷 OCR）
+      url: http://mp.weixin.qq.com/s?__biz=MzkxODUwNTQxNw==&mid=2247485707&idx=1&sn=d695141b113153a1c18b3210d0508ddd
+      format: 网页文本（原卷 OCR）
+      used_for: 选择题 1～15 选项顺序原卷核对
+    - domain: kimooc.com
+      title: 2021年高考真题 地理（重庆卷）
+      url: https://kimooc.com/moni-show-7506.html
+      format: 网页文本
+      used_for: 综合题 16～19 材料、小问、分值、答案与解析
+  question_text: |
+    第 1 题选项 A.北非 B.中亚 C.东欧 D.北美、答案 D（北美），第 2 题选项 A.政府机构 B.龙头企业 C.科研机构 D.配套企业、答案 B（龙头企业），
+    经 21cnjy.com 与微信原卷 OCR 一致确认。选择题 1～10 题干与选项顺序经 mayiwenku.com 与微信原卷 OCR 交叉核对一致。
+  answer_key: 1 D、2 B、3 B、4 C、5 A、6 B、7 C、8 A、9 A、10 D、11 D、12 C、13 A、14 C、15 D
+  discrepancies: |
+    1. 网络存在另一版本（kimooc.com、xuexitifen.com），其选择题题序为“1-2 产业集群、3-4 植树节、5-6 鹿特丹、7-8 盐冰川、9-10 重庆乒乓球、11-12 人口红利、13-15 珠江口”，
+       且第 1 题选项为 A.北美 B.东欧 C.中亚 D.北非（答案 A）、第 2 题选项为 A.科研机构 B.配套企业 C.政府机构 D.龙头企业（答案 B）。
+       该版本与微信所附原卷 OCR、21cnjy.com 的“2021·重庆卷”引用、金锄头/蚂蚁文库 DOCX 均不符，判定为改编/重排版，未采用；
+       但其综合题 16～19 与采用版完全一致，故用于综合题材料与答案。
+    2. 采用版中第 5、6、9、10 题的选项顺序在微信原卷 OCR 与金锄头/蚂蚁文库 DOCX 中不同（正确选项内容一致：海拔高度、干旱、风力微弱、西南）。本库以原卷 OCR 的选项顺序为准，
+       答案字母据此换算：5 A、6 B、9 A、10 D；金锄头原文答案分别为 5 D、6 B、9 D、10 B（对应其自身选项顺序）。
+    3. 微信文章作者做题思路中第 6 题判为“高寒”，与金锄头/蚂蚁文库/精课件等来源一致的“干旱”不符；以多数来源及解析（乙地为黄土高原、雨季未至）判定为干旱。
+  rubric_note: |
+    已检索金锄头文库、蚂蚁文库、21cnjy、微信公众号、kimooc、xuexitifen 等来源，
+    仅见参考答案与解析，未找到含得分点与分值的官方评分细则原文。
+    综合题 16～19 各小问一律标 rubric_status: not_found，不以解析或答案冒充评分细则。
+
+sections:
+  - name: 选择题
+    note: 本大题共 15 小题，每小题 3 分，共 45 分。在每小题给出的四个选项中，只有一项是符合题目要求的。
+    materials:
+      M1: |
+        产业集群是指在特定区域，具有竞争与合作关系、有交互关联的企业与专业化供应商、服务供应商、金融机构及其他相关机构等在空间上集聚形成的群体。图 1 为某先进制造业集群形成模式示意图。据此完成 1～2 题。（图 1 为环形结构示意图，龙头企业为核心，配套企业、科研机构、人才、金融、政府、基础设施等外围，本库无页面图）
+      M2: |
+        2014 年，荷兰鹿特丹市政府将位于市中心的一个露天市场改建成“缤纷市场”。该市场是集居住、购物、餐饮、文物展示和地下停车等于一体的庞大拱形建筑（图 2），已成为鹿特丹市的标志性建筑之一。据此完成 3～4 题。（原图见试卷，本库无页面图）
+      M3: |
+        3 月 12 日是我国法定的植树节。近年来，我国提倡开展多种形式的“义务植树，美丽中国”活动。图 3 示意我国局部地区树木“变绿”时间。据此完成 5～6 题。（甲地约 3 月底前变绿，乙地约 4 月 20 日前变绿；原图见试卷，本库无页面图）
+      M4: |
+        伊朗高原有罕见的“盐冰川”景观。其形成是埋藏在地下的盐体（固态）受上覆岩层的重力挤压沿裂隙向上运动，逐渐使其顶部岩层拱曲隆起为穹隆状小丘；盐体持续上升，在丘顶出露地表，沿坡面缓慢移动，形如冰川。据此完成 7～8 题。
+      M5: |
+        重庆市大部分地区常年均可开展户外乒乓球运动（图 4）。4 月 2 日，小明参加在重庆主城区举行的户外乒乓球比赛。北京时间 15:00 左右，小明在比赛中多次因阳光对视线的干扰而失误。据此完成 9～10 题。（原图见试卷，本库无页面图）
+      M6: |
+        珠江分汊流入伶仃洋形成若干口门，如虎门、蕉门等，各口门盐度季节变化大。百余年来伶仃洋海岸带的变化明显，珠江虎门潮差（潮水涨落过程中相邻高潮与低潮的水位高度差）增大。若以深槽为界，伶仃洋可分为东西两部分。图 5 分别示意 1906 年和 2014 年的珠江河口海岸带状况。据此完成 11～13 题。（原图见试卷，本库无页面图）
+      M7: |
+        人口总抚养比可用公式表示为（0～14 岁人口数 + 65 岁及以上年龄人口数）/（15～64 岁人口数）×100%。在 1947—2013 年期间，某国人口增长模式完成转变，且在此期间经历了两次人口总抚养比较低、而同期经济增长较快的时期。这两个时期被称为该国的第一次和第二次人口红利期。图 6 示意 1947—2013 年该国人口总抚养比与经济增长率的变化。据此完成 14～15 题。（原图见试卷，本库无页面图）
+    questions:
+      - id: "1"
+        type: 单项选择题
+        score: 3
+        material_ref: M1
+        stem: 该产业集群分布较多的地区是（ ）
+        options: ["A. 北非", "B. 中亚", "C. 东欧", "D. 北美"]
+        answer: D
+        analysis: |
+          北美经济发达，科教发展水平高，创新能力强，利于先进制造业集群的形成；北非科教和经济发展水平较低，中亚和东欧大多数国家传统工业比重较高，先进制造业发展缓慢。故选 D。（解析原文：jinchutou.com）
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "2"
+        type: 单项选择题
+        score: 3
+        material_ref: M1
+        stem: 该产业集群的主体是（ ）
+        options: ["A. 政府机构", "B. 龙头企业", "C. 科研机构", "D. 配套企业"]
+        answer: B
+        analysis: |
+          读图可知，该先进制造业集群的主体是由多个龙头企业组成的；政府机关、科研机构、配套企业不是先进制造业集群的主体。故选 B。（解析原文：jinchutou.com）
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "3"
+        type: 单项选择题
+        score: 3
+        material_ref: M2
+        stem: 鹿特丹市政府将露天市场改建为“缤纷市场”有利于（ ）
+        options: ["A. 减少交通流量", "B. 集约利用土地", "C. 推动工业发展", "D. 减弱热岛效应"]
+        answer: B
+        analysis: |
+          该市场集居住、购物、餐饮、文物展示和地下停车等于一体，能够集约利用土地，提高土地利用效率；“缤纷市场”促进服务业发展，对交通、热岛效应影响较小。故选 B。（解析原文：jinchutou.com）
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "4"
+        type: 单项选择题
+        score: 3
+        material_ref: M2
+        stem: “缤纷市场”靠近鹿特丹市的（ ）
+        options: ["A. 大型仓储区", "B. 工业区", "C. 中央商务区", "D. 航空港"]
+        answer: C
+        analysis: |
+          “缤纷市场”靠近城市中心，中央商务区多分布在市中心；大型仓储区、工业区、航空港多分布在城市外围土地租金较低的地区。故选 C。（解析原文：jinchutou.com）
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "5"
+        type: 单项选择题
+        score: 3
+        material_ref: M3
+        stem: 导致甲地区与乙地区树木“变绿”时间不同的主导因素是（ ）
+        options: ["A. 海拔高度", "B. 土层厚度", "C. 降水强度", "D. 昼夜温差"]
+        answer: A
+        analysis: |
+          甲地位于华北平原，乙地位于黄土高原，两地纬度大致相同；甲地海拔低，气温回升快，乙地海拔高，气温回升慢，故甲地先变绿。3 月前后华北地区未进入雨季，两地降水均较少；昼夜温差、土层厚度关联度较小。故选 A。（解析原文：jinchutou.com，按原卷选项顺序换算）
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "6"
+        type: 单项选择题
+        score: 3
+        material_ref: M3
+        stem: 植树节前后，为满足乙地区广泛种植的要求，所选树种首先应能适应的环境是（ ）
+        options: ["A. 高寒", "B. 干旱", "C. 湿热", "D. 湿冷"]
+        answer: B
+        analysis: |
+          乙地为黄土高原，3 月 12 日前后雨季未至，地表较为干旱，树木不易存活，所选树种应首先适应干旱环境；此时气温已回升，不会出现高寒状况。故选 B。（解析原文：jinchutou.com）
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "7"
+        type: 单项选择题
+        score: 3
+        material_ref: M4
+        stem: 与“盐冰川”源头穹隆状小丘形成过程类似的景观是（ ）
+        options: ["A. 冰川", "B. 石笋", "C. 涌泉", "D. 沙丘"]
+        answer: C
+        analysis: |
+          “盐冰川”是地下固态盐体受重力挤压沿裂隙向上运动、出露地表而成，与承压地下水沿裂隙向上涌出形成涌泉的过程相似。冰川为低温形成，石笋属喀斯特淀积，沙丘属风力堆积。故选 C。（解析原文：jinchutou.com）
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "8"
+        type: 单项选择题
+        score: 3
+        material_ref: M4
+        stem: 能在短期内明显改变“盐冰川”形态的是（ ）
+        options: ["A. 降雨", "B. 气温", "C. 光照", "D. 植被"]
+        answer: A
+        analysis: |
+          盐（氯化钠）极易溶于水，出露地表的盐冰川遇降雨会溶解、流失，形态短期内明显改变；气温与光照的物理风化作用缓慢，当地植被稀少。故选 A。（解析原文：jinchutou.com）
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "9"
+        type: 单项选择题
+        score: 3
+        material_ref: M5
+        stem: 重庆市大部分地区可常年开展户外乒乓球运动，其有利的气候条件是（ ）
+        options: ["A. 风力微弱", "B. 雨天稀少", "C. 光照充足", "D. 冬暖夏凉"]
+        answer: A
+        analysis: |
+          乒乓球体积小，户外运动易受风干扰，故要求风力微弱；重庆夏季高温，多云雾、光照弱，属于亚热带季风气候、降水较多。故选 A。（解析原文：jinchutou.com，按原卷选项顺序换算）
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "10"
+        type: 单项选择题
+        score: 3
+        material_ref: M5
+        stem: 比赛中阳光对视线产生干扰时，小明最可能是面向（ ）
+        options: ["A. 东南", "B. 东北", "C. 西北", "D. 西南"]
+        answer: D
+        analysis: |
+          4 月 2 日太阳直射北半球，北京时间 15:00 左右太阳位于西南方位，小明面向太阳所在方位即西南，阳光迎面刺眼。故选 D。（解析原文：jinchutou.com，按原卷选项顺序换算）
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "11"
+        type: 单项选择题
+        score: 3
+        material_ref: M6
+        stem: 1906 年伶仃洋西部比东部（ ）
+        options: ["A. 入海径流少", "B. 平均海平面高", "C. 海岸线平直", "D. 浅水区面积大"]
+        answer: D
+        analysis: |
+          1906 年伶仃洋西部有多个口门（蕉门、横门等），入海径流多，泥沙堆积量大，浅水区面积大；两侧平均海平面无明显差异，西侧海岸线较曲折。故选 D。（解析原文：jinchutou.com）
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "12"
+        type: 单项选择题
+        score: 3
+        material_ref: M6
+        stem: 珠江各口门盐度季节变化大，其原因是（ ）
+        options: ["A. 流域气温季节变化大", "B. 海水流速季节变化大", "C. 流域降水季节变化大", "D. 海域面积季节变化大"]
+        answer: C
+        analysis: |
+          珠江流域位于季风气候区，降水季节变化大，河流流量季节变化明显：夏季入海径流量大稀释海水、盐度低，冬季入海径流量小、盐度高。海水流速和海域面积对盐度影响较小。故选 C。（解析原文：jinchutou.com）
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "13"
+        type: 单项选择题
+        score: 3
+        material_ref: M6
+        stem: 与 1906 年相比，2014 年珠江虎门潮差增大主要是因为（ ）
+        options: ["A. 海湾形态改变", "B. 河流径流量减小", "C. 海水温度变化", "D. 河流含沙量减少"]
+        answer: A
+        analysis: |
+          读图可知，与 1906 年相比海湾变得更加狭窄，涨潮时水位上升幅度更大、落潮时下降幅度更大，潮差增大；气候无明显变化，径流量与海水温度不是主因。故选 A。（解析原文：jinchutou.com）
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "14"
+        type: 单项选择题
+        score: 3
+        material_ref: M7
+        stem: 在该国第一次人口红利期间，我国人口自然增长的特点是（ ）
+        options: ["A. 高出生率，高死亡率", "B. 低出生率，低死亡率", "C. 高出生率，低死亡率", "D. 低出生率，高死亡率"]
+        answer: C
+        analysis: |
+          第一次人口红利时期约在 1967 年前后，当时新中国已成立、医疗卫生事业进步使死亡率降低，且尚未实行计划生育政策、出生率高。故选 C。（解析原文：jinchutou.com）
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "15"
+        type: 单项选择题
+        score: 3
+        material_ref: M7
+        stem: 与第一次人口红利期相比，该国第二次人口红利期（ ）
+        options: ["A. 人口数量增长快", "B. 经济增长速度快", "C. 老年人口比重低", "D. 儿童人口比重低"]
+        answer: D
+        analysis: |
+          第二次人口红利期抚养比更低，说明出生率较低、人口数量增长慢、儿童比重低；经济增长速度较第一次更慢；前经历较长低抚养比期，老年人口比重上升。故选 D。（解析原文：jinchutou.com）
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+  - name: 非选择题（必考题）
+    note: 第 16～18 题为必考题，共 47 分（14+16+17），每个试题考生都必须作答。
+    questions:
+      - id: "16"
+        type: 综合题
+        score: 14
+        material: |
+          埃斯皮尼亚苏山脉南端位于巴西高原东南部，为热带草原景观，是该区域重要的水源地和生物多样性保护区。当地居民探索出一套特色农业生产系统。每年 5～10 月，居民到海拔约 1400 米的草原地带放牧，同时采摘野生的永生花制成干花销售；11～4 月，居民回到海拔约 600 米的山麓地带开展种植和养殖等农事活动。2020 年联合国粮农组织将该农业生产系统列入全球重要农业文化遗产系统名录。图 7 为该区域山地农业景观示意图，甲所示区域是水源地的重要组成部分。（原图见试卷，本库无页面图）
+        stem: 阅读图文材料，完成下列要求。
+        sub_questions:
+          - id: "16(1)"
+            type: 简答题
+            score: 6
+            stem: 分析甲所示区域成为水源地的自然条件。
+            answer: |
+              该区域海拔高，雨季降水丰沛，水源丰富；地势周高中低，中部地形平坦，地表水流速度缓慢，利于雨水与地表水的汇集、下渗；植被丰富，利于保水蓄水。
+            analysis: |
+              水源地需储水丰富：甲地海拔高、湿季降水充沛；地形为盆地（周高中低），地表径流慢、利于汇集下渗；草原植被覆盖率高，涵养水源。（解析原文：kimooc.com）
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索多个来源，仅见参考答案与解析，未见含得分点与分值的官方评分细则。
+            verified: true
+
+          - id: "16(2)"
+            type: 简答题
+            score: 4
+            stem: 指出 5—10 月当地居民在山上采摘永生花的有利气候条件。
+            answer: |
+              5～10 月为当地的干季，晴朗天气多；采摘地海拔较高，气候凉爽，因此该时期适应居民开展采摘活动。
+            analysis: |
+              当地为南半球热带草原气候，5～10 月为干季（秋冬季），降水少、晴天多；采摘地海拔约 1400 米，气候凉爽，适宜采摘。（解析原文：kimooc.com）
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索多个来源，仅见参考答案与解析，未见含得分点与分值的官方评分细则。
+            verified: true
+
+          - id: "16(3)"
+            type: 简答题
+            score: 4
+            stem: 居民上山采花期间，山麓耕地休耕。说明休耕对恢复土壤肥力的作用。
+            answer: |
+              休耕期间未翻耕和种植农作物，有利于保存土壤的养分与水分；休耕地生长的自然植被，可用于增加土壤肥力。
+            analysis: |
+              休耕减少作物对养分的消耗，保存土壤水分与养分；自然植被恢复，可增加土壤有机质、改善土壤结构。（解析原文：kimooc.com）
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索多个来源，仅见参考答案与解析，未见含得分点与分值的官方评分细则。
+            verified: true
+
+      - id: "17"
+        type: 综合题
+        score: 16
+        material: |
+          蓝印花布是以蓝草中提取的靛蓝为染料，采用全棉面料通过多道印染工艺制作的手工印花织物，曾在我国民间广泛流行。江苏省南通市地处长江三角洲，被称为“中国蓝印花布之乡”。该地历史上纺织手工业发达，明清时期棉花和蓝草种植广泛，曾经“乡乡都有染布坊，村村都有染布匠”。目前，南通仍有少量传统蓝印花布生产，成为传统土布生产的“活化石”。2006 年，南通蓝印花布印染技艺被列入我国首批非物质文化遗产保护名录。图 8 为南通市地理位置示意图。（原图见试卷，本库无页面图）
+        stem: 阅读图文材料，完成下列要求。
+        sub_questions:
+          - id: "17(1)"
+            type: 简答题
+            score: 6
+            stem: 分析明清时期南通“乡乡都有染布坊”的原料和水源条件。
+            answer: |
+              位于棉产区和棉纺织业发达地区，易于棉布的获得；自然条件优越，区域内适宜广泛种植蓝草，易于染料的获得；降水多，河网密布，水资源充足且分布广泛，能满足染料生产和染布对水的需求。
+            analysis: |
+              原料：南通纺织手工业发达、明清棉花和蓝草种植广泛，棉布与染料易得。水源：地处长江三角洲，降水丰富、河网密布，能满足印染耗水需求。（解析原文：kimooc.com）
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索多个来源，仅见参考答案与解析，未见含得分点与分值的官方评分细则。
+            verified: true
+
+          - id: "17(2)"
+            type: 简答题
+            score: 6
+            stem: 当前南通传统蓝印花布的订单主要来自日本、韩国及部分东南亚国家。分析南通传统蓝印花布在这些国家至今仍具有市场的原因。
+            answer: |
+              南通传统蓝印花布历史悠久、质量优良、知名度高；日本、韩国及东南亚距离中国较近，深受中国传统文化影响；当前部分人群对具有中国传统文化元素的产品仍具有较高认可度。
+            analysis: |
+              产品历史悠久、品质优良、知名度高，列入首批非遗名录；日韩及东南亚距离近、华人华侨多、深受中国传统文化影响，对传统文化元素产品认可度高。（解析原文：kimooc.com）
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索多个来源，仅见参考答案与解析，未见含得分点与分值的官方评分细则。
+            verified: true
+
+          - id: "17(3)"
+            type: 简答题
+            score: 4
+            stem: 有人认为，采用现代工艺技术生产蓝印花布有利于南通传统蓝印花布印染技艺的保护与传承。你是否赞同，请表明态度并说明理由。
+            answer: |
+              赞同。采用现代工艺技术生产蓝印花布，劳动生产率高，有利于降低产品价格，扩大消费市场和影响力，获取较为充足的资金，为南通传统蓝印花布印染技艺的保护与传承提供资金保障。
+              不赞同。采用现代工艺技术生产蓝印花布，因劳动生产率高、产品价格低廉，会挤占传统蓝印花布市场；导致传统手工艺人失业、传统技艺失传，不利于传统技艺的保护与传承。
+            analysis: |
+              开放性试题，两种态度均可。赞同侧重提高效率、扩大市场与资金保障；不赞同侧重挤占传统市场、技艺失传。（解析原文：kimooc.com）
+            answer_note: 开放性试题，所录为来源提供的两种参考答案，非唯一答案。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 开放性试题，已检索多个来源，未见含得分点与分值的官方评分细则。
+            verified: true
+
+      - id: "18"
+        type: 综合题
+        score: 17
+        material: |
+          荣玛乡地处藏北高原腹地，平均海拔 5000 米，多大风天气。地表多碎石和沙尘，土壤贫瘠，牧草低矮、稀疏。当地居民以放牧为主，由于自然环境严酷，部分居民生活贫困。“十三五”期间，该地开展易地扶贫搬迁工作。牧民们迁移到拉萨市附近的河谷农区，通过在移民安置地发展牦奶牛养殖业等产业，实现了脱贫。
+        stem: 阅读文字材料，完成下列要求。
+        sub_questions:
+          - id: "18(1)"
+            type: 简答题
+            score: 6
+            stem: 分析荣玛乡多大风天气对牧草生长的危害。
+            answer: |
+              大风天气加速牧草蒸腾和土壤蒸发，导致牧草变干枯萎；风力大，破坏力强，会损伤牧草，吹蚀土壤，造成土壤肥力下降，不利于牧草生长；大风搬运能力强，搬移大量的碎石和沙尘，在风力减弱时沉积下来，掩埋低矮稀疏的牧草，导致草原退化。
+            analysis: |
+              大风加快蒸腾蒸发使牧草干枯；风力破坏牧草、吹蚀土壤使肥力下降；搬运碎石沙尘沉积掩埋低矮牧草，导致草原退化。（解析原文：kimooc.com）
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索多个来源，仅见参考答案与解析，未见含得分点与分值的官方评分细则。
+            verified: true
+
+          - id: "18(2)"
+            type: 简答题
+            score: 7
+            stem: 分析移民在安置地发展牦奶牛养殖业的有利条件。
+            answer: |
+              河谷地区，热量高，水源充足；农区为奶牛养殖提供饲料；靠近城市，交通便利，市场广阔。
+            analysis: |
+              安置地为拉萨市附近河谷农区：海拔较低、热量条件好、水源充足；农区可提供饲料；靠近城市，交通便利、市场广阔。（解析原文：kimooc.com）
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索多个来源，仅见参考答案与解析，未见含得分点与分值的官方评分细则。
+            verified: true
+
+          - id: "18(3)"
+            type: 简答题
+            score: 4
+            stem: 为当地移民提出一条持续增收的建议，并说明理由。
+            answer: |
+              积极发展奶制品的相关产品的生产；奶源充足，品质好，发展奶制品，延长产业链，增加附加值，促进经济收入增加。
+            analysis: |
+              开放性试题，示例为发展奶制品加工：当地奶源充足、品质好，延长产业链可提高附加值、增加收入。（解析原文：kimooc.com）
+            answer_note: 开放性试题，所录为来源提供的参考示例，非唯一答案。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 开放性试题，已检索多个来源，未见含得分点与分值的官方评分细则。
+            verified: true
+
+  - name: 非选择题（选考题）
+    note: 共 8 分。请考生从 2 道地理题中任选一题作答。如果多做，则按所做的第一题计分。
+    questions:
+      - id: "19"
+        type: 选考题
+        score: 8
+        material: |
+          A.[选修 3：旅游地理] 毛里求斯西南部海岸因拥有神奇的海底“瀑布”而知名。该景观是海底的沙和淤泥不断向海底深沟跌落而成，形似巨型“瀑布”。有游客乘坐观光直升机观赏该景观，并拍摄了照片（如图）。
+          B.[选修 6：环境保护] 地处长江下游的某湖泊，因湖水较浅、湖底淤泥较多而影响水质。当湖上来往的船只较多或风浪较大时，水体受到强烈扰动，大量湖底淤泥悬浮于水体之中，导致水质短时快速下降。有人提出通过对湖底清淤和湖口疏浚的方式来改善该湖水质。
+        stem: 请指出游客乘坐观光直升机观赏该景观的优缺点。（A 题）/ 分析湖底清淤和湖口疏浚对改善该湖水质的作用。（B 题）
+        analysis: |
+          A 题：乘直升机鸟瞰可观看全景、视野广、观赏角度多、体验丰富；但费用高、受天气影响大。
+          B 题：湖底清淤减少水体悬浮物来源、增加湖泊容量、降低污染物浓度；湖口疏浚加快水流速度、增强水体交换能力、提高自净能力。（解析原文：kimooc.com）
+        answer: |
+          A.[选修 3：旅游地理] 优点：从空中观赏，视野广；观赏角度多，体验丰富。缺点：费用高；受天气影响大。
+          B.[选修 6：环境保护] 湖底清淤，可以减少水体悬浮物来源，可以增加湖泊容量，湖泊蓄水量增加，降低污染物浓度；湖口疏浚，利于加快湖泊水流速度，增强水体交换能力，提高湖泊自净能力。
+        answer_note: 二选一作答，此处并列给出 A、B 两题参考答案。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_found
+        rubric_note: 已检索多个来源，仅见参考答案与解析，未见含得分点与分值的官方评分细则。
+        verified: true

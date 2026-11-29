@@ -1,0 +1,439 @@
+meta:
+  year: 2025
+  paper: 四川卷
+  region: 四川
+  subject: 地理
+  exam_type: 新高考
+  total_score: 100
+  source:
+    name: 锦宏教育 PDF（四川省 2025 年普通高中学业水平选择性考试 地理）
+    url: https://www.jhgk.cn/upload/file/20250717/1752738093192036581.pdf
+    accessed: 2026-11-29
+  completeness: full
+  notes: |
+    2025 年四川省普通高中学业水平选择性考试地理卷（语数英为全国二卷，地理为四川卷自主命题）。
+    选择题 16 题×3 分=48 分，非选择题 17（14 分）、18（16 分）、19（22 分）共 52 分，满分 100 分。
+    题干与题号以 jhgk.cn 原卷 PDF 为准，高考直通车网页版逐题核对一致。
+    参考答案与逐点分值来自高考直通车「官方答案」，并经百度文库、21世纪教育网复核；为网络整理版、非四川省教育考试院原件。
+    注：jhgk.cn 原卷 PDF 第 19 题题号后标注「（15 分）」，与小问分值之和 22 分及另两个来源不符，本库按 22 分收录并记入 discrepancies。
+    原始文件与页面图见 papers/2025/四川卷/。
+
+verification:
+  method: dual_domain
+  status: verified
+  checked_at: 2026-11-29
+  rule: 两个不同注册域名来源的同名试卷，题干、题号、选项与分值逐题一致，即判定试卷真实；答案另行多源比对。
+  sources:
+    - domain: jhgk.cn
+      title: 四川省 2025 年普通高中学业水平选择性考试 地理
+      url: https://www.jhgk.cn/upload/file/20250717/1752738093192036581.pdf
+      format: PDF 文字版
+      used_for: 题干、题号、选项、分值、图
+    - domain: gaokaozhitongche.com
+      title: 2025四川高考（新高考Ⅱ卷）地理真题及参考答案
+      url: https://app.gaokaozhitongche.com/newsexam/pc/yw0yPR7g
+      format: 网页文字版（含答案与逐点分值）
+      used_for: 题干复核、参考答案、评分参考
+    - domain: baidu.com
+      title: 2025年四川省普通高中学业水平选择性考试 地理（含答案详解）
+      url: https://wenku.baidu.com/view/bce0546a72fe910ef12d2af90242a8956aecaa20.html
+      format: 网页文字版
+      used_for: 答案与分值复核
+    - domain: 21cnjy.com
+      title: (网络参考版)四川省2025年高考真题地理试卷(含答案)
+      url: https://zy.21cnjy.com/23469752
+      format: 网页文字版
+      used_for: 答案复核
+  question_text: 逐题一致（jhgk.cn 原卷 PDF、高考直通车网页版、百度文库）
+  answer_key: 1 B、2 B、3 D、4 C、5 C、6 A、7 C、8 B、9 A、10 D、11 C、12 A、13 A、14 C、15 B、16 D
+  discrepancies: |
+    jhgk.cn 原卷 PDF 将第 19 题标为「（15 分）」，而高考直通车「官方答案」与百度文库版均标 22 分，且该题四个小问分值 6+4+8+4=22 分，故判定 PDF 标注有误，本库采用 22 分。
+    高考直通车第 19(1) 题答案「日：潮汐（水）涨落」未单独标注分值，第 19(2) 题标注 4 分却列出三个 2 分给分点；本库如实保留原文，不擅自补正。
+  rubric_note: |
+    未检索到四川省教育考试院官方评分细则原件。
+    高考直通车「官方答案」逐点列出分值（如「偏西风(2分)」），百度文库版同样逐点给分，按二手来源规则标 rubric_status: found，
+    rubric_source 注明二手；非省考试院原件。第 19 题个别给分点分值标注有错位，已如实保留并在 discrepancies 说明。
+
+sections:
+  - name: 单项选择题
+    note: 本题共 16 小题，每小题 3 分，共 48 分。在每小题给出的四个选项中，只有一项是最符合题目要求的。
+    materials:
+      M1: |
+        发展较成熟、规模和结构相对稳定的大都市区，空间上通常表现出较明显的圈层结构。图 1 示意 1960～2010 年某大都市区核心圈层（距老城中心 5 千米范围内）的人口密度变化。据此完成 1～2 题。
+      M2: |
+        信息传输、软件与信息技术服务业属于数字经济核心产业。2000～2020 年，杭州市的数字经济企业由 0.27 万个增长至 14.24 万个，是长三角数字经济增长极之一。数字经济企业核心集聚区 2011 年前为西湖区，2011～2015 年为西湖区、滨江区，2015 年后为滨江区、西湖区和余杭区。图 2 为 2014～2020 年杭州市服务业产值构成。据此完成 3～4 题。
+      M3: |
+        大遗址是占地广、级别高、影响力强的文化遗址。大遗址区包含大遗址及其联系密切的周边环境。大遗址区中，农业商品化片区生产的农产品主要服务于大遗址区旅游。图 3 示意关中地区甲、乙大遗址区的空间功能分区。据此完成 5～7 题。
+      M4: |
+        中吉乌铁路东起我国新疆喀什，途经吉尔吉斯斯坦，西至乌兹别克斯坦安集延。该铁路建成后，将成为我国经中亚联系波斯湾、地中海地区便捷的陆上通道。图 4 示意中吉乌铁路选线方案。据此完成 8～10 题。
+      M5: |
+        图 5 为非洲南部某地遥感影像。影像所在地为 25°S，年降水量约 650 毫米。影像中河流正值枯水期，河流以西为克鲁格国家公园。公园南北长达数百千米，野生动物可自由迁徙。据此完成 11～13 题。
+      M6: |
+        青藏高原黄河源区季节性冻土和多年冻土分布广泛，多年冻土由季节性融化的活动层和多年冻结的永冻层组成。随着气候变暖，黄河源区冻土退化。1987～2017 年，黄河源区某地的河道迁移率（单位时间河道迁移距离）在季节性冻土区降低、多年冻土区增加。图 6 为该地季节性冻土区、多年冻土区 1987 年和 2017 年土壤含冰量、河流流量年内变化。据此完成 14～16 题。
+    questions:
+      - id: "1"
+        type: 单项选择题
+        score: 3
+        material_ref: M1
+        stem: 该大都市区核心圈层人口
+        options: ["A. 持续向外扩散", "B. 先扩散再集聚", "C. 先集聚再扩散", "D. 持续向内集聚"]
+        answer: B
+        figures:
+          - id: "图1"
+            image: papers/2025/四川卷/pages/page-1.png
+            note: 某大都市区核心圈层人口密度变化图，见该页
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "2"
+        type: 单项选择题
+        score: 3
+        material_ref: M1
+        stem: 该大都市区最可能位于
+        options: ["A. 亚洲南部", "B. 欧洲西部", "C. 美洲中部", "D. 非洲东部"]
+        answer: B
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "3"
+        type: 单项选择题
+        score: 3
+        material_ref: M2
+        stem: 2014～2020 年，随着数字经济的发展，杭州市服务业中
+        options:
+          - "A. 房地产业产值减少"
+          - "B. 科学研究、技术服务业产值减少"
+          - "C. 金融业产值占比降低"
+          - "D. 其他服务业产值占比降低"
+        answer: D
+        figures:
+          - id: "图2"
+            image: papers/2025/四川卷/pages/page-2.png
+            note: 2014～2020 年杭州市服务业产值构成图，见该页
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "4"
+        type: 单项选择题
+        score: 3
+        material_ref: M2
+        stem: 2000～2020 年，杭州市数字经济 ①人才净流出 ②企业核心集聚区不断收缩 ③人才净流入 ④企业核心集聚区不断扩张
+        options: ["A. ①②", "B. ②③", "C. ③④", "D. ①④"]
+        answer: C
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "5"
+        type: 单项选择题
+        score: 3
+        material_ref: M3
+        stem: 图中大遗址的主要功能是提供 ①农副产品 ②工业产品 ③游憩产品 ④精神财富
+        options: ["A. ①②", "B. ②③", "C. ③④", "D. ①④"]
+        answer: C
+        figures:
+          - id: "图3"
+            image: papers/2025/四川卷/pages/page-2.png
+            note: 关中地区甲、乙大遗址区空间功能分区图，见该页
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "6"
+        type: 单项选择题
+        score: 3
+        material_ref: M3
+        stem: 甲、乙大遗址区功能分区布局的差异反映出 ①甲大遗址区的地形较乙平坦 ②甲大遗址的旅游带动力较乙大 ③乙大遗址区的地形较甲平坦 ④乙大遗址的旅游带动力较甲大
+        options: ["A. ①②", "B. ②③", "C. ③④", "D. ①④"]
+        answer: A
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "7"
+        type: 单项选择题
+        score: 3
+        material_ref: M3
+        stem: 为更好保护甲中面积较大的大遗址，未来可采取的措施是
+        options:
+          - "A. 南侧发展仓储物流"
+          - "B. 北侧扩张工贸服务"
+          - "C. 东侧控制旅游用地"
+          - "D. 西侧建设住宅小区"
+        answer: C
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "8"
+        type: 单项选择题
+        score: 3
+        material_ref: M4
+        stem: 该铁路选线最终确定为综合方案，优先考虑的因素是 ①铁路线路长度 ②途经城镇数量 ③衔接规划铁路 ④地质构造条件
+        options: ["A. ①②", "B. ②③", "C. ③④", "D. ①④"]
+        answer: B
+        figures:
+          - id: "图4"
+            image: papers/2025/四川卷/pages/page-3.png
+            note: 中吉乌铁路选线方案图，见该页
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "9"
+        type: 单项选择题
+        score: 3
+        material_ref: M4
+        stem: 我国通过该铁路向吉、乌两国出口的主要商品最可能是
+        options: ["A. 工业制成品", "B. 棉花", "C. 金属矿产品", "D. 牛羊肉"]
+        answer: A
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "10"
+        type: 单项选择题
+        score: 3
+        material_ref: M4
+        stem: 该铁路建成后，对我国能源安全保障的作用体现在
+        options:
+          - "A. 降低化石能源消费量占比"
+          - "B. 降低海运中东石油运价"
+          - "C. 促进能源生产结构多元化"
+          - "D. 开辟新的能源进口通道"
+        answer: D
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "11"
+        type: 单项选择题
+        score: 3
+        material_ref: M5
+        stem: 影像所在地的自然地带是
+        options:
+          - "A. 热带雨林带"
+          - "B. 亚热带常绿硬叶林带"
+          - "C. 热带草原带"
+          - "D. 亚热带常绿阔叶林带"
+        answer: C
+        figures:
+          - id: "图5"
+            image: papers/2025/四川卷/pages/page-4.png
+            note: 非洲南部某地遥感影像图，见该页
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "12"
+        type: 单项选择题
+        score: 3
+        material_ref: M5
+        stem: 结合局部放大图中的树影方向，推测该影像可能拍摄于当地时间
+        options:
+          - "A. 5 月 25 日上午"
+          - "B. 5 月 25 日下午"
+          - "C. 11 月 25 日上午"
+          - "D. 11 月 25 日下午"
+        answer: A
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "13"
+        type: 单项选择题
+        score: 3
+        material_ref: M5
+        stem: 影像所在地能看到更多野生动物的时段是
+        options: ["A. 2～3 月", "B. 4～5 月", "C. 6～7 月", "D. 8～9 月"]
+        answer: A
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "14"
+        type: 单项选择题
+        score: 3
+        material_ref: M6
+        stem: 与 1987 年相比，2017 年该地
+        options:
+          - "A. 季节性冻土区土壤含冰量全年均减小"
+          - "B. 季节性冻土区土壤含冰量降幅在丰水期更大"
+          - "C. 多年冻土区土壤含冰量降幅在枯水期更大"
+          - "D. 多年冻土区活动层冻结的时间提前"
+        answer: C
+        figures:
+          - id: "图6"
+            image: papers/2025/四川卷/pages/page-5.png
+            note: 1987 年与 2017 年土壤含冰量、河流流量年内变化图，见该页
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "15"
+        type: 单项选择题
+        score: 3
+        material_ref: M6
+        stem: 该地多年冻土区河道迁移率增加的主要原因是
+        options:
+          - "A. 河流含沙量下降"
+          - "B. 河岸抗蚀能力减弱"
+          - "C. 河床高度降低"
+          - "D. 流量季节变化减小"
+        answer: B
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "16"
+        type: 单项选择题
+        score: 3
+        material_ref: M6
+        stem: 该地冻土区河道迁移率变化导致
+        options:
+          - "A. 季节性冻土区河流流量减小"
+          - "B. 季节性冻土区河流裁弯取直频率增大"
+          - "C. 多年冻土区河流流量增加"
+          - "D. 多年冻土区河流裁弯取直频率增大"
+        answer: D
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+  - name: 非选择题
+    note: 本题共 3 小题，共 52 分。
+    questions:
+      - id: "17"
+        type: 综合题
+        score: 14
+        material: |
+          内蒙古东部牧区地处农牧交错带。近年来，当地出现“牲畜跨区转场越冬”现象：10 月中旬至 11 月中旬，牧民将牲畜运输到数百千米外的大兴安岭以东农区，利用农田秸秆和杂草越冬，次年 2 月末至 3 月中旬返回。表 1 为 2018 年内蒙古东部牧区不同越冬方式比较（当地越冬：内蒙古兴安盟科右前旗，成本 240~340 元/羊单位；跨区转场越冬：吉林白城市镇赉县，成本 151~167 元/羊单位）。
+        stem: 阅读材料，完成下列问题。
+        sub_questions:
+          - id: "17(1)"
+            type: 简答题
+            score: 8
+            stem: 从气候角度，说明该区域出现“牲畜跨区转场越冬”现象的原因。
+            answer: 地处农牧过渡地带。大兴安岭以西，温带大陆性气候，冬季寒冷，牧草不足，降水变率大。干旱年份夏季产草少，冬季储草不足。大兴安岭以东，冬季温和湿润，农田闲置，秸秆和余草充足。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 该小问官方答案未逐点标注分值，按规则不标 found。
+            verified: true
+          - id: "17(2)"
+            type: 简答题
+            score: 6
+            stem: 指出“牲畜跨区转场越冬”对农区的有利影响。
+            answer: 提高农田利用率。充分利用秸秆和余草，增加收入。粪便补充土壤肥力，改善农田生态。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 该小问官方答案未逐点标注分值，按规则不标 found。
+            verified: true
+
+      - id: "18"
+        type: 综合题
+        score: 16
+        material: |
+          10 月为我国台湾岛东部沿海地区水稻抽穗开花期。2007 年 10 月 6 日 15 时 30 分，台风“罗莎”登陆台湾岛，七级风圈半径约 430 千米。6 日 14 时，中央山以东的东部沿海局地气温升至 36℃以上，湿度下降；16 时，气温升至 39℃；18 时，仍高达 35℃。同期，台湾岛西部沿海大部分地区气温稳定在 24～26℃。图 7 示意台湾岛地形和该台风的移动路径。
+        stem: 阅读图文材料，完成下列问题。
+        figures:
+          - id: "图7"
+            image: papers/2025/四川卷/pages/page-5.png
+            note: 台湾岛地形和台风“罗莎”移动路径图，见该页
+        sub_questions:
+          - id: "18(1)"
+            type: 简答题
+            score: 4
+            stem: 估算台东距 2007 年 10 月 6 日 16 时台风中心的距离，并判断台东的风向。
+            answer: 175-215 千米。偏西风（西北风、西南风、西风）。
+            rubric: |
+              （1）175-215千米（2分）。偏西风（西北风、西南风、西风）(2分)。
+            rubric_source: 二手：高考直通车《2025四川高考（新高考Ⅱ卷）地理真题及参考答案》官方答案
+            rubric_status: found
+            verified: true
+          - id: "18(2)"
+            type: 简答题
+            score: 8
+            stem: 从地形角度，分析此次台风造成台湾岛东部沿海地区高温低湿现象的成因。
+            answer: 台风西侧气流翻越中央山后（背风坡、地形抬升），水汽减少（气团干）；气流向东部沿海地区下沉，增温（快）或气温升高；气温升高后，湿度下降。
+            rubric: |
+              (2) 台风西侧气流翻越中央山后（背风坡、地形抬升），水汽减少（气团干）(2分)。气流向东部沿海地区下沉(2分)，增温(快)或气温升高(2分)。气温升高后，湿度下降(2分)。
+            rubric_source: 二手：高考直通车《2025四川高考（新高考Ⅱ卷）地理真题及参考答案》官方答案
+            rubric_status: found
+            verified: true
+          - id: "18(3)"
+            type: 简答题
+            score: 4
+            stem: 说明此次台风对台湾岛东部沿海地区水稻产量的影响及原因。
+            answer: 减产；水稻倒伏（折断、摧毁、破坏）/水稻（部分）脱水枯萎。
+            rubric: |
+              (3) 减产（2分）；水稻倒伏（折断、推毁、破坏）/水稻（部分）脱水枯萎（2分）。
+            rubric_source: 二手：高考直通车《2025四川高考（新高考Ⅱ卷）地理真题及参考答案》官方答案
+            rubric_status: found
+            verified: true
+
+      - id: "19"
+        type: 综合题
+        score: 22
+        material: |
+          澜沧江发源于我国青藏高原，出境后称湄公河。湄公河是东南亚最长的河流，流经柬埔寨和越南所在的三角洲后注入南海。湄公河河口附近地区地势低平，河湖众多，盛产水稻、热带水果等，人口稠密。经过 19 世纪末以来的大规模开发，人工河渠发达、农田成倍增长，海岸、河堤侵蚀严重。图 8 示意湄公河河口附近地区水系，图 9 示意 1998～2008 年乙地河床的侵蚀、堆积状况。
+        stem: 阅读图文材料，完成下列问题。
+        figures:
+          - id: "图8"
+            image: papers/2025/四川卷/pages/page-6.png
+            note: 湄公河河口附近地区水系图，见该页
+          - id: "图9"
+            image: papers/2025/四川卷/pages/page-6.png
+            note: 1998～2008 年乙地河床侵蚀、堆积状况图，见该页
+        sub_questions:
+          - id: "19(1)"
+            type: 简答题
+            score: 6
+            stem: 指出影响湄公河河口年、月、日等泥沙沉积周期的主要因素。
+            answer: 年：冬夏季风交替（降水季节变化）；月：大小潮变化（朔望潮变化）；日：潮汐（水）涨落。
+            rubric: |
+              （1）年：冬夏季风交替（降水季节变化）(洪水期、枯水期变化/径流量量季节变化)(2分)
+              月：大小潮变化（朔望潮变化）(2分)
+              日：潮汐（水）涨落
+              （注：原文“日”一项未标注分值，此处如实保留。）
+            rubric_source: 二手：高考直通车《2025四川高考（新高考Ⅱ卷）地理真题及参考答案》官方答案
+            rubric_status: found
+            verified: true
+          - id: "19(2)"
+            type: 简答题
+            score: 4
+            stem: 说明 1998～2008 年乙地泥沙沉积厚度从河床到最高洪水位之间的差异。
+            answer: 凹岸侧河床多侵蚀，沉积厚度小；凸岸侧河床多沉积，沉积增厚；稻田、河间地沉积薄层泥沙（最高洪水位沉积薄，河床沉积物最厚）。
+            rubric: |
+              (2) 凹岸侧河床多侵蚀。沉积厚度小（沉积少）(2分）凸岸侧河床多沉积，沉积增厚(2分)
+              稻田、河间地沉积薄层泥沙（最高洪水位沉积薄）(河床沉积物最厚)(2分)从东西南北方向作答不给分。观点矛盾只看第一个。
+              （注：原文标注 4 分却列出三个 2 分给分点，此处如实保留。）
+            rubric_source: 二手：高考直通车《2025四川高考（新高考Ⅱ卷）地理真题及参考答案》官方答案
+            rubric_status: found
+            verified: true
+          - id: "19(3)"
+            type: 简答题
+            score: 8
+            stem: 分析极端旱涝对该三角洲泥沙沉积的影响。
+            answer: 极端干旱：来沙量减少，河流沉积作用减弱，沉积面积减小，海岸侵蚀增强，泥沙粒径减小。极端洪涝：河道来沙量增多，稻田、河口沉积作用增强，沉积面积扩大，泥沙粒径增大。
+            rubric: |
+              (3) 极端干旱。（当流量减小）：来沙量减少。河流沉积作用减弱，沉积面积减小，海岸侵蚀增强。泥沙径减小；（以上任意答出一点给2分，总分不超过4分）
+              极端洪涝。河道来沙量增多。稻田、河口沉积作用增强，沉积面积扩大，泥沙粒径增大。（任意答出一点给2分，总分不超过4分）
+            rubric_source: 二手：高考直通车《2025四川高考（新高考Ⅱ卷）地理真题及参考答案》官方答案
+            rubric_status: found
+            verified: true
+          - id: "19(4)"
+            type: 简答题
+            score: 4
+            stem: 若从甲地向丙地开挖出海运河，推测该运河内沉积泥沙的来源。
+            answer: 上游河流；区域湖泊；当地地表侵蚀；海洋波浪、潮汐。
+            rubric: |
+              (4) 上游河流；区域湖泊；当地地表侵蚀；海洋波浪、潮汐。（任意答出一点给2分，总分不超过4分）
+            rubric_source: 二手：高考直通车《2025四川高考（新高考Ⅱ卷）地理真题及参考答案》官方答案
+            rubric_status: found
+            verified: true

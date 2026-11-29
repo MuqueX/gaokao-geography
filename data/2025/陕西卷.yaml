@@ -1,0 +1,349 @@
+meta:
+  year: 2025
+  paper: 陕西卷
+  region: 陕西
+  province: [陕西, 山西, 宁夏, 青海]
+  subject: 地理
+  exam_type: 新高考
+  source:
+    name: 985考试网（2025年陕西普通高中学业水平选择性考试地理试题及答案）
+    url: http://www.985ks.com/show/191895.html
+    accessed: 2026-11-29
+  completeness: full
+  notes: |
+    陕西省2025年第五批新高考，地理为陕晋青宁四省共用卷（本库按陕西卷单列）。选择题15题×3分=45分，非选择题16～19题共55分，满分100分，考试时间75分钟。
+    题干、选项与综合题材料取自985考试网，并与教习网原卷版逐题核对一致；我爱高考网提供试卷下载入口作为第三方佐证。
+    综合题各小问分值未在所获来源中载明，故 score 留空；不以推测分值填充。
+    参考答案为网络整理版，非陕西省考试院原件；未检索到官方评分细则，综合题一律 not_found。
+
+verification:
+  method: dual_domain
+  status: verified
+  checked_at: 2026-11-29
+  rule: 两个不同注册域名来源的同名试卷，题干、题号、选项与分值逐题一致，即判定试卷真实；答案另行多源比对。
+  sources:
+    - domain: 985ks.com
+      title: 2025年陕西普通高中学业水平选择性考试地理试题及答案
+      url: http://www.985ks.com/show/191895.html
+      format: 网页文字版（原卷+答案）
+      used_for: 题干、题号、选项、材料、参考答案
+    - domain: 51jiaoxi.com
+      title: 2025年6月陕西普通高中学业水平选择性考试地理试题[原卷]附答案
+      url: https://www.51jiaoxi.com/doc-17186805.html
+      format: 网页文字版（原卷+答案）
+      used_for: 题干、题号、选项逐题核对
+    - domain: woaigaokao.com
+      title: 2025年陕西、山西、宁夏、青海高考地理真题：试卷及答案
+      url: https://www.woaigaokao.com/dili/1097.html
+      format: 网页文字版+网盘下载入口
+      used_for: 试卷存在性与共用省份佐证
+  question_text: 逐题一致（第1～3题保山咖啡、第4～5题硅材料、第16～19题综合题材料在985ks与51jiaoxi完全相同）
+  answer_key: 1.C 2.B 3.D 4.B 5.A 6.C 7.A 8.C 9.B 10.B 11.D 12.C 13.D 14.A 15.A
+  discrepancies: 无。985ks 与 51jiaoxi 的答案键逐题一致。
+  rubric_note: |
+    已检索985考试网、教习网、我爱高考网、渭南教育网等来源，未找到 2025 陕西（陕晋青宁）卷地理的官方评分细则原文（含得分点与分值）。
+    渭南教育网第19题试题分析给出的是参考答案与解析，不是评分细则。故 16～19 题一律 not_found。
+
+sections:
+  - name: 选择题
+    note: 本题共15小题，每小题3分，共45分。在每小题给出的四个选项中，只有一项是符合题目要求的。
+    materials:
+      M1: |
+        云南保山咖啡种植历史久、产量大，然而价格低，主要向市场供应咖啡豆。近年来，当地通过培育和引种、建立精品咖啡工业园、文旅融合销售等措施，保山咖啡实现了由“论吨卖”到“论杯卖”的转变，成为云南的新名片。完成下面小题。
+      M2: |
+        硅材料是半导体产业的关键原料。近年来，我国硅材料产业在国际分工中的地位日益提升。下图示意2001年和2019年不同地区间硅材料主要贸易网络结构（节点大小反映地区在贸易分工中的地位高低，线条粗细反映地区间贸易联系强弱）。完成下面小题。
+      M3: |
+        历史上，太湖流域是长江三角洲地区的核心区，有众多不同等级的城镇，因货物中转所需，核心区的边缘发展出门户城市，下图示意长江三角洲地区，下表为长江三角洲地区部分城镇的演化过程。完成下面小题。
+        表中核心区Ⅰ级／Ⅱ级／Ⅲ级城镇与门户城市随时期（明朝以前、明清时期、近代、1990年以来）演变，门户城市由扬州、镇江、上海演变为上海（上海港）、宁波、舟山（洋山港）。
+      M4: |
+        华北平原某村的农田曾被分成大大小小100多块，最小的地块不到0.3亩（编者注：1亩≈666.67m²）。近年来，部分田间小路（供行人、小型农机具等通行的土质路面）经过整治成为农田，“小田”变“大田”，实现了规模化连片种植。完成下面小题。
+      M5: |
+        阿尔卑斯山脉的勒奇山谷曾经历一次极端天气过程（如表所示）。图示意10日勒奇山谷气流路径。完成下面小题。
+        表中：10月8～9日气团源于斯堪的纳维亚半岛，温度低，持续性降雪；10月10日气团源于大西洋，水汽充足，暴雨。
+      M6: |
+        大科伯克沙地是北极圈内典型的风沙活动区。近1万年来，随着气候变暖，该沙地面积由约650km²波动萎缩至62km²。下图示意大科伯克沙地及周边区域。甲地发育有新月形沙丘。据此完成下面小题。
+    questions:
+      - id: "1"
+        type: 单项选择题
+        score: 3
+        material_ref: M1
+        stem: 保山咖啡品质提升的关键措施是（ ）
+        options: ["A. 提高农户技能", "B. 减少化肥施用", "C. 更新改良品种", "D. 改善土壤环境"]
+        answer: C
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "2"
+        type: 单项选择题
+        score: 3
+        material_ref: M1
+        stem: 当地建立精品咖啡工业园，可能聚集的产业有（ ）①仓储物流 ②文化旅游 ③精深加工 ④金融服务
+        options: ["A. ①②", "B. ①③", "C. ②④", "D. ③④"]
+        answer: B
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "3"
+        type: 单项选择题
+        score: 3
+        material_ref: M1
+        stem: 保山咖啡实现由“论吨卖”到“论杯卖”的转变主要是因为（ ）
+        options: ["A. 种植方式改进", "B. 市场需求增加", "C. 营销模式多样", "D. 品牌价值提升"]
+        answer: D
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "4"
+        type: 单项选择题
+        score: 3
+        material_ref: M2
+        stem: 与2001年相比，2019年地区间硅材料贸易联系增强的是（ ）
+        options: ["A. 北美—南美", "B. 东亚—南欧", "C. 北美—中欧", "D. 东亚—南亚"]
+        answer: B
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "5"
+        type: 单项选择题
+        score: 3
+        material_ref: M2
+        stem: 提升我国硅材料贸易安全的重要措施有（ ）①加快技术创新 ②拓宽国际合作 ③加强就业培训 ④扩大生产规模
+        options: ["A. ①②", "B. ①③", "C. ②④", "D. ③④"]
+        answer: A
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "6"
+        type: 单项选择题
+        score: 3
+        material_ref: M3
+        stem: 历史上苏州为太湖流域的核心城市，近代其城市等级发生变化，主要由于（ ）
+        options: ["A. 主导产业转移", "B. 内陆市场弱化", "C. 交通条件变化", "D. 政策支持减弱"]
+        answer: C
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "7"
+        type: 单项选择题
+        score: 3
+        material_ref: M3
+        stem: 长江三角洲门户城市演化的关键驱动力是（ ）
+        options: ["A. 商品贸易需要", "B. 科技创新推动", "C. 港口条件改善", "D. 城市等级提升"]
+        answer: A
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "8"
+        type: 单项选择题
+        score: 3
+        material_ref: M3
+        stem: 上海从门户城市发展为核心城市，受其辐射影响，周边城市（ ）
+        options: ["A. 空间布局趋于均衡", "B. 产业集群效应减弱", "C. 地域分工协作增强", "D. 国际竞争地位下降"]
+        answer: C
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "9"
+        type: 单项选择题
+        score: 3
+        material_ref: M4
+        stem: 与农田相比，田间小路表层土壤（ ）
+        options: ["A. 透水性强", "B. 蒸发量小", "C. 颜色较深", "D. 矿物质少"]
+        answer: B
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "10"
+        type: 单项选择题
+        score: 3
+        material_ref: M4
+        stem: 将田间小路整治为农田的有效措施有（ ）①施用有机肥料 ②增加黏粒含量 ③机械深耕深翻 ④灌水淋洗盐分
+        options: ["A. ①②", "B. ①③", "C. ②④", "D. ③④"]
+        answer: B
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "11"
+        type: 单项选择题
+        score: 3
+        material_ref: M5
+        stem: 8～9日，勒奇山谷出现持续低温，主要原因是（ ）
+        options: ["A. 坡面积雪反射率高", "B. 云量大云层厚", "C. 谷底积雪消融吸热", "D. 强冷空气影响"]
+        answer: D
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "12"
+        type: 单项选择题
+        score: 3
+        material_ref: M5
+        stem: 10日，勒奇山谷中甲、乙、丙三处降水量大小关系是（ ）
+        options: ["A. 甲>乙>丙", "B. 甲>丙>乙", "C. 乙>甲>丙", "D. 丙>乙>甲"]
+        answer: C
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "13"
+        type: 单项选择题
+        score: 3
+        material_ref: M6
+        stem: 根据甲地沙丘形态，推测当地的主导风向是（ ）
+        options: ["A. 偏东风", "B. 偏西风", "C. 偏南风", "D. 偏北风"]
+        answer: D
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "14"
+        type: 单项选择题
+        score: 3
+        material_ref: M6
+        stem: 大科伯克沙地的沙源主要是（ ）
+        options: ["A. 现代风沙沉积物", "B. 附近湖泊沉积物", "C. 基岩风化残积物", "D. 早期河流沉积物"]
+        answer: A
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "15"
+        type: 单项选择题
+        score: 3
+        material_ref: M6
+        stem: 造成大科伯克沙地萎缩的直接原因是（ ）
+        options: ["A. 风力侵蚀减弱", "B. 针叶林扩张", "C. 河流侵蚀加强", "D. 降水量增多"]
+        answer: A
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+  - name: 非选择题
+    note: 本题共4小题，共55分。各小问分值未在来源中载明，故未填写 score。
+    questions:
+      - id: "16"
+        type: 综合题
+        material: |
+          长岛又称庙岛群岛，位于黄渤海交汇处、由南北长山岛、大小黑山岛等151个岛屿组成，岛陆面积59km²。长岛地处鸟类迁徙大通道，森林覆盖率达60%，生态渔业和生态旅游是其主导产业。2021年，山东省烟台市率先提出打造“长岛国际零碳岛”。近年来，长岛在“蓝色粮仓”建设、绿能开发、低碳旅游项目开发等方面，取得了诸多成就。建设国际零碳岛，将使长岛成为我国输出低碳发展成果，推广应用零碳技术的“示范窗口”。下图示意长岛位置及其增加碳汇、减少碳排的途径。
+        stem: 阅读图文材料，完成下列要求。
+        sub_questions:
+          - id: "16(1)"
+            type: 简答题
+            stem: 简析长岛建设国际零碳岛的有利条件。
+            answer: |
+              自然条件优越，可再生能源丰富；生态基础好，碳汇能力强；以生态渔业和生态旅游为主，碳排放低；政府政策支持。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索985ks、51jiaoxi、渭南教育网，未见官方评分细则原文。
+            verified: true
+          - id: "16(2)"
+            type: 简答题
+            stem: 从碳汇和碳排方面，说明长岛建设国际零碳岛的主要途径。
+            answer: |
+              碳汇：保护森林，修复湿地，增强固碳能力；通过“海底森林”等，开发海洋蓝碳；修复近海生态，促进珊瑚、贝类等生长，增加海洋碳汇。
+              碳排：优化能源结构，使用清洁能源；产业转型，发展低碳产业；采用“绿色”建筑，执行零碳标准；推广新能源汽车使用，推进交通全电替代。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索985ks、51jiaoxi、渭南教育网，未见官方评分细则原文。
+            verified: true
+          - id: "16(3)"
+            type: 简答题
+            stem: 简述长岛着力打造国际零碳岛对全球类似海岛可持续发展的示范意义。
+            answer: |
+              采用可再生能源多能互补，摆脱化石能源依赖；产业低碳转型，兼顾经济与减排；强化海洋碳汇与陆地森林和湿地保护，构建“蓝碳+绿碳”协同增汇模式。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索985ks、51jiaoxi、渭南教育网，未见官方评分细则原文。
+            verified: true
+      - id: "17"
+        type: 综合题
+        material: |
+          帕里索夫湖位于波德平原，是末次间冰期（距今约13万～11.5万年）古湖泊，该湖泊发育于大陆冰盖消退后的孤立冰碛高地上，其周边冰碛物孔隙大，且早期冰碛物内部夹杂残冰，研究表明：该湖演化过程中曾因干旱发生过干涸，但其周边湖泊未发生此现象。下图示意帕里索夫湖末次间冰期演化过程。
+        stem: 阅读图文材料，完成下列要求。
+        sub_questions:
+          - id: "17(1)"
+            type: 简答题
+            stem: 据图描述植被演替，并由此推断该湖所在区域末次间冰期气候变化规律。
+            answer: |
+              植被演替表现为从针阔混交林—阔叶林—针叶林的变化。末次间冰期气候变化规律：先变暖湿，后变冷湿。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索985ks、51jiaoxi、渭南教育网，未见官方评分细则原文。
+            verified: true
+          - id: "17(2)"
+            type: 简答题
+            stem: 说明该湖的成因，并分析湖泊沉积物的形成过程。
+            answer: |
+              该湖是冰川堆积物围成洼地，积水形成的冰碛湖。湖泊形成初期，冰川融水携带大量残冰、砂粒等物质进入湖中，沉积在湖底，生物有机体逐渐在湖内沉积，形成了腐殖质淤泥层。而后随着气候变暖，残冰逐渐消融，砂粒逐渐沉积至湖底。由于气候不断变暖，湖区植被覆盖增加，生物有机体在湖内沉积增加，腐殖质淤泥层逐渐增厚。到后期，随着气候变冷，生物有机体不易分解，逐渐积累成厚厚的泥炭层。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索985ks、51jiaoxi、渭南教育网，未见官方评分细则原文。
+            verified: true
+          - id: "17(3)"
+            type: 简答题
+            stem: 从地形和地下水的角度，分析该湖演化过程中曾发生干涸的原因。
+            answer: |
+              帕里索夫湖位于冰碛高地，地势较高，湖水多下渗补给地下水，流失严重。冰碛物孔隙度较大，地下水容易下渗，湖水得不到稳定的地下水补给。干旱时期，湖水蒸发量大，补给量少。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索985ks、51jiaoxi、渭南教育网，未见官方评分细则原文。
+            verified: true
+      - id: "18"
+        type: 综合题
+        material: |
+          构建以社区养老服务设施为中心，15分钟步行距离为服务半径的“养老服务圈”对推动社区养老具有重要意义。为了解社区养老服务驿站区位状况并为优化驿站布局提供参考，某地理研学小组选取所在城市中心区老旧社区进行调查，在地理信息技术支持下得到养老服务圈边界，并将部分调查结果汇总（下图）。
+        stem: 阅读图文材料，完成下列要求。
+        sub_questions:
+          - id: "18(1)"
+            type: 简答题
+            stem: 针对调查目的，写出该小组需要调查的内容。
+            answer: |
+              社区老龄人口数量、分布及需求状况；现有养老驿站的数量、位置、服务范围及服务内容；社区内道路交通状况，包括主干道、支路的分布及通行能力；社区内公共设施（如公园、幼儿园）的分布状况；居民对养老服务驿站的认知度、满意度及改进建议。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索985ks、51jiaoxi、渭南教育网，未见官方评分细则原文。
+            verified: true
+          - id: "18(2)"
+            type: 简答题
+            stem: 结合该区域社区养老服务驿站布局现状，提出优化建议。
+            answer: |
+              选择环境优美、空气清新的位置布局；优先在已有养老服务驿站未覆盖区域布局；优化出行路径，布局在交通便利的位置；完善周边配套设施；加大宣传，提高驿站的利用率；服务内容多样化。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索985ks、51jiaoxi、渭南教育网，未见官方评分细则原文。
+            verified: true
+      - id: "19"
+        type: 综合题
+        material: |
+          材料一 习近平总书记视察秦岭时指出：“秦岭和合南北、泽被天下，是我国的中央水塔，是中华民族的祖脉和中华文化的重要象征。”
+          材料二 秦岭横亘东西，是划分南北方的“分界线”，也是连接南北方的“过渡带”。秦岭涵养水源，滋养中华大地。秦岭中的谷地、低缓山口成为南北方物质、能量联系的通道。古时的栈道和现今的桥隧，促进南北方物资和人员的交流……
+          材料三 秦岭沿107.8°E剖面示意（图）。
+        stem: 结合所学知识，沿“分界线—过渡带—和合南北”的思路，阐述你对秦岭地理意义的理解。
+        answer: |
+          秦岭是我国重要的地理分界线：根据1月平均气温0℃等温线，在我国东部地区划分出温带季风气候和亚热带季风气候；秦岭作为分水岭，划分长江流域和黄河流域；800mm年等降水量线划分湿润区和半湿润区。由此可知，秦岭是划分南北方的重要地理分界线。
+          秦岭地处我国南北方的过渡地带。秦岭作为北方和南方地区的地理分界线，具有一定的宽度，兼具南北方的特点。例如，秦岭地处我国南方水稻种植区与北方小麦种植区的过渡地带；从植被角度，秦岭也体现出由亚热带常绿阔叶林向温带落叶阔叶林过渡的特点。由此可见，秦岭是连接南北方的过渡带。
+          “和合南北”：秦岭不仅是我国南北方的物资、人员交流的重要通道，在不断的沟通和交流过程中，慢慢融合和孕育了统一的中华文明；秦岭被誉为“中央水塔”，调节黄河、长江两大水系，维持南北水资源平衡。因此从更大的空间尺度来看，秦岭不仅是分界线、是过渡带，更是和合南北的关键地带。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_found
+        rubric_note: 已检索985ks、51jiaoxi、渭南教育网，未见官方评分细则原文；渭南教育网仅为试题分析。
+        verified: true
