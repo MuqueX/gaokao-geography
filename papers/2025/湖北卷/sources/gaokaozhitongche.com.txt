@@ -1,0 +1,448 @@
+https://app.gaokaozhitongche.com/newsexam/pc/RMede18D
+访问日期：2026-11-29
+
+<!doctype html>
+<html lang="zh-CN">
+
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+    <title>2025湖北高考（新高考Ⅰ卷）地理真题及参考答案_高考直通车</title>
+        <link rel="canonical" href="https://app.gaokaozhitongche.com/newsexam/pc/RMede18D">
+    <!-- 桌面/移动独立 URL 标注：告知搜索引擎本 PC 页对应的 H5 版本，避免 PC 详情页被当作重复内容而只索引 H5 -->
+    <link rel="alternate" media="only screen and (max-width: 640px)" href="https://app.gaokaozhitongche.com/newsexam/h/RMede18D">
+            <meta name="description" content="参考答案">
+    <meta name="keywords" content="地理">
+    <meta name="author" content="高考直通车综合">
+    <meta name="renderer" content="webkit">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+        <meta property="og:type" content="article">
+    <meta property="og:site_name" content="高考直通车">
+    <meta property="og:locale" content="zh_CN">
+    <meta property="og:url" content="https://app.gaokaozhitongche.com/newsexam/pc/RMede18D">
+    <meta property="og:title" content="2025湖北高考（新高考Ⅰ卷）地理真题及参考答案">
+    <meta property="og:description" content="参考答案">
+    <meta property="og:image" content="https://img.gaokaozhitongche.com/uploads/img/2025/1029/1761721259364127.jpeg">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="2025湖北高考（新高考Ⅰ卷）地理真题及参考答案">
+    <meta name="twitter:description" content="参考答案">
+    <meta name="twitter:image" content="https://img.gaokaozhitongche.com/uploads/img/2025/1029/1761721259364127.jpeg">
+    
+    <!-- 预连接：图片 CDN 与统计域名，降低连接开销（与 pc/index 保持一致） -->
+    <link rel="preconnect" href="https://img.gaokaozhitongche.com">
+    <link rel="dns-prefetch" href="https://img.gaokaozhitongche.com">
+    <link rel="dns-prefetch" href="https://pv.sohu.com">
+        <!-- llms.txt：供 AI 抓取端理解站点结构（GEO 优化） -->
+    <link rel="alternate" type="text/plain" href="/llms.txt" title="llms.txt">
+
+    <!-- AI 搜索引擎发布时间信号：提升被生成式引擎（豆包/抖音/百度/360/搜狗）引用的概率，参考 jinchutou 做法 -->
+    <meta name="applicable-device" content="pc">
+    <meta name="publishdate" content="2025-06-23">
+    <meta name="date" content="2025-06-23">
+    <meta property="article:published_time" content="2025-06-23T11:53:08+08:00">
+    <meta property="article:modified_time" content="2026-11-28T02:36:35+08:00">
+    <meta property="article:author" content="高考直通车综合">
+    <meta property="og:release_date" content="2025-06-23">
+    <meta property="bytedance:published_time" content="2025-06-23T11:53:08+08:00">
+    <meta property="bytedance:updated_time" content="2026-11-28T02:36:35+08:00">
+    <meta property="baidu:published_time" content="2025-06-23T11:53:08+08:00">
+    <meta property="baidu:updated_time" content="2026-11-28T02:36:35+08:00">
+    <meta property="360:published_time" content="2025-06-23T11:53:08+08:00">
+    <meta property="sogou:published_time" content="2025-06-23T11:53:08+08:00">
+    
+    <link rel="shortcut icon" type="image/x-icon" href="//app.gaokaozhitongche.com/favicon.ico">
+    <link rel="stylesheet" type="text/css" href="/static/css/pc/bootstrap.min.css">
+    <link rel="stylesheet" type="text/css" href="/static/css/pc/style.min.css?v=2026102303">
+    <link rel="stylesheet" type="text/css" href="/static/css/pc/font-awesome.min.css">
+    <link rel="stylesheet" type="text/css" href="/static/css/pc/float.min.css?v=2026092205">
+    <link rel="stylesheet" type="text/css" href="/static/css/pc/newsexam.min.css?v=2026110603">
+
+    <!-- 引入百度统计 -->
+    <script defer src="/static/js/baidu.tongji.js"></script>
+    <!-- 友盟统计：改为动态插入，避免 document.write 阻塞解析、拖累 LCP -->
+    <script defer>
+    (function () {
+        var holder = document.body || document.head;
+        var span = document.createElement('span');
+        span.style.display = 'none';
+        span.id = 'cnzz_stat_icon_1279298074';
+        var s = document.createElement('script');
+        s.async = true;
+        s.src = 'https://s4.cnzz.com/stat.php?id=1279298074';
+        holder.appendChild(span);
+        holder.appendChild(s);
+    })();
+    </script>
+
+    <!-- 360 收录 -->
+    <script defer>
+    (function(){
+    var src = "https://jspassport.ssl.qhimg.com/11.0.1.js?d182b3f28525f2db83acfaaf6e696dba";
+    var s = document.createElement('script');
+    s.id = 'sozz';
+    s.async = true;
+    s.src = src;
+    (document.body || document.head).appendChild(s);
+    })();
+    </script>
+    <!-- 百度 收录（主动推送，仅生产环境） -->
+    <script defer>
+        const env = 'pro'
+        if (env === 'pro') {
+            (function () {
+                var bp = document.createElement('script');
+                var curProtocol = window.location.protocol.split(':')[0];
+                if (curProtocol === 'https') {
+                    bp.src = 'https://zz.bdstatic.com/linksubmit/push.js';
+                } else {
+                    bp.src = 'http://push.zhanzhang.baidu.com/push.js';
+                }
+                var s = document.getElementsByTagName("script")[0];
+                s.parentNode.insertBefore(bp, s);
+            })();
+        }
+    </script>
+
+        <script type="application/ld+json">
+    {"@context":"https://schema.org","@graph":[{"@type":"Article","headline":"2025湖北高考（新高考Ⅰ卷）地理真题及参考答案","image":["https://img.gaokaozhitongche.com/uploads/img/2025/1029/1761721259364127.jpeg"],"datePublished":"2025-06-23T11:53:08+08:00","dateModified":"2026-11-28T02:36:35+08:00","inLanguage":"zh-CN","keywords":"地理","author":{"@type":"Organization","name":"高考直通车综合"},"publisher":{"@type":"Organization","@id":"https://app.gaokaozhitongche.com/#organization","name":"高考直通车","logo":{"@type":"ImageObject","url":"https://img.gaokaozhitongche.com/static/gkztclogo.png"}},"description":"参考答案","url":"https://app.gaokaozhitongche.com/newsexam/pc/RMede18D","mainEntityOfPage":{"@type":"WebPage","@id":"https://app.gaokaozhitongche.com/newsexam/pc/RMede18D"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://app.gaokaozhitongche.com/index.html"},{"@type":"ListItem","position":2,"name":"2025湖北高考（新高考Ⅰ卷）地理真题及参考答案","item":"https://app.gaokaozhitongche.com/newsexam/pc/RMede18D"}]}]}    </script>
+
+    <!-- 百度资源平台（Cambrian）结构化数据：增强百度系 AI（文心一言 / 百度搜索）对试题内容的识别与引用 -->
+    <script type="application/ld+json">
+    {"@context":"https://ziyuan.baidu.com/contexts/cambrian.jsonld","@id":"https://app.gaokaozhitongche.com/newsexam/pc/RMede18D","title":"2025湖北高考（新高考Ⅰ卷）地理真题及参考答案","images":["https://img.gaokaozhitongche.com/uploads/img/2025/1029/1761721259364127.jpeg"],"pubDate":"2025-06-23T11:53:08","upDate":"2026-11-28T02:36:35"}    </script>
+    </head>
+
+<body class="user-select ne-page">
+    <header class="header">
+    <nav class="navbar navbar-default" id="navbar">
+        <div class="container">
+            <div class="header-topbar hidden-xs link-border">
+                <div class="logo hvr-bounce-in">
+                    <a href="/index.html" title="高考直通车">
+                        <img src="/static/img/base/icon_gkztc.png" alt="高考直通车">
+                    </a>
+                </div>
+                
+                <div class="download-app">
+                    <a class="download-app__btn" href="https://app.gaokaozhitongche.com/d" target="_blank" rel="nofollow">下载App</a>
+                </div>
+
+                <form target="_blank" class="navbar-form" action="https://www.baidu.com/s" method="get">
+                    <div class="input-group">
+                        <input type="text" name="wd" class="form-control search-word2" size="35" placeholder="请输入关键字" autocomplete="off">
+                        <span class="input-group-btn">
+                            <button class="btn btn-default btn-search" name="search" type="submit">搜索</button>
+                        </span>
+                    </div>
+                </form>
+            </div>
+            <div class="navbar-header">
+                <button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-target="#header-navbar" aria-expanded="false">
+                    <span class="sr-only"></span>
+                    <span class="icon-bar"></span>
+                    <span class="icon-bar"></span>
+                    <span class="icon-bar"></span>
+                </button>
+                <div class="logo hvr-bounce-in">
+                    <a href="/index.html" title="高考直通车">
+                        <img src="/static/img/base/icon_gkztc.png" alt="高考直通车">
+                    </a>
+                    <a class="download-btn" href="http://www.gaokaozhitongche.com/" target="_blank" rel="noopener">下载App</a>
+                </div>
+            </div>
+            <div class="collapse navbar-collapse" id="header-navbar">
+                <form target="_blank" class="navbar-form visible-xs" action="https://www.baidu.com/s" method="get">
+                                        <div class="input-group">
+                        <input type="text" name="wd" class="form-control search-word" placeholder="请输入关键字" maxlength="20" autocomplete="off">
+                        <span class="input-group-btn">
+                            <button class="btn btn-default btn-search" name="search" type="submit">搜索</button>
+                        </span>
+                    </div>
+                </form>
+                <ul class="nav navbar-nav navbar-right">
+    <li><a class="active" data-cont="首页" href="/index.html">首页</a></li>
+    <li><ul class="second-nav"><li><a class="js-province-name" title="本地" href="https://app.gaokaozhitongche.com/column/8">全国动态</a></li><li><a title="最新动态" href="https://app.gaokaozhitongche.com/column/36">最新动态</a></li><li><a title="留学动态" href="https://app.gaokaozhitongche.com/column/9">留学动态</a></li><li><a title="新高考" href="https://app.gaokaozhitongche.com/column/1">新高考</a></li><li><a title="大学动态" href="https://app.gaokaozhitongche.com/column/10">大学动态</a></li> </ul><a class="" data-cont="高考动态" href="#">高考动态<img class="select-icon" src="/static/img/pc/select_icon.png" alt="下拉"></a></li><li><ul class="second-nav"><li><a title="填报指南" href="https://app.gaokaozhitongche.com/column/25">填报指南</a></li><li><a title="专业指南" href="https://app.gaokaozhitongche.com/column/26">专业指南</a></li><li><a title="高考分数线" href="https://app.gaokaozhitongche.com/tagspecial/3?province_id=0">高考分数线</a></li><li><a title="一分一段表" href="https://app.gaokaozhitongche.com/tagspecial/123?province_id=0">一分一段表</a></li> </ul><a class="" data-cont="志愿填报" href="#">志愿填报<img class="select-icon" src="/static/img/pc/select_icon.png" alt="下拉"></a></li><li><ul class="second-nav"><li><a title="高三试题" href="https://app.gaokaozhitongche.com/column/38">高三试题</a></li><li><a title="高二试题" href="https://app.gaokaozhitongche.com/column/39">高二试题</a></li><li><a title="高一试题" href="https://app.gaokaozhitongche.com/column/40">高一试题</a></li> </ul><a class="" data-cont="模拟考试" href="#">模拟考试<img class="select-icon" src="/static/img/pc/select_icon.png" alt="下拉"></a></li><li><ul class="second-nav"><li><a title="招生动态" href="https://app.gaokaozhitongche.com/column/11">招生动态</a></li><li><a title="招生章程" href="https://app.gaokaozhitongche.com/column/13">招生章程</a></li><li><a title="高考体检" href="https://app.gaokaozhitongche.com/column/15">高考体检</a></li><li><a title="招生计划" href="https://app.gaokaozhitongche.com/column/12">招生计划</a></li> </ul><a class="" data-cont="招生报考" href="#">招生报考<img class="select-icon" src="/static/img/pc/select_icon.png" alt="下拉"></a></li><li><ul class="second-nav"><li><a title="强基计划" href="https://app.gaokaozhitongche.com/column/16">强基计划</a></li><li><a title="艺术生" href="https://app.gaokaozhitongche.com/column/17">艺术生</a></li><li><a title="高水平艺术团" href="https://app.gaokaozhitongche.com/column/19">高水平艺术团</a></li><li><a title="高水平运动队" href="https://app.gaokaozhitongche.com/column/20">高水平运动队</a></li><li><a title="保送生" href="https://app.gaokaozhitongche.com/column/21">保送生</a></li><li><a title="专项计划" href="https://app.gaokaozhitongche.com/column/22">专项计划</a></li><li><a title="港澳高校招生" href="https://app.gaokaozhitongche.com/column/23">港澳高校招生</a></li><li><a title="其他特殊招生" href="https://app.gaokaozhitongche.com/column/24">其他特殊招生</a></li><li><a title="体育生" href="https://app.gaokaozhitongche.com/column/18">体育生</a></li> </ul><a class="" data-cont="特殊招生" href="#">特殊招生<img class="select-icon" src="/static/img/pc/select_icon.png" alt="下拉"></a></li><li><ul class="second-nav"><li><a title="2026" href="https://app.gaokaozhitongche.com/news/h/Ewj3xYK2">2026</a></li><li><a title="2025" href="https://app.gaokaozhitongche.com/news/h/AwDWovRO">2025</a></li><li><a title="2024" href="https://app.gaokaozhitongche.com/news/h/QOgEB312">2024</a></li><li><a title="2023" href="https://app.gaokaozhitongche.com/news/h/YzrErXD2">2023</a></li><li><a title="2022" href="https://app.gaokaozhitongche.com/news/h/PwRKXNd2">2022</a></li><li><a title="2021" href="https://app.gaokaozhitongche.com/news/h/VOYqpPyO">2021</a></li><li><a title="2020" href="https://app.gaokaozhitongche.com/news/h/QOgEM9M2">2020</a></li> </ul><a class="" data-cont="历年真题" href="#">历年真题<img class="select-icon" src="/static/img/pc/select_icon.png" alt="下拉"></a></li>    <!-- <li><a class="" target="_blank" data-cont="高考倒计时" href="/高考倒计时gaokaodaojishi.html">高考倒计时</a></li> -->
+    <!-- 学习资料：资源库入口下拉，子项分别对应夏考(gk_phase=1)与春考(gk_phase=2)的列表页 -->
+    <li>
+        <ul class="second-nav">
+            <li><a title="高考资料" href="/resource">高考资料</a></li>
+            <li><a title="春考资料" href="/resource?gk_phase=2">春考资料</a></li>
+        </ul>
+        <a class="" data-cont="学习资料" href="/resource">学习资料<img class="select-icon" src="/static/img/pc/select_icon.png" alt="下拉"></a>
+    </li>
+    <li><a class="" target="_blank" rel="noopener" data-cont="2026高考志愿系统" href="https://www.gaokaozhitongche.com/?ref=pc_app">2026高考志愿系统</a></li>
+</ul>
+            </div>
+        </div>
+    </nav>
+</header>
+
+    <section class="container">
+        <div class="ne-breadcrumb">
+            <a href="/index.html">首页</a>
+            <span class="sep">&gt;</span>
+            <span class="cur">2025湖北高考（新高考Ⅰ卷）地理真题及参考答案</span>
+        </div>
+
+        <div class="ne-layout">
+                        <article class="ne-article">
+                <h1 class="ne-title">2025湖北高考（新高考Ⅰ卷）地理真题及参考答案</h1>
+                <div class="ne-meta">
+                    <span>来源：高考直通车综合</span>
+                    <span>发布时间：<time datetime="2025-06-23T11:53:08+08:00">2025-06-23 11:53</time></span>
+                    <span>阅读：6753</span>
+                </div>
+
+                                                <!-- GEO 文章简介（仅详情页）：content_text 纯文本完整输出，便于搜索引擎 / AI 爬虫读取；
+                     默认收起 10 行、点「展开」显示全文；纯裁切不用省略号/内部滚动，避免 AI 判定内容被截断。 -->
+                <div class="ne-section-title">资源简介</div>
+                <div class="ne-intro summary-wrap">
+                    <div class="ne-intro__content summary-content">2025湖北高考（新高考Ⅰ卷）地理真题及参考答案（PDF版下载）2025年湖北省普通高中学业水平选择性考试<br />
+地理<br />
+本试卷共6页，18题。全卷满分100分。考试用时75分钟。<br />
+★祝考试顺利★<br />
+注意事项：<br />
+1. 答题前，先将自己的姓名、准考证号、考场号、座位号填写在试卷和答题卡上，并认真核准准考证号条形码上的以上信息，将条形码粘贴在答题卡上的指定位置。<br />
+2. 请按题号顺序在答题卡上各题日的答题区域内作答，写在试卷、草稿纸和答题卡上的非答题区域均无效。<br />
+3. 选择题用2B铅笔在答题卡上把所选答案的标号涂黑；非选择题用黑色签字笔在答题卡上作答；字体工整，笔迹清楚。<br />
+4. 考试结束后，请将试卷和答题卡一并上交。<br />
+一、选择题：本题共15小题，每小题3分，共45分。在每小题给出的四个选项中，只有一项是符合题目要求的。<br />
+走进北京通州航天育种基地，色泽鲜艳的“太空樱桃”“太空番茄”引人注目，形态各异的“太空南瓜”“太空辣椒”令人大开眼界。基地依托种业科技园区，与众多企业共同构建了“育-繁-推”一体化的现代育种产业链，不仅把高品质的粮食、果蔬端上了百姓餐桌，更攻克了一批种源“卡脖子”技术，有力保障了国家粮食安全。图示意该基地在北京市的位置。据此完成1~3题。<br />
+1. 该基地位于通州而非北京其他地区，主要是因为通州（ ）<br />
+A. 交通运输便利 B. 育种基础雄厚<br />
+C. 气候条件优越 D. 土地资源充足<br />
+2. 太空种子对农作物品质的提升（ ）<br />
+A. 打破了农业生产地域性 B. 增强了农产品市场竞争力<br />
+C. 弱化了农业生产季节性 D. 保障了农产品的稳定供应<br />
+3. 航天育种对农业发展的核心驱动表现在（ ）<br />
+A. 扩大农业生产规模 B. 减少农业劳动力投入<br />
+C. 推动农业科技创新 D. 促进农业生产专业化<br />
+近年来，杭州市余杭区依托良渚文化和运河文化，发挥数字经济先发优势，通过“文化+科技”融合的模式，以数字文化产业为主导，大力推动相关产业的发展。2024年，该区文化产业产值占杭州市的一半以上。据此完成4~6题。<br />
+4. 余杭区数字文化产业快速发展的突出优势是（ ）<br />
+①运河沟通南北，信息通达性高 ②文化资源丰富，政策支持得力<br />
+③传统产业发达，劳动力较充足 ④数字技术先进，人才储备雄厚<br />
+A. ①③ B. ①④ C. ②③ D. ②④<br />
+5. “文化+科技”模式对余杭区产业发展的主要影响是（ ）<br />
+A. 促进产业结构升级，延伸产业链价值链 B. 优化产业空间布局，重工业向郊区转移<br />
+C. 持续加大产业投入，推进产业均衡发展 D. 提升交通建设水平，扩大物流辐射范围<br />
+6. 为促进余杭区文化产业高质量发展，应优先采取的措施是（ ）<br />
+①大力开发未利用土地建设文化园区 ②引入高校资源培养复合型文化人才<br />
+③健全文化科技融合的创新激励机制 ④放宽文化企业准入标准以扩大规模<br />
+A. ① ③ B. ① ④ C. ② ③ D. ② ④<br />
+某观测小组在当地以星空观测为主题，开展地理研学活动，在准备的星空图上标识了不同季节太阳的位置（图）。据此完成7~9题。<br />
+7. 该小组开展星空观测时，为取得好的效果，需要考虑的主要因素是（ ）<br />
+①天气 ②纬度 ③经度 ④高度<br />
+A. ①③ B. ①④ C. ②③ D. ②④<br />
+8. 观测发现，某夜晚23：54天琴座位于天顶附近，则第2天出现在同一位置的时刻是（ ）<br />
+A. 23：50 B. 23：54 C. 23：56 D. 23：58<br />
+9. 图所示太阳视运动方向和周期是（ ）<br />
+①自东向西 ②自西向东 ③1恒星年 ④1回归年<br />
+A. ① ③ B. ① ④ C. ② ③ D. ② ④<br />
+西北太平洋某珊瑚岛礁属热带季风气候，呈长条形，沙堤环绕，植被繁茂。该岛沙嘴区受盛行风主导呈季节性变化，亦受波浪和潮汐作用。此外，极端风暴事件也会对沙嘴区造成重要影响。移动固沙障根据需要灵活布设。图示意2022年10月~2023年10月该岛沙嘴区的岸线变化。据此完成10~12题。<br />
+10. 受冬季风影响，该岛沙嘴区冲淤特点是（ ）<br />
+A. 北侧、南侧皆以侵蚀为主 B. 北侧淤积为主，南侧侵蚀为主<br />
+C. 北侧、南侧皆以淤积为主 D. 北侧侵蚀为主，南侧淤积为主<br />
+11. 极端风暴事件对该岛沙嘴区的影响，主要表现为（ ）<br />
+A. 植被受损，岸线向海扩张 B. 表层海水流速减弱，淤积加剧<br />
+C. 风浪增强，岸线侵蚀加剧 D. 表层海水流向转变，淤积加剧<br />
+12. 2022年10月~2023年10月该沙嘴区的岸线变化表明（ ）<br />
+①沙嘴区受季风影响呈季节性冲淤交替 ②沙嘴向西延伸的凸出部分基本无变化<br />
+③冬季时移动固沙障应主要布设于北侧 ④冬季时移动固沙障应主要布设于南侧<br />
+A. ① ③ B. ① ④ C. ② ③ D. ② ④<br />
+在长江上游川江段，散布着大小不一、形态各异、数量众多的江心岛。根据地貌差异可将江心岛分为山地型和平坝型两类，其中山地型地形起伏较大，平坝型地势较为平坦。岛上以传统农耕为主，在长期渐进式演化过程中，形成了“山-水-林-田-居”于一体的岛屿聚落环境体系。图示意川江段江心岛路网与聚落空间关系的结构模式。据此完成13-15题。<br />
+3/6<br />
+13. 山地型江心岛路网与聚落空间关系结构模式为（ ）<br />
+A. 带状延伸型 B. 环状延伸型<br />
+C. 十字环绕型 D. 自由树枝型<br />
+14. 符合平坝型江心岛聚落空间组织特点的是（ ）<br />
+①沟谷湾田，依坡筑舍 ②密林沃野，集中聚居<br />
+③丘麓片田，择缓而居 ④环林围田，逐路而居<br />
+A. ① ③ B. ① ④ C. ② ③ D. ② ④<br />
+15. 川江段江心岛适应当地自然环境形成了差异化的聚落布局模式，其特征包括（ ）<br />
+①小规模散布，形态自由 ②集中连片，布局紧凑<br />
+③放射状蔓延，多轴推进 ④组团聚居，错落有致<br />
+A. ① ③ B. ① ④ C. ② ③ D. ② ④<br />
+二、非选择题：本题共3小题，共55分。<br />
+16. 阅读图文材料，完成下列要求。（18分）<br />
+20世纪60年代至80年代，澳大利亚悉尼的人口从东部沿海中心区沿交通线向西扩散，奠定了悉尼都市区的基本框架，之后人口又出现回流。随着都市区的发展，空间发展不均衡加剧。为应对由此带来的问题，悉尼都市区规划于2018年发布。该规划围绕不同核心，布局差异化产业，完善各层级中心间的快速交通联系，将悉尼都市区重塑为由东城、中城、西城三个特色各异、相互联系的城市组成的多中心都市区。规划通过合理安排居住区、增加住宅和公共服务设施供给、恢复与保护生态系统等措施，提升都市区的宜居性。图示意都市区规划的空间布局。<br />
+(1) 20世纪60年代至80年代悉尼城市中心区人口向西扩散，试推测原因。（6分）<br />
+(2) 分析西城建设成为悉尼都市区新中心的有利条件。（6分）<br />
+(3) 说明该规划措施对提升悉尼都市区宜居性的作用。（6分）<br />
+17. 阅读文字材料，完成下列要求。（17分）<br />
+近年来，我国青藏高原地区围绕国家能源安全战略，依托独特的自然条件，推动可再生能源的开发利用，积极构建清洁低碳、安全高效的能源体系。但由于特殊的地理环境，该地区开发利用可再生能源面临着设备损耗快、电网稳定性差、生态保护压力大等诸多挑战。为此，需要采取有针对性的可再生能源开发利用措施，以保障青藏高原地区能源开发利用的高质量发展。<br />
+(1) 简述青藏高原地区开发利用可再生能源的资源优势。（4分）<br />
+(2) 从自然环境角度，分析青藏高原地区开发利用可再生能源面临诸多挑战的原因。（7分）<br />
+(3) 提出提升青藏高原地区可再生能源开发利用水平的主要措施。（6分）<br />
+18. 阅读图文材料，完成下列要求。（20分）<br />
+图1虚线所示区域是南极洲土壤类型多、成土条件好的区域。该区年均温约-2 ^° C ，年降水量 200~1000mm；地衣、苔藓等低等植物散布，企鹅、黑背鸥等动物栖息在海岸区。区内不同类型土壤有机质含量差异大，其中部分区域土壤冻融扰动明显，导致土壤有机质在垂直迁移过程中呈现出独特的分布特征。随着全球气候变化，区内土壤性状、成土过程也相应发生变化。图2示意该区某典型土壤有机质含量垂直分布。<br />
+图1<br />
+图2<br />
+(1) 指出该区土壤有机质的主要来源。（4分）<br />
+(2) 据图2，归纳该类土壤有机质含量垂直变化特点并分析原因。（8分）<br />
+(3) 运用自然环境的整体性原理，说明全球气候变化对该区土壤形成与演化的影响。（8分）<br />
+2025年湖北省普通高中学业水平选择性考试<br />
+地理 参考答案<br />
+一、选择题：本题共15小题，每小题3分，共45分。<br />
+1. B 2. B 3. C 4. D 5. A<br />
+6. C 7. B 8. A 9. D 10. D<br />
+11. C 12. A 13. D 14. D 15. A<br />
+二、非选择题：本题共3小题，共55分。<br />
+16. （18分）<br />
+(1) 人口总量增长，用地需求上升；东部沿海中心区土地紧张，地价高；西部土地空间充足，开发潜力大；交通线路的建设，通勤更便捷。（6分）<br />
+(2) 依托国际机场，对外联系密切，便于发展空港配套产业；政策对西城新中心建设的支持力度大；未利用土地多，便于集中连片建设新城区；位于河流上游，临近山地，生态环境优美；有快速交通线路与东部沿海中心区相连。（6分）<br />
+(3) 分散悉尼都市区人口分布，避免人口过度集中在东部沿海中心区；降低住房价格和租金水平，提高居民幸福感；差异布局产业，合理安排住宅区，减少职住分离，减轻交通拥堵；各层级中心之间联系密切，出行效率提高；完善公共服务供给，方便居民就近享受高品质服务；布局接近山地与河流，恢复与保护生态，提高环境质量。（6分）<br />
+17. （17分）<br />
+(1) 大气稀薄，太阳能资源丰富；高原面风速较大，风能资源丰富；高原边缘地区河流落差大，流速快，水能资源丰富；地壳运动活跃，地热能资源丰富。（4分）<br />
+(2) 昼夜温差大，设备易变形；风沙多发，对设备的磨蚀显著；太阳能、风能、水能的不稳定性较强，不利于调峰；海拔高，大气稀薄，施工作业环境差；地形复杂，对外交通不便，不利于电能外运；地质灾害多发，对能源设施的威胁大；冻土广布，生态脆弱，环境压力大。（7分）<br />
+(3) 完善储能设施，增强能源调蓄能力；丰富能源开发类型，不同能源之间互相调峰；加大科技投入，提高技术装备水平；施工过程注意表土与植被的保护，减轻工程扰动；加强超高压电网建设，增强能源外运能力。（6分）<br />
+18. （20分）<br />
+(1) 企鹅、黑背鸥等粪便和残体、低等植物的枯落物、大气沉降的有机碳、海浪搬运上岸的海水中的有机质、封存在冰冻圈中的有机质。（4分）<br />
+(2) 特点：自表层向深层土壤有机质含量先减后增，表层有机质含量最高。原因：表层直接接纳生物残骸积累，有机质含量高；冻结时，有机质随水向上运移，在表层积累；融化时，溶水向下淋溶，中间层有机质含量减少；深层因淀积作用，有机质积累，含量较高；深层土壤孔隙缺氧，微生物分解慢，有机质含量较高。（8分）<br />
+(3) 自然地理各要素相互联系、相互影响，一个要素的变化，会引起其他要素的变化。气候变暖，低等植被生物量增大，枯落物来源增加；微生物活动更活跃，成壤作用加速，土壤形成与演化加快；土壤分层更明显，土壤厚度增厚；冰盖和冻土消融加剧，侵蚀与淋溶增强。（8分）</div>
+                    <div class="ne-intro__toggle summary-toggle">展开▼</div>
+                </div>
+                
+                <div class="ne-section-title">资源详情</div>
+                <div class="ne-content rich-text">
+                    <p><img src="https://img.gaokaozhitongche.com/uploads/img/2025/1029/1761721259364127.jpeg" width="1973" height="2444" data-ratio="0.8072831423895254" style="" title="1761720971546994.png"/></p><p><img src="https://img.gaokaozhitongche.com/uploads/img/2025/1029/1761721259418613.jpeg" width="1973" height="2444" data-ratio="0.8072831423895254" style="" title="1761720975752291.png"/></p><p><img src="https://img.gaokaozhitongche.com/uploads/img/2025/1029/1761721259597938.jpeg" width="1973" height="2444" data-ratio="0.8072831423895254" style="" title="1761720979323979.png"/></p><p><img src="https://img.gaokaozhitongche.com/uploads/img/2025/1029/1761721259964411.jpeg" width="1973" height="2444" data-ratio="0.8072831423895254" style="" title="1761720981750198.png"/></p><p><img src="https://img.gaokaozhitongche.com/uploads/img/2025/1029/1761721259510182.jpeg" width="1973" height="2444" data-ratio="0.8072831423895254" style="" title="1761720983104312.png"/></p><p><img src="https://img.gaokaozhitongche.com/uploads/img/2025/1029/1761721260968868.jpeg" width="1973" height="2444" data-ratio="0.8072831423895254" style="" title="1761720984337324.png"/></p><p><br/></p><p name="answer" id="answer">参考答案</p><p><br/></p><p><img src="https://img.gaokaozhitongche.com/uploads/img/2025/1029/1761721259113901.jpeg" width="1984" height="2581" data-ratio="0.7686943045331267" style="" title="1761720987350792.png"/></p><p><img src="https://img.gaokaozhitongche.com/uploads/img/2025/1029/1761721260373363.jpeg" width="1984" height="2581" data-ratio="0.7686943045331267" style="" title="1761720989675640.png"/></p><p><br/></p>                                    </div>
+
+                                <div class="tag-list-box">
+                                            <span>地理</span>
+                                    </div>
+                            </article>
+            
+            <aside class="ne-sidebar">
+                <div id="recommend" class="ne-recommend">
+                    <div class="ne-recommend__title">相关推荐</div>
+                    <ul>
+                                                                                                                    <li>
+                                    <a href="https://app.gaokaozhitongche.com/newsexam/pc/Vga1YWQg" title="2025全国T8高三【湖北卷】12月第一次联考地理试题及参考答案">2025全国T8高三【湖北卷】12月第一次联考地理试题及参考答案</a>
+                                                                            <span class="ne-recommend__tag">最新相关</span>
+                                                                    </li>
+                                                                                            <li>
+                                    <a href="https://app.gaokaozhitongche.com/newsexam/pc/0gk2qvjw" title="2023湖北高三4月调考（全省地市联考）地理试题">2023湖北高三4月调考（全省地市联考）地理试题</a>
+                                                                            <span class="ne-recommend__tag">最新相关</span>
+                                                                    </li>
+                                                                                            <li>
+                                    <a href="https://app.gaokaozhitongche.com/newsexam/pc/0gk1Bn8M" title="2027广东上进联考高三11月供题训练">2027广东上进联考高三11月供题训练</a>
+                                                                            <span class="ne-recommend__tag">热门相关</span>
+                                                                    </li>
+                                                                                            <li>
+                                    <a href="https://app.gaokaozhitongche.com/newsexam/pc/YMO3V9aM" title="2027广东衡水高三11月联考">2027广东衡水高三11月联考</a>
+                                                                            <span class="ne-recommend__tag">热门相关</span>
+                                                                    </li>
+                                                                                            <li>
+                                    <a href="https://app.gaokaozhitongche.com/newsexam/pc/dwAXJrnM" title="2022襄阳四中高考全真模拟演练地理试题及参考答案">2022襄阳四中高考全真模拟演练地理试题及参考答案</a>
+                                                                            <span class="ne-recommend__tag">相似考试</span>
+                                                                    </li>
+                                                                        </ul>
+                </div>
+            </aside>
+        </div>
+    </section>
+
+    <!-- 右侧悬浮入口：APP + 小程序（hover 小程序图标显示对应二维码） -->
+<link rel="stylesheet" type="text/css" href="/static/css/pc/animate.min.css?v=2026092204">
+<div class="gk-float">
+    <a class="gk-float__app animate__animated animate__heartBeat animate__infinite" href="https://app.gaokaozhitongche.com/d" target="_blank" rel="nofollow">
+        <img class="gk-float__app-icon" src="https://img.gaokaozhitongche.com/static/H5/zhiyuanweb/base/icon_rightbar_app.png" alt="高考直通车APP">
+        <span class="gk-float__app-label">APP</span>
+    </a>
+    <div class="gk-float__item">
+        <div class="gk-float__pop">
+            <img src="https://img.gaokaozhitongche.com/static/H5/zhiyuanweb/base/icon_mingkztc_qrcode.png" alt="高考直通车小程序码">
+            <span>微信扫一扫</span>
+        </div>
+        <img class="gk-float__icon" src="https://img.gaokaozhitongche.com/static/H5/zhiyuanweb/base/icon_mingkztc.png" alt="高考直通车小程序">
+        <span class="gk-float__label">高考直通车<br>小程序</span>
+    </div>
+    <div class="gk-float__item">
+        <div class="gk-float__pop">
+            <img src="https://img.gaokaozhitongche.com/static/H5/zhiyuanweb/base/icon_minzhiyuan_qrcode.png" alt="夏考志愿小程序码">
+            <span>微信扫一扫</span>
+        </div>
+        <img class="gk-float__icon" src="https://img.gaokaozhitongche.com/static/H5/zhiyuanweb/base/icon_minzhiyuan.png" alt="夏考志愿小程序">
+        <span class="gk-float__label">夏考志愿<br>小程序</span>
+    </div>
+    <div class="gk-float__item">
+        <div class="gk-float__pop">
+            <img src="https://img.gaokaozhitongche.com/static/H5/zhiyuanweb/base/icon_mincjgk_qrcode.png" alt="春考志愿小程序码">
+            <span>微信扫一扫</span>
+        </div>
+        <img class="gk-float__icon" src="https://img.gaokaozhitongche.com/static/H5/zhiyuanweb/base/icon_mincjgk.png" alt="春考志愿小程序">
+        <span class="gk-float__label">春考志愿<br>小程序</span>
+    </div>
+</div>
+
+    <footer class="footer">
+        <div class="container">
+            <p>
+                <span class="title">友情链接</span>
+                                    <a href="http://www.gaokaozhitongche.com/" target="_blank" rel="nofollow noopener" title="高考直通车App">高考直通车App</a>
+                                    <a href="http://www.gkztc.cn/rankings/" target="_blank" rel="nofollow noopener" title="高校录取难度排行榜">高校录取难度排行榜</a>
+                            </p>
+            <p>
+                <a href="https://beian.miit.gov.cn/" target="_blank" rel="nofollow">粤ICP备13030184号-4</a>
+                &nbsp;<a href="https://tsm.miit.gov.cn/dxxzsp/" target="_blank" rel="nofollow">粤ICP证：粤B2-20190183</a>
+                &nbsp;<img style="width:15px;height:15px;" src="https://beian.mps.gov.cn/img/logo01.dd7ff50e.png" alt=""><a href="https://beian.mps.gov.cn/#/query/webSearch">粤公网安备44010602011988号</a>
+            </p>
+            <p style="text-transform: lowercase;">
+                举报邮箱：hello@gaokaozhitongche.com
+                &nbsp;商务电话：020-85647163
+            </p>
+            <p>
+                &copy; 2013-2026 高考直通车 All Rights Reserved.
+            </p>
+        </div>
+        <div id="gotop"><a class="gotop"></a></div>
+    </footer>
+
+    <script defer src="/static/plugin/jquery/jquery.min.js"></script>
+    <script defer src="/static/js/pc/bootstrap.min.js"></script>
+    <script>
+        // 正文图片延迟加载，提升首屏性能
+        (function () {
+            var imgs = document.querySelectorAll('.ne-content img');
+            for (var i = 0; i < imgs.length; i++) {
+                imgs[i].setAttribute('loading', 'lazy');
+                imgs[i].setAttribute('decoding', 'async');
+            }
+        })();
+    </script>
+
+    <script>
+        // GEO 资源简介展开/收起：本页 jQuery 为 defer 加载，故用原生 JS 事件委托。
+        // 与 H5 共用 summary-wrap / summary-content / summary-toggle，展开态只切 is-expanded，
+        // 文本始终完整留在 DOM 中，纯 CSS 裁切、不加省略号，便于 AI 爬虫读取。
+        (function () {
+            document.addEventListener('click', function (e) {
+                var toggle = e.target.closest ? e.target.closest('.summary-toggle') : null;
+                if (!toggle) { return; }
+                var wrap = toggle.closest('.summary-wrap');
+                var content = wrap ? wrap.querySelector('.summary-content') : null;
+                if (!content) { return; }
+                var expanded = content.classList.toggle('is-expanded');
+                toggle.textContent = expanded ? '收起▲' : '展开▼';
+            });
+        })();
+    </script>
+    <!-- 返回顶部：与 pc/column 一致的逻辑，独立内联实现，不依赖 scripts.js（避免其全局改写 /newsexam/h/ 链接破坏 course=18 回退） -->
+    <script>
+        (function () {
+            var gotop = document.getElementById('gotop');
+            if (!gotop) return;
+            gotop.style.display = 'none';
+            var toggle = function () {
+                gotop.style.display = (window.pageYOffset > 100) ? 'block' : 'none';
+            };
+            window.addEventListener('scroll', toggle, { passive: true });
+            toggle();
+            gotop.addEventListener('click', function () {
+                window.scrollTo({ top: 0, behavior: 'smooth' });
+            });
+        })();
+    </script>
+</body>
+
+</html>

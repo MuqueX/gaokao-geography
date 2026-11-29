@@ -1,0 +1,424 @@
+meta:
+  year: 2022
+  paper: 湖北卷
+  region: 湖北
+  province: [湖北]
+  subject: 地理
+  exam_type: 新高考
+  total_score: 100
+  source:
+    name: 湖北省2022年普通高中学业水平选择性考试地理试题（zizzs PDF）
+    url: https://cdn.zizzs.com/zixunzhan/202310/c16358e9-f614-471f-a205-1cb6be5ed379.pdf
+    accessed: 2026-11-29
+  completeness: full
+  notes: |
+    2022 年湖北省普通高中学业水平选择性考试地理。选择题 15 题×3 分=45 分，非选择题 3 题共 55 分（16 题 17 分、17 题 16 分、18 题 22 分），满分 100 分，考试时间 75 分钟。
+    题干、题号、选项、分值以 zizzs.com PDF（图片版）与微信公众号"匠心地理"整理版逐题核对一致；参考答案为网络整理版，非考试院原件。
+    未找到官方评分细则，综合题各小问一律 rubric_status: not_found。
+
+verification:
+  method: dual_domain
+  status: verified
+  checked_at: 2026-11-29
+  rule: 两个不同域名来源的同名试卷，题干、题号、选项、分值逐题一致即判定试卷真实；答案另行多源比对。
+  sources:
+    - domain: zizzs.com
+      title: 湖北省2022年普通高中学业水平选择性考试地理试题
+      url: https://cdn.zizzs.com/zixunzhan/202310/c16358e9-f614-471f-a205-1cb6be5ed379.pdf
+      format: PDF（图片版 8 页）
+      used_for: 题干、题号、分值、答案
+    - domain: mp.weixin.qq.com
+      title: 2022年新高考湖北地理高考真题（试题+参考答案）
+      url: http://mp.weixin.qq.com/s?__biz=MzIyMDk0MjQzOQ==&mid=2247553410&idx=3&sn=0b2a08d305f8f5442f774764857b8ed6
+      format: 网页文字版
+      used_for: 题干核对、答案、解析
+    - domain: 21cnjy.com
+      title: 2022年新高考湖北地理高考真题卷(含答案)
+      url: https://zy.21cnjy.com/15509539
+      format: 网页文字版
+      used_for: 分值、答案核对
+  question_text: 逐题一致（zizzs.com PDF、匠心地理微信版、21cnjy 三源的选择题 1—15 与非选择题 16—18 题干、题号、选项、分值相符）
+  answer_key: 1 A、2 D、3 D、4 B、5 C、6 A、7 D、8 A、9 D、10 B、11 C、12 B、13 B、14 B、15 C
+  discrepancies: |
+    非选择题各小问分值：zizzs.com 图片版与 985ks.com、21cnjy 一致（16 题 5/6/6 共 17 分，17 题 6/6/4 共 16 分，18 题 10/8/4 共 22 分）；匠心地理微信版未标小问分值，据前三源补出。
+    题干个别字词差异："垂直森林高层住宅落成面世"微信版作"落成面世（多一横）"、竹筴鱼材料"迁徒/迁徙"等，按多数来源统一为通行写法，不影响题意。
+  rubric_note: |
+    已检索 zizzs.com、mp.weixin.qq.com（匠心地理）、21cnjy.com、renrendoc.com、985ks.com，仅见参考答案与解析，
+    未找到湖北省教育考试院官方评分细则原文，故 16—18 题各小问一律 rubric_status: not_found。
+
+sections:
+  - name: 选择题
+    note: 本题共 15 小题，每小题 3 分，共 45 分。每小题只有一个选项符合题目要求。
+    materials:
+      M1: |
+        在某城市中心，一种创新型绿色建筑——垂直森林高层住宅落成面世。它是在建筑的垂直方向上，覆盖满本地乔木、灌木和草本等植物，为每层住户营造"空中花园"，形成具有森林效应的生态居住群落。图示意"垂直森林"局部景观。据此完成 1～3 题。
+      M2: |
+        近年来，河南某县不断完善基础设施、整合运力资源，推进全域公交，方便群众出行，让生活在偏远山区的群众也能够实现"出门见路、抬脚上车"，在保证行车安全的前提下，将快递物流与城乡客运有机融合，构建全域公交和货运班车带货下乡、捎农产品进城的双向运营模式。如今，便民惠民、助推发展的城乡交通运输一体化网络正在形成。据此完成 4～6 题。
+      M3: |
+        印度铝产能位居世界前列，不仅能满足国内需求，还有一定数量出口，近几年该国铝回收产业也得到了大力发展。图示意印度部分矿产资源分布。据此完成 7～9 题。
+      M4: |
+        智利竹筴鱼是世界上主要的海洋经济鱼种之一，广泛分布于南太平洋水域。图示意智利竹筴鱼洄游路线。据此完成 10～12 题。
+      M5: |
+        风云三号 E 星是全球第一颗在晨昏轨道运行的太阳同步气象卫星，与在轨的风云三号 C 星、D 星形成"晨昏、上午、下午"三星组网格局，可实现全球观测资料的 100% 覆盖。E 星装载最先进的微光成像仪，可大幅提高弱光条件下的监测精度。图示意晨昏轨道、上午轨道和下午轨道。据此完成 13～15 题。
+    questions:
+      - id: "1"
+        type: 单项选择题
+        score: 3
+        material_ref: M1
+        stem: 与传统设计相比，"垂直森林"在居住空间设计上变化最大的地方是（ ）
+        options: ["A. 阳台", "B. 客厅", "C. 卧室", "D. 厨房"]
+        answer: A
+        analysis: |
+          植被在建筑外侧垂直方向延伸，主要分布在阳台上，阳台也更适合种植植被，因此变化最大的是阳台。故选 A。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "2"
+        type: 单项选择题
+        score: 3
+        material_ref: M1
+        stem: |
+          "垂直森林"的灌溉系统适宜采用（ ）
+        options: ["A. 井灌", "B. 漫灌", "C. 喷灌", "D. 滴灌"]
+        answer: D
+        analysis: |
+          "垂直森林"在垂直方向延伸、高度差异大，滴灌可精准灌溉，节水且对楼体及居民生活影响较小。故选 D。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "3"
+        type: 单项选择题
+        score: 3
+        material_ref: M1
+        stem: 相较于一般城市绿地，"垂直森林"（ ）
+        options: ["A. 抗风能力更强", "B. 生态系统更加稳定", "C. 维护成本更低", "D. 土地利用效率更高"]
+        answer: D
+        analysis: |
+          "垂直森林"垂直分布于住宅楼外侧，不占用地面空间，单位面积土地利用效率更高；抗风能力较弱、生态系统不稳定、维护成本更高。故选 D。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "4"
+        type: 单项选择题
+        score: 3
+        material_ref: M2
+        stem: 该县为实现全域老百姓"出门见路、抬脚上车"，需要（ ）
+        options: ["A. 增加公交发车频次", "B. 完善公交覆盖网络", "C. 开发移动购票程序", "D. 实行政府补贴票价"]
+        answer: B
+        analysis: |
+          完善公交覆盖网络包括增加交通线，有利于实现"出门见路"，也能让居民选择多种线路到达目的地，实现"抬脚上车"。故选 B。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "5"
+        type: 单项选择题
+        score: 3
+        material_ref: M2
+        stem: 公交车带货下乡、捎农产品进城，可以（ ）①降低公交运营成本 ②提高公交使用效率 ③降低物流运输成本 ④提高农产品附加值
+        options: ["A. ①③", "B. ①④", "C. ②③", "D. ②④"]
+        answer: C
+        analysis: |
+          公交车增加货运功能可提高使用效率，②正确；增加客货运输量可降低单人或单件货物运输成本，③正确；公交运营成本未降低，也不能提高农产品附加值，①④错误。故选 C。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "6"
+        type: 单项选择题
+        score: 3
+        material_ref: M2
+        stem: 该县建设城乡交通运输一体化网络主要是为了（ ）
+        options: ["A. 助力乡村振兴", "B. 促进物流发展", "C. 提高城镇化率", "D. 保护生态环境"]
+        answer: A
+        analysis: |
+          城乡交通运输一体化网络建设主要是为了"便民惠民、助推发展"，满足城乡居民出行需求、密切城乡联系、推动城乡建设，最主要影响是促进乡村振兴。故选 A。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "7"
+        type: 单项选择题
+        score: 3
+        material_ref: M3
+        stem: 图中最适宜布局电解铝厂的是（ ）
+        options: ["A. 甲地", "B. 乙地", "C. 丙地", "D. 丁地"]
+        answer: D
+        analysis: |
+          电解铝为动力导向型工业，消耗大量电能，需靠近煤矿；原料为铝矿，需靠近铝矿；燃煤发电需大量冷却水，需靠近河流。丁地最适宜。故选 D。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "8"
+        type: 单项选择题
+        score: 3
+        material_ref: M3
+        stem: 印度铝产能持续提升将可能使（ ）①能源对外依存度上升 ②单位产品能耗增大 ③汽车制造业从中受益 ④就业率大幅度提高
+        options: ["A. ①③", "B. ①④", "C. ②③", "D. ②④"]
+        answer: A
+        analysis: |
+          铝产能提升消耗大量能源，能源进口量增加、对外依存度上升，①正确；单位产品能耗与生产技术有关，与总产量无关，②错误；铝是汽车制造业原料，③正确；产能提升途径多样，不一定使就业率大幅提高，④错误。故选 A。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "9"
+        type: 单项选择题
+        score: 3
+        material_ref: M3
+        stem: 印度大力发展铝回收产业可以（ ）①增加产品种类 ②提升产品质量 ③降低生产成本 ④减少碳排放
+        options: ["A. ①②", "B. ①④", "C. ②③", "D. ③④"]
+        answer: D
+        analysis: |
+          回收铝不增加产品种类、不提升产品质量，①②错误；可提高铝资源利用率、降低生产成本，③正确；可提高能源利用率、减少碳排放，④正确。故选 D。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "10"
+        type: 单项选择题
+        score: 3
+        material_ref: M4
+        stem: 影响智利竹筴鱼洄游路线的最主要因素是（ ）
+        options: ["A. 盛行风向", "B. 海水温度", "C. 距陆远近", "D. 种群规模"]
+        answer: B
+        analysis: |
+          冬春季节西风漂流带来的南极冷水势力加强，表层海水温度降低，冷暖水混合区北移，鱼群向北洄游；夏秋季节冷水势力减弱，混合区南移，鱼群向南洄游。洄游路线主要受海水温度影响。故选 B。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "11"
+        type: 单项选择题
+        score: 3
+        material_ref: M4
+        stem: 推测智利竹筴鱼的生活习性是（ ）
+        options: ["A. 冬季产卵", "B. 顺流洄游", "C. 成鱼更能适应低水温海域", "D. 幼鱼更倾向深水环境生活"]
+        answer: C
+        analysis: |
+          成鱼洄游路线偏高纬、偏西，幼鱼偏东、偏低纬；高纬受西风漂流冷水影响大，水温低，故成鱼更能适应低水温海域。故选 C。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "12"
+        type: 单项选择题
+        score: 3
+        material_ref: M4
+        stem: 与正常年份相比，该海域幼鱼的活动范围（ ）①厄尔尼诺年，向南偏移 ②厄尔尼诺年，向北偏移 ③拉尼娜年，向南偏移 ④拉尼娜年，向北偏移
+        options: ["A. ①③", "B. ①④", "C. ②③", "D. ②④"]
+        answer: B
+        analysis: |
+          厄尔尼诺年该海域水温偏高，幼鱼活动范围向高纬（南）扩展，①正确；拉尼娜年水温偏低，幼鱼向低纬（北）收缩，④正确。故选 B。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "13"
+        type: 单项选择题
+        score: 3
+        material_ref: M5
+        stem: 与上午轨道卫星和下午轨道卫星相比，晨昏轨道卫星（ ）
+        options: ["A. 两侧温度差异小", "B. 对地观测时，当地的太阳高度角小", "C. 太阳能补充不足", "D. 对地观测时，成像仪太阳光入射少"]
+        answer: B
+        analysis: |
+          晨昏轨道卫星对地观测时地面为凌晨或傍晚，太阳高度角小于上午和下午轨道卫星，B 正确。两侧分别为白昼和黑夜，温度差异大；三颗卫星均可接触阳光，太阳能补充充足。故选 B。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "14"
+        type: 单项选择题
+        score: 3
+        material_ref: M5
+        stem: E 星的运行轨道相对于地轴（ ）
+        options: ["A. 年变化幅度为 23°26'", "B. 日变化幅度为 180°", "C. 年变化幅度为 46°52'", "D. 日变化幅度为 360°"]
+        answer: B
+        analysis: |
+          E 星为太阳同步轨道卫星，围绕南北两极运动，地轴经过南北两极，轨道相对于地轴不存在年变化；晨昏轨道卫星沿晨昏线运行，随地球自转存在日变化，地球自转半圈观测地再次到达轨道下方，日变化幅度为 180°。故选 B。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "15"
+        type: 单项选择题
+        score: 3
+        material_ref: M5
+        stem: 2021 年 7 月某日，当 E 星观测到巴西圣保罗（23°S，47°W）的万家灯火时，下列现象可信的是（ ）
+        options:
+          - "A. 墨西哥圣地亚哥（23°N，110°W）此时地表温度最低"
+          - "B. 冰岛雷克雅未克（64°N，22°W）附近海域晨雾弥漫"
+          - "C. 夏威夷火奴鲁鲁（21°N，158°W）烈日当空"
+          - "D. 中国北极黄河站（79°N，12°E）极光绚烂"
+        answer: C
+        analysis: |
+          圣保罗 47°W 位于西三区，"万家灯火"为入夜后（约 20:00）；火奴鲁鲁西十一区区时约 12:00，可能烈日当空，C 正确。圣地亚哥约 16 时，地表温度非最低；雷克雅未克约 22 时，非日出；7 月北极黄河站为极昼，不易看到极光。故选 C。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+  - name: 非选择题
+    note: 本题共 3 小题，共 55 分。16 题 17 分（5+6+6）、17 题 16 分（6+6+4）、18 题 22 分（10+8+4）。
+    questions:
+      - id: "16"
+        type: 综合题
+        score: 17
+        material: |
+          最近几年，南疆地区农民利用房前屋后自家庭院，搭建拱棚，种植蔬菜，足不出户，增收致富。这些大棚里生产出来的新鲜蔬菜，不仅满足了本地需要，而且还跨越天山南北，被端上全疆千家万户的餐桌。目前，在政府、企业和农户的共同参与下，南疆地区设施蔬菜种植得到快速发展，面积由过去占全疆的四成提高到近八成，成为新疆最重要的设施蔬菜生产基地。图示意该地区蔬菜大棚。
+        stem: 阅读图文材料，完成下列要求。
+        answer_note: 参考答案为网络整理版（非考试院原件）。
+        sub_questions:
+          - id: "16(1)"
+            type: 简答题
+            score: 5
+            stem: 描述南疆地区蔬菜种植面临的自然条件。
+            answer: |
+              南疆地区光热资源充足；昼夜温差大；冬季气温低；全年降水较少；土地面积广大，但存在土地盐碱化的问题。
+            analysis: |
+              从气候（光热、昼夜温差、冬季气温、降水）与土地（面积广、盐碱化）两方面描述，兼顾有利与不利条件。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索多源，仅见网络整理版参考答案，未见官方评分细则。
+            verified: false
+          - id: "16(2)"
+            type: 简答题
+            score: 6
+            stem: 自然条件不算优越的南疆缘何能成为新疆最重要的设施蔬菜生产基地，请说明理由。
+            answer: |
+              政策支持；冷藏保鲜技术的进步，农业生产技术的进步；农户素质的提高，龙头企业的引领；市场需求量大。
+            analysis: |
+              从政策、技术（冷藏保鲜、农业生产）、主体（农户素质、龙头企业）、市场四方面分析农业区位因素的变化。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索多源，仅见网络整理版参考答案，未见官方评分细则。
+            verified: false
+          - id: "16(3)"
+            type: 简答题
+            score: 6
+            stem: 简述利用房前屋后搭建拱棚种植蔬菜对农民的好处。
+            answer: |
+              提高庭院土地利用率；庭院小拱棚投入小、生产灵活；满足自家蔬菜的需求；足不出户就可以增加经济收入。
+            analysis: |
+              从土地利用、投入与灵活性、自给自足、增加收入四方面说明庭院设施农业的优势。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索多源，仅见网络整理版参考答案，未见官方评分细则。
+            verified: false
+
+      - id: "17"
+        type: 综合题
+        score: 16
+        material: |
+          甘肃中南部地处黄土高原丘陵沟壑区，气候干旱，地表储水条件差，水资源极度贫乏。为了缓解区域缺水问题，国家在黄河支流——洮河上兴建水利枢纽工程，实施跨区域调水。考虑到自然环境的复杂性，输水管道多采用隧洞、暗渠和渡槽等方式，线路坡度小，且多呈直线布局。该工程于 2021 年 9 月全线通水，极大缓解了当地 5 市 13 县（区）用水短缺，600 多万群众受益。图示意该调水工程。
+        stem: 阅读图文材料，完成下列要求。
+        answer_note: 参考答案为网络整理版（非考试院原件）。
+        sub_questions:
+          - id: "17(1)"
+            type: 简答题
+            score: 6
+            stem: 分析该区域地表储水条件差的原因。
+            answer: |
+              植被稀少，涵养水源的能力差；气候干旱，蒸发旺盛；沙质土壤，下渗强。
+            analysis: |
+              地表水易流失的途径包括蒸发、下渗；结合植被覆盖率低、气候干旱、沙质土壤分析。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索多源，仅见网络整理版参考答案，未见官方评分细则。
+            verified: false
+          - id: "17(2)"
+            type: 简答题
+            score: 6
+            stem: 指出该工程输水管道多采用隧洞、暗渠和渡槽的优点。
+            answer: |
+              当地气候干旱，隧洞、暗渠和渡槽可以减少输水过程中的水分蒸发；降低线路坡度，呈直线布局可以缩短线路长度；减少水体污染。
+            analysis: |
+              隧洞、暗渠、渡槽可减少蒸发与污染；线路坡度小、直线布局可缩短单条线路长度。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索多源，仅见网络整理版参考答案，未见官方评分细则。
+            verified: false
+          - id: "17(3)"
+            type: 简答题
+            score: 4
+            stem: 评价输水线路网状布局的积极意义。
+            answer: |
+              增加输水线路覆盖面积，满足更多地区生产生活用水需求；完善沿线地区基础设施；带动沿线地区相关产业发展；有利于沿线地区植被恢复。
+            analysis: |
+              从供水范围、基础设施、相关产业、生态恢复四方面评价网状布局的积极意义。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索多源，仅见网络整理版参考答案，未见官方评分细则。
+            verified: false
+
+      - id: "18"
+        type: 综合题
+        score: 22
+        material: |
+          条子泥湿地位于世界自然遗产地盐城滨海湿地核心区，拥有面积广阔的潮间带滩涂，是众多候鸟迁徙途中的理想栖息地。每年春秋迁徙季，大量候鸟在此停歇。但由于受自然和人类活动的双重影响，候鸟栖息地严重减少。为给候鸟就近找一块合适的歇脚地，当地将靠近海边原用于围垦养殖的 720 亩（1 亩≈666.67 平方米）鱼塘，经过生态修复和改造，变成了能够满足各种候鸟需求的高潮位栖息地。"720 高地"建成后，来条子泥停留的鸟儿越来越多，候鸟种群数量不断上升。图示意条子泥湿地位置。
+        stem: 阅读图文材料，完成下列要求。
+        answer_note: 参考答案为网络整理版（非考试院原件）。
+        sub_questions:
+          - id: "18(1)"
+            type: 简答题
+            score: 10
+            stem: 分析导致当地候鸟栖息地减少的原因。
+            answer: |
+              海平面上升，涨潮时水位升高，淹没栖息地；植被减少，候鸟食物来源不足；农业围垦占用湿地，沿海地区的盐业、渔业、旅游业等行业发展导致栖息地受到破坏。
+            analysis: |
+              从自然（海平面上升、淹没栖息地）与人类活动（围垦、盐业渔业旅游业、植被减少、食物不足）两方面分析。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索多源，仅见网络整理版参考答案，未见官方评分细则。
+            verified: false
+          - id: "18(2)"
+            type: 简答题
+            score: 8
+            stem: 说明"720 高地"建设与维护的具体做法。
+            answer: |
+              建设：对 720 亩鱼塘进行地形改造、湿地修复、环境整治，建成"720 高地"。维护：加强生态修复，可以增加海洋生物资源、增加植被覆盖率；加强生态管理，可以按照绿色食品生产要求组织农业生产，养殖用水净化后确保达标排放。
+            analysis: |
+              建设侧重地形改造与湿地修复，维护侧重生态修复（增加生物资源与植被）与生态管理（绿色生产、达标排放）。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索多源，仅见网络整理版参考答案，未见官方评分细则。
+            verified: false
+          - id: "18(3)"
+            type: 简答题
+            score: 4
+            stem: 该地恢复鸟类栖息地的成功实践，为世界自然遗产地和湿地的生态保护与修复提供了宝贵的中国经验。请你拟定一个经验总结提纲。
+            answer: |
+              对当地栖息地面积减少的原因进行分析；结合栖息地面积减少的原因采取针对性措施；以条子泥滨海湿地生态系统的保护与修复为核心，保护滨海种质资源库和湿地生物的多样性，修复滨海生态湿地；通过观鸟、护鸟以及科普宣传，提高普通民众保护滨海湿地、重要水禽栖息地的生态意识，同时对湿地生态系统进行持续维护。
+            analysis: |
+              开放性试题，按"分析原因—针对措施—核心保护修复—宣传与持续维护"的提纲结构作答。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 开放性试题，无官方评分细则原文；所录为网络整理版参考答案。
+            verified: false

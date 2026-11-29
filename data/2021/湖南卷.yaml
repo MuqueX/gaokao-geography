@@ -1,0 +1,519 @@
+meta:
+  year: 2021
+  paper: 湖南卷
+  region: 湖南
+  province: [湖南]
+  subject: 地理
+  exam_type: 新高考
+  source:
+    name: 人人文库（网络整理解析版）
+    url: https://renrendoc.com/paper/290510529.html
+    accessed: 2026-11-29
+  completeness: full
+  notes: |
+    2021 年湖南省普通高中学业水平选择性考试地理卷，为湖南首批新高考单科卷。
+    卷面结构：选择题 16 小题×3 分＝48 分；非选择题 52 分（必考 17～19 题共 42 分，选考 20/21 题二选一 10 分），满分 100 分，考试时间 75 分钟。
+    题干、题号、分值经 renrendoc.com 解析版与 sjds.net 全文逐题核对一致；分值另经 mp.weixin.qq.com、kimooc.com 原卷版面核对。
+    参考答案为网络整理版（非湖南省教育考试院官方发布），见 verification.answer_key 与各题 answer_note。
+    原卷含图 1～图 11，本目录未归档可引用的原始图片文件，故不写 figures；图中信息以文字说明保留在材料中。
+verification:
+  method: dual_domain
+  status: verified
+  checked_at: 2026-11-29
+  rule: 两个不同域名来源的同名试卷，题干、题号、选项与分值逐题一致，即判定试卷真实；答案另行多源比对。
+  sources:
+    - domain: renrendoc.com
+      title: 2021年新高考地理湖南卷试题真题答案详解
+      url: https://renrendoc.com/paper/290510529.html
+      format: 网页文字版（含解析）
+      used_for: 题干、选项、答案、解析
+    - domain: sjds.net
+      title: 考前忆经典：2021年湖南卷高考地理真题
+      url: https://sjds.net/673330.html
+      format: 网页文字版
+      used_for: 题干、选项、答案核对
+    - domain: gaokao.eol.cn
+      title: 2021年湖南省普通高中学业水平选择性考试 地理
+      url: https://gaokao.eol.cn/shiti/dl/202111/W020220527538373028450.doc
+      format: Word 原卷
+      used_for: 题干、分值、答案核对
+  question_text: 逐题一致（renrendoc.com 与 sjds.net 的 1～16 题题干、选项、题号及 17～21 题材料与设问一致；分值以 mp.weixin.qq.com/kimooc.com 原卷版面核对）
+  answer_key: 1 D、2 B、3 D、4 B、5 C、6 C、7 A、8 C、9 D、10 A、11 D、12 B、13 A、14 C、15 D、16 B；网络整理版参考答案，非官方发布
+  discrepancies: |
+    各网络来源的 17～21 题答案文字略有出入（如“地城/地域”“一年一陇/一年一熟”“双汉/双汊”等 OCR 讹字），已按多数来源与原卷语义订正，并在题目 note 中说明。
+    原卷图片未归档，材料中的图 1～图 11 仅保留文字指代，未凭想象补图。
+  rubric_note: |
+    已检索 renrendoc.com、sjds.net、gaokao.eol.cn、mp.weixin.qq.com、kimooc.com、gengsan.com，均只提供参考答案与解析，未见官方评分细则原文；
+    17～21 题各小问一律 rubric_status: not_found，不以解析或答案要点冒充评分细则。
+
+sections:
+  - name: 选择题
+    note: 本题共 16 小题，每小题 3 分，共 48 分。在每小题给出的四个选项中，只有一项是符合题目要求的。
+    materials:
+      M1: |
+        永久迁移是指户籍发生改变的人口迁移类型；务工迁移是指离开户籍地外出务工的人口迁移类型（不包括永久迁移）。图 1 示意 1990～2005 年我国人口迁移的数量变化。图中永久迁移人数为每五年的累积数量，务工迁移人数为当年的数量。据此完成 1～2 题。
+      M2: |
+        夜市指夜间摊贩沿街经营的场所，是城市夜间经济的重要组成部分。河南省开封市夜市历史悠久，数量众多，已经成为城市的特色名片。夜市经营时间主要考虑对周边交通及居民等的影响。图 2 示意开封市河大东门、东苑和鼓楼夜市摊贩的日常作息时间。据此完成 3～5 题。
+      M3: |
+        野火是在自然状态下发生的火。近年来，世界各地野火频发，给人类生命财产安全和自然生态系统造成严重影响。蒙古东部地区（见图 3）野火发生频率高且区域差异大。据此完成 6～8 题。
+      M4: |
+        表 1 为某市地铁 S 线和 T 线开通前后距地铁线不同距离的住宅平均价格及其增幅。S 线横跨城市中心区和边区，T 线连接城市边区和外围区，两条线路开通时间几乎相同，所经之地公共交通密度差异明显。据此完成 9～11 题。
+        表 1（摘录）：距地铁线 0.2 千米处，S 线开通前 8116.0 元/m²、开通后 13160.0 元/m²、增幅 62.15%，T 线开通前 2868.3 元/m²、开通后 9085.4 元/m²、增幅 216.75%；随距离增加到 2.5～3 千米，S 线增幅 85.87%、T 线增幅 137.27%。
+      M5: |
+        小海坨山位于北京冬奥会延庆赛区，建有国家高山滑雪中心，滑道落差近 900 米。小海坨山半山腰位置出现一定厚度的低云，且停留时间较长，对滑雪赛事有一定影响。研究表明，山地背风坡下沉气流与爬坡湿气流的相互作用是促进半山腰云形成的关键因素。图 4 示意小海坨山及附近地形。据此完成 12～14 题。
+      M6: |
+        某河流位于内蒙古鄂尔多斯高原，自南向北流。该地冬春季节风力较大，受风力和降水的交替影响，河道宽窄常呈季节性变化。图 5 示意该河流中游地区，图 6 为研究区同地点某年 L 月和 M 月的河道横断面示意图。据此完成 15～16 题。
+    questions:
+      - id: "1"
+        type: 单项选择题
+        score: 3
+        material_ref: M1
+        stem: 下列叙述正确的是（ ）
+        options: ["A. 1990～2015 年的永久迁移人数持续增加", "B. 2000 年以后，永久迁移的累积人数下降", "C. 1990～2015 年的务工迁移人数呈下降趋势", "D. 1990～1995 年的务工迁移人数增速比 2005～2010 年的慢"]
+        answer: D
+        analysis: |
+          图中永久迁移人数为每五年累积数量，1990～2015 年先上升后下降，A、B 错；务工迁移人数先升后降，C 错；1990～1995 年曲线斜率小于 2005～2010 年，增速较慢，D 正确。
+        answer_note: 网络整理版参考答案（非官方发布），已从多源核对。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "2"
+        type: 单项选择题
+        score: 3
+        material_ref: M1
+        stem: 2010 年后务工迁移人数明显下降的主要原因是（ ）
+        options: ["A. ①②", "B. ①③", "C. ②④", "D. ③④"]
+        analysis: |
+          ①“三农”政策利好使外出务工减少；③2008 年国际金融危机影响部分产业，务工人数下降；②出生人口变化不会迅速影响务工人数；④第二、三产业产值比重应上升。故选 B。
+        answer: B
+        answer_note: 网络整理版参考答案（非官方发布）。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "3"
+        type: 单项选择题
+        score: 3
+        material_ref: M2
+        stem: 调查发现，开封夜市摊贩一般具有“短距离流动”的特征，主要考虑（ ）
+        options: ["A. 个人喜怒", "B. 人流量多少", "C. 照顾家庭", "D. 经营便利"]
+        answer: D
+        analysis: |
+          夜市摊贩经营装备和商品较多、运输工具相对简单，短距离流动主要为经营便利；与人流量、个人喜怒关系小，照顾家庭不是主要考虑。故选 D。
+        answer_note: 网络整理版参考答案（非官方发布）。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "4"
+        type: 单项选择题
+        score: 3
+        material_ref: M2
+        stem: 大量摊贩经营活动集聚于夜市，可以（ ）①扩大服务范围 ②降低摊位租金 ③便于集中管理 ④减少经营竞争
+        options: ["A. ①②", "B. ①③", "C. ②④", "D. ③④"]
+        answer: B
+        analysis: |
+          集聚可扩大规模与知名度、扩大服务范围，①正确；摊贩增多会抬高租金、加剧竞争，②④错误；集聚便于管理，③正确。故选 B。
+        answer_note: 网络整理版参考答案（非官方发布）。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "5"
+        type: 单项选择题
+        score: 3
+        material_ref: M2
+        stem: 从夜市摊贩日常作息时间可以推测（ ）
+        options: ["A. 河大东门夜市靠近主干道", "B. 东苑夜市距离居民点近", "C. 鼓楼夜市位于城市中心", "D. 三个夜市均管理严格规范"]
+        answer: C
+        analysis: |
+          鼓楼夜市 18 时至 24 时经营，可避开交通高峰又不影响居民，推测位于城市中心；其余夜市作息与主干道、居民区的关系不支持 A、B、D。故选 C。
+        answer_note: 网络整理版参考答案（非官方发布）。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "6"
+        type: 单项选择题
+        score: 3
+        material_ref: M3
+        stem: 该地区主要野火类型是（ ）
+        options: ["A. 落叶林火", "B. 针叶林火", "C. 草原火", "D. 荒漠草原火"]
+        answer: C
+        analysis: |
+          蒙古国主要植被为草原和荒漠草原，草原可燃物较多，主要野火类型为草原火。故选 C。
+        answer_note: 网络整理版参考答案（非官方发布）。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "7"
+        type: 单项选择题
+        score: 3
+        material_ref: M3
+        stem: 从可燃物及管理角度，推测下列区域野火发生频率最高的是（ ）
+        options: ["A. 东方省", "B. 中央省", "C. 南戈壁省", "D. 色楞格省"]
+        answer: A
+        analysis: |
+          东方省河流较多、纬度较高、蒸发较弱，水分条件好、植物量大、可燃物多，且远离首都乌兰巴托、管理能力弱，野火频率最高。故选 A。
+        answer_note: 网络整理版参考答案（非官方发布）。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "8"
+        type: 单项选择题
+        score: 3
+        material_ref: M3
+        stem: 该地区野火发生最活跃年份以 3～4 年为周期，其最为可能的影响因素是（ ）
+        options: ["A. 气温变化", "B. 降水变化", "C. 植被生物量", "D. 游牧活动"]
+        answer: C
+        analysis: |
+          一次野火后需 3～4 年重新积累植被生物量（可燃物），形成最活跃年份的周期；气温、降水、游牧活动无明显 3～4 年周期。故选 C。
+        answer_note: 网络整理版参考答案（非官方发布）。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "9"
+        type: 单项选择题
+        score: 3
+        material_ref: M4
+        stem: 地铁开通后，S 线和 T 线距地铁线 0.2 千米范围内住宅平均价格相对较低的主要原因是（ ）
+        options: ["A. 治安环境较差", "B. 运营期间交通较拥堵", "C. 大气质量较差", "D. 运营期间噪音和震动感较大"]
+        answer: D
+        analysis: |
+          距地铁线 0.2 千米范围内受运营噪音和震动影响大，居住舒适感下降，房价相对较低；地铁可缓解拥堵，对大气质量影响小。故选 D。
+        answer_note: 网络整理版参考答案（非官方发布）。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "10"
+        type: 单项选择题
+        score: 3
+        material_ref: M4
+        stem: 仅从距地铁线远近对住宅价格影响角度看，S 线和 T 线开通后对住宅平均价格有效影响的距离分别不超过（ ）
+        options: ["A. 2.5 千米、1 千米", "B. 1 千米、1 千米", "C. 3 千米、3 千米", "D. 2.5 千米、3 千米"]
+        answer: A
+        analysis: |
+          S 线住宅价格在 2.5 千米外随距离变化不再下降而回升，T 线在 1 千米外亦如此，故有效影响距离分别不超过 2.5 千米、1 千米。故选 A。
+        answer_note: 网络整理版参考答案（非官方发布）。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "11"
+        type: 单项选择题
+        score: 3
+        material_ref: M4
+        stem: 地铁开通后，T 线附近的住宅平均价格增幅总体高于 S 线，主要因为 T 线附近（ ）①配套设施更完善 ②环境质量更好 ③公共交通密度较小 ④房价基数较小
+        options: ["A. ①②", "B. ②③", "C. ①④", "D. ③④"]
+        answer: D
+        analysis: |
+          T 线原有公共交通密度小，地铁带动效益突出（③）；T 线附近原房价基数低，增幅更高（④）。S 线附近配套更完善，①错；环境质量对增幅影响小，②错。故选 D。
+        answer_note: 网络整理版参考答案（非官方发布）。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "12"
+        type: 单项选择题
+        score: 3
+        material_ref: M5
+        stem: 半山腰云主要分布在小海坨山主峰及山脊的（ ）
+        options: ["A. 东北方", "B. 东南方", "C. 西南方", "D. 西北方"]
+        answer: B
+        analysis: |
+          冬季西北季风强，东南侧靠近渤海、水汽较多且为背风坡，下沉气流与爬坡湿气流相互作用形成半山腰云。故选 B。
+        answer_note: 网络整理版参考答案（非官方发布）。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "13"
+        type: 单项选择题
+        score: 3
+        material_ref: M5
+        stem: 与半山腰云邻近的下部气团相比，上部气团性质偏（ ）
+        options: ["A. 暖干", "B. 暖湿", "C. 冷干", "D. 冷湿"]
+        answer: A
+        analysis: |
+          上部为冬季风背风坡下沉气流，下沉增温且干燥；下部为湿润爬坡气流。故上部偏暖干，选 A。
+        answer_note: 网络整理版参考答案（非官方发布）。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "14"
+        type: 单项选择题
+        score: 3
+        material_ref: M5
+        stem: 为了赛事的顺利进行，气象部门预报半山腰云最需要精准观测滑雪场附近的（ ）①相对湿度 ②气压变化 ③气温水平分布 ④气温垂直分布
+        options: ["A. ①③", "B. ②③", "C. ①④", "D. ②④"]
+        answer: C
+        analysis: |
+          成云需相对湿度达到过饱和，①需要；云停留在半山腰与逆温（上暖下冷）有关，需观测气温垂直分布，④需要。故选 C。
+        answer_note: 网络整理版参考答案（非官方发布）。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "15"
+        type: 单项选择题
+        score: 3
+        material_ref: M6
+        stem: 推测 L 月和 M 月可能分别是（ ）
+        options: ["A. 3 月、5 月", "B. 9 月、7 月", "C. 8 月、6 月", "D. 5 月、9 月"]
+        answer: D
+        analysis: |
+          L 月风力堆积物最厚且河水少、侵蚀弱，对应冬春大风期末的 5 月；M 月夏季降水多、流水的侵蚀使风积物变薄，对应 9 月。故选 D。
+        answer_note: 网络整理版参考答案（非官方发布）。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "16"
+        type: 单项选择题
+        score: 3
+        material_ref: M6
+        stem: 造成 M 月河道南宽北窄的主要原因是（ ）①南部以流水侵蚀为主 ②南部以风力堆积为主 ③北部以风力侵蚀为主 ④北部以流水沉积为主
+        options: ["A. ①③", "B. ①④", "C. ②③", "D. ②④"]
+        answer: B
+        analysis: |
+          河流自南向北流，南部为上游，流速快、流水侵蚀强，河道宽；北部为下游，地势平坦、流速慢、泥沙沉积，河道窄。①④正确，选 B。
+        answer_note: 网络整理版参考答案（非官方发布）。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+  - name: 非选择题（必考题）
+    note: 第 17～19 题为必考题，每个试题考生都必须作答，共 42 分。
+    questions:
+      - id: "17"
+        type: 综合题
+        score: 16
+        material: |
+          海南省是我国栽培水稻起源地之一，自然条件优越。“杂交水稻之父”袁隆平院士科研团队在海南省三亚市建有水稻育种试验基地，在此选育了多个高产杂交水稻品种。一直以来，海南省稻作以“一年一熟”为主，“一年二熟”“一年三熟”仅分布在水源充足地区且总面积不大。海南省目前稻米缺口仍然较大。表 2 为海南省和湖南省 2019 年水稻生产的相关数据。
+          表 2：水稻占农作物播种面积比重（%）海南 34.0、湖南 47.5；水稻播种面积（千公顷）海南 229.7、湖南 3855.2；水稻产量（万吨）海南 126.5、湖南 2611.5；人均水稻产量（千克）海南 133.9、湖南 377.5。
+        stem: 阅读材料，完成下列要求。
+        sub_questions:
+          - id: "17(1)"
+            type: 简答题
+            score: 6
+            stem: 湖南与海南省拟加强杂交水稻育种试验合作，指出各自的优势条件。
+            answer: |
+              湖南省：水稻科研力量雄厚；地域范围广，水稻播种面积大，试验推广条件好。
+              海南省：全年高温，热量条件好（生长期长），育种周期短；野生稻种丰富；环境质量好，育种试验自然条件好。
+            analysis: |
+              从技术、育种条件两方面比较：湖南科研团队与推广条件占优；海南热量、野生稻种与环境质量占优。
+            answer_note: 网络整理版参考答案（非官方发布）；部分来源有“地城”等 OCR 讹字，已按语义订正。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索 renrendoc.com、sjds.net、gaokao.eol.cn、mp.weixin.qq.com、kimooc.com，未见官方评分细则。
+            verified: true
+          - id: "17(2)"
+            type: 简答题
+            score: 4
+            stem: 说明海南省大部分地区水稻种植以“一年一熟”为主的原因。
+            answer: |
+              大部分地区水源不足，水利设施不完善；夏秋多台风，影响农民种两季或三季稻的积极性；一些地区种一季稻外，其他时间种植附加值更高的经济作物。
+            analysis: |
+              从水源、气象灾害与经济效益三方面分析：热量虽足但水源限制复种，台风影响双季/三季稻，经济作物比较收益更高。
+            answer_note: 网络整理版参考答案（非官方发布）。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索上述来源，未见官方评分细则。
+            verified: true
+          - id: "17(3)"
+            type: 简答题
+            score: 6
+            stem: 海南省目前稻米缺口仍然较大，试分析其社会经济原因。
+            answer: |
+              大部分地区水稻种植以“一年一熟”为主；蔬菜、瓜果等经济作物播种面积比重大（水稻播种面积比重较小）；稻米的需求量大。
+            analysis: |
+              复种指数低、经济作物挤占水稻面积使供给不足；人口较多且以大米为主食使需求量大。
+            answer_note: 网络整理版参考答案（非官方发布）。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索上述来源，未见官方评分细则。
+            verified: true
+      - id: "18"
+        type: 综合题
+        score: 12
+        material: |
+          冰川具有的气候调节、径流调节、淡水供给和旅游科考等服务价值，可以用货币形式体现。冰川面积大小直接影响冰川服务价值高低。祁连山地区的现代冰川面积大，一般发育在海拔 4000 米以上，其中疏勒河流域冰川面积是北大河流域冰川面积的两倍多。研究表明：冰川的气候调节价值远高于其它各项服务价值；随着全球气候变暖，祁连山地区的冰川消退显著且区域差异大；不考虑物价因素，近年来祁连山东部地区冰川服务价值减幅比西部地区更大。图 7 示意祁连山部分地区的水系及冰川分布。
+        stem: 阅读图文材料，完成下列要求。
+        sub_questions:
+          - id: "18(1)"
+            type: 简答题
+            score: 4
+            stem: 根据上述冰川面积大小及分布状况，推测疏勒河流域与北大河流域冰川分布区的地形差异。
+            answer: |
+              疏勒河流域海拔大于 4000 米的区域分布广、完整成片；北大河流域海拔大于 4000 米的区域分布小、分散破碎。
+            analysis: |
+              现代冰川一般发育在海拔 4000 米以上，冰川面积大且成片说明高海拔区域广而完整，冰川分散破碎说明高海拔区域小且破碎。
+            answer_note: 网络整理版参考答案（非官方发布）；部分来源有“蔬勒河”等讹字，已订正。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索上述来源，未见官方评分细则。
+            verified: true
+          - id: "18(2)"
+            type: 简答题
+            score: 4
+            stem: 在全球气候变暖的背景下，分析祁连山冰川对当地气温的调节作用。
+            answer: |
+              冰川反射太阳辐射，减少地面辐射，冰川消融吸收热量，降低气温，缓解气候变暖。
+            analysis: |
+              从冰川镜面效应（反射强、地面辐射少）与消融吸热两方面说明降温作用。
+            answer_note: 网络整理版参考答案（非官方发布）。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索上述来源，未见官方评分细则。
+            verified: true
+          - id: "18(3)"
+            type: 简答题
+            score: 4
+            stem: 祁连山东部地区冰川服务价值减幅比西部地区更大，试分析其主要自然原因。
+            answer: |
+              东部地区海拔较低，冰川面积较小，受气候变暖影响，东部地区冰川退缩率较高，造成冰川服务价值减幅更大。
+            analysis: |
+              服务价值减幅与冰川面积变幅相关：东部冰川面积与海拔较小，退缩率高，故价值减幅大。
+            answer_note: 网络整理版参考答案（非官方发布）。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索上述来源，未见官方评分细则。
+            verified: true
+      - id: "19"
+        type: 综合题
+        score: 14
+        material: |
+          关洲河段位于长江中游，上距三峡坝址约 100 千米，属于弯曲双分汊河型。关洲岛把关洲河段分为南、北河道。某地理科研团队研究发现，1 万年以来关洲岛地层沉积物颗粒从下部到上部呈现细—粗—细的分布，分别对应了该河段河道变迁的三个阶段。目前，关洲河段南、北岸分别为石质和土质河岸。图 8 示意关洲河段河道变迁和地貌演化，图 9 示意关洲河段南、北河道年内流量分流比。
+        stem: 阅读图文材料，完成下列要求。
+        sub_questions:
+          - id: "19(1)"
+            type: 简答题
+            score: 6
+            stem: 根据关洲岛地层沉积物颗粒分布特征，指出关洲河段三个阶段的流速变化并分析该河段由单一型河道变为双分汊型河道的过程。
+            answer: |
+              流速变化：慢—快—慢（先由慢到快、再由快到慢）。
+              变化过程：（早期，河漫滩地处河湾凹岸，与陆地相连）随着流速变快，流水侵蚀南岸河漫滩，夺车阳河下游河道东流，原河漫滩残余部分形成水下浅滩；随着南岸继续南迁，流速减慢，水下浅滩因泥沙沉积出露水面形成江心洲，河道演变为双分汊型。
+            analysis: |
+              沉积物颗粒粗细与流速正相关，细—粗—细对应慢—快—慢；江心洲形成过程即单一河道分汊为南、北河道的过程。
+            answer_note: 网络整理版参考答案（非官方发布）；“双汉”按原卷订正为“双汊”。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索上述来源，未见官方评分细则。
+            verified: true
+          - id: "19(2)"
+            type: 简答题
+            score: 4
+            stem: 研究发现，关洲河段年内流量常出现南、北河道主次变更现象。据此推测关洲河段南、北河道的特征。
+            answer: |
+              北河道相对宽而浅，河岸较缓，易于洪水期过水；南河道相对窄而深，河岸较陡，对枯水期进流更有利。
+            analysis: |
+              流量比重随水位变化而主次更替，反映北河道宽浅、南河道窄深的断面形态差异。
+            answer_note: 网络整理版参考答案（非官方发布）。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索上述来源，未见官方评分细则。
+            verified: true
+          - id: "19(3)"
+            type: 简答题
+            score: 4
+            stem: 有人认为未来关洲岛会向北相对移动，你是否赞同？表明你的观点并说明理由。
+            answer: |
+              赞同。长江北岸（凸岸）继续淤积，向南扩展；上游水库蓄水减少洪水对北河道冲刷，北河道淤积大于侵蚀；上游水库蓄水拦沙使南河道冲刷严重，南河道侵蚀大于淤积，岸滩崩塌后退，关洲岛距离长江南岸越来越远。
+              不赞同。长江南岸为石质河岸，抗侵蚀能力较强；护岸工程建设，稳固长江南岸；上游水库蓄水拦沙，该河段冲淤平衡，关洲岛位置相对稳定；关洲岛南岸为凸岸不断淤进，北岸为凹岸不断蚀退，关洲岛距离长江南岸越来越近。
+            analysis: |
+              开放性观点题，需先表明态度再从两岸岩性、水库调节与冲淤关系等方面说明理由；所录为网络整理版两种作答示例。
+            answer_note: 开放性试题，答案不唯一；所录为网络整理版参考答案（非官方发布）。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索上述来源，未见官方评分细则。
+            verified: false
+
+  - name: 非选择题（选考题）
+    note: 共 10 分。请考生从 2 道题中任选一题作答。如果多做，则按所做的第一题计分。
+    questions:
+      - id: "20"
+        type: 选考题（旅游地理）
+        score: 10
+        material: |
+          红色旅游景点是红色文化基因传承的物质载体，构成要素主要有革命历史遗迹、革命纪念设施和伟人故居。我国红色旅游景点众多，空间分布差异明显，是中国共产党革命道路和军事战略智慧的体现。图 10 示意长征时期形成的红色旅游景点密集区的空间分布。
+        stem: [地理选修 3：旅游地理]
+        sub_questions:
+          - id: "20(1)"
+            type: 简答题
+            score: 4
+            stem: 分析甲地区红色旅游景点聚集的主要地理因素。
+            answer: |
+              地处省区交界处，远离大城市；多为山地丘陵，植被茂密。
+            analysis: |
+              甲地区位于皖赣闽浙交界处，远离大城市与反革命势力中心，且多山地丘陵、植被茂密，有利于开展革命活动，故红色旅游景点密集。
+            answer_note: 网络整理版参考答案（非官方发布）。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索上述来源，未见官方评分细则。
+            verified: true
+          - id: "20(2)"
+            type: 简答题
+            score: 6
+            stem: 如何运用现代信息技术管理和推介长征时期形成的红色旅游资源？
+            answer: |
+              红色旅游资源数字化、可视化；红色旅游资源数据库建设；建设智慧红色旅游景区；通过短视频、网络直播等现代信息技术宣传与推介红色旅游资源。
+            analysis: |
+              从资源数字化与数据库建设、智慧景区、短视频与网络直播推介等方面作答。
+            answer_note: 网络整理版参考答案（非官方发布）。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索上述来源，未见官方评分细则。
+            verified: true
+      - id: "21"
+        type: 选考题（环境保护）
+        score: 10
+        material: |
+          农田氮肥的大量施用和养殖废水的直接排放，造成农村地区水环境污染。生态沟渠通过植物吸收、底泥吸附等方式拦截处理水体中的氮素。图 11 示意湖南某地生态沟渠的位置。
+        stem: [地理选修 6：环境保护]
+        sub_questions:
+          - id: "21(1)"
+            type: 简答题
+            score: 4
+            stem: 描述生态沟渠的位置特征并指出这样布局的优点。
+            answer: |
+              位置：位于排水沟的下游。优点：便于集中处理（处理量大），效率高，成本较低；有利于保护下游水体的水质。
+            analysis: |
+              下游布局可自流汇集稻田含氮废水与养殖废水，集中净化后再排出，减少对下游水体的污染。
+            answer_note: 网络整理版参考答案（非官方发布）；“便干”按语义订正为“便于”。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索上述来源，未见官方评分细则。
+            verified: true
+          - id: "21(2)"
+            type: 简答题
+            score: 6
+            stem: 除了建设生态沟渠以外，该区域还可以采取哪些措施减少氮素水污染？
+            answer: |
+              种养结合；施用有机肥；按农作物需要精准施肥（处方农业）；集中处理养殖废水；加强宣传教育，提高环保意识。
+            analysis: |
+              从控源（精准施肥、有机肥）、资源化（种养结合）、处理（养殖废水集中处理）与环保意识等方面作答。
+            answer_note: 网络整理版参考答案（非官方发布）。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索上述来源，未见官方评分细则。
+            verified: true

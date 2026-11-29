@@ -1,0 +1,511 @@
+meta:
+  year: 2024
+  paper: 安徽卷
+  region: 安徽
+  subject: 地理
+  exam_type: 新高考
+  total_score: 100
+  source:
+    name: 掌上高考（中国教育在线）
+    url: https://static-gkcx.gaokao.cn/upload/zhenti/20240623/1719127158_3245.pdf
+    accessed: 2026-11-29
+  completeness: full
+  notes: |
+    2024 年安徽省普通高中学业水平选择性考试地理卷，为安徽首批新高考地理单科卷。
+    选择题 16 小题×3 分＝48 分；非选择题 17—19 题共 52 分（17 题 16 分、18 题 18 分、19 题 18 分），满分 100 分，考试时间 75 分钟。
+    题干、题号、选项与答案由 gaokao.cn 官方合作 PDF 与高考直通车网页逐题核对，两者一致；原始文件见 papers/2024/安徽卷/。
+    非选择题分值依据学科网解析版标注（17 题 6/6/4 分、19 题 4/8/6 分）；18 题各小问分值未取得可靠标注，故仅在题级标注分值。
+    参考答案为网络整理版（非安徽省教育招生考试院官方发布）；评分细则未找到，综合题一律 rubric_status: not_found。
+
+verification:
+  method: dual_domain
+  status: verified
+  checked_at: 2026-11-29
+  rule: 两个不同域名来源的同名试卷，题干、题号、选项与分值逐题一致，即判定试卷真实；答案另行多源比对。
+  sources:
+    - domain: gaokao.cn
+      title: 安徽省2024年普通高中学业水平选择性考试 地理（真题与参考答案）
+      url: https://static-gkcx.gaokao.cn/upload/zhenti/20240623/1719127158_3245.pdf
+      format: PDF（9 页，含答案）
+      used_for: 题干、题号、选项、答案
+    - domain: gaokaozhitongche.com
+      title: 2024安徽高考（新高考Ⅰ卷）地理真题及参考答案
+      url: https://app.gaokaozhitongche.com/newsexam/pc/yw0yBeyg
+      format: 网页文本
+      used_for: 题干、答案核对
+    - domain: zizzs.com
+      title: 安徽省 2024 年普通高中学业水平选择性考试 地理 参考答案
+      url: https://cdn.zizzs.com/1718790481430%E5%AE%89%E5%BE%BD%E7%9C%812024%E5%B9%B4%E9%AB%98%E8%80%83%E5%9C%B0%E7%90%86%E7%AD%94%E6%A1%88.pdf
+      format: PDF
+      used_for: 答案旁证
+    - domain: 21cnjy.com
+      title: 2024年安徽省普通高中学业水平选择性考试--地理(解析版)
+      url: https://zy.21cnjy.com/23405957
+      format: 网页解析版
+      used_for: 非选择题分值标注
+  question_text: 逐题一致（gaokao.cn PDF 与高考直通车网页，16 道选择题题干与选项、17—19 题材料与设问全部一致）
+  answer_key: 1 D、2 C、3 A、4 C、5 A、6 B、7 C、8 D、9 B、10 D、11 B、12 A、13 B、14 B、15 D、16 C
+  discrepancies: |
+    两主源答案完全一致；zizzs.com 答案 PDF 亦给出相同答案键，无冲突。
+    网络解析版对第 17(3) 问分值有 4 分与 6 分两种标注；本库采用与原卷“非选择题共 52 分”自洽的 17 题 6/6/4 分（合计 16 分），并在 meta.notes 说明。
+  rubric_note: |
+    已检索 gaokao.cn、高考直通车、学科网、zizzs、微信公众号解析版等来源，未找到安徽省教育招生考试院官方发布的评分细则原文。
+    部分解析版带有“每点 2 分”式标注，属教辅整理而非官方细则，未采用；故 17—19 题各小问一律 rubric_status: not_found，rubric: null。
+
+sections:
+  - name: 选择题
+    note: 本题共 16 小题，每小题 3 分，共 48 分。在每小题给出的四个选项中，只有一项是符合题目要求的。
+    materials:
+      M1: |
+        中国科学院某研究所经过多年持续攻关，研制出大型低温制冷装备，可用于氢气、氮气液化，大幅减小气体体积。不同于以往“先实验室突破、再中试、再产业化”的模式，研究所在该装备研制过程中联合社会资本共同创立科技公司，创造性地探索出“边研究、边应用、边转化”的发展模式。据此完成下面小题。
+      M2: |
+        河津市地处黄河与汾河交汇处，是灰陶琉璃的故乡。河津灰陶琉璃历史悠久，题材多样。如图为 20 世纪 80 年代以来河津灰陶琉璃产业发展历程。据此完成下面小题。
+      M3: |
+        地层沉积物的组成及粒径大小在一定程度上可以反映古地理环境的变化。陕西榆林横山区地处沙漠—黄土过渡带（如图 1）。图 2 为横山区某地沉积地层剖面示意。该剖面厚度为 17.55m，地层沉积连续，层位清晰。研究发现，该剖面古风成沙层平均粒径较大，沙质黄土层次之，沙质古土壤层最小。据此完成下面小题。
+      M4: |
+        如图为我国某地面观测站（47°06'N，87°58'E），海拔 561m）某月 1 日前后连续 4 天太阳辐射、地面反射太阳辐射、地面长波辐射和大气逆辐射的通量逐小时观测结果。据此完成下面小题。
+      M5: |
+        某全球海洋观测网在全球海洋投放数千个监测浮标，获取了全球海洋不同深度的温度、盐度、溶解氧、叶绿素等海量数据。我国于 21 世纪初加入该观测网。图 1 为我国在阿拉伯海投放的某个浮标 2011 年 11 月至 2016 年 6 月持续漂移轨迹示意，图 2 为该浮标获取的不同深度海水逐旬平均温度。据此完成下面小题。
+      M6: |
+        潮差是指潮水的一次涨落过程中最高水位与最低水位之差。如图为 2024 年 4 月上海堡镇、苏州浒浦、南通天生港三地的月平均潮差。据此完成下面小题。
+    questions:
+      - id: "1"
+        type: 单项选择题
+        score: 3
+        material_ref: M1
+        stem: 利用大型低温制冷装备将氢气液化，可以（  ）
+        options:
+          - A. 确保能源安全
+          - B. 保证运输过程零碳排放
+          - C. 取代其他能源
+          - D. 方便大规模储存与运输
+        answer: D
+        analysis: 氢气液化后体积大幅减小，便于大规模储存与运输；液化不能确保能源安全，运输过程是否零碳排放取决于运输方式，也不能取代其他能源。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "2"
+        type: 单项选择题
+        score: 3
+        material_ref: M1
+        stem: 与以往模式相比，该发展模式的突出优势是（  ）
+        options:
+          - A. 提高创新研发水平
+          - B. 降低企业经营风险
+          - C. 缩短成果转化周期
+          - D. 节约科学研究经费
+        answer: C
+        analysis: “边研究、边应用、边转化”使科研成果产出之时即可下线产品，突出优势是缩短成果转化周期；研发水平、经营风险与经费并非该模式直接改变的因素。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "3"
+        type: 单项选择题
+        score: 3
+        material_ref: M1
+        stem: 我国鼓励科研机构和企业深度合作的主要目的是（  ）
+        options:
+          - A. 促进创新链产业链融合发展
+          - B. 加快实现研发制造一体化
+          - C. 促进合作主体间的信息共享
+          - D. 加快合作主体的要素流动
+        answer: A
+        analysis: 科研机构长于技术开发、企业长于工程转化，二者优势互补，主要目的是促进创新链与产业链融合发展；其余选项均为合作中的伴随现象而非主要目的。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "4"
+        type: 单项选择题
+        score: 3
+        material_ref: M2
+        stem: 20 世纪 80 年代至 90 年代初，促使窑头村“家家有窑，户户生火”景象形成的主要因素是（  ）
+        options:
+          - A. 技术、资源
+          - B. 政策、技术
+          - C. 政策、市场
+          - D. 资源、市场
+        answer: C
+        analysis: 改革开放政策推动经济建设，建筑市场对灰陶琉璃需求增加，促使窑头村大规模生产；技术和资源是当地长期具备的条件，不是该时段才出现的主因。
+        figures:
+          - id: 图（河津灰陶琉璃产业发展历程）
+            image: papers/2024/安徽卷/pages/page-1.png
+            note: 河津灰陶琉璃产业发展历程图，见第 1 页
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "5"
+        type: 单项选择题
+        score: 3
+        material_ref: M2
+        stem: 为促进河津龙门灰陶琉璃产业园特色发展，可重点关注（  ）
+        options:
+          - A. 文创研发
+          - B. 生产加工
+          - C. 网络直播营销
+          - D. 现代物流
+        answer: A
+        analysis: 特色发展需要有创新与独特性，文创研发能使产品有新意、有特色；生产加工、直播营销和现代物流多为一般性产业环节。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "6"
+        type: 单项选择题
+        score: 3
+        material_ref: M2
+        stem: 河津灰陶琉璃产业发展带来的社会效益是（  ）
+        options:
+          - A. 企业的竞争力增强
+          - B. 文化遗产得到传承
+          - C. 环境质量得到改善
+          - D. 产业布局得到优化
+        answer: B
+        analysis: 琉璃烧制技术入选国家非物质文化遗产、成功申报“中国灰陶琉璃文化之乡”，体现的社会效益是文化遗产得到传承；其余选项主要属于经济或环境效益。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "7"
+        type: 单项选择题
+        score: 3
+        material_ref: M3
+        stem: 推测该剖面古风成沙层沉积物的搬运动力主要是（  ）
+        options:
+          - A. 高空西风气流
+          - B. 东北信风
+          - C. 东亚冬季风
+          - D. 东亚夏季风
+        answer: C
+        analysis: 该地位于沙漠—黄土过渡带，古风成沙层粒径大，说明风力强且来自西北方向，与东亚冬季风（西北风）一致；夏季风较弱且来自东南，东北信风不影响该区。
+        figures:
+          - id: 图1、图2
+            image: papers/2024/安徽卷/pages/page-2.png
+            note: 横山区位置与沉积地层剖面示意，见第 2 页
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "8"
+        type: 单项选择题
+        score: 3
+        material_ref: M3
+        stem: 在 a1 到 c1 地层沉积期间，总体上该地区（  ）
+        options:
+          - A. 气候由暖湿趋于冷干
+          - B. 过渡带先向西北移动，再向东南移动
+          - C. 沙尘暴频次先减少后增加
+          - D. 沙漠先向东南扩张，再向西北收缩
+        answer: D
+        analysis: a1 至 c1 阶段沉积物粒径由大到小，风力由强减弱，说明沙漠先向东南扩张、后向西北收缩，气候总体由冷干转暖湿。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "9"
+        type: 单项选择题
+        score: 3
+        material_ref: M4
+        stem: 图中甲、乙、丙三条曲线依次表示（  ）
+        options:
+          - A. 地面长波辐射、地面反射太阳辐射、大气逆辐射
+          - B. 地面长波辐射、大气逆辐射、地面反射太阳辐射
+          - C. 大气逆辐射、地面反射太阳辐射、地面长波辐射
+          - D. 大气逆辐射、地面长波辐射、地面反射太阳辐射
+        answer: B
+        analysis: 丙只在白天出现且随太阳辐射变化，为地面反射太阳辐射；甲全天为正且数值大于乙，地面长波辐射约等于大气逆辐射加射向宇宙空间的辐射，故甲为地面长波辐射、乙为大气逆辐射。
+        figures:
+          - id: 辐射通量观测图
+            image: papers/2024/安徽卷/pages/page-2.png
+            note: 4 天辐射通量逐小时观测结果，见第 2—3 页
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "10"
+        type: 单项选择题
+        score: 3
+        material_ref: M4
+        stem: 观测期间该地（  ）
+        options:
+          - A. ①②
+          - B. ②③
+          - C. ①④
+          - D. ③④
+        answer: D
+        analysis: 第 3 天太阳辐射弱于第 4 天，说明云层较厚、大气透明度低，③正确；第 2、3 天太阳辐射弱，可能出现降水，④正确。第 1 天有云，①错；第 2 天太阳辐射最弱，地面吸收少，②错。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "11"
+        type: 单项选择题
+        score: 3
+        material_ref: M4
+        stem: 该时段可能为（  ）
+        options:
+          - A. 4 月 1 日前后
+          - B. 6 月 1 日前后
+          - C. 10 月 1 日前后
+          - D. 11 月 1 日前后
+        answer: B
+        analysis: 观测站位于新疆，降水集中在 5—6 月，4 天中出现阴雨天气，最可能在 6 月 1 日前后。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "12"
+        type: 单项选择题
+        score: 3
+        material_ref: M5
+        stem: 浮标获取的数据显示，在 200～500m 深度，甲海区海水年均盐度高于乙海区，主要原因是甲海区（  ）
+        options:
+          - A. 受高盐海水输入影响
+          - B. 蒸发旺盛
+          - C. 缺少陆地淡水注入
+          - D. 降水稀少
+        answer: A
+        analysis: 蒸发、降水和陆地径流主要影响表层海水盐度；200～500m 深度盐度差异主要受高盐海水输入影响。
+        figures:
+          - id: 图1、图2
+            image: papers/2024/安徽卷/pages/page-3.png
+            note: 浮标漂移轨迹与不同深度海水温度，见第 3 页
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "13"
+        type: 单项选择题
+        score: 3
+        material_ref: M5
+        stem: 图 2 中 7—8 月份表层与 50m 深度海水温度相近，主要是因为（  ）
+        options:
+          - A. 西南季风强劲，形成持续大量降雨
+          - B. 西南季风强劲，带动下层海水上涌
+          - C. 热带气旋活跃，减少太阳直接辐射
+          - D. 热带气旋活跃，消耗海洋表层热量
+        answer: B
+        analysis: 7—8 月西南季风强劲，在阿拉伯海形成上升补偿流，冷海水上泛使表层与 50m 深度水温相近。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "14"
+        type: 单项选择题
+        score: 3
+        material_ref: M5
+        stem: 该全球海洋观测网获取的海量数据可应用于（  ）
+        options:
+          - A. ①②③
+          - B. ①②④
+          - C. ①③④
+          - D. ②③④
+        answer: B
+        analysis: 海量海洋数据可用于研究厄尔尼诺现象、提高中长期天气预报能力和指导远洋捕鱼；人类不能调控海水温度和盐度，③错误。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "15"
+        type: 单项选择题
+        score: 3
+        material_ref: M6
+        stem: 该月，堡镇月平均潮差明显大于天生港，主要原因是（  ）
+        options:
+          - A. 天生港处河道较窄，涌浪堆积较高
+          - B. 堡镇受副热带高压控制，风力较弱
+          - C. 堡镇与天生港所受日月引潮力差异大
+          - D. 堡镇至天生港段潮水沿江上溯过程中能量消耗较大
+        answer: D
+        analysis: 堡镇位于长江口、天生港位于长江口内部，潮水沿江上溯过程中能量消耗大，天生港潮差较小；两地距离近，引潮力差异小，4 月也不受副高控制。
+        figures:
+          - id: 月平均潮差图
+            image: papers/2024/安徽卷/pages/page-3.png
+            note: 三地月平均潮差，见第 3—4 页
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "16"
+        type: 单项选择题
+        score: 3
+        material_ref: M6
+        stem: 天生港 4 月 11 日（农历三月初三）潮差为该月最大。该日的日、地、月三者相对位置关系可示意为（  ）
+        options:
+          - A. （见原卷图 A）
+          - B. （见原卷图 B）
+          - C. （见原卷图 C）
+          - D. （见原卷图 D）
+        answer: C
+        analysis: 4 月 11 日在近日点（1 月初）之后；农历三月初三为新月之后，月球绕地方向与地球公转方向相同，故选 C。
+        figures:
+          - id: 日地月位置示意图
+            image: papers/2024/安徽卷/pages/page-4.png
+            note: 第 16 题四个选项示意图，见第 4 页
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+  - name: 非选择题
+    note: 本题共 3 小题，共 52 分。17 题 16 分、18 题 18 分、19 题 18 分；原卷未逐小问标注分值者，小问不填 score。
+    questions:
+      - id: "17"
+        type: 综合题
+        score: 16
+        material: |
+          镍用途广泛，有“钢铁工业维生素”之称。21 世纪以来，我国镍产业链日渐完善，是全球主要的生产和消费国。2020 年，我国镍资源产品出口国家（地区）达 176 个。图 1 为 2001—2020 年我国镍资源贸易产品结构变化情况，图 2 为镍产业链示意。
+        stem: 阅读图文材料，完成下列要求。
+        figures:
+          - id: 图1、图2
+            image: papers/2024/安徽卷/pages/page-4.png
+            note: 镍资源贸易产品结构变化与镍产业链示意，见第 4—5 页
+        sub_questions:
+          - id: "17(1)"
+            type: 简答题
+            score: 6
+            stem: 概括 2001—2020 年我国镍资源贸易产品结构变化的特点。
+            answer: |
+              进口贸易量呈波动上升趋势，2013 年—2017 年进口量下降较为明显，进口以不锈钢为主转变为进口以镍矿为主；出口量 2001—2017 年整体呈增长趋势，近些年来出口量呈下降趋势，出口产品以不锈钢为主体，其他产品比重较小；进口量整体大于出口量。
+            answer_note: 网络整理版参考答案，非官方发布。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索 gaokao.cn、高考直通车、学科网解析版、zizzs 等，未找到官方评分细则原文；解析版分值标注未采用。
+            verified: true
+          - id: "17(2)"
+            type: 简答题
+            score: 6
+            stem: 结合材料，分析我国镍产业发展的市场潜力。
+            answer: |
+              新能源汽车行业快速增长，对镍的需求进一步增加；产品应用广泛，带动行业发展；不锈钢需求上升，促进镍业发展；支持性政府政策及法规引导行业健康稳定发展。
+            answer_note: 网络整理版参考答案，非官方发布。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索多个来源，未找到官方评分细则原文。
+            verified: true
+          - id: "17(3)"
+            type: 简答题
+            score: 4
+            stem: 从绿色生产角度，为我国镍资源的合理利用提出建议。
+            answer: |
+              加强环境影响评价，并提出相应的预防和减缓措施；加强废水处理和回收，确保达到排放标准；提高废渣和尾矿利用，实现资源化利用，提高资源利用效率；制定长期战略规划，明确发展目标和路径，确保资源的可持续利用；强化财税支持，鼓励企业加大镍钴矿资源综合利用的投入；加强科技研发，推动新技术、新工艺的研发和应用；培育专业人才，提高行业整体技术水平；积极参与国际镍钴矿资源利用相关标准的制定和修订工作，提升我国在国际舞台上的话语权和影响力。
+            answer_note: 网络整理版参考答案，非官方发布。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 解析版对该小问有 4 分与 6 分两种标注，本卷据原卷分值自洽取 4 分；未找到官方评分细则原文。
+            verified: true
+
+      - id: "18"
+        type: 综合题
+        score: 18
+        material: |
+          佛手为热带、亚热带植物，具有药用、食用和观赏价值。喜暖湿，适合在土层深厚、疏松肥沃、排水良好的土壤中生长。绿化村位于四川省乐山市沙湾区，喀斯特地貌广布。近年来，绿化村采取了“土地流转+优先雇用+分红”的模式进行佛手种植，石缝里长出了“金果果”，“石缝经济”得到大力发展（如图），昔日“石山”变“青山”进而变“金山”，走出了一条山区发展富民产业的乡村振兴之路。
+        stem: 阅读图文材料，完成下列要求。
+        figures:
+          - id: 石缝经济景观图
+            image: papers/2024/安徽卷/pages/page-5.png
+            note: 绿化村佛手种植景观，见第 5 页
+        sub_questions:
+          - id: "18(1)"
+            type: 简答题
+            stem: 分析该地佛手种植的限制性自然条件，并提出相应的治理工程措施。
+            answer: |
+              限制性自然条件：土层薄、土壤贫瘠；土壤缺水；冬季低温冻害等。
+              治理工程措施：增加土壤厚度；改良土壤，提高土壤肥力和保水性；建立灌溉系统，采用滴灌、喷灌等节水灌溉技术，提高水资源利用效率；引入温室或大棚种植技术，为佛手提供更为稳定的生长环境；引进耐寒、耐旱的新品种，适应当地气候和土壤条件等。
+            answer_note: 网络整理版参考答案，非官方发布。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 未取得该小问可靠分值标注，故不填 score；亦未找到官方评分细则原文。
+            verified: true
+          - id: "18(2)"
+            type: 简答题
+            stem: 分析“土地流转+优先雇用+分红”模式对该地佛手种植业发展的重要作用。
+            answer: |
+              土地流转使得土地能够集中连片，扩大了种植面积，提高了土地利用效率，利于规模化、集约化经营；优先雇佣，使农民参与佛手种植业的劳动获得工资收入，增加收入；分红机制使得农民能够分享到佛手种植业的经营成果，提高了他们的积极性和参与度；该模式有利于引入资本，推广机械化耕作及新技术、新品种，提高佛手种植业的生产效率；培育佛手深加工企业，提高产品附加值等。
+            answer_note: 网络整理版参考答案，非官方发布。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 未取得该小问可靠分值标注，故不填 score；亦未找到官方评分细则原文。
+            verified: true
+          - id: "18(3)"
+            type: 简答题
+            stem: 为进一步促进“石山”变“青山”进而变“金山”，从产业关联的视角为该地佛手产业发展提出建议。
+            answer: |
+              发展林下种植业、养殖业等林下经济，提高土地综合效益；加强科技支撑，提高佛手种植技术水平；延长佛手产业链，提高产品附加值；加强品牌建设，提高市场竞争力；拓宽佛手产品的销售渠道，提高产品知名度和市场竞争力；举办佛手文化节等活动，吸引更多消费者关注和购买佛手产品等。
+            answer_note: 网络整理版参考答案，非官方发布。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 未取得该小问可靠分值标注，故不填 score；亦未找到官方评分细则原文。
+            verified: true
+
+      - id: "19"
+        type: 综合题
+        score: 18
+        material: |
+          南美洲的卡西基亚雷河（以下简称“卡河”）是奥里诺科河（以下简称“奥河”）上游的一条汊河，经内格罗河流入亚马孙河（如图）。奥河在分汊口附近堆积有大量沉积物。自分汊口向下游方向，相比较而言，奥河河道宽而浅，卡河河道窄而深，卡河河床纵剖面坡度明显大于奥河。目前该分汊口上游约四分之一的来水流入到卡河，专家预测卡河未来将成为主要河道。
+        stem: 阅读图文材料，完成下列要求。
+        figures:
+          - id: 卡河与奥河水系图
+            image: papers/2024/安徽卷/pages/page-6.png
+            note: 卡西基亚雷河与奥里诺科河分汊示意，见第 6 页
+        sub_questions:
+          - id: "19(1)"
+            type: 简答题
+            score: 4
+            stem: 说明分汊口处堆积体的形成过程。
+            answer: |
+              分汊口处奥河上游来水水量大，搬运能力强，携带大量的泥沙，在分汊口处受分水岭地形影响，水流速度减慢，泥沙沉积，形成堆积体。
+            answer_note: 网络整理版参考答案，非官方发布。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索多个来源，未找到官方评分细则原文。
+            verified: true
+          - id: "19(2)"
+            type: 简答题
+            score: 8
+            stem: 分析卡河未来可能成为主要河道的原因。
+            answer: |
+              卡河河道深而窄，河床纵剖面坡度大，河流流速快，溯源侵蚀能力强，易袭夺奥河上游；分汊口处奥河下游河道宽而浅，水流速度较慢，泥沙沉积，河床变高，分汊口堆积体也会不断变大，使得奥河河水下泄受阻，从而导致流入卡河的水量增加；随着卡河水量变大，侵蚀能力变强，河道会加深变宽，成为主要河道。
+            answer_note: 网络整理版参考答案，非官方发布。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索多个来源，未找到官方评分细则原文。
+            verified: true
+          - id: "19(3)"
+            type: 简答题
+            score: 6
+            stem: 如果分汊口上游来水完全流入卡河，分析其对内格罗河流域自然环境的影响。
+            answer: |
+              如果分汊口上游来水完全流入卡河，则卡河水量增加，卡河注入内格罗河，这使得内格罗河河流水量增加，流速变快，侵蚀搬运能力提高，流域内水文特征发生变化，河流侵蚀地貌和堆积地貌发育，水域面积增加，陆域面积减小，塑造新的地表形态；随着水文和地貌的发展变化，气候也会变得更加湿润，洪涝灾害也可能增加；水生生物增加，植被和土壤也会相应变化，最终导致自然环境统一演化。
+            answer_note: 网络整理版参考答案，非官方发布。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索多个来源，未找到官方评分细则原文。
+            verified: true

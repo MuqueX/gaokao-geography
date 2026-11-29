@@ -1,0 +1,483 @@
+meta:
+  year: 2023
+  paper: 湖南卷
+  region: 湖南
+  province: [湖南]
+  subject: 地理
+  exam_type: 新高考
+  source:
+    name: 985考试网（试题及答案）
+    url: http://www.985ks.com/show/141453.html
+    accessed: 2026-11-29
+  completeness: full
+  notes: |
+    2023 年湖南省普通高中学业水平选择性考试地理卷。
+    卷面结构：选择题 16 小题×3 分＝48 分；非选择题 52 分（17 题 10 分、18/19/20 题各 14 分），满分 100 分，考试时间 75 分钟。
+    题干、题号、选项经 985ks.com、gaokaozhitongche.com 解析版 PDF、mp.weixin.qq.com 原卷逐题核对；分值依据 mp.weixin.qq.com 原卷版面。
+    参考答案为网络整理版（非官方发布）。第 16 题存在答案争议，本库采用有详细自洽解析支持的 A，并在 verification.discrepancies 完整记录冲突。
+    原卷含图 1～图 9，本目录未归档可引用的原始图片文件，故不写 figures。
+verification:
+  method: dual_domain
+  status: verified
+  checked_at: 2026-11-29
+  rule: 两个不同域名来源的同名试卷，题干、题号、选项与分值逐题一致，即判定试卷真实；答案另行多源比对。
+  sources:
+    - domain: 985ks.com
+      title: 2023年湖南普通高中学业水平选择性考试地理试题及答案
+      url: http://www.985ks.com/show/141453.html
+      format: 网页文字版
+      used_for: 题干、选项、答案
+    - domain: gaokaozhitongche.com
+      title: 2023 湖南高考地理真题（解析版）
+      url: https://imgs.app.gaokaozhitongche.com/resource/pdf/paper/202306/20230620024453_P4YLy9.pdf
+      format: 图片版 PDF（14 页，网络检索可读其文本）
+      used_for: 题干、解析
+    - domain: mp.weixin.qq.com
+      title: 湖南省2023年普通高中学业水平选择性考试地理试题（含参考答案与分值）
+      url: http://mp.weixin.qq.com/s?__biz=MzU3Njg1MjA3NA==&mid=2247519203&idx=4&sn=4217a853b8695d7f160b74ba51339931
+      format: 网页文字版
+      used_for: 题干、分值、答案核对
+    - domain: gaozhongzhijia.com
+      title: 湖南省高考地理真题及答案解析(2023)
+      url: https://www.gaozhongzhijia.com/article/11541.html
+      format: 网页文字版
+      used_for: 答案核对
+  question_text: 逐题一致（985ks.com、mp.weixin.qq.com、gaokaozhitongche.com 的 1～16 题题干与选项、17～20 题材料与设问一致；分值以 mp.weixin.qq.com 原卷版面为准）
+  answer_key: 1 B、2 C、3 B、4 D、5 D、6 A、7 B、8 C、9 A、10 D、11 D、12 A、13 C、14 B、15 A、16 A（第 16 题有争议，见 discrepancies）；网络整理版参考答案，非官方发布
+  discrepancies: |
+    第 16 题答案冲突：985ks.com、book118.com“2023年湖南卷地理真题(答案).pdf”、ytowin.com、m.dochui.com 及 mp.weixin.qq.com「知一地理」详析给出 A；21cnjy.com、gaozhongzhijia.com、mp.weixin.qq.com「海宁中学地理组」给出 C。
+    经比对解析逻辑：主张 C 的解析称“9日20:00 近地面风速小”，与图中风箭头长于 7日20:00 不符；主张 A 的解析指出 7日20:00 静风、湿度大且冷锋过境前污染物堆积，逻辑自洽，故本库采用 A，并标记该题 verified: false。
+    17～20 题网络答案措辞有差异：本库采用 mp.weixin.qq.com（海宁中学地理组）/gaozhongzhijia.com 的详细版，985ks.com 的简化版在 answer_note 中说明。
+  rubric_note: |
+    已检索 985ks.com、gaokaozhitongche.com、mp.weixin.qq.com、gaozhongzhijia.com、21cnjy.com、book118.com，均只提供参考答案与解析，未见官方评分细则原文；
+    17～20 题各小问一律 rubric_status: not_found，不以解析或答案要点冒充评分细则。
+
+sections:
+  - name: 选择题
+    note: 本题共 16 小题，每小题 3 分，共 48 分。在每小题给出的四个选项中，只有一项是符合题目要求的。
+    materials:
+      M1: |
+        服装制造商可以在全球范围内选择分包商，产品残次率是影响其选择的重要因素之一。在交货期允许的情况下，洛杉矶时尚区内的韩国制造商更倾向选择代工厂位于东南亚的韩国分包商，而不是代工厂位于拉丁美洲的分包商。东南亚服装生产所需的面料大多产自中国，面料生产所需的棉花来自北美洲。据此完成 1～2 题。
+      M2: |
+        港口地域组合是指一定地域范围内的诸多港口长期相互作用，形成具有某种分布格局、结构形式和功能类型的组合。图 1 示意海岛港口地域组合演变的不同阶段。据此完成 3～4 题。
+      M3: |
+        碳排放强度与社会经济发展水平、创新投入密切相关，碳中和需要付出经济代价。图 2 示意某年甲国和乙国重点制造业部门产品的贸易额、每吨二氧化碳排放的研发投入与经济产出情况。据此完成 5～7 题。
+      M4: |
+        非洲冰鼠是啮齿类食草动物，夜伏昼出，不冬眠，不囤积食物，常通过晒太阳或蜷缩等方式应对寒冷。在非洲南部某山地（29°33′S，29°14′E）海拔 2800 米处的缓坡上，某科研团队对非洲冰鼠群体的活动规律进行观测。图 3 示意连续几日观测的平均结果。据此完成 8～10 题。
+      M5: |
+        融雪洪水灾害由大量的积雪快速融化引起，可分为雨雪混合型（简称“混合型”）洪水灾害和升温融雪型（简称“升温型”）洪水灾害，融雪洪水中常夹杂着冰凌和融冰。表 1 示意 1900—2020 年北半球融雪洪水灾害频次。据此完成 11～13 题。
+        表 1（节录）：0°～30°N 升温型总计 0、混合型 1；30°～40°N 升温型 33、混合型 58；40°～50°N 升温型 217、混合型 170；50°～60°N 升温型 40、混合型 34；60°～70°N 升温型 17、混合型 8。
+      M6: |
+        大气污染受湿度、大气运动等因素影响。我国某地某月 7 日 8:00 至 10 日 20:00 经历了一次较强的大气污染，PM2.5 浓度变化大。此期间该地空气垂直运动弱。图 4 示意此期间该地相关气象要素的变化情况（箭头表示对应时刻的近地面风向和风速，帕/秒是气象部门计量空气垂直运动速度的单位）。据此完成 14～16 题。
+    questions:
+      - id: "1"
+        type: 单项选择题
+        score: 3
+        material_ref: M1
+        stem: 东南亚服装生产所需的面料大多产自中国，是因为中国（ ）
+        options: ["A. 原材料丰富", "B. 产业基础好", "C. 劳动力廉价", "D. 环境容量大"]
+        answer: B
+        analysis: |
+          中国面料生产产业基础好、产量大、性价比高；棉花来自北美，原材料丰富不是原因，劳动力和环境容量也不占优势。故选 B。
+        answer_note: 网络整理版参考答案（非官方发布）。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "2"
+        type: 单项选择题
+        score: 3
+        material_ref: M1
+        stem: 时尚区内的韩国制造商更倾向选择代工厂位于东南亚的韩国分包商，最可能考虑的是（ ）①贸易壁垒 ②文化关联 ③市场环境 ④生产技能
+        options: ["A. ①②", "B. ①③", "C. ②④", "D. ③④"]
+        answer: C
+        analysis: |
+          同为韩国分包商，文化关联强、交流便利（②）；产品残次率重要，东南亚工人生产技能较高（④）。故选 C。
+        answer_note: 网络整理版参考答案（非官方发布）。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "3"
+        type: 单项选择题
+        score: 3
+        material_ref: M2
+        stem: 海岛港口地域组合演变阶段的顺序是（ ）
+        options: ["A. ④①③②", "B. ②④③①", "C. ②④①③", "D. ④②③①"]
+        answer: B
+        analysis: |
+          港口地域组合由简单到复杂：②单岛单港→④单岛多港→③双岛多港→①双岛与陆域联成一体。故选 B。
+        answer_note: 网络整理版参考答案（非官方发布）。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "4"
+        type: 单项选择题
+        score: 3
+        material_ref: M2
+        stem: 图中④示意的阶段，岛域内港口（ ）
+        options: ["A. 功能尚未出现分化", "B. 腹地界线较清晰", "C. 分布格局趋向集中", "D. 演化出不同等级"]
+        answer: D
+        analysis: |
+          ④阶段出现两个不同等级港口，且有客货流指向，说明演化出不同等级；腹地交叠、功能已分化、格局并非趋向集中。故选 D。
+        answer_note: 网络整理版参考答案（非官方发布）。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "5"
+        type: 单项选择题
+        score: 3
+        material_ref: M3
+        stem: 乙国出口的产品中，单位 GDP 二氧化碳排放量最少的是（ ）
+        options: ["A. 金属及金属制品", "B. 化工制品", "C. 机械制造产品", "D. 电子产品"]
+        answer: D
+        analysis: |
+          单位 GDP 二氧化碳排放最少即每吨二氧化碳创造 GDP 最高，图中乙国电子产品最高。故选 D。
+        answer_note: 网络整理版参考答案（非官方发布）。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "6"
+        type: 单项选择题
+        score: 3
+        material_ref: M3
+        stem: 与乙国相比，甲国生产同类制造业产品的（ ）
+        options: ["A. 环境成本高", "B. 人力成本高", "C. 营销成本高", "D. 研发成本高"]
+        answer: A
+        analysis: |
+          甲国每吨二氧化碳创造的 GDP 低于乙国，单位 GDP 排放高，碳中和代价大，环境成本高；其余成本低于乙国。故选 A。
+        answer_note: 网络整理版参考答案（非官方发布）。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "7"
+        type: 单项选择题
+        score: 3
+        material_ref: M3
+        stem: 根据图中两国重点制造业部门产品的投入产出效果，甲国应优先考虑（ ）①扩大国际市场 ②提高创新能力 ③强化产业升级 ④承接产业转移
+        options: ["A. ①②", "B. ②③", "C. ①④", "D. ③④"]
+        answer: B
+        analysis: |
+          甲国研发投入不足、单位 GDP 排放高，应优先提高创新能力、强化产业升级，②③正确。故选 B。
+        answer_note: 网络整理版参考答案（非官方发布）。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "8"
+        type: 单项选择题
+        score: 3
+        material_ref: M4
+        stem: 11:00 至 13:00，非洲冰鼠冬季与夏季活动规律差异明显，主要影响因素是（ ）
+        options: ["A. 昼夜长短", "B. 天敌数量", "C. 太阳辐射", "D. 食物数量"]
+        answer: C
+        analysis: |
+          冬季太阳辐射较弱、气温较低，冰鼠正午前后需在地表晒太阳维持体温，地表活动比例高于夏季。故选 C。
+        answer_note: 网络整理版参考答案（非官方发布）。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "9"
+        type: 单项选择题
+        score: 3
+        material_ref: M4
+        stem: 北京时间 15:00 左右，非洲冰鼠冬季晒太阳的地点最可能位于该山地的（ ）
+        options: ["A. 东北坡", "B. 西北坡", "C. 东南坡", "D. 西南坡"]
+        answer: A
+        analysis: |
+          当地地方时约 9 时，冬季太阳从东北升起，上午太阳位于东北方，东北坡为向阳坡。故选 A。
+        answer_note: 网络整理版参考答案（非官方发布）。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "10"
+        type: 单项选择题
+        score: 3
+        material_ref: M4
+        stem: 当地表积雪覆盖时间较长时，观测到非洲冰鼠晒太阳时间增多，地面觅食时间减少，主要原因是非洲冰鼠（ ）①食物储备充足 ②冬季食物需求减少 ③需要调节体温 ④构筑雪下通道觅食
+        options: ["A. ①②", "B. ②③", "C. ①④", "D. ③④"]
+        answer: D
+        analysis: |
+          积雪期气温低，需晒太阳调节体温（③）；食物在雪下，构筑雪下通道觅食使地面觅食时间减少（④）。故选 D。
+        answer_note: 网络整理版参考答案（非官方发布）。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "11"
+        type: 单项选择题
+        score: 3
+        material_ref: M5
+        stem: 下列地区中，融雪洪水灾害多发的是（ ）
+        options: ["A. 尼罗河流域", "B. 中南半岛", "C. 北冰洋沿岸", "D. 亚洲中部"]
+        answer: D
+        analysis: |
+          表中 30°～60°N 融雪洪水频次高，亚洲中部中纬度高山地区积雪多、春季升温快，灾害多发。故选 D。
+        answer_note: 网络整理版参考答案（非官方发布）。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "12"
+        type: 单项选择题
+        score: 3
+        material_ref: M5
+        stem: 春季与秋季融雪洪水灾害频次差异大，主要是因为（ ）①春季地表积雪较多 ②气温变化趋势不同 ③秋季气温低于春季 ④秋季雨水少于春季
+        options: ["A. ①②", "B. ③④", "C. ①③", "D. ②④"]
+        answer: A
+        analysis: |
+          春季经冬季积累地表积雪多且气温快速回升，秋季积雪少且气温下降，气温趋势相反，①②正确。故选 A。
+        answer_note: 网络整理版参考答案（非官方发布）。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "13"
+        type: 单项选择题
+        score: 3
+        material_ref: M5
+        stem: 一般认为，混合型洪水比升温型洪水破坏力更强，其理由最可能是（ ）
+        options: ["A. 混合型比升温型洪水频次高", "B. 雨水的流动性比积雪融水强", "C. 积雪面雨水会加速积雪消融", "D. 混合型洪水中有冰凌和融冰"]
+        answer: C
+        analysis: |
+          雪面雨水带来热量并冲击积雪，加速消融，使混合型洪水量大、水位高，破坏力更强；两类洪水均有冰凌融冰。故选 C。
+        answer_note: 网络整理版参考答案（非官方发布）。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "14"
+        type: 单项选择题
+        score: 3
+        material_ref: M6
+        stem: 7 日 20:00 至 9 日 20:00，该地（ ）
+        options: ["A. 不同高度空气垂直运动方向相同", "B. 空气当中的水汽以向外输出为主", "C. 垂直气流强弱与湿度大小变化一致", "D. 下沉气流相对较强时近地面风速小"]
+        answer: B
+        analysis: |
+          该时段空气湿度呈下降趋势，水汽以向外输出为主；不同高度垂直运动方向不完全相同，垂直气流强弱与湿度变化不一致。故选 B。
+        answer_note: 网络整理版参考答案（非官方发布）。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "15"
+        type: 单项选择题
+        score: 3
+        material_ref: M6
+        stem: 8 日 8:00 至 10 日 20:00，先后控制该地的天气系统是（ ）
+        options: ["A. 冷锋、反气旋", "B. 冷锋、气旋", "C. 暖锋、反气旋", "D. 暖锋、气旋"]
+        answer: A
+        analysis: |
+          前期西北风加大并降温，为冷锋过境；后期以下沉气流、湿度小、中心气压高为特征，为反气旋控制。故选 A。
+        answer_note: 网络整理版参考答案（非官方发布）。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "16"
+        type: 单项选择题
+        score: 3
+        material_ref: M6
+        stem: 下列四个时刻，该地污染最严重的是（ ）
+        options: ["A. 7 日 20:00", "B. 8 日 20:00", "C. 9 日 20:00", "D. 10 日 20:00"]
+        answer: A
+        analysis: |
+          7 日 20:00 近地面风速小、空气湿度大，且冷锋过境前污染物大量堆积，污染最严重；此后冷锋过境风力加大、湿度减小，污染减轻。
+        answer_note: 本题存在争议：985ks.com、book118.com、ytowin.com、dochui.com 及「知一地理」详析选 A；21cnjy.com、gaozhongzhijia.com 及「海宁中学地理组」选 C。本库采用解析更自洽的 A，未标 verified。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: false
+
+  - name: 非选择题
+    note: 本题共 4 道题，共 52 分。第 17 题 10 分，第 18～20 题各 14 分。
+    questions:
+      - id: "17"
+        type: 综合题
+        score: 10
+        material: |
+          历史上，广东省是我国多次大规模南下移民的重要目的地。移民与当地居民融合，形成不同的方言区。图 5 示意广东省方言区分布。
+        stem: 阅读图文材料，完成下列要求。
+        sub_questions:
+          - id: "17(1)"
+            type: 简答题
+            score: 4
+            stem: 描述广东省方言区分布的主要特点。
+            answer: |
+              方言类型复杂，空间差异大；以粤语、客家语为主，粤语主要分布在广州以西，客家语主要分布在东部；闽语主要分布在粤东沿海、雷州半岛；非粤语区存在诸多“粤语岛”。
+            analysis: |
+              据图从方言种类、空间差异、主要方言分布范围及“粤语岛”现象描述。
+            answer_note: 网络整理版参考答案（非官方发布）；985ks.com 简化版措辞略有不同。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索 985ks.com、mp.weixin.qq.com、gaozhongzhijia.com、21cnjy.com、book118.com，未见官方评分细则。
+            verified: true
+          - id: "17(2)"
+            type: 简答题
+            score: 6
+            stem: 客家语方言区内的许多中心城镇粤语岛，请推测其原因。
+            answer: |
+              省会城市广州地处粤语区，省会城市和省内中心城镇之间长期存在密切的人员来往、文化交流，省会具有较强的辐射带动力；经济发达的珠三角地区、香港和澳门也以粤语为主，与其他地区的中心城镇联系较多；（与乡村地区相比，）中心城镇人口来源复杂，受周边方言影响小。
+            analysis: |
+              从省会及珠三角的经济文化辐射、中心城镇人员往来频繁、受周边方言影响小等方面解释“粤语岛”成因。
+            answer_note: 网络整理版参考答案（非官方发布）。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索上述来源，未见官方评分细则。
+            verified: true
+      - id: "18"
+        type: 综合题
+        score: 14
+        material: |
+          水磨坊是利用水能进行谷物加工的小型生产车间。波兰维斯瓦河下游位于波德平原，年降水量不足 500 mm。从 12 世纪开始，维斯瓦河下游农业区沿河（溪）流建设了大量水磨坊，自 18 世纪末以来水磨坊逐渐被废弃。随着土地资源大规模开发，耕地面积增加，农业集约化程度不断提高，该地河流水文水系发生了显著变化。图 6 示意维斯瓦河下游农业区水磨坊分布，图 7 示意水磨坊景观。
+        stem: 阅读图文材料，完成下列要求。
+        sub_questions:
+          - id: "18(1)"
+            type: 简答题
+            score: 4
+            stem: 指出早期在维斯瓦河下游农业区建设水磨坊的有利条件。
+            answer: |
+              年降水量适中，河流径流量能够满足水磨坊的需求；河谷具有一定的落差，溪流的流速能够产生一定的水能；邻近耕地，具有加工谷物的需求；农业生产规模较小，对能源的需求有限；有水磨村落提供劳动力。
+            analysis: |
+              从水量、落差（水能）、谷物加工需求、能源需求规模与劳动力五方面归纳。
+            answer_note: 网络整理版参考答案（非官方发布）；985ks.com 简化版仅列“河网密布、谷物加工量大”。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索上述来源，未见官方评分细则。
+            verified: true
+          - id: "18(2)"
+            type: 简答题
+            score: 6
+            stem: 说明自 18 世纪末以来维斯瓦河下游农业区水磨坊逐渐被废弃的原因。
+            answer: |
+              年降水量有限，径流量有限；地处平原，落差有限，水能资源不足；农业生产规模扩大，谷物加工需求增长；火力等其他能源的使用；为保障农业开发，部分河流被填埋；森林破坏导致河流含沙量增大，磨池泥沙淤积，水磨坊难以正常运转；堤坝被洪水冲毁，年久失修。
+            analysis: |
+              从水能衰减、其他能源替代、河道被填埋、泥沙淤积与设施失修等方面说明。
+            answer_note: 网络整理版参考答案（非官方发布）。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索上述来源，未见官方评分细则。
+            verified: true
+          - id: "18(3)"
+            type: 简答题
+            score: 4
+            stem: 针对水磨坊被废弃的现状，请提出水磨坊景观开发利用的合理建议。
+            answer: |
+              采用仿古的材质，修缮水磨坊、堤坝，恢复其正常功能和原始风貌；开发水磨坊谷物加工体验旅游；建设水磨坊博物馆、展览馆；人工清除磨池的淤泥；加强管理，及时监测水磨坊的运转状况。
+            analysis: |
+              从修缮恢复原貌、体验旅游、博物馆展览、清淤与监测管理等方面提出建议。
+            answer_note: 网络整理版参考答案（非官方发布）。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索上述来源，未见官方评分细则。
+            verified: true
+      - id: "19"
+        type: 综合题
+        score: 14
+        material: |
+          甲河与乙河发源于某山地两侧（图 8）。某科研小组调研发现，甲河流经地区的岩石节理发育、压实和成岩作用相对较弱。表 2 示意两条河流河源段测量点的水位高程。
+          表 2：距河源 0.0/0.5/1.0/1.5/2.0/2.5/3.0/3.5/4.0/4.5/5.0 千米处，甲河水位高程（米）依次为 192/180/172/171/167/164/163/161/157/151/142，乙河依次为 190/179/172/169/167/166/162/155/154/153/152。
+        stem: 阅读图文材料，完成下列要求。
+        sub_questions:
+          - id: "19(1)"
+            type: 简答题
+            score: 4
+            stem: 请补充两条河流河源段的水位高程变化曲线和图例。
+            answer: |
+              按表 2 数据在图中补绘甲、乙两河河源段水位高程变化曲线并标注图例。甲河由 192 米降至 142 米（落差约 50 米），乙河由 190 米降至 152 米（落差约 38 米）；甲河源头段整体坡度更陡、落差更大。
+            analysis: |
+              本题原答案为绘制的曲线图，文字来源未转录图形；此处依据表 2 数据描述绘图要点，不冒充原答案图形。
+            answer_note: 网络来源的参考答案为图形，未以文字给出；所录为据表 2 数据整理的绘图要点，非官方评分细则。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索上述来源，未见官方评分细则。
+            verified: false
+          - id: "19(2)"
+            type: 简答题
+            score: 6
+            stem: 科研小组预测两条河流会发生袭夺。请判断袭夺关系，并说明理由。
+            answer: |
+              甲河袭夺乙河。源头 5 千米内甲河落差更大，流速更快，侵蚀能力更强；甲河流域节理发育，压实和成岩作用弱，岩石抗侵蚀能力弱；甲河源头高程更高，易率先切开分水岭，袭夺乙河。
+            analysis: |
+              河流袭夺取决于溯源侵蚀能力：甲河落差大、岩石抗蚀力弱，且源头高程更高，故甲袭夺乙。
+            answer_note: 网络整理版参考答案（非官方发布）；985ks.com 简化版表述为“岩石质地较疏松、节理发育，甲河河源段整体落差大”。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索上述来源，未见官方评分细则。
+            verified: true
+          - id: "19(3)"
+            type: 简答题
+            score: 4
+            stem: 北斗卫星导航系统在本次调研中须得到了充分的应用，请说明可以应用在哪些具体方面。
+            answer: |
+              提供准确的（距离源头）位置信息，确立合适的采样点；辅助科研小组到达采样点；获得每个测量点的海拔高度信息。
+            analysis: |
+              北斗系统可提供定位、导航与高程测量功能，对应采样点布设、到达样点与水位高程获取。
+            answer_note: 网络整理版参考答案（非官方发布）；985ks.com 版另列“通讯”。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索上述来源，未见官方评分细则。
+            verified: true
+      - id: "20"
+        type: 综合题
+        score: 14
+        material: |
+          锆是一种战略性稀有重金属。锆资源集中分布在澳大利亚和非洲，绝大多数由澳大利亚、英国和美国的三大供应商开发，消费集中在中国、欧洲和北美。莫桑比克锆砂矿资源丰富，其成矿物质主要来源于前寒武纪火成岩。含锆重砂矿物多在海岸带低潮线附近富集，1～3 月在高潮线以上也有大量沉积。“一带一路”背景下，某中资企业与莫桑比克合作开发锆砂矿。图 9 示意采矿区及所在区域。
+        stem: 阅读图文材料，完成下列要求。
+        sub_questions:
+          - id: "20(1)"
+            type: 简答题
+            score: 4
+            stem: 甲、乙、丙、丁四地中，哪一处最有可能是该采矿区成矿物质的来源地，并说明理由。
+            answer: |
+              丙。成矿物质源于前寒武纪火成岩，丙地地层的太古宙在寒武纪之前，其他三个地点都在寒武纪之后。
+            analysis: |
+              太古宙属前寒武纪，丙地为太古宙侵入岩（火成岩）且临近河流，符合成矿物质来源条件。
+            answer_note: 网络整理版参考答案（非官方发布）。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索上述来源，未见官方评分细则。
+            verified: true
+          - id: "20(2)"
+            type: 简答题
+            score: 6
+            stem: 含锆重砂矿物 1～3 月在高潮线以上有大量沉积，请作出合理解释。
+            answer: |
+              为南半球夏季，易受飓风影响，风暴潮多发，搬运能力强，将低潮线附近的含锆重砂矿物向上搬运到高潮线以上堆积；太阳直射点南移，赤道低气压带南移控制该区域，降水量大，河流径流量大，侵蚀能力强，搬运的含锆重砂矿物多，向海搬运物质多。
+            analysis: |
+              从飓风与风暴潮向岸搬运、雨季河流侵蚀与重砂供给增多两方面解释。
+            answer_note: 网络整理版参考答案（非官方发布）；985ks.com 简化版表述接近。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索上述来源，未见官方评分细则。
+            verified: true
+          - id: "20(3)"
+            type: 简答题
+            score: 4
+            stem: 根据材料，简述我国锆资源供应安全面临的主要问题。
+            answer: |
+              锆资源主要分布在国外，国内锆的储量不足，无法满足国内生产需求；锆资源分布地到我国距离较远，海上运输经过部分风险较高的海域；锆资源被少数发达国家的供应商开发，贸易规模和价格被垄断，我国缺乏话语权；锆是战略性稀有矿产资源，我国经济快速发展，对锆的需求大。
+            analysis: |
+              从国内储量不足、进口来源集中且运输距离远、国际供应商垄断、需求增长快四方面说明供应安全风险。
+            answer_note: 网络整理版参考答案（非官方发布）；985ks.com 简化版为“国内供应能力低、对外依赖程度高、全球锆资源被国外供应商垄断、进口来源集中”。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索上述来源，未见官方评分细则。
+            verified: true

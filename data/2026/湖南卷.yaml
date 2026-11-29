@@ -1,0 +1,477 @@
+meta:
+  year: 2026
+  paper: 湖南卷
+  region: 湖南
+  province: [湖南]
+  subject: 地理
+  exam_type: 新高考
+  source:
+    name: 人人文库（网络整理版）
+    url: https://www.renrendoc.com/paper/536700559.html
+    accessed: 2026-11-29
+  completeness: full
+  notes: |
+    2026 年湖南省普通高中学业水平选择性考试地理卷。
+    卷面结构：选择题 16 小题×3 分＝48 分；非选择题 3 小题共 52 分（17 题 18 分、18 题 16 分、19 题 18 分），满分 100 分，考试时间 75 分钟。
+    题干、题号、选项经 renrendoc.com、sjds.net、gaokaozhitongche.com 逐题核对一致；小问分值据 mp.weixin.qq.com「高考试题」版。
+    参考答案为网络整理版（非官方发布）；尚未取得湖南省教育考试院官方发布的评分细则。
+    原卷含图 1～图 12，本目录未归档可引用的原始图片文件，故不写 figures；表 1 数据以文字保留。
+verification:
+  method: dual_domain
+  status: verified
+  checked_at: 2026-11-29
+  rule: 两个不同域名来源的同名试卷，题干、题号、选项与分值逐题一致，即判定试卷真实；答案另行多源比对。
+  sources:
+    - domain: renrendoc.com
+      title: 2026年湖南省高考真题地理试题试卷答案解析
+      url: https://www.renrendoc.com/paper/536700559.html
+      format: 网页文字版（含参考答案）
+      used_for: 题干、选项、答案
+    - domain: sjds.net
+      title: 高考真题｜2026年湖南省普通高中学业水平选择性考试地理试题
+      url: https://sjds.net/767136.html
+      format: 网页文字版
+      used_for: 题干、答案核对
+    - domain: gaokaozhitongche.com
+      title: 2026湖南高考（新高考Ⅰ卷）地理真题及参考答案
+      url: https://app.gaokaozhitongche.com/newsexam/pc/mDN8QxBw
+      format: 网页文字版
+      used_for: 题干、答案核对
+  question_text: 逐题一致（renrendoc.com、sjds.net、gaokaozhitongche.com 的 1～16 题题干与选项、17～19 题材料与设问一致；小问分值以 mp.weixin.qq.com「高考试题」版为准）
+  answer_key: 1 D、2 B、3 B、4 A、5 B、6 C、7 B、8 D、9 C、10 A、11 A、12 C、13 B、14 A、15 D、16 B；网络整理版参考答案，非官方发布
+  discrepancies: |
+    18(1) 填空题与 18(4)、19(2) 答案在不同网络版本中措辞略有差异（部分版本标注“答案暂未搜集到”），本库采用 renrendoc.com 与 sjds.net 一致的详细版。
+    各来源选择题答案键一致（1 D、2 B、3 B、4 A、5 B、6 C、7 B、8 D、9 C、10 A、11 A、12 C、13 B、14 A、15 D、16 B）。
+  rubric_note: |
+    已检索 renrendoc.com、sjds.net、gaokaozhitongche.com、zy.21cnjy.com、mp.weixin.qq.com、jinchutou.com、chujuan.cn、cgzdl.com，均只提供参考答案与解析（个别含小问分值），未见官方评分细则原文；
+    17～19 题各小问一律 rubric_status: not_found，不以解析或答案要点冒充评分细则。
+
+sections:
+  - name: 选择题
+    note: 本题共 16 小题，每小题 3 分，共 48 分。在每小题给出的四个选项中，只有一项是符合题目要求的。
+    materials:
+      M1: |
+        东兰墨米耐阴凉，主要种植在广西东兰县的喀斯特山区，属于富硒农产品。近年来，当地推行“党支部+合作社+农户”发展模式，推动了墨米产业的发展。合作社在产品包装袋上提供可查看溯源档案和田间监控的二维码。据此完成 1～3 题。
+      M2: |
+        “十五五”时期（2026—2030 年）是我国应对人口老龄化趋势的关键五年。据研究预测，2026—2050 年我国人口年龄结构将发生系统性转变。图 2 示意我国 2020—2050 年少儿抚养比、老年抚养比和老龄人口占比变化趋势的预测结果。据此完成 4～6 题。
+        注：人口抚养比是指非劳动年龄人口与劳动年龄人口的比值，包括少儿抚养比（0～14 岁人口/15～59 岁人口）和老年抚养比（60 岁及以上人口/15～59 岁人口）。
+      M3: |
+        储采比又称回采比，是指年末剩余储量除以当年产量，得出剩余储量按当前生产水平尚可开采的年数，是衡量石油公司可持续发展和石油资源保障能力的核心指标。表 1 为中国三大石油公司和国际七大石油公司 2011—2019 年原油储采比。据此完成 7～8 题。
+        表 1：中国三大石油公司 2011—2019 年储采比（年）依次为 11.38/11.06/11.07/10.51/8.25/7.40/8.23/8.44/8.14；国际七大石油公司依次为 11.68/11.99/12.41/12.74/12.03/10.96/11.17/12.38/11.62。
+      M4: |
+        图 3 示意贵州栗园喀斯特台原的地质结构（喀斯特台原、泉水、深切河谷；二叠系碳酸盐岩、志留系砂页岩；附地质年代简表：志留纪—泥盆纪—石炭纪—二叠纪—三叠纪）。据此完成 9～10 题。
+      M5: |
+        四更海滩属于典型的砂质海岸，泥沙的收支状况决定其侵蚀和淤积。昌化江是该海滩泥沙的主要补给来源，波浪是驱动该海滩泥沙输移的核心动力。图 4 示意四更海滩位置及海滩侵蚀淤积状况（北段、中段、南段；风电基座、丁坝、北部沙嘴、冬季波向、夏季波向；淤积、侵蚀、稳定）。据此完成 11～13 题。
+      M6: |
+        内华达山脉位于北美大陆西岸，大致呈南北走向。图 5 示意该山脉 37°N 附近两侧坡面上多年平均降水量和潜在蒸发量的垂直变化，其中潜在蒸发量是指水分供应充足条件下最大可能蒸发能力。据此完成 14～16 题。
+    questions:
+      - id: "1"
+        type: 单项选择题
+        score: 3
+        material_ref: M1
+        stem: 东兰县成为特色墨米产区，主要得益于种植区（ ）①地貌独特 ②水源充足 ③气候冷凉 ④土壤富硒
+        options: ["A. ①②", "B. ②④", "C. ①③", "D. ③④"]
+        answer: D
+        analysis: |
+          材料指出墨米“耐阴凉”“属于富硒农产品”，说明当地气候冷凉、土壤富硒是主要条件，③④正确。故选 D。
+        answer_note: 网络整理版参考答案（非官方发布）。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "2"
+        type: 单项选择题
+        score: 3
+        material_ref: M1
+        stem: 东兰县采用“党支部+合作社+农户”模式发展墨米产业，主要是为了（ ）
+        options: ["A. 扩大种植面积", "B. 提升品质与效益", "C. 降低生产成本", "D. 提高机械化水平"]
+        answer: B
+        analysis: |
+          合作社统一管理与溯源、监控，可提升墨米品质与品牌效益，从而提高产业整体效益。故选 B。
+        answer_note: 网络整理版参考答案（非官方发布）。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "3"
+        type: 单项选择题
+        score: 3
+        material_ref: M1
+        stem: 东兰墨米使用二维码的主要目的是（ ）
+        options: ["A. 展示生产流程", "B. 增强消费者信任度", "C. 拓宽销售渠道", "D. 提高物流运输效率"]
+        answer: B
+        analysis: |
+          二维码可查看溯源档案与田间监控，使消费者了解产品真实生产过程，主要目的是增强信任度。故选 B。
+        answer_note: 网络整理版参考答案（非官方发布）。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "4"
+        type: 单项选择题
+        score: 3
+        material_ref: M2
+        stem: 我国人口老龄化进程开始明显加快的年份是（ ）
+        options: ["A. 2022", "B. 2024", "C. 2026", "D. 2028"]
+        answer: A
+        analysis: |
+          据图中老龄人口占比与老年抚养比曲线，2022 年前后曲线斜率明显增大，老龄化进程开始明显加快。故选 A。
+        answer_note: 网络整理版参考答案（非官方发布）。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "5"
+        type: 单项选择题
+        score: 3
+        material_ref: M2
+        stem: “十五五”时期我国老年抚养比与少儿抚养比变化趋势存在差异，其主要原因是（ ）①少儿人口数量基本稳定 ②老龄人口数量快速增长 ③生育水平处于低位状态 ④人口死亡率呈下降趋势
+        options: ["A. ①②", "B. ②③", "C. ①④", "D. ③④"]
+        answer: B
+        analysis: |
+          老年抚养比上升源于老龄人口快速增长（②），少儿抚养比平稳或下降源于生育水平低位（③）。故选 B。
+        answer_note: 网络整理版参考答案（非官方发布）。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "6"
+        type: 单项选择题
+        score: 3
+        material_ref: M2
+        stem: “十五五”时期我国人口年龄结构变化带来的影响，最可能的是（ ）
+        options: ["A. 劳动力供给日益充足", "B. 城乡发展差距逐渐缩小", "C. 预防性储蓄意愿增强", "D. 居民消费结构日趋稳定"]
+        answer: C
+        analysis: |
+          老龄化加深使人们对未来养老与医疗支出预期上升，预防性储蓄意愿增强。故选 C。
+        answer_note: 网络整理版参考答案（非官方发布）。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "7"
+        type: 单项选择题
+        score: 3
+        material_ref: M3
+        stem: 中国三大石油公司和国际七大石油公司原油储采比存在差异的主导因素是（ ）
+        options: ["A. 消费市场", "B. 资源禀赋", "C. 开采技术", "D. 产业结构"]
+        answer: B
+        analysis: |
+          储采比反映剩余储量与产量之比，中国三大石油公司储采比明显低于国际七大，主要受国内石油资源禀赋（储量相对不足、开采强度大）影响。故选 B。
+        answer_note: 网络整理版参考答案（非官方发布）。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "8"
+        type: 单项选择题
+        score: 3
+        material_ref: M3
+        stem: 为扭转中国三大石油公司原油储采比的变化趋势，我国应优先考虑（ ）
+        options: ["A. 提高石油战略储备", "B. 拓宽石油进口渠道", "C. 加大石油开采力度", "D. 加强石油地质研究"]
+        answer: D
+        analysis: |
+          储采比持续下降的根本原因是后备储量不足，应加强石油地质研究、增加探明储量；单纯加大开采会进一步降低储采比。故选 D。
+        answer_note: 网络整理版参考答案（非官方发布）。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "9"
+        type: 单项选择题
+        score: 3
+        material_ref: M4
+        stem: 志留纪之后、二叠纪之前，当地主导地质作用是（ ）①地壳上升 ②地壳下降 ③外力沉积 ④外力侵蚀
+        options: ["A. ①③", "B. ②④", "C. ①④", "D. ②③"]
+        answer: C
+        analysis: |
+          志留系砂页岩与二叠系碳酸盐岩之间存在地层缺失，说明期间地壳上升并受外力侵蚀，①④正确。故选 C。
+        answer_note: 网络整理版参考答案（非官方发布）。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "10"
+        type: 单项选择题
+        score: 3
+        material_ref: M4
+        stem: 台原底部多泉水出露，表明当地（ ）
+        options: ["A. 砂页岩透水性弱于碳酸盐岩", "B. 碳酸盐岩的硬度高于砂页岩", "C. 碳酸盐岩的地下水含量大于砂页岩", "D. 砂页岩的抗侵蚀能力强于碳酸盐岩"]
+        answer: A
+        analysis: |
+          砂页岩透水性弱，起隔水作用，地下水在碳酸盐岩与砂页岩交界处富集并在台原底部出露成泉。故选 A。
+        answer_note: 网络整理版参考答案（非官方发布）。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "11"
+        type: 单项选择题
+        score: 3
+        material_ref: M5
+        stem: 关于四更海滩的描述，正确的是（ ）
+        options: ["A. 中段表现为北侵南淤", "B. 南段表现为北淤南侵", "C. 离河口越远，淤积程度越弱", "D. 离沙嘴越近，侵蚀程度越强"]
+        answer: A
+        analysis: |
+          据图，海滩中段北部为侵蚀区、南部为淤积区，即北侵南淤。故选 A。
+        answer_note: 网络整理版参考答案（非官方发布）。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "12"
+        type: 单项选择题
+        score: 3
+        material_ref: M5
+        stem: 近些年来，四更海滩整体上处于侵蚀状态，关键是（ ）
+        options: ["A. 潮汐作用增强", "B. 沿岸丁坝建设", "C. 干流水库修建", "D. 陆风侵蚀搬运"]
+        answer: C
+        analysis: |
+          昌化江是海滩泥沙主要补给来源，干流水库修建拦截泥沙，使入海泥沙减少，海滩整体侵蚀。故选 C。
+        answer_note: 网络整理版参考答案（非官方发布）。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "13"
+        type: 单项选择题
+        score: 3
+        material_ref: M5
+        stem: 对海滩北段北部淤积促进作用明显的有（ ）
+        options: ["A. 风电基座、季风波浪", "B. 北部沙嘴、季风波浪", "C. 风电基座、海面上升", "D. 北部沙嘴、海面上升"]
+        answer: B
+        analysis: |
+          北部沙嘴与季风波浪（冬季波向）共同促使泥沙在北段北部堆积，促进淤积。故选 B。
+        answer_note: 网络整理版参考答案（非官方发布）。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "14"
+        type: 单项选择题
+        score: 3
+        material_ref: M6
+        stem: 影响甲、乙两坡潜在蒸发量垂直变化的主导因素是（ ）
+        options: ["A. 气温", "B. 降水", "C. 植被", "D. 风速"]
+        answer: A
+        analysis: |
+          潜在蒸发量是水分充足条件下的最大蒸发能力，随海拔升高气温降低而减小，主导因素为气温。故选 A。
+        answer_note: 网络整理版参考答案（非官方发布）。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "15"
+        type: 单项选择题
+        score: 3
+        material_ref: M6
+        stem: 该山脉（ ）
+        options: ["A. 甲坡为盛行西风背风坡", "B. 甲坡山麓应属于湿润地区", "C. 乙坡的降水多为地形雨", "D. 乙坡光照上午常强于下午"]
+        answer: D
+        analysis: |
+          网络来源仅给出答案 D，未提供可核查的完整解析；坡向与日照时段的对应关系尚需结合原图复核，本库不自行推断理由。
+        answer_note: 网络整理版参考答案（非官方发布）；renrendoc.com、sjds.net、jinchutou.com 答案键均记 15 D，但解析逻辑尚待核实，故未标记已核验。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: false
+      - id: "16"
+        type: 单项选择题
+        score: 3
+        material_ref: M6
+        stem: 若不考虑降水变化，全球变暖趋势下，乙坡的实际蒸发量（含蒸腾）（ ）
+        options: ["A. 低海拔地区和高海拔地区均增加", "B. 低海拔地区减少、高海拔地区增加", "C. 低海拔地区和高海拔地区均减少", "D. 低海拔地区增加、高海拔地区减少"]
+        answer: B
+        analysis: |
+          低海拔地区气温升高使水分亏缺加剧、实际蒸发受水分限制而减少；高海拔地区原本低温限制蒸发，变暖后热量改善，实际蒸发增加。故选 B。
+        answer_note: 网络整理版参考答案（非官方发布）。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+  - name: 非选择题
+    note: 本题共 3 小题，共 52 分。第 17 题 18 分，第 18 题 16 分，第 19 题 18 分。
+    questions:
+      - id: "17"
+        type: 综合题
+        score: 18
+        material: |
+          东风堰灌溉工程位于四川省乐山市夹江县，是典型的无坝引水工程，于 2014 年入选世界灌溉工程遗产名录。该工程总干渠的堰首（引水渠源头枢纽）最初位于龙吼滩，后搬迁到石骨坡，运营四十余年后，再次搬迁至五里渡。三百余年来，灌区遵循“以水定产，以产定人”的理念，灌溉农田面积由 1.25 万亩（1 亩≈666.67 平方米）增加到 10 万余亩，并影响了当地村落的空间结构。近年来，当地应用地理信息技术对灌区水资源进行管理。图示灌区中 Ⅰ、Ⅱ 两类典型村落的空间结构。
+        stem: 阅读图文材料，完成下列要求。
+        sub_questions:
+          - id: "17(1)"
+            type: 简答题
+            score: 4
+            stem: 简述人们修建东风堰灌溉工程的主要原因。
+            answer: |
+              季风气候降水季节和年际变化大，修筑灌溉工程能提供稳定水源；青衣江流出山地，修筑东风堰能够利用地形特点实现自流灌溉；人口增长，生产生活对水源的需求提高。
+            analysis: |
+              从季风气候降水变率大需稳定水源、出山口地形利于自流引水、人口增长需水增加三方面说明。
+            answer_note: 网络整理版参考答案（非官方发布）。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索 renrendoc.com、sjds.net、gaokaozhitongche.com、zy.21cnjy.com、mp.weixin.qq.com、cgzdl.com，未见官方评分细则。
+            verified: true
+          - id: "17(2)"
+            type: 简答题
+            score: 4
+            stem: 说明人们不断搬迁堰首的主要目的。
+            answer: |
+              青衣江逐渐下切，原堰首取水难度增大；堰首向上游迁移，扩大取水口高程，扩大灌溉面积，适应人口增长需求；落差增大，便于自流引水。
+            analysis: |
+              从河流下切导致取水困难、上游迁移提高取水高程扩大灌区、增大落差便于自流三个方面说明。
+            answer_note: 网络整理版参考答案（非官方发布）。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索上述来源，未见官方评分细则。
+            verified: true
+          - id: "17(3)"
+            type: 简答题
+            score: 6
+            stem: 请分别分析灌渠对 Ⅰ、Ⅱ 两类村落空间结构的影响。
+            answer: |
+              Ⅰ 类：灌渠呈方格状，形态规整，道路与灌渠平行，也保持整齐，住宅沿道路、灌渠条带延伸，集中度更高。
+              Ⅱ 类：灌渠顺地势弯曲，道路顺灌渠弯曲，住宅散点分布，集中度较低。
+            analysis: |
+              对比两类村落的灌渠形态（规整方格状/顺地势弯曲）、道路走向与住宅分布（条带集中/散点分散），说明灌渠对空间结构的塑造。
+            answer_note: 网络整理版参考答案（非官方发布）。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索上述来源，未见官方评分细则。
+            verified: true
+          - id: "17(4)"
+            type: 简答题
+            score: 4
+            stem: 简述地理信息技术在灌区水资源调配过程中可以发挥的作用。
+            answer: |
+              利用遥感获取灌区影像，调查灌渠演变及耕地、住宅等需水区分布；利用地理信息系统统计灌区不同区域的需水时空分布，并计算各灌渠分配水量；利用全球卫星定位导航辅助对灌渠运营情况的实地勘察。
+            analysis: |
+              从 RS 获取影像调查需水区、GIS 统计需水时空分布并计算配水、GNSS 辅助实地勘察三个层次说明。
+            answer_note: 网络整理版参考答案（非官方发布）。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索上述来源，未见官方评分细则。
+            verified: true
+      - id: "18"
+        type: 综合题
+        score: 16
+        material: |
+          登山活动考察报告（节选）
+          考察背景：路易斯湖地区自然景观独特，冰川、雪山与湖泊广布，是历史悠久的登山目的地。近年来，全球气候变暖对该地区登山活动产生了显著影响。图 8 示意该地区地形及登山路线。
+          考察任务：探究气候变暖对登山活动的影响。
+          考察线路：从路易斯湖出发，徒步前往营地，随后从另一侧下山。
+          考察方法：观察法、访谈法、测量法。
+          考察记录：2025 年 7 月 6 日，晴。早晨 8 时从路易斯湖出发，经过一垄状小丘，小丘多松散碎石和岩土，攀爬困难，判断其为冰川堆积作用形成。翻越小丘后，沿冰川行进，偶见落石，遂对落石进行观察，讨论了落石的成因并绘图（图 9）。中午 12 时许，抵达山坳营地，遇见专业登山队，交谈得知此处有甲、乙两条登顶路线。甲线沿 ① 分布，冰雪较少，岩石裸露，近年来登山者增多；乙线冰川覆盖多，多为裸冰，登山者减少。14 时许，对营地海拔、两侧坡度等进行了测量，得知海拔为 ② m，甲线坡度 ③ 乙线坡度。16 时许，从营地另一侧下山。图 10 为考察途中拍摄的照片，拍照点位于 ④ 点。
+        stem: 阅读以下考察报告，完成下列要求。
+        sub_questions:
+          - id: "18(1)"
+            type: 简答题
+            score: 4
+            stem: 在空格中补充合适内容，完善考察记录。①______（填地形部位）；②______；③______；④______。
+            answer: |
+              ① 山脊（分水岭）；② 2900～3000；③ 小于；④ B。
+            analysis: |
+              甲线沿等高线向低值凸出的山脊延伸；营地位于 2900 m 与 3000 m 等高线之间；甲线等高线较稀疏、坡度小于乙线；据景观中近处冰碛垄与远处冰川营地判断拍照点为 B。
+            answer_note: 网络整理版参考答案（非官方发布）；部分网络版本该题“答案暂未搜集到”，本库采用 renrendoc.com 与 sjds.net 一致版本。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索上述来源，未见官方评分细则。
+            verified: true
+          - id: "18(2)"
+            type: 简答题
+            score: 4
+            stem: 垄状小丘由冰川堆积作用形成，请说明判断依据。
+            answer: |
+              由松散碎石和岩土组成，分选性、磨圆性差，符合冰川搬运特征；缺乏搬运能力强的大型河流；周边冰川较多，冰期时冰川覆盖范围更大。
+            analysis: |
+              从物质组成（松散、混杂、无分选磨圆）、排除流水沉积（无大型河流）与冰川环境证据三方面说明。
+            answer_note: 网络整理版参考答案（非官方发布）。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索上述来源，未见官方评分细则。
+            verified: true
+          - id: "18(3)"
+            type: 简答题
+            score: 4
+            stem: 据图 9 说明落石的成因。
+            answer: |
+              地质历史时期，冰川侵蚀、搬运基岩中的大块砾石，冰川含有较多石块；气候变暖，冰川变薄，部分石块出露；在冰面融水径流作用下，摩擦力降低，叠加重力因素，石块崩落。
+            analysis: |
+              从冰川搬运石块、冰川变薄使石块出露、融水降低摩擦并叠加重力三个方面说明落石成因。
+            answer_note: 网络整理版参考答案（非官方发布）。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索上述来源，未见官方评分细则。
+            verified: true
+          - id: "18(4)"
+            type: 简答题
+            score: 4
+            stem: 从气候变暖的角度，推测近年来甲线登山者增多的原因。
+            answer: |
+              变暖使冰川、积雪消融，甲线（沿山脊）冰雪覆盖减少、岩石裸露增多，路面更易行走、冰裂隙/冰崩等风险降低，安全性提高；气温升高使适宜登山的时段延长；乙线裸冰增多、更湿滑危险而登山者减少，相比之下甲线通行条件改善，故甲线登山者增多。
+            analysis: |
+              从甲线通行条件与安全性改善、适宜登山时段延长、乙线条件变差导致分流三方面推测。
+            answer_note: 网络整理版参考答案（非官方发布）；部分网络版本该题“答案暂未搜集到”，本库采用 renrendoc.com 与 sjds.net 一致版本。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索上述来源，未见官方评分细则。
+            verified: true
+      - id: "19"
+        type: 综合题
+        score: 18
+        material: |
+          荒漠砾幂由紧密堆积的砾石层和下伏泡状土层组成，厚度约为 10 厘米。泡状土层由粉土等细颗粒物质组成，其发育受风力、降水等因素影响。荒漠砾幂对稳定荒漠生态系统具有重要作用，适量降水有利于荒漠砾幂的形成与维持。图 11 为荒漠砾幂景观，图 12 示意荒漠砾幂的形成过程及泡状土层结构。
+        stem: 阅读图文材料，完成下列要求。
+        sub_questions:
+          - id: "19(1)"
+            type: 简答题
+            score: 8
+            stem: 指出泡状土层的物质来源，并描述泡状土层的形成过程。
+            answer: |
+              物质来源：风力搬运而来的粉尘、砾石物理风化的碎屑。
+              形成过程：砾石层降低风速，促进风力搬运的粉尘在砾石缝隙间沉积；降水渗入砾石缝隙，将粉尘向下淋洗；空气被包裹在粉尘中无法逸出，留下气孔；细颗粒物质在下层持续累积，干湿交替带来反复膨胀收缩，砾石层整体上移。
+            analysis: |
+              从风成粉尘与砾石风化碎屑的物质来源，以及砾石层减速沉积、降水淋洗、气孔保留、干湿交替使砾石层上移的过程回答。
+            answer_note: 网络整理版参考答案（非官方发布）。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索上述来源，未见官方评分细则。
+            verified: true
+          - id: "19(2)"
+            type: 简答题
+            score: 4
+            stem: 降水过多不利于荒漠砾幂的形成与维持，请说明理由。
+            answer: |
+              降水过多形成的地表径流，会冲刷破坏表层砾石层的紧密堆积结构，破坏砾幂；大量下渗的雨水会冲刷带走泡状土层的细颗粒物质，破坏土层结构；过量降水会完全排出土层内的空气，无法形成保留气孔的泡状结构，难以维持泡状土层发育。
+            analysis: |
+              从地表径流冲刷砾石层、下渗水流带走细颗粒、过量水分排出空气使气孔无法形成三方面说明。
+            answer_note: 网络整理版参考答案（非官方发布）。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索上述来源，未见官方评分细则。
+            verified: true
+          - id: "19(3)"
+            type: 简答题
+            score: 6
+            stem: 简述荒漠砾幂在稳定荒漠生态系统中所发挥的作用。
+            answer: |
+              防风固沙，保护下垫面，提高地表抗侵蚀能力；减轻蒸发，保持深层水分，遏制深层盐分向上运移；为生物结皮定植和荒漠植被生长提供稳定环境，维持生物多样性。
+            analysis: |
+              从防风固沙与抗侵蚀、保水抑盐、为生物结皮与植被提供稳定环境三方面归纳生态作用。
+            answer_note: 网络整理版参考答案（非官方发布）。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索上述来源，未见官方评分细则。
+            verified: true

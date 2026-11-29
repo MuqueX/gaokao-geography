@@ -1,0 +1,449 @@
+meta:
+  year: 2025
+  paper: 湖北卷
+  region: 湖北
+  province: [湖北]
+  subject: 地理
+  exam_type: 新高考
+  total_score: 100
+  source:
+    name: 掌上高考（中国教育在线）2025年湖北地理参考答案PDF
+    url: https://static-gkcx.gaokao.cn/upload/zhenti/20260513/1778637538_5576.pdf
+    accessed: 2026-11-29
+  completeness: full
+  notes: |
+    2025 年湖北省普通高中学业水平选择性考试地理。选择题 15 题×3 分=45 分，非选择题 3 题共 55 分（16 题 18 分、17 题 17 分、18 题 20 分），满分 100 分，考试用时 75 分钟。
+    选择题答案以 gaokao.cn 参考答案 PDF 为准，并经微信公众号整理版逐题印证；高考直通车答案键第 9、15 题与官方不符，已记录。
+    题干与分值据高考直通车、21cnjy、微信公众号整理版核对；参考答案为网络整理版，非考试院原件；未找到官方评分细则，综合题各小问一律 rubric_status: not_found。
+
+verification:
+  method: dual_domain
+  status: verified
+  checked_at: 2026-11-29
+  rule: 两个不同域名来源的同名试卷，题干、题号、选项、分值逐题一致即判定试卷真实；答案以官方答案PDF为准并多源比对。
+  sources:
+    - domain: gaokao.cn
+      title: 2025年湖北省普通高中学业水平选择性考试 地理 参考答案
+      url: https://static-gkcx.gaokao.cn/upload/zhenti/20260513/1778637538_5576.pdf
+      format: PDF（2 页文字版）
+      used_for: 官方选择题答案、卷头、分值
+    - domain: gaokaozhitongche.com
+      title: 2025湖北高考（新高考Ⅰ卷）地理真题及参考答案
+      url: https://app.gaokaozhitongche.com/newsexam/pc/RMede18D
+      format: 网页文字版
+      used_for: 题干、分值、参考答案
+    - domain: 21cnjy.com
+      title: 【精品解析】【高考真题】2025年湖北省高考真题 地理试卷
+      url: https://zy.21cnjy.com/23472013
+      format: 网页文字版（原页 502，经搜索引擎索引读取）
+      used_for: 题干核对
+    - domain: mp.weixin.qq.com
+      title: 2025年湖北高考地理真题（昆明市孙青地理名师工作室）
+      url: http://mp.weixin.qq.com/s?__biz=MzkzMDE3NjU0NA==&mid=2247532271&idx=1&sn=17c6c0576540cb35d55b865ec88af515
+      format: 网页文字版（原页反爬，经搜索引擎索引读取）
+      used_for: 题干核对、答案印证
+  question_text: 逐题一致（gaokaozhitongche.com、21cnjy.com、mp.weixin.qq.com 三源的选择题 1—15 与非选择题 16—18 题干、题号、选项相符）
+  answer_key: 1 B、2 B、3 C、4 D、5 A、6 C、7 B、8 A、9 C、10 D、11 C、12 A、13 D、14 D、15 B
+  discrepancies: |
+    第 9 题：gaokaozhitongche.com 答案键作 D，但 gaokao.cn 官方答案 PDF 与微信整理版均作 C；解析为"太阳视运动方向与地球公转方向相同，均为自西向东（②），以遥远恒星为参照周期为 1 恒星年（③）"，故②③即 C。采用官方答案 C。
+    第 15 题：gaokaozhitongche.com 答案键作 A，但 gaokao.cn 官方答案 PDF 与微信整理版均作 B（①④）。采用官方答案 B。
+    另 21cnjy.com 一处解析将第 9 题判为 B（①④），与官方答案 PDF 及主流解析相悖，判为错误版本，未采用。
+  rubric_note: |
+    已检索 gaokao.cn、gaokaozhitongche.com、21cnjy.com、mp.weixin.qq.com，仅见参考答案与解析，未找到湖北省教育考试院官方评分细则原文，故 16—18 题各小问一律 rubric_status: not_found。
+
+sections:
+  - name: 选择题
+    note: 本题共 15 小题，每小题 3 分，共 45 分。在每小题给出的四个选项中，只有一项是符合题目要求的。
+    materials:
+      M1: |
+        走进北京通州航天育种基地，色泽鲜艳的"太空樱桃""太空番茄"引人注目，形态各异的"太空南瓜""太空辣椒"令人大开眼界。基地依托种业科技园区，与众多企业共同构建了"育—繁—推"一体化的现代育种产业链，不仅把高品质的粮食、果蔬端上了百姓餐桌，更攻克了一批种源"卡脖子"技术，有力保障了国家粮食安全。图示意该基地在北京市的位置。据此完成 1～3 题。
+      M2: |
+        近年来，杭州市余杭区依托良渚文化和运河文化，发挥数字经济先发优势，通过"文化+科技"融合的模式，以数字文化产业为主导，大力推动相关产业的发展。2024 年，该区文化产业产值占杭州市的一半以上。据此完成 4～6 题。
+      M3: |
+        某观测小组在当地以星空观测为主题，开展地理研学活动，在准备的星空图上标识了不同季节太阳的位置。据此完成 7～9 题。
+      M4: |
+        西北太平洋某珊瑚岛礁属热带季风气候，呈长条形，沙堤环绕，植被繁茂。该岛沙嘴区受盛行风主导呈季节性变化，亦受波浪和潮汐作用。此外，极端风暴事件也会对沙嘴区造成重要影响。移动固沙障根据需要灵活布设。图示意 2022 年 10 月～2023 年 10 月该岛沙嘴区的岸线变化。据此完成 10～12 题。
+      M5: |
+        在长江上游川江段，散布着大小不一、形态各异、数量众多的江心岛。根据地貌差异可将江心岛分为山地型和平坝型两类，其中山地型地形起伏较大，平坝型地势较为平坦。岛上以传统农耕为主，在长期渐进式演化过程中，形成了"山—水—林—田—居"于一体的岛屿聚落环境体系。图示意川江段江心岛路网与聚落空间关系的结构模式。据此完成 13～15 题。
+    questions:
+      - id: "1"
+        type: 单项选择题
+        score: 3
+        material_ref: M1
+        stem: 该基地位于通州而非北京其他地区，主要是因为通州（ ）
+        options: ["A. 交通运输便利", "B. 育种基础雄厚", "C. 气候条件优越", "D. 土地资源充足"]
+        answer: B
+        analysis: |
+          通州拥有专门的种业科技园区，提供了育种所需的科研、企业和产业链基础，育种基础雄厚；北京各地区交通均便利，通州无特殊气候优势，土地资源并非核心。故选 B。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "2"
+        type: 单项选择题
+        score: 3
+        material_ref: M1
+        stem: 太空种子对农作物品质的提升（ ）
+        options:
+          - "A. 打破了农业生产地域性"
+          - "B. 增强了农产品市场竞争力"
+          - "C. 弱化了农业生产季节性"
+          - "D. 保障了农产品的稳定供应"
+        answer: B
+        analysis: |
+          太空种子改良作物外观、口感和营养价值，提升品质，使农产品更受消费者欢迎、竞争力增强；地域性与季节性未被打破或弱化；保障稳定供应是产业链结果而非品质提升的直接效应。故选 B。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "3"
+        type: 单项选择题
+        score: 3
+        material_ref: M1
+        stem: 航天育种对农业发展的核心驱动表现在（ ）
+        options:
+          - "A. 扩大农业生产规模"
+          - "B. 减少农业劳动力投入"
+          - "C. 推动农业科技创新"
+          - "D. 促进农业生产专业化"
+        answer: C
+        analysis: |
+          航天育种通过太空环境诱导种子基因突变，是高科技育种手段，核心在于推动种源技术突破与创新，驱动农业向高科技转型。故选 C。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "4"
+        type: 单项选择题
+        score: 3
+        material_ref: M2
+        stem: 余杭区数字文化产业快速发展的突出优势是（ ）①运河沟通南北，信息通达性高 ②文化资源丰富，政策支持得力 ③传统产业发达，劳动力较充足 ④数字技术先进，人才储备雄厚
+        options: ["A. ①③", "B. ①④", "C. ②③", "D. ②④"]
+        answer: D
+        analysis: |
+          余杭区依托良渚文化和运河文化，文化资源丰富、政策支持得力，②正确；发挥数字经济先发优势，数字技术先进、人才储备雄厚，④正确；运河对数字文化产业影响小，①错误；数字文化产业对劳动力数量要求不高，③错误。故选 D。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "5"
+        type: 单项选择题
+        score: 3
+        material_ref: M2
+        stem: |
+          "文化+科技"模式对余杭区产业发展的主要影响是（ ）
+        options:
+          - "A. 促进产业结构升级，延伸产业链价值链"
+          - "B. 优化产业空间布局，重工业向郊区转移"
+          - "C. 持续加大产业投入，推进产业均衡发展"
+          - "D. 提升交通建设水平，扩大物流辐射范围"
+        answer: A
+        analysis: |
+          "文化+科技"模式推动数字文化及相关产业发展，优化产业结构、促进升级，延伸产业链价值链；与重工业布局、均衡发展、交通物流关系不大。故选 A。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "6"
+        type: 单项选择题
+        score: 3
+        material_ref: M2
+        stem: 为促进余杭区文化产业高质量发展，应优先采取的措施是（ ）①大力开发未利用土地建设文化园区 ②引入高校资源培养复合型文化人才 ③健全文化科技融合的创新激励机制 ④放宽文化企业准入标准以扩大规模
+        options: ["A. ①③", "B. ①④", "C. ②③", "D. ②④"]
+        answer: C
+        analysis: |
+          文化产业依赖高素质人才与创新机制，②③正确；文化产业占地不大，大力开发土地无益；放宽准入可能降低发展质量，①④错误。故选 C。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "7"
+        type: 单项选择题
+        score: 3
+        material_ref: M3
+        stem: 该小组开展星空观测时，为取得好的效果，需要考虑的主要因素是（ ）①天气 ②纬度 ③经度 ④高度
+        options: ["A. ①③", "B. ①④", "C. ②③", "D. ②④"]
+        answer: B
+        analysis: |
+          观测星空应选择晴朗少云的夜晚（天气），并选择大气透明度高、光污染小、空旷的高处（高度）；观测在当地开展，无需考虑经纬度。故选 B。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "8"
+        type: 单项选择题
+        score: 3
+        material_ref: M3
+        stem: 观测发现，某夜晚 23：54 天琴座位于天顶附近，则第 2 天出现在同一位置的时刻是（ ）
+        options: ["A. 23：50", "B. 23：54", "C. 23：56", "D. 23：58"]
+        answer: A
+        analysis: |
+          恒星连续两次经过同一位置的周期为 1 恒星日（23 时 56 分 4 秒），比太阳日短约 3 分 56 秒。23:54 减去约 4 分钟，约为 23:50。故选 A。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "9"
+        type: 单项选择题
+        score: 3
+        material_ref: M3
+        note: 高考直通车答案键作 D，官方答案 PDF 与微信整理版均作 C，本库采用官方答案。
+        stem: 图所示太阳视运动方向和周期是（ ）①自东向西 ②自西向东 ③1 恒星年 ④1 回归年
+        options: ["A. ①③", "B. ①④", "C. ②③", "D. ②④"]
+        answer: C
+        analysis: |
+          图示太阳视运动由地球公转造成，方向与地球公转方向相同，均为自西向东（②）；以遥远恒星为参照，周期为 1 恒星年（③）。故选 C。
+        answer_note: 官方答案 C；高考直通车答案键作 D，存在分歧。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: false
+
+      - id: "10"
+        type: 单项选择题
+        score: 3
+        material_ref: M4
+        stem: 受冬季风影响，该岛沙嘴区冲淤特点是（ ）
+        options:
+          - "A. 北侧、南侧皆以侵蚀为主"
+          - "B. 北侧淤积为主，南侧侵蚀为主"
+          - "C. 北侧、南侧皆以淤积为主"
+          - "D. 北侧侵蚀为主，南侧淤积为主"
+        answer: D
+        analysis: |
+          该岛地处西北太平洋北半球，冬半年盛行东北季风，沙嘴北侧岸线向岛内移动，以侵蚀为主；南侧岸线向远离沙嘴一侧移动，以淤积为主。故选 D。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "11"
+        type: 单项选择题
+        score: 3
+        material_ref: M4
+        stem: 极端风暴事件对该岛沙嘴区的影响，主要表现为（ ）
+        options:
+          - "A. 植被受损，岸线向海扩张"
+          - "B. 表层海水流速减弱，淤积加剧"
+          - "C. 风浪增强，岸线侵蚀加剧"
+          - "D. 表层海水流向转变，淤积加剧"
+        answer: C
+        analysis: |
+          极端风暴带来狂风巨浪，风浪侵蚀增强，岸线侵蚀加剧；植被受损会削弱固沙能力使岸线后退；风暴期间流速加快而非减弱。故选 C。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "12"
+        type: 单项选择题
+        score: 3
+        material_ref: M4
+        stem: 2022 年 10 月～2023 年 10 月该沙嘴区的岸线变化表明（ ）①沙嘴区受季风影响呈季节性冲淤交替 ②沙嘴向西延伸的凸出部分基本无变化 ③冬季时移动固沙障应主要布设于北侧 ④冬季时移动固沙障应主要布设于南侧
+        options: ["A. ①③", "B. ①④", "C. ②③", "D. ②④"]
+        answer: A
+        analysis: |
+          冬半年北侧侵蚀、南侧淤积，夏半年相反，反映季风影响下季节性冲淤交替，①正确；冬季北侧侵蚀强烈，固沙障应主要布设于北侧，③正确；沙嘴凸出部分有季节变化，②错误。故选 A。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "13"
+        type: 单项选择题
+        score: 3
+        material_ref: M5
+        stem: 山地型江心岛路网与聚落空间关系结构模式为（ ）
+        options: ["A. 带状延伸型", "B. 环状延伸型", "C. 十字环绕型", "D. 自由树枝型"]
+        answer: D
+        analysis: |
+          山地型江心岛地势起伏较大，高程与坡度变化大，路网以自然形态为主，轴线骨架弯曲自由，支路呈树枝状，聚落沿道路分布，为自由树枝型。故选 D。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "14"
+        type: 单项选择题
+        score: 3
+        material_ref: M5
+        stem: 符合平坝型江心岛聚落空间组织特点的是（ ）①沟谷湾田，依坡筑舍 ②密林沃野，集中聚居 ③丘麓片田，择缓而居 ④环林围田，逐路而居
+        options: ["A. ①③", "B. ①④", "C. ②③", "D. ②④"]
+        answer: D
+        analysis: |
+          平坝型江心岛地势平坦、土壤肥沃，聚落集中规整，沿路扩展，为"密林沃野，集中聚居""环林围田，逐路而居"，②④正确；①③描述的是山地型的依坡、择缓而居。故选 D。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "15"
+        type: 单项选择题
+        score: 3
+        material_ref: M5
+        note: 高考直通车答案键作 A，官方答案 PDF 与微信整理版均作 B，本库采用官方答案。
+        stem: 川江段江心岛适应当地自然环境形成了差异化的聚落布局模式，其特征包括（ ）①小规模散布，形态自由 ②集中连片，布局紧凑 ③放射状蔓延，多轴推进 ④组团聚居，错落有致
+        options: ["A. ①③", "B. ①④", "C. ②③", "D. ②④"]
+        answer: B
+        analysis: |
+          江心岛受地形与水文条件制约，聚落小规模散布、形态自由，依地形组团聚居、错落有致，①④正确；集中连片与放射状蔓延不符合江心岛环境。故选 B。
+        answer_note: 官方答案 B（①④）；高考直通车答案键作 A，存在分歧。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: false
+
+  - name: 非选择题
+    note: 本题共 3 小题，共 55 分。16 题 18 分（6+6+6）、17 题 17 分（4+7+6）、18 题 20 分（4+8+8）。
+    questions:
+      - id: "16"
+        type: 综合题
+        score: 18
+        material: |
+          20 世纪 60 年代至 80 年代，澳大利亚悉尼的人口从东部沿海中心区沿交通线向西扩散，奠定了悉尼都市区的基本框架，之后人口又出现回流。随着都市区的发展，空间发展不均衡加剧。为应对由此带来的问题，悉尼都市区规划于 2018 年发布。该规划围绕不同核心，布局差异化产业，完善各层级中心间的快速交通联系，将悉尼都市区重塑为由东城、中城、西城三个特色各异、相互联系的城市组成的多中心都市区。规划通过合理安排居住区、增加住宅和公共服务设施供给、恢复与保护生态系统等措施，提升都市区的宜居性。图示意都市区规划的空间布局。
+        stem: 阅读图文材料，完成下列要求。
+        answer_note: 参考答案为网络整理版（非考试院原件）。
+        sub_questions:
+          - id: "16(1)"
+            type: 简答题
+            score: 6
+            stem: 20 世纪 60 年代至 80 年代悉尼城市中心区人口向西扩散，试推测原因。
+            answer: |
+              人口总量增长，用地需求上升；东部沿海中心区土地紧张，地价高；西部土地空间充足，开发潜力大；交通线路的建设，通勤更便捷。
+            analysis: |
+              从中心区用地紧张、地价高与西部土地充足、交通改善的推拉作用分析人口向西扩散。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索多源，仅见网络整理版参考答案，未见官方评分细则。
+            verified: false
+          - id: "16(2)"
+            type: 简答题
+            score: 6
+            stem: 分析西城建设成为悉尼都市区新中心的有利条件。
+            answer: |
+              依托国际机场，对外联系密切，便于发展空港配套产业；政策对西城新中心建设的支持力度大；未利用土地多，便于集中连片建设新城区；位于河流上游，临近山地，生态环境优美；有快速交通线路与东部沿海中心区相连。
+            analysis: |
+              从交通（国际机场、快速交通线）、政策、土地、生态四方面分析有利条件。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索多源，仅见网络整理版参考答案，未见官方评分细则。
+            verified: false
+          - id: "16(3)"
+            type: 简答题
+            score: 6
+            stem: 说明该规划措施对提升悉尼都市区宜居性的作用。
+            answer: |
+              分散悉尼都市区人口分布，避免人口过度集中在东部沿海中心区；降低住房价格和租金水平，提高居民幸福感；差异布局产业，合理安排住宅区，减少职住分离，减轻交通拥堵；各层级中心之间联系密切，出行效率提高；完善公共服务供给，方便居民就近享受高品质服务；布局接近山地与河流，恢复与保护生态，提高环境质量。
+            analysis: |
+              从人口分散、住房、职住平衡、交通效率、公共服务、生态环境六方面说明宜居性提升。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索多源，仅见网络整理版参考答案，未见官方评分细则。
+            verified: false
+
+      - id: "17"
+        type: 综合题
+        score: 17
+        material: |
+          近年来，我国青藏高原地区围绕国家能源安全战略，依托独特的自然条件，推动可再生能源的开发利用，积极构建清洁低碳、安全高效的能源体系。但由于特殊的地理环境，该地区开发利用可再生能源面临着设备损耗快、电网稳定性差、生态保护压力大等诸多挑战。为此，需要采取有针对性的可再生能源开发利用措施，以保障青藏高原地区能源开发利用的高质量发展。
+        stem: 阅读文字材料，完成下列要求。
+        answer_note: 参考答案为网络整理版（非考试院原件）。
+        sub_questions:
+          - id: "17(1)"
+            type: 简答题
+            score: 4
+            stem: 简述青藏高原地区开发利用可再生能源的资源优势。
+            answer: |
+              大气稀薄，太阳能资源丰富；高原面风速较大，风能资源丰富；高原边缘地区河流落差大、流速快，水能资源丰富；地壳运动活跃，地热能资源丰富。
+            analysis: |
+              从太阳能、风能、水能、地热能四类可再生能源的资源禀赋说明优势。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索多源，仅见网络整理版参考答案，未见官方评分细则。
+            verified: false
+          - id: "17(2)"
+            type: 简答题
+            score: 7
+            stem: 从自然环境角度，分析青藏高原地区开发利用可再生能源面临诸多挑战的原因。
+            answer: |
+              昼夜温差大，设备易变形；风沙多发，对设备的磨蚀显著；太阳能、风能、水能的不稳定性较强，不利于调峰；海拔高，大气稀薄，施工作业环境差；地形复杂，对外交通不便，不利于电能外运；地质灾害多发，对能源设施的威胁大；冻土广布，生态脆弱，环境压力大。
+            analysis: |
+              分别从设备损耗快（温差、风沙）、电网稳定性差（能源不稳定、施工与外运困难、地质灾害）、生态压力大（冻土、生态脆弱）三个方面分析原因。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索多源，仅见网络整理版参考答案，未见官方评分细则。
+            verified: false
+          - id: "17(3)"
+            type: 简答题
+            score: 6
+            stem: 提出提升青藏高原地区可再生能源开发利用水平的主要措施。
+            answer: |
+              完善储能设施，增强能源调蓄能力；丰富能源开发类型，不同能源之间互相调峰；加大科技投入，提高技术装备水平；施工过程注意表土与植被的保护，减轻工程扰动；加强超高压电网建设，增强能源外运能力。
+            analysis: |
+              从储能、多能互补、科技装备、生态保护、电网外运五方面提出措施。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索多源，仅见网络整理版参考答案，未见官方评分细则。
+            verified: false
+
+      - id: "18"
+        type: 综合题
+        score: 20
+        material: |
+          图 1 虚线所示区域是南极洲土壤类型多、成土条件好的区域。该区年均温约 -2℃，年降水量 200～1000 mm；地衣、苔藓等低等植物散布，企鹅、黑背鸥等动物栖息在海岸区。区内不同类型土壤有机质含量差异大，其中部分区域土壤冻融扰动明显，导致土壤有机质在垂直迁移过程中呈现出独特的分布特征。随着全球气候变化，区内土壤性状、成土过程也相应发生变化。图 2 示意该区某典型土壤有机质含量垂直分布。
+        stem: 阅读图文材料，完成下列要求。
+        answer_note: 参考答案为网络整理版（非考试院原件）。
+        sub_questions:
+          - id: "18(1)"
+            type: 简答题
+            score: 4
+            stem: 指出该区土壤有机质的主要来源。
+            answer: |
+              企鹅、黑背鸥等粪便和残体、低等植物的枯落物、大气沉降的有机碳、海浪搬运上岸的海水中的有机质、封存在冰冻圈中的有机质。
+            analysis: |
+              从动物（粪便残体）、植物（枯落物）、大气沉降、海水搬运、冰冻圈封存五方面指出来源。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索多源，仅见网络整理版参考答案，未见官方评分细则。
+            verified: false
+          - id: "18(2)"
+            type: 简答题
+            score: 8
+            stem: 据图 2，归纳该类土壤有机质含量垂直变化特点并分析原因。
+            answer: |
+              特点：自表层向深层土壤有机质含量先减后增，表层有机质含量最高。原因：表层直接接纳生物残骸积累，有机质含量高；冻结时，有机质随水向上运移，在表层积累；融化时，溶水向下淋溶，中间层有机质含量减少；深层因淀积作用，有机质积累，含量较高；深层土壤孔隙缺氧，微生物分解慢，有机质含量较高。
+            analysis: |
+              先归纳"先减后增、表层最高"的垂直变化特点，再从生物残骸、冻融向上运移、淋溶、淀积与微生物分解五方面分析原因。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索多源，仅见网络整理版参考答案，未见官方评分细则。
+            verified: false
+          - id: "18(3)"
+            type: 简答题
+            score: 8
+            stem: 运用自然环境的整体性原理，说明全球气候变化对该区土壤形成与演化的影响。
+            answer: |
+              自然地理各要素相互联系、相互影响，一个要素的变化，会引起其他要素的变化。气候变暖，低等植被生物量增大，枯落物来源增加；微生物活动更活跃，成壤作用加速，土壤形成与演化加快；土壤分层更明显，土壤厚度增厚；冰盖和冻土消融加剧，侵蚀与淋溶增强。
+            analysis: |
+              先阐明整体性原理，再从植被生物量、微生物与成壤作用、土壤分层与厚度、冰盖冻土消融与侵蚀淋溶四方面说明影响。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索多源，仅见网络整理版参考答案，未见官方评分细则。
+            verified: false

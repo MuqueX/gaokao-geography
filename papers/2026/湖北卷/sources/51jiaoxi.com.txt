@@ -1,0 +1,1273 @@
+https://m.51jiaoxi.com/doc-18531080.html
+访问日期：2026-11-29
+
+<!DOCTYPE html>
+<html lang="zh-cn">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="renderer" content="webkit">
+    <meta name="force-rendering" content="webkit">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+    <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1">
+    <link rel="shortcut icon" href="/icons/favicon.ico" type="image/x-icon">
+            <!-- CSRF Token -->
+        <meta name="csrf-token" content="7OovWw2TfyaSJ6m0PcD8QkZGV2ZAZ5gYq8nqTQO6">
+        <title>2026年高考真题——地理（湖北卷） 含解析-试卷下载-教习网</title>
+    <meta name="description" content="这是一份2026年高考真题——地理（湖北卷） 含解析，共5页。试卷主要包含了选择题，非选择题等内容，欢迎下载使用。">
+    <meta name="keywords" content="2026年高考真题——地理（湖北卷） 含解析">
+    <meta name="msvalidate.01" content="DEC1807CEFA8A1A1D6A4279882800E68" />
+    <meta name="applicable-device" content="pc">
+                        <link rel="canonical" href="https://www.51jiaoxi.com/doc-18531080.html">
+                <meta name="mobile-agent" content="format=html5;url=https://m.51jiaoxi.com/doc-18531080.html">
+        <link rel="alternate" media="only screen and (max-width: 640px)" href="https://m.51jiaoxi.com/doc-18531080.html">
+            
+        <meta property="og:image" content="http://www.51jiaoxi.com/v3/img/logo2.png">
+            <meta property="og:title" content="2026年高考真题——地理（湖北卷） 含解析-试卷下载-教习网">
+        <!-- html5shiv.js和respond.js IE8支持HTML5元素和媒体查询 -->
+    <!--[if lt IE 9]>
+    <script src="https://oss.maxcdn.com/html5shiv/3.7.2/html5shiv.min.js"></script>
+    <script src="https://oss.maxcdn.com/respond/1.4.2/respond.min.js"></script>
+    <![endif]-->
+    
+        <link rel="manifest" href="/v3/json/manifest.json">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="application-name" content="教习网">
+    <meta name="apple-mobile-web-app-title" content="教习网">
+    <meta name="msapplication-starturl" content="/">
+        <link media="all" type="text/css" rel="stylesheet" href="/v3/css/base.min.css?v=1d3ffd9ad9">
+    <link media="all" type="text/css" rel="stylesheet" href="/v3/fonts/iconfont.css">
+        <link media="all" type="text/css" rel="stylesheet" href="/v3/css/details.min.css?v=4e0f8c737b">
+    <link media="all" type="text/css" rel="stylesheet" href="/v3/css/dialog.min.css?v=ca560353c3">
+    <link media="all" type="text/css" rel="stylesheet" href="/v3/css/auth.min.css?v=9d9d577f92">
+    <link media="all" type="text/css" rel="stylesheet" href="/v3/css/more_star.min.css?v=33fd947c81">
+    <link media="all" type="text/css" rel="stylesheet" href="/v3/css/more_gkzt.min.css?v=e12ea00ed1">
+    </head>
+
+<body>
+        
+    <div id="site-top-ad-placeholder"></div>
+        <header class="site-header">
+        <div class="content inner clearfix">
+            <ul class="hd-left fl">
+                                    <li class="slogan">
+                        <a href="/"><i class="iconfont icon51"></i>
+                            <span class="slogan-text">教习网 - 精品教学资源一键下载</span>
+                        </a>
+                    </li>
+                                <li>
+                    总资源：<span class="docs-count">21,406,148</span> 套
+                </li>
+                <li>
+                    24小时新增：<span class="docs-count">7,407</span> 套
+                </li>
+                                    <li>
+                        <a href="/recruit-3" target="_blank" rel="nofollow" title="合作教师招募"
+                            class="part-time">合作教师招募</a>
+                    </li>
+                            </ul>
+            <ul class="hd-right fr">
+                <li class="deep-seek">
+                    <a href="https://jx.suyang123.com/?fid=geOBr" rel="nofollow" target="_blank" class="bk-pack-link js-um-report-jxb-entry-click" data-source-entry-position="全站顶部">
+                        <img class="recruit-hot" src="/v3/img/recruit/recruit_hot.gif" alt="">
+                        免费领取教师福利
+                    </a>
+                </li>
+                <li class="help-center">
+                    <a href="/articles_2/" rel="nofollow" target="_blank" class="help-link">
+                        帮助中心
+                    </a>
+                </li>
+                <li class="hd-right-item">
+            <a href="/login" rel="nofollow" title="登录">登录</a>
+        <a class="register" href="/register" rel="nofollow" title="注册">注册</a>
+    </li>
+                                <li class="my-download hidden">
+                    <a class="link" rel="nofollow" href="/user/downloads">我的下载</a>
+                    <a class="link no-line" rel="nofollow" href="//upload.51jiaoxi.com/#/browse">我的浏览</a>
+                </li>
+                <li class="docs-basket">
+                    <a class="bkc-link bkc-home" data-login="0"
+                        data-book_id=""
+                        href="/jc" title="备课中心">备课中心</a>
+                </li>
+            </ul>
+        </div>
+    </header>
+            <div class="site-sub-header-wrap">
+        <div class="content sub-header clearfix">
+            <div class="site-logo fl">
+                <a href="/" title="教习网">
+                            
+        <img src="/v3/img/xjc_logo.gif" alt="教习网" title="教习网" class="logo_1 xjc-logo">
+                </a>
+        </div>
+            <div class="stage-subject-filters fl"
+     data-current-stage="3"
+     data-current-subject="10"
+     data-json-url="/v3/json/stage-subjects.json?v=20261123">
+    <div class="titel-wrap">
+        <span
+            class="text">高中·地理</span>
+        <span class="icon bot"></span>
+    </div>
+    <div class="filters-list">
+        <ul class="stage-wrap clearfix">
+                                                <li class="stage-item fl "
+                        data-id="1">
+                        <span class="text">小学</span>
+                    </li>
+                                                                <li class="stage-item fl "
+                        data-id="2">
+                        <span class="text">初中</span>
+                    </li>
+                                                                <li class="stage-item fl on"
+                        data-id="3">
+                        <span class="text">高中</span>
+                    </li>
+                                                                <li class="stage-item fl "
+                        data-id="4">
+                        <span class="text">中职</span>
+                    </li>
+                                        <li class="tab-scroll-bar"></li>
+        </ul>
+        <div class="list-content"></div>
+    </div>
+</div>
+<script>
+(function () {
+    var renderMenu = function (container, groups) {
+        if (!groups || !groups.length || container.dataset.rendered === '1') {
+            return;
+        }
+        var listContent = container.querySelector('.list-content');
+        if (!listContent) {
+            return;
+        }
+        container.dataset.rendered = '1';
+        var onStage = container.querySelector('.stage-wrap .stage-item.on');
+        var activeStageId = onStage ? onStage.getAttribute('data-id') : null;
+        var currentStageId = container.getAttribute('data-current-stage');
+        var currentSubjectId = container.getAttribute('data-current-subject');
+        var hasAnyActive = false;
+        var hasShownStage = false;
+        var firstUl = null;
+        var frag = document.createDocumentFragment();
+        for (var g = 0; g < groups.length; g++) {
+            var group = groups[g];
+            var ul = document.createElement('ul');
+            ul.className = 'subject-list';
+            ul.setAttribute('data-id', String(group.id));
+            var isCurrentStage = activeStageId !== null
+                ? String(group.id) === String(activeStageId)
+                : g === 0;
+            ul.style.display = isCurrentStage ? 'block' : 'none';
+            if (isCurrentStage) {
+                hasShownStage = true;
+            }
+            if (!firstUl) {
+                firstUl = ul;
+            }
+            var items = group.items || [];
+            for (var j = 0; j < items.length; j++) {
+                var item = items[j];
+                var isActive = String(group.id) === String(currentStageId) && String(item.sid) === String(currentSubjectId);
+                var li = document.createElement('li');
+                li.className = 'subject-item' + (isActive ? ' active' : '');
+                if (isActive) {
+                    hasAnyActive = true;
+                }
+                li.setAttribute('data-sid', String(item.sid));
+                var a = document.createElement('a');
+                a.target = '_self';
+                a.rel = 'nofollow';
+                a.href = '/catalog/list?stage_id=' + encodeURIComponent(String(group.id)) + '&subject_id=' + encodeURIComponent(String(item.sid));
+                a.textContent = item.name;
+                li.appendChild(a);
+                ul.appendChild(li);
+            }
+            frag.appendChild(ul);
+        }
+        if (!hasShownStage && firstUl) {
+            firstUl.style.display = 'block';
+        }
+        if (!hasAnyActive && firstUl && firstUl.firstElementChild) {
+            firstUl.firstElementChild.classList.add('active');
+        }
+        listContent.appendChild(frag);
+    };
+    var fetchJson = function (url, onSuccess, onError) {
+        if (window.fetch) {
+            window.fetch(url, { credentials: 'same-origin' })
+                .then(function (resp) {
+                    if (!resp.ok) {
+                        throw new Error('HTTP ' + resp.status);
+                    }
+                    return resp.json();
+                })
+                .then(onSuccess)
+                .catch(onError);
+            return;
+        }
+        var xhr = new XMLHttpRequest();
+        xhr.open('GET', url, true);
+        xhr.onreadystatechange = function () {
+            if (xhr.readyState !== 4) {
+                return;
+            }
+            if (xhr.status >= 200 && xhr.status < 300) {
+                try {
+                    onSuccess(JSON.parse(xhr.responseText || '[]'));
+                } catch (e) {
+                    onError();
+                }
+            } else {
+                onError();
+            }
+        };
+        xhr.send();
+    };
+    var containers = document.querySelectorAll('.stage-subject-filters');
+    for (var c = 0; c < containers.length; c++) {
+        (function (container) {
+            if (container.dataset.lazyBound === '1') {
+                return;
+            }
+            container.dataset.lazyBound = '1';
+            var mountMenu = function () {
+                if (container.dataset.rendered === '1' || container.dataset.loading === '1') {
+                    return;
+                }
+                if (window.__jxStageSubjectsCache) {
+                    renderMenu(container, window.__jxStageSubjectsCache);
+                    return;
+                }
+                var url = container.getAttribute('data-json-url');
+                if (!url) {
+                    return;
+                }
+                container.dataset.loading = '1';
+                fetchJson(url, function (groups) {
+                    container.dataset.loading = '0';
+                    if (Array.isArray(groups)) {
+                        window.__jxStageSubjectsCache = groups;
+                        renderMenu(container, groups);
+                    }
+                }, function () {
+                    container.dataset.loading = '0';
+                });
+            };
+            container.addEventListener('mouseenter', mountMenu);
+            container.addEventListener('touchstart', mountMenu, { passive: true });
+            container.addEventListener('focusin', mountMenu);
+        })(containers[c]);
+    }
+})();
+</script>
+        <div class="search-form-wrap fl">
+            <form action="/search" method="get" onsubmit="return false" class="search-form docs">
+    <div class="form-left clearfix">
+        <input type="text" name="keyword" value="" class="search-input" maxlength="38"
+            placeholder="搜索备课资料" autocomplete="off">
+    </div>
+    <div class="form-right">
+        <div class="doc-btn-wrap fl">
+            <input type="submit" value="" class="input-btn">
+            <div class="doc-text">搜索</div>
+        </div>
+    </div>
+    <div class="associate-warp"></div>
+    <div class="search-history-hot-wrap">
+        <ul class="search-hot-warp"></ul>
+        <ul class="search-history-warp"></ul>
+    </div>
+</form>
+            <div id="homepage-search-box-ads">
+                            </div>
+        </div>
+        <div class="shop-cart fl">
+            <a href="/shoppingCart" rel="nofollow" target="_blank" title="资料篮"
+                class="shop-cart-link">
+                <div class="icon fl">
+                    <i class="iconfont icongouwuchekong"></i>
+                    <span class="top-cart-num">0</span>
+                </div>
+                <p class="cart-text fl">资料篮</p>
+            </a>
+        </div>
+        <div class="recharge-btn fl">
+            <a href="/user/recharges" rel="nofollow" target="_blank" title="充值中心">
+                <i class="iconfont iconchongzhiyufukuanguanli icon"></i>
+                充值
+            </a>
+        </div>
+        <div class="upload-files fl">
+            <a target="_blank" class="upload-link" rel="nofollow" href="//upload.51jiaoxi.com">
+                <i class="iconfont iconshangchuan icon"></i>
+                上传资料
+            </a>
+            <span class="upload-tooltips">赚现金</span>
+        </div>
+                    </div>
+</div>
+        <nav class="navigations-bar">
+        <ul class="nav-inner clearfix ">
+                            <li class="nav-item">
+                    <a target="_self" href="/">首页</a>
+                </li>
+                                                        <li class="nav-item">
+                        <a target="_self" rel="nofollow" href="/catalog/list?stage_id=3&amp;subject_id=10&amp;column_id=245&amp;is_album=0&amp;book_id=34174">同步备课</a>
+                    </li>
+                                                        <li class="nav-item">
+                        <a target="_self" rel="nofollow" href="/catalog/list?stage_id=3&amp;subject_id=10&amp;column_id=6&amp;is_album=0&amp;grade_id=104">开学专区</a>
+                    </li>
+                                                        <li class="nav-item">
+                        <a target="_self" rel="nofollow" href="/catalog/list?stage_id=3&amp;subject_id=10&amp;column_id=7&amp;is_album=0&amp;grade_id=104">月考</a>
+                    </li>
+                                                        <li class="nav-item">
+                        <a target="_self" rel="nofollow" href="/catalog/list?stage_id=3&amp;subject_id=10&amp;column_id=8&amp;is_album=1&amp;grade_id=104">期中</a>
+                    </li>
+                                                        <li class="nav-item">
+                        <a target="_self" rel="nofollow" href="/catalog/list?stage_id=3&amp;subject_id=10&amp;column_id=9&amp;is_album=1&amp;grade_id=104">期末</a>
+                    </li>
+                                                        <li class="nav-item">
+                        <a target="_self" rel="nofollow" href="/catalog/list?stage_id=3&amp;subject_id=10&amp;column_id=19&amp;is_album=0&amp;grade_id=104">学业水平</a>
+                    </li>
+                                                        <li class="nav-item">
+                        <a target="_self" rel="nofollow" href="/catalog/list?stage_id=3&amp;subject_id=10&amp;column_id=109&amp;is_album=1">一轮复习</a>
+                    </li>
+                                                        <li class="nav-item">
+                        <a target="_self" rel="nofollow" href="/catalog/list?stage_id=3&amp;subject_id=10&amp;column_id=110&amp;is_album=1">二轮专题</a>
+                    </li>
+                                                        <li class="nav-item">
+                        <a target="_self" rel="nofollow" href="/catalog/list?stage_id=3&amp;subject_id=10&amp;column_id=111&amp;is_album=1">三轮冲刺</a>
+                    </li>
+                                                        <li class="nav-item">
+                        <a target="_self" rel="nofollow" href="/catalog/list?stage_id=3&amp;subject_id=10&amp;column_id=115&amp;is_album=0">高考模拟</a>
+                    </li>
+                                                        <li class="nav-item">
+                        <a target="_self" rel="nofollow" href="/catalog/list?stage_id=3&amp;subject_id=10&amp;column_id=113&amp;is_album=0">高考真题</a>
+                    </li>
+                                                        <li class="nav-item">
+                        <a target="_self" rel="nofollow" href="/catalog/list?stage_id=3&amp;subject_id=10&amp;column_id=107&amp;is_album=1">真题汇编</a>
+                    </li>
+                                                        <li class="nav-item">
+                        <a target="_self" rel="nofollow" href="/catalog/list?stage_id=3&amp;subject_id=10&amp;column_id=17&amp;is_album=0&amp;grade_id=104">暑假</a>
+                    </li>
+                                                        <li class="nav-item">
+                        <a target="_self" rel="nofollow" href="/catalog/list?stage_id=3&amp;subject_id=10&amp;column_id=18&amp;is_album=0&amp;grade_id=104">寒假</a>
+                    </li>
+                                                        <li class="nav-item">
+                        <a target="_self" rel="nofollow" href="/catalog/list?stage_id=3&amp;subject_id=10&amp;column_id=87&amp;is_album=0&amp;grade_id=104">竞赛</a>
+                    </li>
+                                                        <li class="nav-item">
+                        <a target="_self" rel="nofollow" href="/catalog/list?stage_id=3&amp;subject_id=10&amp;column_id=265&amp;is_album=0&amp;grade_id=104">纯素材</a>
+                    </li>
+                                    </ul>
+    </nav>
+    <div class="content site-main">
+    
+    <div class="async-ad-slot" data-code="PC_ALBUM_DOC_NAV_BOAY" data-link_cls="nav-ad"></div>
+    <div class="breadcrumbs-wrap">
+                    <a href="/">首页</a><span class="separator">/</span>
+    <a href="/3-10/zones/"  target="_self">高中地理</a>    <span class="separator">/</span>    <a href="/versions/15656/"  target="_self">高考专区</a>    <span class="separator">/</span>    <a href="/books/34174/"  target="_self">高考真题</a>    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://www.51jiaoxi.com/"},{"@type":"ListItem","position":2,"name":"高中地理","item":"https://www.51jiaoxi.com/3-10/zones/"},{"@type":"ListItem","position":3,"name":"高考专区","item":"https://www.51jiaoxi.com/versions/15656/"},{"@type":"ListItem","position":4,"name":"高考真题","item":"https://www.51jiaoxi.com/books/34174/"}]}</script>
+            </div>
+    
+    <div class="details-wrap clearfix" id="details-page" data-stage_id="3" data-subject_id="10">
+        <div class="detail-right fr">
+            
+            <div class="fullscreen-exit-hint btn-fullscreen-toggle" title="退出全屏预览">
+                <i class="iconfont iconsuoxiao"></i>
+                <span>点击退出全屏预览</span>
+            </div>
+            
+            <div class="details-top-wrap ">
+                <div class="details-top ">
+                                        <div class="details-top-inner clearfix">
+                        <div class="d-t-left fl">
+                            <h2 class="title-wrap clearfix">
+                                <div class="fl tit " data-type="docx" data-type_id="7">
+                                    2026年高考真题——地理（湖北卷） 含解析
+                                </div>
+                            </h2>
+                            <ul class="info-bar clearfix">
+                                <li>
+                                    <i class="doc-files-mini docx"></i>
+                                    <span>1.59 MB</span>
+                                </li>
+                                <li>
+                                    <i class="time" title="更新时间"></i>
+                                    <span>2026-07-06 07:02:01</span>
+                                </li>
+                                <li>
+                                    <i class="eyes" title="浏览量"></i>
+                                    <span>346</span>
+                                </li>
+                                <li>
+                                    <i class="down" title="下载量"></i>
+                                    <span>1</span>
+                                </li>
+                                                                                                            <li class="author-name">
+                                            <i class="name" title="作者"></i>
+                                            <span class="author-nickname">教习网2954337</span>
+                                        </li>
+                                                                                                                                </ul>
+                        </div>
+                        <div class="d-t-right fr">
+                            <div class="download-free-wrap clearfix">
+                                <div class="add-bakets fl">
+                                    <span class="tool-tips">加入资料篮</span>
+                                    <i class="iconfont iconadd-cart icon"></i>
+                                </div>
+                                <a href="javascript:;" title="下载2026年高考真题——地理（湖北卷） 含解析.docx" class="pre-download fr">立即下载</a>
+                            </div>
+                            
+                            <a href="javascript:;" class="mlqk-coupon-entry-top js-um-report-jxw-activity-entry-class js-open-vip-modal" data-default-vip-id="9" data-source="t7" data-s-type="doc" data-s-id="18531080">开通会员免费下载 <i class="iconfont iconyou"></i></a>
+                            <!-- 全屏按钮放-->
+                            
+                            <!-- <div class="down-conpouns">
+                                <a href="javascript:;" class="show-down-free">下载券下载</a>
+                            </div> -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+                            <div class="async-ad-slot" data-code="PC_DOC_TOP" data-link_cls="doc-top-ad"></div>
+                        
+            <div class="details-content  clearfix">
+                <main class="d-left fl" style="position: relative;">
+                                        
+                                                                        <div class="imgs-wrap">
+                                        <div class="img-box">
+                                        
+                                            <img alt="18531080第1页"
+                            src="//img-preview.51jiaoxi.com/doc/images/p_f_2_p/18531080/1/1_1783292472023.svg">
+                                        
+                    <div class="doc-hover-overlay btn-fullscreen-toggle" title="全屏预览">
+    <div class="zoom-badge">
+        <i class="iconfont iconfangda enter-icon"></i>
+        <i class="iconfont iconsuoxiao exit-icon" style="display:none;"></i>
+        <span class="font-medium enter-txt">点击全屏预览</span>
+    </div>
+</div>
+                    
+                    <div class="p-num">1/14</div>
+                </div>
+                                                            <div class="img-box">
+                                        
+                                            <img alt="18531080第2页"
+                            src="//img-preview.51jiaoxi.com/doc/images/p_f_2_p/18531080/1/2_1783292472023.svg">
+                                        
+                    <div class="doc-hover-overlay btn-fullscreen-toggle" title="全屏预览">
+    <div class="zoom-badge">
+        <i class="iconfont iconfangda enter-icon"></i>
+        <i class="iconfont iconsuoxiao exit-icon" style="display:none;"></i>
+        <span class="font-medium enter-txt">点击全屏预览</span>
+    </div>
+</div>
+                    
+                    <div class="p-num">2/14</div>
+                </div>
+                                                            <div class="img-box">
+                                        
+                                            <img alt="18531080第3页"
+                            src="//img-preview.51jiaoxi.com/doc/images/p_f_2_p/18531080/1/3_1783292472023.svg">
+                                        
+                    <div class="doc-hover-overlay btn-fullscreen-toggle" title="全屏预览">
+    <div class="zoom-badge">
+        <i class="iconfont iconfangda enter-icon"></i>
+        <i class="iconfont iconsuoxiao exit-icon" style="display:none;"></i>
+        <span class="font-medium enter-txt">点击全屏预览</span>
+    </div>
+</div>
+                    
+                    <div class="p-num">3/14</div>
+                </div>
+                        </div>
+                                                                
+                    <div class="download-preview-wrap" data-seo_title="2026年高考真题——地理（湖北卷） 含解析">
+                        <div class="remain-previews-wrap">
+                                                            <div class="remain-previews-inner">
+                            <span class="remain-previews">
+                                还剩<span class="remain-count">11</span>页未读，
+                            </span>继续阅读<i class="iconfont iconxia"></i>
+                        </div>
+                                                </div>
+                <div class="down-bar">
+        
+        <div class="doc-coins">
+                            <div class="coin-price-row">
+                    <span class="price">50</span>
+                    <span class="coin-unit">学贝</span>
+                </div>
+                <div class="about-money">约¥5.00</div>
+                    </div>
+
+        
+        <div class="action-buttons-wrap">
+            
+            <div class="btn-group-download">
+                <div class="add-bakets" title="加入资料篮">
+                    <span class="tool-tips">加入资料篮</span>
+                    <i class="iconfont iconadd-cart icon"></i>
+                </div>
+                <div class="pre-download download-now">立即下载</div>
+            </div>
+
+                            
+                <div class="vip-action-box">
+                    <button type="button" class="btn-vip-download js-open-vip-modal" data-default-vip-id="9" data-source="t7" data-s-type="doc" data-s-id="18531080">开通会员免费下载</button>
+                    <div class="vip-sub-tips">赠下载券，本资料可免费下</div>
+                </div>
+                    </div>
+    </div>
+</div>
+                    
+                                                            
+                    <div class="intro-wrap">
+                        <div class="intro-title">
+                            <h1 class="doc-title">2026年高考真题——地理（湖北卷） 含解析</h1>
+                            <span class="toggle-btn">
+                                <span class="text">展开</span>
+                                <i class="iconfont iconxia"></i>
+                            </span>
+                        </div>
+                        <div class="intro-content">
+                                                            <p class="intro-content-inner none-select">
+                                                                            这是一份2026年高考真题——地理（湖北卷） 含解析，共5页。试卷主要包含了选择题，非选择题等内容，欢迎下载使用。
+                                        <br/>
+                                                                                                                <br>2026 年湖北省普通高中学业水平选择性考试<br>地 理<br>本试卷共 6 页，18 题。全卷满分 100 分。考试用时 75 分钟。<br>★祝考试顺利★<br>注意事项：<br>1 ．答题前，先将自己的姓名、准考证号、考场号、座位号填写在试卷和答题卡上，并认真核准准考证号条形码上的以上信息，将条形码粘贴在答题卡上的指定位置。<br>2 ．请按题号顺序在答题卡上各题目的答题区域内作答，写在试卷、草稿纸和答题卡上的非答题区域均无效。<br>3 ．选择题用 2B 铅笔在答题卡上把所选答案的标号涂黑；非选择题用黑色签字笔在答题卡上作答；字体工整，笔迹清楚。<br>4 ．考试结束后，请将试卷和答题卡一并上交。<br>一、选择题：本题共 15 小题，每小题 3 分，共 45 分。在每小题给出的四个选项中， 只有一项是符合题目要求的。<br>东北黑土地被誉为“耕地中的大熊猫 ”，是我国粮食安全的“压舱石 ”。受大规模、高强度开发利用 及气候变化等影响，东北黑土地呈现不同形式退化。为推进黑土可持续利用和精准保护，全国首个人工智能大模型驱动的“黑土智保 ”平台上线运行。下图示意东北黑土主要分布区自然状况。据此完成下面小题。<br>1.  东北黑土地被誉为“耕地中的大熊猫 ”，源于黑土稀缺且(   )<br>A.  分布广泛            B.  耐旱防涝            C.  深厚肥沃            D.  蓄水保温<br>2.  该区黑土侵蚀(   )<br>                           第 1页/共 14页<br>A.  东部以水蚀为主，西部以风蚀为主             B.  均为风蚀         <br>C.  东部以风蚀为主，西部以水蚀为主             D.  均为水蚀<br>3.  在黑土精准保护工作中，该平台可以(   )<br>①实时监测黑土肥力变化，评估土壤质量    ②实时记录耕作措施，预估作物产量<br>③连续跟踪作物生长状况，防治病虫危害    ④诊断黑土退化原因，推荐修复方案<br>A. ①③                 B. ①④                 C. ②③                D. ②④ 【答案】1. C        2. A        3. B<br>【解析】<br>【1 题详解】<br>黑土是冷湿环境下长期有机质积累形成的优质土壤，核心特点是土层深厚、有机质丰富、肥力极高，因稀缺且肥力价值高，被称为“耕地中的大熊猫 ”，C 正确。<br>分布广泛说明数量多，不能体现珍贵稀缺，A 错误。<br>东北黑土区春季融雪、夏季多雨，低洼区域易积涝；春旱现象频发，并不耐旱防涝，B 错误。<br>黑土蓄水能力较好，但保温性能无突出优势，不是其被高度珍视的关键特质，D 错误。<br>【2 题详解】<br>区域东部降水量 600-700mm，降水充沛、流水冲刷作用强； 西部降水量不足 400mm，气候偏干旱，春季多大风，风力侵蚀作用突出，所以东部降水多，流水侵蚀为主；西部降水少、多大风多，风力侵蚀为主，A正确，BCD 错误。             <br>【3 题详解】<br>材料说明该平台是人工智能大模型驱动的“黑土智保 ”平台，核心功能围绕黑土保护、土壤退化治理展开。平台依托遥感、土壤监测数据，可动态追踪有机质、养分变化，属于黑土保护核心功能，①正确。<br>预估作物产量侧重农业生产收益测算，并非“黑土精准保护 ”的核心工作，偏离平台定位，②错误。病虫害防治属于农作物植保领域，不属于黑土土壤保护的核心职能，③错误。<br>平台整合气候、耕作、侵蚀数据，可分析黑土流失、有机质下降诱因并给出修复对策，契合黑土保护目标， ④正确。<br>创新街区具有多样化主体、多元化功能、高品质空间等特征。下图示意北京市两类创新街区的内部空间结构。据此完成下面小题。<br>4.  与乙类街区相比，甲类街区(   )<br>①居住用地占比更大        ②以企业为创新主体<br>③空间功能更为多元        ④人才培养优势明显<br>A. ①③                 B. ①④                 C. ②③                 D. ②④<br>5.  在甲类街区的产业园区中，适宜布局的产业是(   )<br>①生物医药    ②能源化工    ③食品加工    ④人工智能<br>A. ①③                 B. ①④                 C. ②③                 D. ②④<br>6.  为强化科技创新和产业创新深度融合，加快成果转化，乙类街区应(   )<br>A.  增加办公用地，优化街区空间结构             B.  完善交通网络，提升街区空间品质<br>C.  拓展共享空间，引育留用青年人才             D.  加强校企合作，推进创新链条延伸【答案】4. C        5. B        6. D<br>【解析】<br>【4 题详解】<br>根据图示图例分析两类街区特征：甲街区以产业园区、研发孵化器用地为主，高校科研院所用地较少，属于企业主导的产业型创新街区；乙街区以高校、科研院所用地为主，产业用地占比低，属于科研主导的创新街区。居住用地斜纹总面积乙远大于甲，①错误<br>甲以产业园区、企业研发为主，创新主体是企业，②正确<br>甲涵盖生产、研发、居住、休闲全链条功能，乙以科研和配套为主，产业功能弱，因此甲空间功能更多元， ③正确；<br>人才培养是乙（高校密集）的优势，④错误。<br>【5 题详解】<br>甲类街区以研发、高新技术产业园区为主，适合布局创新型高新技术产业，生物医药、人工智能都属于高新技术创新产业，符合创新街区定位，①④正确；<br>能源化工是传统重污染工业，食品加工是传统低附加值轻工业，不适宜布局在此，②③错误。<br>【6 题详解】<br>乙类街区核心优势是大量高校、科研院所，短板是产业转化环节薄弱；题干要求“科创与产业融合、加快成果转化 ”，核心是打通高校科研与产业生产链条。单纯增加办公用地，仅拓展办公空间，无法推动科研成果落地转化，A 错误；<br>完善交通提升空间品质，仅优化基础设施，不能解决科研与产业脱节问题，B 错误；<br>拓展共享空间留住人才，侧重人才生活配套，不直接推动科技成果产业化，C 错误；<br>乙拥有大量高校科研资源，加强校企合作能让实验室科研对接产业生产，延伸创新产业链，加速成果转化，契合题意，D 正确。<br>图 1 示意新疆地区水汽循环。图 2 示意新疆地区不同土地利用类型蒸散发（蒸发+蒸腾）水汽输出在我国北方产生的降水量。据此完成下面小题。<br>7.  对新疆地区大气中水汽输入、输出起主导作用的是(   )<br>A.  植物蒸腾                                   B.  大气环流<br>C.  土地利用                                    D.  地表蒸发<br>8.  该区裸地蒸散发水汽输出在我国北方产生的降水最多，是因为其(   )<br>A.  面积大                                     B.  单位面积蒸散发量大<br>C.  分布广                                      D.  含水率高<br>9.  该区部分水汽通过再循环降水重新“ 回家 ”，其主要降水类型及落回区是(   )<br>A.  锋面雨  山地                                B.  对流雨  盆地<br>C.  地形雨  山地                               D.  气旋雨  盆地【答案】7. B        8. A        9. C<br>【解析】<br>【7 题详解】<br>新疆水汽的输入、输出属于大尺度的水汽输送过程，起主导作用的是大气环流（西风带为新疆输入外来水<br>汽，同时带动区域水汽输出），B 正确；<br>植物蒸腾、地表蒸发、土地利用都属于局地小尺度过程，仅影响本地水汽，无法完成跨区域水汽输送，不是区域水汽输入输出的主导因素，ACD 错误。<br>【8 题详解】<br>总蒸散发水汽总量=单位面积蒸散发量×总面积。<br>新疆气候干旱，裸地（荒漠、戈壁等）是新疆面积占比最大的土地利用类型，虽然裸地单位面积蒸散发量低于植被覆盖区，但总面积大，总输出水汽量最多，因此产生的降水量最多，A 正确；<br>裸地气候干旱，含水率低，单位面积蒸散发量小于林地、耕地，BD 错误；<br>“分布广 ”是空间分布特征，总产水量的核心影响因素是面积大小，二者概念不同，C 错误。<br>【9 题详解】<br>新疆再循环水汽遇山地阻挡，以地形雨为主，并非锋面雨，A 错误；<br>盆地地形封闭，水汽难以抬升，降水稀少，对流雨极少，B 错误；<br>本地蒸散发水汽随气流移动，遇到天山、昆仑山等山地阻挡被迫抬升， 冷却凝结形成地形雨，落回山地，C正确；<br>深居内陆，受气旋影响微弱，几乎无气旋雨，盆地不易形成降水，D 错误。<br>天山山脉和昆仑山脉在帕米尔高原东缘交汇（下图）。站在两山交汇观景点， 极目远眺，世界级山系风貌尽收眼底：群山高耸入云，山顶白雪皑皑；山坡岩石七彩斑斓，勾勒出沧海桑田的历史巨变；山麓堆积着大量从谷口冲出的沙、砾石等松散沉积物，像一串串珍珠镶嵌在盆地边缘。据此完成下面小题。<br>10.  推测天山山脉和昆仑山脉两山交汇的主要驱动力是(   )<br>A.  印度洋板块碰撞挤压亚欧板块                 B.  地壳抬升<br>C.  太平洋板块俯冲挤压亚欧板块                 D.  断裂活动<br>11.  山麓堆积着大量沙、砾石沉积物，推测其形成的外力作用是(   )<br>A.  重力作用            B.  流水作用            C.  冰川作用            D.  风力作用<br>12.  关于两山交汇观景点附近自然带的描述，合理的是(   )<br>①夏热冬寒，水汽较多，山麓为温带草原带<br>②深处内陆，气候干旱，山麓为温带荒漠带<br>③山体高度大，水热条件差异大，垂直带数目较多<br>④距海较远，位于西风带背风坡，垂直带数目较少<br>A. ①③                 B. ①④                 C. ②③                 D. ②④<br>【答案】10. A        11. B        12. C<br>【解析】<br>【10 题详解】<br>印度洋板块向北碰撞挤压亚欧板块，板块挤压使地表褶皱隆起，推动天山、昆仑山在此交汇，是根本驱动力，A 正确；<br>地壳抬升是板块挤压产生的结果，不属于根本驱动力，B 错误；<br>太平洋板块俯冲主要影响我国东部，无法作用于西部帕米尔高原区域，C 错误；<br>断裂活动多形成裂谷、断块山，不是两山交汇挤压隆起的主导动力，D 错误。<br>【11 题详解】<br>题干明确沉积物是“从谷口冲出 ”，在山麓盆地边缘呈串珠状分布，这是典型的山麓冲（洪）积扇，是山区流水（多为高山冰雪融水形成的洪水）流出山口后，流速降低，搬运的泥沙砾石沉积形成，因此主要外力作用是流水作用，B 正确；    <br>重力作用仅形成滑坡、崩塌堆积，不会分选形成带状沙、砾石扇体，A 错误；<br>冰川堆积物无明显沙砾分选，多杂乱冰碛物，不会在谷口形成这种串珠状堆积，C 错误；<br>风力堆积以沙丘为主，不会沿山麓谷口形成带状砾石泥沙堆积，D 错误。<br>【12 题详解】<br>该区域深处我国西北内陆，距海遥远，气候干旱，因此山麓基带为温带荒漠带，①错误，②正确；<br>天山、昆仑山山体海拔极高， 相对高差大，从山麓到山顶水热条件差异显著，因此垂直自然带数目较多，③正确，④错误。<br>月球是地球的天然卫星。太阳直射点在地球南、北纬 23°26′之间往返，在月球南、北纬 1°32′之间往返。近年来，许多国家和地区陆续公布了月球探测计划，探测区域主要集中于月球南极区。图 1 示意月球自转 与公转，图 2 示意月球南极点附近情况。据此完成下面小题。<br>13.  图 1 表明，月球(   )<br>①自转与公转方向相同        ②自转与公转方向相反<br>③自转与公转周期相同        ④自转与公转周期不同<br>A. ①③                 B. ①④                 C. ②③                D. ②④ 14.  月球南极区表面存在许多永久阴影区，可能是由于(   )<br>①月球自转周期长        ②全年太阳高度角小<br>③太阳辐射削弱少        ④陨石坑深且数量多<br>A. ①③                 B. ①④                C. ②③                 D. ②④<br>15.  月球极区特定区域可获得长时间连续光照，科学家拟利用该特性在月球南极区建立天文台以持续观测太阳。图 2 所示天文台选址中位置最佳的是(   )<br>A.  甲                  B.  乙                  C.  丙                  D.  丁【答案】13. A        14. D        15. A<br>【解析】<br>【13 题详解】<br>图 1 中月球公转箭头与自转箭头转向一致，说明自转与公转方向相同，①正确，②错误；月球始终同一面朝向地球，是因为自转周期=公转周期（同步自转），③正确，④错误。<br>【14 题详解】<br>自转周期长短与永久阴影区无直接关联，①错误；<br>月球太阳直射范围仅南北纬 1°32′，南极区全年太阳高度极低，低洼陨石坑侧壁、坑底长期无法被阳光照射，形成永久阴影，②正确；<br>月球无大气，太阳辐射被大气削弱始终很少，不是阴影成因，③错误；    <br>南极陨石坑密集、深度大，坑内低洼区域常年背光，形成永久阴影，④正确。<br>【15 题详解】<br>天文台需要长时间连续光照，应选址月球南极高地（山脊/高峰），避免洼地阴影，且地势高无遮挡、光照持续时间最长。<br>甲位于南极附近高地凸起，地势高，几乎无地形遮挡，可获得最长连续光照，选址最佳，A 正确；<br>乙位于大型深坑底部，多永久阴影，光照差，B 错误；丙位于坑内低洼，遮挡多，C 错误；<br>丁所处纬度偏低，太阳高度变化大，连续光照时长不足，D 错误。<br>二、非选择题：本题共 3 小题，共 55 分。<br>16.  阅读图文材料，完成下列要求。<br>橄榄喜光、耐旱、怕涝，是地中海气候区的典型经济作物。意大利中部城市阿西西和斯波莱托之间，丘陵坡地连绵，白天光照充足，夜晚散热好。当地利用特殊的地形和小气候，分区种植不同品种的橄榄，林下种植其他作物，开创了独特的橄榄梯田耕作系统（下图）。该地橄榄油生产管理严格，产品竞争力强。<br>（1）从地形和气候角度，分析该地种植橄榄的有利条件。<br>（2）说明该地梯田耕作系统对橄榄生产的好处。<br>（3）分析该地生产的橄榄油市场竞争力强的原因。<br>【答案】（1）地形：以丘陵坡地为主，坡度适宜，排水通畅，避免积水涝害；坡地无遮挡，光照充足，范围广。<br>气候：地中海气候，夏季受副高控制，晴天多，光照充足，热量丰富；丘陵夜间散热快，昼夜温差大，利于有机质积累；冬季受西风影响，降水增多。<br>（2）梯田减缓坡面径流，保持水土，减少土壤肥力流失；梯田改变局部坡度，分区利用不同坡向、海拔，形成小气候，适合不同橄榄品种生长；林下套种作物，提高土地利用率，增加农户收入；林下植被涵养水<br>分、抑制杂草；梯田降低坡面风速，减轻大风对橄榄树的损伤。          <br>（3）光热充足、昼夜温差大， 利于有机质积累；因地制宜分区培育不同优质橄榄，原料种类丰富，品质优良；橄榄油生产管理规范，加工工艺标准高，成品品质好；独特梯田复合耕作系统，农业文化特色突出，<br>品牌附加值高；意大利是地中海橄榄油传统产区，产业基础完善，市场认可度高。<br>【解析】<br>【小问 1 详解】<br>结合橄榄生长习性，分开地形、气候两大板块，依托丘陵地形、地中海气候特征逐层推导优势。<br>地形：依托当地连绵丘陵坡地的地形信息，结合橄榄怕涝的习性，可推知坡地排水通畅，避免积水烂根；坡地遮挡少，光照范围广，契合橄榄喜光需求。<br>气候：依托区域地中海气候背景，可推知夏季受副热带高压控制，晴天多，光热充足；丘陵夜间散热快，昼夜温差大，利于果实有机质积累；冬季西风带来降水，满足橄榄耐旱前提下的水分需求。<br>【小问 2 详解】<br>从水土保持、品种分区种植、林下套种综合效益、防风防护四个层面分析梯田耕作系统的优势。首先依托梯田减缓地表径流的地形改造原理，可推知梯田截留水土，减少坡面土壤肥力流失；然后依托梯田改变局部海拔、坡向的空间特征，可推知形成多样局地小气候，适配不同橄榄品种分区种植；接着依托林下套种复合农业模式，可推知提升土地利用率，林下植被涵养水源、抑制杂草，同时增加农户多元收入；最后依托梯田降低坡面风速的作用，可推知减轻大风对橄榄树的损伤。<br>【小问 3 详解】<br>按原料品质、生产加工、品牌附加值、产业基础四层逻辑分析橄榄油竞争优势。首先依托当地光热足、昼夜温差大的气候条件，可推知橄榄果实有机质积累多，原料品质优良，且梯田分区培育多品种橄榄，原料种类丰富；然后依托材料“生产管理严格 ”的文字信息，可推知加工标准规范，成品橄榄油品质稳定；接着依托独特梯田复合耕作系统，可推知具备稀缺农业文化特色，品牌附加值更高；最后依托意大利地中海传统油橄榄产区的区域背景，可推知当地产业发展历史久，配套产业完善，全球市场认可度高。<br>17.  阅读图文材料，完成下列要求。<br>传统村落作为农耕文明的活态载体，具有历史、文化、经济等多重价值。近年来，地处武陵山区腹地的湖南湘西某传统村落，直面自然条件限制、经济发展滞后、自身发展动力不足等问题，寻求传统村落保护与发展之路。在政府、企业和村民的共同参与下，以旅游开发为抓手，对村落空间进行优化重构，带来人口、生产方式、空间格局和功能等一系列变化。重构后，核心区、缓冲区和协调区分工明确，村落生产、生活和生态空间布局更加合理。下图示意该传统村落空间重构后功能区分布，下表反映该传统村落空间重构前后用地变化。<br>（1）分析该传统村落保护与发展面临的主要困难。<br>（2）分析旅游开发给该传统村落人口带来的变化。<br>（3）说明该传统村落空间重构后核心区、缓冲区、协调区的主要功能。<br>【答案】（1）地处山区，交通不便；经济滞后，资金短缺、产业单一；发展动力不足，劳动力外流，资源开发受限；保护与发展存在矛盾。<br>（2）数量结构：吸引人员返乡与外来人口进入，数量增加、结构多元；分布：旅游集中区密度增大，偏远区域人口减少；<br>空间重构前<br>空间重构后<br>核 心区<br>石头苗寨（古城楼、古井、古祠堂、名人故居等闲置或废弃）<br>石头苗寨、古城楼、古井、古祠堂、名人故居等<br>缓  冲区<br>宅基地<br>耕地、水域等<br>家庭旅社、情景剧场<br>耕地、荷塘养鱼基地、农产品展销基地<br>协 调区<br>耕地、林地等<br>新开辟安置小区<br>耕地、猕猴桃种植基地<br>森林休闲度假区、野外露营地<br>素质：居民服务意识与技能提升，受外来文化观念影响。                <br>（3）核心区：保护展示历史文化遗产；<br>缓冲区：发展旅游配套与特色农业；<br>协调区：安置居民，发展生态休闲产业。<br>【解析】<br>【小问 1 详解】<br>本题问题的关键词为传统村落保护，破题关键信息为自然条件限制、经济发展滞后、自身发展动力不足。自然条件限制：地处武陵山区腹地，地形复杂，山地多、平地少，交通建设难度大，对外交通不便，增加了保护与发展过程中物资运输、人员往来等方面的成本与难度；<br>经济发展滞后：经济发展水平低，资金短缺，难以投入大量资金用于传统村落的保护、修缮以及基础设施建设。同时，产业发展单一，缺乏多元化的经济支撑，限制了村落的发展活力；<br>自身发展动力不足：传统村落以农耕文明为主，随着时代发展，传统农业的效益较低，年轻人更倾向于外出谋生，导致村落人口减少，尤其是劳动力短缺，使得村落保护与发展缺乏人力保障。而且，传统村落的建筑、文化等资源的开发利用方式有限，难以形成有效的产业带动；<br>保护与发展的矛盾：在保护传统村落的历史、文化、建筑等特色时，需要保持其原真性和完整性，但发展又需要对村落进行一定的改造和开发，两者之间存在一定的冲突。例如，在改善居民生活条件时，可能会对传统建筑的结构和风貌造成破坏。<br>【小问 2 详解】<br>本题问题的关键词为村落人口变化，破题关键为数量及结构变化、分布变化、素质变化。<br>人口数量与结构变化：旅游开发会吸引部分外出务工人员返乡就业，同时也会吸引一定数量的外来人口进入村落从事旅游相关行业，如导游、餐饮服务人员等，导致村落人口数量增加，人口结构更加多元化；<br>人口分布变化：随着旅游开发，村落的核心区、缓冲区等旅游活动集中区域的人口密度可能会增加，而一些原本较为偏远、未被开发的区域人口可能会进一步减少。例如，家庭旅社、情景剧场等旅游设施所在的缓冲区，人口会相对集中；<br>人口素质变化：为了更好地发展旅游，当地居民需要提升自身的服务意识和专业技能，如学习导游知识、餐饮服务技能等，从而促进人口素质的提高。同时，外来人口的进入也会带来不同的文化和观念，对当地居民的思想观念产生一定影响。<br>【小问 3 详解】<br>本题问题的关键词为村落空间功能，破题关键信息为重构后的用地变化。<br>核心区：主要功能是保护和展示传统村落的历史文化遗产。石头苗寨、古城楼、古井、古祠堂、名人故居<br>等是村落历史文化的重要载体，通过保护和合理展示，让游客和居民能够了解和感受村落的历史文化底蕴，<br>传承和弘扬传统文化；<br>缓冲区：侧重于发展旅游配套服务和特色农业。家庭旅社、情景剧场等旅游设施为游客提供住宿、娱乐等服务，满足游客的旅游需求；耕地、荷塘养鱼基地、农产品展销基地等特色农业项目，既可以保护和利用村落的农业资源，又能为游客提供农产品体验和购买服务，促进农业与旅游业的融合发展；<br>协调区：重点在于安置居民和发展生态休闲产业。新开辟安置小区为村落居民提供居住保障，改善居民的生活条件；耕地、猕猴桃种植基地保障农业生产的稳定发展；森林休闲度假区、野外露营地等生态休闲产业，充分利用村落的自然生态环境资源，发展生态旅游，实现生态保护与经济发展的良性互动。<br>18.  阅读图文材料，完成下列要求。<br>某研学小组赴福建东山岛开展区域地理研学活动。调查发现，该岛自然环境独特，资源禀赋优越，尤其是岛屿东侧，风动石、双面海（仅在落潮时出现，此时海面一分为二）等地貌奇观众多，铜山古城、关帝庙等人文景观荟萃，马銮湾、金銮湾等多个月牙形海湾首尾相连，碧水银滩，金沙如绵，海面上养殖浮排星罗棋布，渔帆点点，风景如画，令人心旷神怡；但岛上淡水资源缺乏，气象灾害频繁，土地利用矛盾突出，面临区域发展与生态保护双重挑战。图 1 示意东山岛基本情况，图 2 示意双面海地貌景观。<br>（1）简述双面海地貌景观的形成过程。<br>（2）分析该岛淡水资源短缺的自然原因。<br>（3）围绕东山岛东侧海岸带利用问题，研学小组讨论非常热烈。一部分同学主张发展旅游，着力打造生态旅游岛；另一部分同学主张发展海水养殖，做大做强海洋经济。请你选择其中一种观点并说明理由。<br>【答案】（1）长期的海水运动使波浪携带的泥沙在岛屿附近沉积，形成沙坝等堆积地貌；落潮时沙坝露出水面将海面一分为二，形成双面海。<br>（2）岛屿面积小，地表径流短小，汇水区域有限；蒸发量大于降水量，水资源损耗多；地形简单，缺乏大型储水空间，降水难以有效储存。<br>（3）选择发展旅游，理由：旅游资源丰富多样，游览价值高；利于生态保护；可带动相关产业发展，促进<br>经济增长。<br>选择发展海水养殖，理由：自然条件适宜；有产业基础且市场需求大；可形成规模化产业，推动海洋经济发展。<br>【解析】<br>【小问 1 详解】<br>本题问题的关键词为双面海，破题关键为仅在落潮时出现，此时海面一分为二。<br>东山岛地处沿海地区，受海浪作用显著。在长期的海水运动过程中，波浪携带的泥沙等物质在岛屿附近沉积；<br>随着泥沙不断堆积，逐渐形成了沙坝等堆积地貌。当落潮时，沙坝露出水面，将海面一分为二，从而形成了双面海这一独特的地貌景观。<br>【小问 2 详解】<br>本题问题的关键词为淡水资源，破题关键为图片信息中岛屿面积、蒸发信息、 地形信息。<br>岛屿面积小：从材料可知，东山岛面积仅 188 平方千米，面积狭小导致地表径流短小，汇水区域有限，难以储存大量的淡水资源；<br>降水与蒸发关系：该岛属于亚热带季风气候，年降水量 1113.3 毫米，年蒸发量 1400 毫米，蒸发量大于降水量，使得水资源损耗较多；<br>地形与储水条件：岛上地形相对简单，缺乏大型的天然湖泊、水库等储水空间，降水难以有效储存，大部分雨水迅速流入海洋，进一步加剧了淡水资源的短缺。<br>【小问 3 详解】<br>围绕东山岛东侧海岸带利用问题，选择一种观点并说明理由。<br>选择发展旅游，破题关键为旅游资源、生态发展。  旅游资源丰富：东山岛东侧有风动石、双面海等地貌奇观，还有铜山古城、关帝庙等人文景观，以及多个月牙形海湾，碧海银滩，旅游资源类型多样，组合状况好，具有较高的游览价值。生态保护角度：发展旅游业相较于海水养殖，对海洋生态环境的破坏较小，有利于保护当地的自然生态环境，实现可持续发展。经济带动作用：旅游业的发展可以带动餐饮、住宿、交通等相关产业的发展，增加就业机会，促进当地经济发展。<br>选择发展海水养殖，做大做强海洋经济：自然条件适宜：东山岛位于纬度较低海域，海水温度适宜，水质较好，且海域面积广阔，为海水养殖提供了良好的自然条件。产业基础与市场需求：当地可能具有一定的海水养殖产业基础，且随着人们生活水平的提高，对海产品的市场需求不断增加，发展海水养殖具有广阔的市场前景。经济增长角度：海水养殖可以形成规模化产业，提高海产品产量，增加经济收入，推动当地海洋经济的发展，提升居民生活水平。
+                                                                    </p>
+                                                                                        <div class="relat-intro">
+                                    <h3 class="tit">
+                                        相关试卷
+                                        <div class="line"></div>
+                                    </h3>
+                                                                                                                <div class="relat-doc">
+                                            <a href="/doc-18531100.html" target="_blank">湖北省2026年高考真题地理试卷（含解析）：</a>
+                                            <p class="in-line">
+                                                这是一份湖北省2026年高考真题地理试卷（含解析），共5页。
+                                            </p>
+                                        </div>
+                                                                            <div class="relat-doc">
+                                            <a href="/doc-18531115.html" target="_blank">2026年高考湖北卷地理高考真题（附答案解析）：</a>
+                                            <p class="in-line">
+                                                这是一份2026年高考湖北卷地理高考真题（附答案解析），共5页。试卷主要包含了未知等内容，欢迎下载使用。
+                                            </p>
+                                        </div>
+                                                                            <div class="relat-doc">
+                                            <a href="/doc-18539362.html" target="_blank">2026年高考真题——地理（湖北卷）试卷（Word版附解析）：</a>
+                                            <p class="in-line">
+                                                这是一份2026年高考真题——地理（湖北卷）试卷（Word版附解析），共7页。试卷主要包含了选择题，非选择题等内容，欢迎下载使用。
+                                            </p>
+                                        </div>
+                                                                    </div>
+                                                    </div>
+                    </div>
+                                        
+                    <div class="async-ad-slot" data-code="PC_DOC_BELOW" data-link_cls="langdu-banner"></div>
+                                                                        <div class="guess-like-wrap">
+                                <h3 class="guess-title">
+                                    
+                                                                            相关试卷
+                                        <a href="/dl/tb_b34174_t7/"
+                                            target="_blank" class="more fr">更多</a>
+                                                                    </h3>
+                                <div class="data-list-content relative-doc clearfix">
+                                                                                                                <a class="doc-item" href="/doc-18529157.html" target="_blank">
+                                            <div class="img-wrap">
+                                                <img src="https://jx-previews-01.oss-cn-hangzhou.aliyuncs.com/doc/images/p_f_2_p/18529157/4/1_1783198321508.svg"
+                                                    alt="2026年高考湖北卷地理高考真题（原卷版＋解析版）">
+                                            </div>
+                                            <p class="title">2026年高考湖北卷地理高考真题（原卷版＋解析版）</p>
+                                        </a>
+                                                                            <a class="doc-item" href="/doc-18532696.html" target="_blank">
+                                            <div class="img-wrap">
+                                                <img src="https://jx-previews-01.oss-cn-hangzhou.aliyuncs.com/doc/images/p_f_2_p/18532696/1/1_1783285013077.svg"
+                                                    alt="2026年高考湖北卷地理高考真题（网络 收集版）（含解析）">
+                                            </div>
+                                            <p class="title">2026年高考湖北卷地理高考真题（网络 收集版）（含解析）</p>
+                                        </a>
+                                                                            <a class="doc-item" href="/doc-18530561.html" target="_blank">
+                                            <div class="img-wrap">
+                                                <img src="https://jx-previews-01.oss-cn-hangzhou.aliyuncs.com/doc/images/p_f_2_p/18530561/1/1_1783294190187.svg"
+                                                    alt="2026年高考地理真题完全解读（湖北卷）">
+                                            </div>
+                                            <p class="title">2026年高考地理真题完全解读（湖北卷）</p>
+                                        </a>
+                                                                            <a class="doc-item" href="/doc-18531113.html" target="_blank">
+                                            <div class="img-wrap">
+                                                <img src="https://jx-previews-01.oss-cn-hangzhou.aliyuncs.com/doc/images/p_f_2_p/18531113/1/1_1783292338053.svg"
+                                                    alt="2026年高考真题——地理（湖北卷）（Word版含答案）">
+                                            </div>
+                                            <p class="title">2026年高考真题——地理（湖北卷）（Word版含答案）</p>
+                                        </a>
+                                                                    </div>
+                            </div>
+                            
+                                            
+                    
+                    <div class="help-wrap">
+                        <div class="help-title">
+                            <span>资料下载及使用帮助</span>
+                            <div class="yiwen fr help-dialog-btn" >
+                                <span>版权申诉</span>
+                                <i class="iconfont iconyiwen help-icon"></i>
+                            </div>
+                        </div>
+                        <ul class="help-content-list">
+                            <li class="help-content-item">1.电子资料成功下载后不支持退换，如发现资料有内容错误问题请联系客服，如若属实，我们会补偿您的损失</li>
+                            <li class="help-content-item">2.压缩包下载后请先用软件解压，再使用对应软件打开；软件版本较低时请及时更新</li>
+                            <li class="help-content-item">
+                                                                3.资料下载成功后可在60天以内免费重复下载
+                                                            </li>
+                        </ul>
+                    </div>
+                    <div class="dialog-wrap" id="help-dialog">
+    <div class="dialog">
+        <div class="dialog-content">
+                            <div class="dialog-hd"><i class="iconfont iconguanbi close-icon" onclick="$('#help-dialog').modal('hide');"></i></div>
+                                        <div class="dialog-bd"><div class="help-dialog-body">
+                                <div class="title">版权申诉</div>
+                                <div class="content">
+                                    <div class="content-line">若您为此资料的原创作者，认为该资料内容侵犯了您的知识产权，请扫码添加我们的相关工作人员，我们尽可能的保护您的合法权益。</div>
+                                    <div class="content-line">入驻教习网，可获得资源免费推广曝光，还可获得多重现金奖励，申请&nbsp;<a href="/recruit-3" rel="nofollow" class="">精品资源制作，</a>&nbsp;<a href="/recruit-1" rel="nofollow" class="">工作室入驻。</a></div>
+                                    <div class="img-wrap">
+                                        <img src="/v3/img/kf/kf_qrcode_dfzl.png" alt="版权申诉二维码" title="版权申诉二维码" width="118" height="36">
+                                    </div>
+                                </div>
+                            </div></div>
+                                </div>
+            </div>
+</div>
+                </main>
+            </div>
+        </div>
+        
+        <div class="detail-left fl">
+                            <div class="more-gkzt-wrap">
+  <h4 class="more-gkzt-tit">更多高考真题</h4>
+          <div class="more-gkzt-guide ">
+      <div class="guide-tit">
+        按学科
+      </div>
+      <div class="guide-list">
+                  <a href="/gaokao/2026zhenti?type=subject&amp;_subject_id=8" target="_blank" class="guide-item">地理</a>
+                  <a href="/gaokao/2026zhenti?type=subject&amp;_subject_id=1" target="_blank" class="guide-item">语文</a>
+                  <a href="/gaokao/2026zhenti?type=subject&amp;_subject_id=4" target="_blank" class="guide-item">数学</a>
+                  <a href="/gaokao/2026zhenti?type=subject&amp;_subject_id=5" target="_blank" class="guide-item">英语</a>
+                  <a href="/gaokao/2026zhenti?type=subject&amp;_subject_id=6" target="_blank" class="guide-item">政治</a>
+                  <a href="/gaokao/2026zhenti?type=subject&amp;_subject_id=8" target="_blank" class="guide-item">更多</a>
+              </div>
+    </div>
+              <div class="more-gkzt-guide ">
+      <div class="guide-tit">
+        按年份
+      </div>
+      <div class="guide-list">
+                  <a href="/gaokao/2026zhenti" target="_blank" class="guide-item">2026</a>
+                  <a href="/gaokao/2025zhenti" target="_blank" class="guide-item">2025</a>
+                  <a href="/gaokao/2024zhenti" target="_blank" class="guide-item">2024</a>
+                  <a href="/gaokao/2023zhenti" target="_blank" class="guide-item">2023</a>
+                  <a href="/gaokao/2022zhenti" target="_blank" class="guide-item">2022</a>
+                  <a href="/gaokao/2026zhenti" target="_blank" class="guide-item">更多</a>
+              </div>
+    </div>
+              <div class="more-gkzt-guide ">
+      <div class="guide-tit">
+        按地区
+      </div>
+      <div class="guide-list">
+                  <a href="/gaokao/2026zhenti?type=area&amp;_area_id=17" target="_blank" class="guide-item">湖北省</a>
+                  <a href="/gaokao/2026zhenti?type=area&amp;_area_id=1" target="_blank" class="guide-item">北京市</a>
+                  <a href="/gaokao/2026zhenti?type=area&amp;_area_id=2" target="_blank" class="guide-item">天津市</a>
+                  <a href="/gaokao/2026zhenti?type=area&amp;_area_id=3" target="_blank" class="guide-item">河北省</a>
+                  <a href="/gaokao/2026zhenti?type=area&amp;_area_id=4" target="_blank" class="guide-item">山西省</a>
+                  <a href="/gaokao/2026zhenti?type=area&amp;_area_id=17" target="_blank" class="guide-item">更多</a>
+              </div>
+    </div>
+              <div class="more-gkzt-guide ">
+      <div class="guide-tit">
+        按考卷
+      </div>
+      <div class="guide-list">
+                  <a href="/gaokao/2026zhenti?type=kaojuan&amp;_exam_paper_id=3" target="_blank" class="guide-item">全国I卷</a>
+                  <a href="/gaokao/2026zhenti?type=kaojuan&amp;_exam_paper_id=4" target="_blank" class="guide-item">全国II卷</a>
+                  <a href="/gaokao/2026zhenti?type=kaojuan&amp;_exam_paper_id=11" target="_blank" class="guide-item">北京卷</a>
+                  <a href="/gaokao/2026zhenti?type=kaojuan&amp;_exam_paper_id=12" target="_blank" class="guide-item">天津卷</a>
+                  <a href="/gaokao/2026zhenti?type=kaojuan&amp;_exam_paper_id=13" target="_blank" class="guide-item">山东卷</a>
+                  <a href="/gaokao/2026zhenti?type=kaojuan&amp;_exam_paper_id=3" target="_blank" class="guide-item">更多</a>
+              </div>
+    </div>
+              <div class="more-gkzt-guide more-correlation">
+      <div class="guide-tit">
+        高考相关资源
+      </div>
+      <div class="guide-list">
+                  <a href="/catalog/list?stage_id=3&amp;column_id=115&amp;column_tag_id=115&amp;subject_id=10&amp;tag_id=11&amp;area_id=17&amp;is_album=0" target="_blank" class="guide-item">一模</a>
+                  <a href="/catalog/list?stage_id=3&amp;column_id=115&amp;column_tag_id=115&amp;subject_id=10&amp;tag_id=12&amp;area_id=17&amp;is_album=0" target="_blank" class="guide-item">二模</a>
+                  <a href="/catalog/list?stage_id=3&amp;column_id=115&amp;column_tag_id=115&amp;subject_id=10&amp;tag_id=13&amp;area_id=17&amp;is_album=0" target="_blank" class="guide-item">三模</a>
+                  <a href="/catalog/list?stage_id=3&amp;column_id=109&amp;subject_id=10&amp;area_id=17&amp;is_album=0" target="_blank" class="guide-item">一轮复习</a>
+                  <a href="/catalog/list?stage_id=3&amp;column_id=110&amp;subject_id=10&amp;area_id=17&amp;is_album=0" target="_blank" class="guide-item">二轮专题</a>
+                  <a href="/catalog/list?stage_id=3&amp;column_id=111&amp;subject_id=10&amp;area_id=17&amp;is_album=0" target="_blank" class="guide-item">三轮冲刺</a>
+              </div>
+    </div>
+      </div>                        
+            <div class="more-star-wrap">
+  <div class="star-head clearfix">
+    <div class="star-tit fl">精选专题</div>
+    <a class="star-more fr" href="http://www.51jiaoxi.com/star?stage_id=3&amp;subject_id=10" target="_blank">更多<i class="iconfont iconyou icon"></i></a>
+  </div>
+  <div class="star-list">
+                <a class="star-item clearfix" href="/star/147.html" target="_blank">
+        <img class="star-img fl" src="http://img-preview.51jiaoxi.com/album-cover/20260916/1789523944968-高中期中总复习海报.png" />
+        <div class="star-info">
+          <h3 class="tit" >【期中复习】2026秋季高中各科 期中备考资料</h3>
+          <div class="bot-info">
+            更新：2026-11-03
+          </div>
+        </div>
+      </a>
+            <a class="star-item clearfix" href="/star/5.html" target="_blank">
+        <img class="star-img fl" src="http://img-preview.51jiaoxi.com/album-cover/20241204/1733301958155-课件 (29).png" />
+        <div class="star-info">
+          <h3 class="tit" >2026-2027学年高中上学期各科单元复习资料</h3>
+          <div class="bot-info">
+            更新：2026-11-03
+          </div>
+        </div>
+      </a>
+            <a class="star-item clearfix" href="/star/139.html" target="_blank">
+        <img class="star-img fl" src="http://img-preview.51jiaoxi.com/album-cover/20260708/1783489428700-高中一轮复习2027.png" />
+        <div class="star-info">
+          <h3 class="tit" >【备战2027】高中一轮复习全科资料</h3>
+          <div class="bot-info">
+            更新：2026-11-03
+          </div>
+        </div>
+      </a>
+            </div>
+</div>
+            
+            <div class="d-banner async-ad-slot" data-code="PC_DOC_LEFT_BELOW"></div>
+        </div>
+        <div class="dialog-wrap" id="auth">
+    <div class="dialog">
+        <div class="dialog-content">
+                            <div class="dialog-hd"><i class="iconfont iconguanbi close-icon hide-auth-btn"  onclick="$('#auth').modal('hide');"></i></div>
+                                        <div class="dialog-bd"><div class="welcome-side">
+            <div class="h2"><span>欢迎</span>来到教习网</div>
+            <ul class="site-advantages">
+                <li>
+                    <i class="iconfont iconxuanzhong"></i>
+                    <span>900万优选资源，让备课更轻松</span>
+                </li>
+                <li>
+                    <i class="iconfont iconxuanzhong"></i>
+                    <span>600万优选试题，支持自由组卷</span>
+                </li>
+                <li>
+                    <i class="iconfont iconxuanzhong"></i>
+                    <span>高质量可编辑，日均更新2000+</span>
+                </li>
+                <li>
+                    <i class="iconfont iconxuanzhong"></i>
+                    <span>百万教师选择，专业更值得信赖</span>
+                </li>
+            </ul>
+            <div class="img-welcom">
+                <img src="/v3/img/welcome.png" alt="">
+            </div>
+        </div>
+                <div class="auth-wrap login-wrap">
+            <div class="tab-choose clearfix">
+                                    <div class="login-way quickWechat fl active">微信登录</div>
+                                <div class="space fl"></div>
+                <div class="login-way phone fr">手机号登录</div>
+            </div>
+                            <div class="quick-wechat-wrap">
+                    
+                    <div id="wechat_login_container" class="hyc-wechat-login"></div>
+                </div>
+                        <div class="phone-wrap">
+                <div class="error-wrap">
+                    <span class="login-error"></span>
+                    <span class="alert-message error">请输入手机号</span>
+                </div>
+                <form>
+                    <div class="phone-input-wrap jx-input-wrap">
+                        <span class="iconfont iconshouji"></span>
+                        <input type="text" maxlength="11" class="jx-input lg-phone" placeholder="请输入手机号">
+                    </div>
+                    <div class="password-input-wrap jx-input-wrap">
+                        <span class="iconfont iconmima"></span>
+                        <input type="password" maxlength="20" class="jx-input lg-password" placeholder="请输入密码">
+                    </div>
+                    <div class="submit">
+                        <button type="button" class="jx-btn primary login-button">登 录</button>
+                    </div>
+                </form>
+                <div class="forget">
+                    <a href="/password/reset" rel="nofollow" target="_blank">忘记密码</a>
+                </div>
+            </div>
+            <div class="others clearfix">
+                <a class="login-way-qq fl"
+                    rel="nofollow"
+                    href="http://www.51jiaoxi.com/login/qq?redirect_url=http%3A%2F%2Fwww.51jiaoxi.com%2Fdoc-18531080.html">
+                    <span class="login-qq"></span>
+                    <span class="link">QQ登录</span>
+                </a>
+                <div class="space fl"></div>
+                <div class="quick-redirect-register fl"><span class="link">免费注册</span><span class="iconfont iconyou"></span></div>
+                
+            </div>
+        </div>
+        
+        <div class="auth-wrap register-wrap">
+                        <div class="quick-wechat-wrap">
+                <div class="title">微信扫码注册</div>
+                
+                <div id="wechat_login_container_register" class="hyc-wechat-login"></div>
+            </div>
+                        <div class="phone-wrap">
+                <div class="title">手机号注册
+                    
+                    
+                </div>
+                <form>
+                    <div class="phone-input-wrap jx-input-wrap">
+                        <span class="prefix-text">手机号码</span>
+                        <input type="text" maxlength="11" class="jx-input rg-phone" placeholder="输入手机号">
+                        <p class="alert-message error">手机号格式错误</p>
+                    </div>
+                    <div class="code-input-wrap jx-input-wrap">
+                        <span class="prefix-text">手机验证码</span>
+                        <input type="text" maxlength="4" class="jx-input rg-code" placeholder="请输入验证码">
+                        <span class="suffix-text get-code">获取验证码</span>
+                        <span class="suffix-text get-code-copy" id="get-code">获取验证码</span>
+                        <p class="alert-message">手机验证码已经成功发送，5分钟内有效</p>
+                    </div>
+                    <div class="password-input-wrap jx-input-wrap">
+                        <span class="prefix-text">设置密码</span>
+                        <input type="password" maxlength="20" class="jx-input rg-password" placeholder="请设置密码">
+                        <input type="text" maxlength="20" class="jx-input rg-text" placeholder="请设置密码">
+                        <span class="suffix-text eyes"></span>
+                        <p class="alert-message">6-20个字符，数字、字母或符号</p>
+                    </div>
+                    <div class="submit">
+                        <button type="button" class="jx-btn primary register-button disabled">注 册
+                        </button>
+                    </div>
+                </form>
+                <div class="before-register-know clearfix">
+                    <div class="jx-checkbox-wrap fl register-checkbox">
+                        <span class="jx-checkbox">
+                            <span class="checkbox-icon-box">
+                                <i class="iconfont iconcheckcopy"></i>
+                            </span>
+                        </span>
+                    </div>
+                    <div class="register-agree">
+                        注册即视为同意教习网<a href="/common/registration" rel="nofollow" target="_blank">「注册协议」</a>及<a
+                            href="/common/privacy" rel="nofollow" target="_blank">「隐私条款」</a>
+                    </div>
+                </div>
+            </div>
+            <div class="others clearfix">
+                <a class="qq-way way-item"
+                    rel="nofollow"
+                    href="http://www.51jiaoxi.com/login/qq?redirect_url=http%3A%2F%2Fwww.51jiaoxi.com%2Fdoc-18531080.html">
+                    <span class="login-qq"></span>
+                    <span class="link">QQ注册</span>
+                </a>
+                <div class="phone-way way-item register-tab">
+                    <span class="register-phone"></span>
+                    <span class="link">手机号注册</span>
+                </div>
+                
+                                <div class="quick-wechat-way way-item register-tab">
+                    <span class="login-wechat"></span>
+                    <span class="link">微信注册</span>
+                </div>
+                                <div class="redirect-login fr">
+                    <span class="link">已有账号，去登录</span>
+                    <span class="iconfont iconyou"></span>
+                </div>
+            </div>
+        </div></div>
+                                </div>
+            </div>
+</div>
+
+<div class="dialog-wrap" id="auth-success">
+    <div class="dialog">
+        <div class="dialog-content">
+                                        <div class="dialog-bd"><div class="success-content">
+    <div class="reports-success"></div>
+    <p class="text-succes">注册成功</p>
+</div></div>
+                                </div>
+            </div>
+</div>
+<div class="pc-account-restriction" hidden>
+    <div class="pc-account-restriction__card" role="dialog" aria-modal="true" aria-labelledby="pc-account-restriction-title">
+        <button type="button" class="pc-account-restriction__close" data-restriction-action="close" aria-label="关闭">
+            <span aria-hidden="true">×</span>
+        </button>
+        <div class="pc-account-restriction__heading">
+            <span class="pc-account-restriction__icon" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z M12 8v4 M12 16h.01"/>
+                </svg>
+            </span>
+            <h2 id="pc-account-restriction-title">账号登录异常</h2>
+        </div>
+        <div class="pc-account-restriction__info">
+            <div class="pc-account-restriction__row" data-restriction-row="reason" hidden>
+                <span class="pc-account-restriction__label">异常原因</span>
+                <span class="pc-account-restriction__reason" data-restriction-reason></span>
+            </div>
+            <div class="pc-account-restriction__row" data-restriction-row="time" hidden>
+                <span class="pc-account-restriction__label">限制时间</span>
+                <span data-restriction-time></span>
+            </div>
+            <p data-restriction-empty hidden>账号登录受限，如需帮助请联系官方客服</p>
+        </div>
+        <div class="pc-account-restriction__service">
+            <div class="pc-account-restriction__service-title">扫码联系官方客服</div>
+            <div class="pc-account-restriction__qr">
+                <img src="/v3/img/kf/kf_qrcode_zhfj.png" alt="官方客服二维码">
+            </div>
+            <p>如需登录帮助，请用微信扫码咨询</p>
+        </div>
+        <div class="pc-account-restriction__actions">
+            <button type="button" class="pc-account-restriction__dismiss" data-restriction-action="close">我知道了</button>
+            <button type="button" class="pc-account-restriction__switch" data-restriction-action="switch">切换其他账号登录</button>
+        </div>
+    </div>
+</div>
+
+            </div>
+    </div>
+    <div class="contact-us-wrap">
+    <ul class="contact-us">
+                <li class="item cart">
+            <a href="/shoppingCart" rel="nofollow" title="资料篮">
+                <div class="icon">
+                    <i class="iconfont iconhtmal5icon29"></i>
+                    <span class="cart-num">0</span>
+                </div>
+                <p class="contact-text2">资料篮</p>
+            </a>
+        </li>
+                        <li class="item online-kf">
+            <div class="contact-icon kefu">
+                <!-- <i class="iconfont iconkefufenxiermaikefu icon"></i> -->
+                <img  class="kefu-tx icon"  src="/v3/img/kefu_tx.png">
+            </div>
+            <p class="contact-text">在线客服</p>
+            
+            
+            <div class="hover-text">官方<br />微信</div> 
+            
+            <div class="hover-show-wrap">
+                <div class="wechat-qrcode">
+                    <div class="kfwx" alt="二维码"></div>
+                    <p>添加在线客服</p>
+                    <p>获取1对1服务</p>
+                </div>
+            </div> 
+        </li>
+                <li class="item weChat">
+            <div class="contact-icon wx"></div>
+            <p class="contact-text">官方微信</p>
+            <div class="hover-text">官方<br />微信</div>
+            <div class="hover-show-wrap">
+                <div class="wechat-qrcode">
+                    <div class="erwx" alt="二维码"></div>
+                    <p>关注“教习网”公众号</p>
+                    <p>打开微信就能找资料</p>
+                </div>
+            </div>
+        </li>
+        <li class="item feedback">
+            <div class="contact-icon fankui"></div>
+            <p class="contact-text">赛课定制</p>
+            <div class="hover-text">赛课<br />定制</div>
+            <div class="hover-show-wrap">
+                <div class="wechat-qrcode">
+                    <div class="skdz" alt="二维码"></div>
+                    <p>添加在线客服</p>
+                    <p>获取1对1定制服务</p>
+                </div>
+            </div>
+        </li>
+        <li class="item feedback">
+            <div class="iconfont iconxueshimao zx-icon"></div>
+            <p class="contact-text">职称咨询</p>
+            <div class="hover-text">职称<br />咨询</div>
+            <div class="hover-show-wrap">
+                <div class="wechat-qrcode">
+                    <div class="zczx" alt="二维码"></div>
+                    <p>添加在线客服</p>
+                    <p>获取1V1专业指导服务</p>
+                </div>
+            </div>
+        </li>
+        <li class="item free-gifts">
+            <img src="/v3/img/register-gift.png" width="24" alt="免费福利">
+            <p class="contact-text">免费福利</p>
+            <div class="hover-text">免费<br />福利</div>
+            <div class="hover-show-wrap">
+                <div class="wechat-qrcode">
+                    <img src="/v3/img/kf/kf_qrcode_mffl.png" alt="免费福利二维码" class="kf-qrcode-img">
+                    <p>添加在线客服</p>
+                    <p>领取免费福利</p>
+                </div>
+            </div>
+        </li>
+            </ul>
+    <div class="item back-to-top">
+        <i class="iconfont iconshang contact-icon back"></i>
+        <div class="hover-text">返回<br />顶部</div>
+    </div>
+</div>
+<div class="contact-us-ad-wrap">
+    </div>
+        <footer class="site-footer">
+    <div class="content">
+        <div class="our-links-wrap clearfix">
+            <div class="our-links fl clearfix">
+                <dl class="column-dl fl">
+                    <dt>产品中心</dt>
+                    <div class="column-item clearfi">
+                        <dd><a href="//www.51jiaoxi.com/1-2/versions/"
+                                title="同步资料" target="_blank">同步资料</a></dd>
+                        <dd><a href="//www.51jiaoxi.com/1-2/zones/"
+                                title="试题试卷" target="_blank">试题试卷</a></dd>
+                        <dd><a href="//www.51jiaoxi.com/tiku/" title="试题库" target="_blank">试题库</a>
+                        </dd>
+                    </div>
+                    <div class="column-item clearfix">
+                        <dd><a href="//www.51jiaoxi.com/latest-albums/" title="专辑合集"
+                                target="_blank">专辑合集</a></dd>
+                        <dd><a href="//www.51jiaoxi.com/zt/" title="PPT专题" target="_blank">PPT专题</a>
+                        </dd>
+                        <dd><a href="//www.51jiaoxi.com/latest-pack/" title="模拟真题" target="_blank">模拟真题</a>
+                        </dd>
+                    </div>
+                    <div class="column-item clearfix">
+                        <dd><a href="/sitemap-1/" title="小学资料" target="_blank">小学资料</a></dd>
+                        <dd><a href="/sitemap-2/" title="初中资料" target="_blank">初中资料</a></dd>
+                        <dd><a href="/sitemap-3/" title="高中资料" target="_blank">高中资料</a></dd>
+                    </div>
+                    <div class="column-item clearfix">
+                        <dd><a href="//www.51jiaoxi.com/latest-docs/" title="最新资料"
+                                target="_blank">最新资料</a></dd>
+                        <dd><a href="//www.51jiaoxi.com/album/" title="成套资料" target="_blank">成套资料</a>
+                        </dd>
+                        <dd><a href="https://yyld.51jiaoxi.com/" title="英语课文音频" target="_blank">课文音频</a></dd>
+                    </div>
+                                        <div class="column-item clearfix">
+                        <dd><a href="/kejian/" title="PPT课件大全" target="_blank">课件资源</a></dd>
+                        <dd><a href="/jiaoan/" title="优质教案大全" target="_blank">教案资源</a></dd>
+                        <dd><a href="/shiti/" title="试卷练习大全" target="_blank">试卷资源</a></dd>
+                    </div>
+                                    </dl>
+                <dl class="fl">
+                    <dt>帮助中心</dt>
+                    <dd><a href="/user/recharges" title="充值中心" rel="nofollow"
+                            target="_blank">充值中心</a></dd>
+                    <dd><a href="//www.51jiaoxi.com/articles_2/" title="常见问题" rel="nofollow"
+                            target="_blank">常见问题</a></dd>
+                    <dd><a href="/common/feedback" title="意见反馈" rel="nofollow"
+                            target="_blank">意见反馈</a></dd>
+                </dl>
+                <dl class="fl">
+                    <dt>关于我们</dt>
+                                            <dd>
+                            <a href="/common/about" title="了解我们" rel="nofollow"
+                                target="_blank">了解我们</a>
+                        </dd>
+                                        <dd><a href="//www.51jiaoxi.com/latest-article/" title="资讯中心" target="_blank">资讯中心</a>
+                    </dd>
+                                            <dd>
+                            <a href="/recruit-3" title="教师合作" rel="nofollow"
+                                target="_blank" class="hot">教师合作</a>
+                        </dd>
+                                    </dl>
+            </div>
+                            <div class="wx-code-wrap clearfix fr">
+                    <div class="left fl">
+                        <p class="tit">扫码领免费专属福利</p>
+                        <img src="/v3/img/foot_line.png" class="footer-line">
+                    </div>
+                    <div class="right fr">
+                        <img src="/v3/img/kf/kf_qrcode_dfsm.png" class="fuli-qrcode">
+                    </div>
+                </div>
+                    </div>
+        <div class="copy-right-wrap">
+                            <p class="copy-right">地址：深圳市龙华区龙华街道清华社区清龙路6号港之龙科技园商务中心A栋10层&nbsp;&nbsp;
+                    <!-- <span rel=nofollow
+                        class="wx-kf kf-btn"><i class="iconfont iconkefu icon"></i>在线客服</span> -->
+                    
+                    
+                    <span class="wx-kf wechat-kf-btn"><i class="iconfont iconkefu icon"></i>智能助手</span>
+                </p>
+                <div class="copy-right">
+                    <span class="copyright">Copyright © <a href="/">教习网</a>2026 51jiaoxi.com
+                        深圳智学帮科技有限公司 <a href="https://beian.miit.gov.cn/#/Integrated/index" rel="nofollow"
+                            target="_blank">粤ICP备19008911号</a></span>
+                    <a class="privite" target="_blank" href="/common/privacy" rel="nofollow"
+                        title="隐私政策">隐私政策</a>
+                    <a class="law" target="_blank" href="/common/legalNotice" rel="nofollow"
+                        title="法律声明">法律声明</a>
+                    <a class="mobile-site" rel="nofollow" target="_blank" href="https://m.51jiaoxi.com"
+                        title="教习网移动端">移动端</a>
+                </div>
+                        <p class="resource-tips">
+                教习网是一个信息分享及获取平台，不确保部分用户上传资料的来源及知识产权归属，如您发现资料侵犯了您的版权，请立刻联系我们并提供证据，我们将在3个工作日内予以改正。<a
+                    href="/article-6549.html" rel="nofollow" target="_blank" class="appeal">版权申诉</a></p>
+        </div>
+    </div>
+</footer>
+<div class="dialog-wrap" id="service-wechat">
+    <div class="dialog">
+        <div class="dialog-content">
+                            <div class="dialog-hd"><div class="h-tit">添加客服微信 获取1对1服务</div>
+    <i class="iconfont iconguanbi close-icon" onClick="$('#service-wechat').modal('hide');"></i></div>
+                                        <div class="dialog-bd"><img class="service-img" src="/v3/img/kf/kf_qrcode_zjhj.png">
+  <div class="service-hint">微信扫描添加客服</div></div>
+                                </div>
+            </div>
+</div>
+<div class="dialog-wrap" id="wechat-kf-dialog">
+    <div class="dialog">
+        <div class="dialog-content">
+                                        <div class="dialog-bd"><i class="iconfont iconguanbi wechat-kf-close" onClick="$('#wechat-kf-dialog').modal('hide');"></i>
+  <img class="wechat-kf-img" src="/v3/img/wechat-kf-qrcode.png"></div>
+                                </div>
+            </div>
+</div>
+    <div class="dialog-wrap" id="common-acts">
+    <div class="dialog">
+        <div class="dialog-content">
+                                        <div class="dialog-bd"><div class="gifts-content clearfix">
+            <div class="close-btn fr">
+                <i class="iconfont iconguanbi icon"></i>
+            </div>
+            <div class="gift-img">
+                <a href="" data-ad_id="" data-ad_code="" target="_blank" class=""  rel="nofollow" onclick="adClickStats(this)" title="">
+            <img src="" class="" alt="" />
+    </a>
+            </div>
+        </div></div>
+                                </div>
+            </div>
+</div>
+    <script type="text/javascript">
+        /*
+         * 全局变量
+         */
+        var QQ_LOGIN_URL = "/login/qq",
+            USER_ID = "0",
+            ZUJUAN_URL = "http://zujuan.51jiaoxi.com",
+            IS_SUPPORT_WEBP = '';
+        window.HOMEPAGE_RUNTIME_RESOLVE = null;
+        window.HOMEPAGE_RUNTIME_READY = null;
+                var _hmt = _hmt || [];
+    </script>
+    <script type="text/javascript" src="/v3/vendor/jquery-2.0.0.min.js"></script>
+    <script type="text/javascript">
+        !window.jQuery && document.write('<script src=https://libs.baidu.com/jquery/2.0.0/jquery.min.js><\/script>');
+    </script>
+    <script src="/v3/vendor/jquery.SuperSlide.2.1.3.js" type="text/javascript"></script>
+    <script src="/v3/vendor/umeng-stat.js" type="text/javascript"></script>
+    <script src="/v3/js/utils.min.js?v=3cf777fd07" type="text/javascript"></script>
+    <script src="/v3/js/common.min.js?v=f15eb2bced" type="text/javascript"></script>
+
+    <script src="/v3/vendor/jquery-qrcode.min.js"></script>
+<script src="/v3/vendor/jquery.fly.min.js"></script>
+<script>
+    var previewLists = [{"title":"18531080.docx","item_id":0,"file_type":"docx","tag_id":28,"tag_name":"\u7ec3\u4e60","danyuan_tag_id":0,"danyuan_tag_name":"","vga_capture_url":"","preview_file_type":"image","total_files_count":14,"can_view_file_count":3,"remains_files_count":11,"vip_view_limit_today":false,"preview_files":[{"file_url":"doc\/images\/p_f_2_p\/18531080\/1\/1_1783292472023.svg","file_type":"svg","guess_type":"image","url":"\/\/img-preview.51jiaoxi.com\/doc\/images\/p_f_2_p\/18531080\/1\/1_1783292472023.svg"},{"file_url":"doc\/images\/p_f_2_p\/18531080\/1\/2_1783292472023.svg","file_type":"svg","guess_type":"image","url":"\/\/img-preview.51jiaoxi.com\/doc\/images\/p_f_2_p\/18531080\/1\/2_1783292472023.svg"},{"file_url":"doc\/images\/p_f_2_p\/18531080\/1\/3_1783292472023.svg","file_type":"svg","guess_type":"image","url":"\/\/img-preview.51jiaoxi.com\/doc\/images\/p_f_2_p\/18531080\/1\/3_1783292472023.svg"}]}],
+        isMutiple = '',
+        docmentPoint = '50',
+        documentId = '18531080',
+        isLogin = false,
+        isBeikeVip = '',
+        canViewPreview = '',
+        includesGaokaoAnalysis = '1';
+    var docAdParams = {
+        stage_id:      3,
+        subject_id:    10,
+        zone_type:     4,
+        grade_id:      13,
+        term:          3,
+        version_id:    15656,
+        tag_ids:       '16,22,25,28,85,113,818'
+    };
+    var docVideoUrl = '';
+    console.log(canViewPreview, isBeikeVip, previewLists)
+
+</script>
+<script src="/v3/js/details.min.js?v=0857364e42"></script>
+        <script src="https://res.wx.qq.com/connect/zh_CN/htmledition/js/wxLogin.js"></script>
+    <script src="https://o.alicdn.com/captcha-frontend/aliyunCaptcha/AliyunCaptcha.js"></script>
+    <script src="/v3/js/auth.min.js?v=a4b248b5d2"></script>
+<script src="/v3/js/vip/vip_modal.min.js?v=6103d5c277" type="text/javascript"></script>
+            <script>
+            /* 百度统计 */
+            (function() {
+                var hm = document.createElement("script");
+                hm.src = "https://hm.baidu.com/hm.js?e933c796aa676cbb0afa2bf2bee228fd";
+                var s = document.getElementsByTagName("script")[0];
+                s.parentNode.insertBefore(hm, s);
+            })();
+            /* 360统计代码 */
+            (function(b, a, e, h, f, c, g, s) {
+                b[h] = b[h] || function() {
+                    (b[h].c = b[h].c || []).push(arguments);
+                };
+                b[h].s = !!c;
+                g = a.getElementsByTagName(e)[0];
+                s = a.createElement(e);
+                s.src = "//s.union.360.cn/" + f + ".js";
+                s.defer = !0;
+                s.async = !0;
+                g.parentNode.insertBefore(s, g);
+            })(window, document, "script", "_qha", 388745, false);
+            /* 今日头条推送代码 */
+            (function() {
+                var el = document.createElement("script");
+                el.src =
+                    "https://lf1-cdn-tos.bytegoofy.com/goofy/ttzz/push.js?84f1a6b9c8be94c4f9c58869b4f09b42a50f858ecedddc8b89acd17a578f5b243d72cd14f8a76432df3935ab77ec54f830517b3cb210f7fd334f50ccb772134a";
+                el.id = "ttzz";
+                var s = document.getElementsByTagName("script")[0];
+                s.parentNode.insertBefore(el, s);
+            })(window);
+            /* 谷歌统计代码 */
+            window.dataLayer = window.dataLayer || [];
+
+            function gtag() {
+                dataLayer.push(arguments);
+            }
+            gtag('js', new Date());
+            gtag('config', 'G-0FY3RJH4F9');
+            var s = document.createElement('script');
+            s.src = "https://www.googletagmanager.com/gtag/js?id=G-0FY3RJH4F9";
+            document.body.appendChild(s);
+
+            /* service worker */
+            if (navigator.serviceWorker) {
+                navigator.serviceWorker.register('https://www.51jiaoxi.com/v3/vendor/sw.js')
+                .then(function(registration) {
+                    console.log('Registered events at scope: ', registration.scope);
+                });
+            }
+        </script>
+        </body>
+
+</html>

@@ -1,0 +1,455 @@
+meta:
+  year: 2024
+  paper: 湖南卷
+  region: 湖南
+  province: [湖南]
+  subject: 地理
+  exam_type: 新高考
+  source:
+    name: 人人文库（网络整理版）
+    url: https://renrendoc.com/paper/420419795.html
+    accessed: 2026-11-29
+  completeness: full
+  notes: |
+    2024 年湖南省普通高中学业水平选择性考试地理卷。
+    卷面结构：选择题 16 小题×3 分＝48 分；非选择题 3 小题共 52 分（17 题 16 分、18 题 18 分、19 题 18 分），满分 100 分，考试时间 75 分钟。
+    题干、题号、选项经 renrendoc.com、985ks.com、gaokaozhitongche.com 逐题核对一致；分值以 mp.weixin.qq.com 原卷版面为准。
+    参考答案为网络整理版（非官方发布），第 5、6 题有来源分歧，按多数源与题目解析逻辑裁定，见 verification.discrepancies。
+    原卷含图 1～图 9，本目录未归档可引用的原始图片文件，故不写 figures。
+verification:
+  method: dual_domain
+  status: verified
+  checked_at: 2026-11-29
+  rule: 两个不同域名来源的同名试卷，题干、题号、选项与分值逐题一致，即判定试卷真实；答案另行多源比对。
+  sources:
+    - domain: renrendoc.com
+      title: 湖南卷2024年高考地理真题
+      url: https://renrendoc.com/paper/420419795.html
+      format: 网页文字版（含参考答案）
+      used_for: 题干、选项、答案
+    - domain: 985ks.com
+      title: 2024年湖南普通高中学业水平选择性考试地理试题及答案
+      url: http://www.985ks.com/show/174311.html
+      format: 网页文字版
+      used_for: 题干、答案核对
+    - domain: gaokaozhitongche.com
+      title: 湖南省2024年普通高中学业水平选择性考试 地理（含解析）
+      url: http://imgs.app.gaokaozhitongche.com/resource/pdf/paper/202406/20240625090355_pmw41B.pdf
+      format: PDF（含解析）
+      used_for: 题干、答案核对
+  question_text: 逐题一致（renrendoc.com、985ks.com、gaokaozhitongche.com 的 1～16 题题干与选项、17～19 题材料与设问一致；分值以 mp.weixin.qq.com 原卷版面核对）
+  answer_key: 1 B、2 A、3 C、4 C、5 C、6 C、7 C、8 B、9 A、10 B、11 A、12 A、13 C、14 D、15 D、16 B；网络整理版参考答案，非官方发布
+  discrepancies: |
+    第 5 题：mp.weixin.qq.com「老王说地理」给出 D（②③），renrendoc.com、985ks.com、gaokaozhitongche.com 均给出 C（①④）；乡村青壮年外流阻碍增收、增加耕地撂荒更符合材料与常规解析，采用 C。
+    第 6 题：mp.weixin.qq.com「2024湖南卷全卷精讲」给出 A（地形地势），renrendoc.com、985ks.com、21cnjy.com 解析版给出 C（生产流程）。按多数来源及其解析（空间次序对应采石→转运→切割→清洗→粗雕→精雕的生产流程）采用 C。
+    非选择题答案存在不同网络版本措辞差异，本库采用 renrendoc.com/985ks.com 通行版；mp.weixin.qq.com「老王说地理」另有一版，在各题 answer_note 说明。
+  rubric_note: |
+    已检索 renrendoc.com、985ks.com、gaokaozhitongche.com、mip.21cnjy.com、mp.weixin.qq.com、book118.com，均只提供参考答案与解析，未见官方评分细则原文；
+    17～19 题各小问一律 rubric_status: not_found，不以解析或答案要点冒充评分细则。
+
+sections:
+  - name: 选择题
+    note: 本题共 16 小题，每小题 3 分，共 48 分。在每小题给出的四个选项中，只有一项是符合题目要求的。
+    materials:
+      M1: |
+        石牌镇地处汉江之滨，古时商贾云集，舟楫繁忙，南来北往的人们路过这里都会吃上一碗豆腐。该镇种植的黄豆富含微量元素，豆腐的制作工艺考究，口感独特。近年来，全镇半数以上劳动力在外从事豆制品加工及相关产业，“石牌豆腐郎”远近闻名。据此完成 1～3 题。
+      M2: |
+        某学者以 2010 年常住人口为基础，在不考虑城乡人口迁移的条件下，测算出 2020 年我国乡村各年龄段常住人口数量。图 1 示意 2020 年我国乡村常住人口的测算结果与统计结果。据此完成 4～5 题。
+      M3: |
+        山西省新绛县西庄村附近盛产青石，自宋代以来形成了以石雕加工为主的传统手工业。为保持行业的家族垄断优势，当地主要采取子承父业的技艺传承方式。近年来，在政府扶持下，西庄村规划建设了石雕工业园。图 2 示意农耕时代西庄村石雕生产的空间次序。据此完成 6～8 题。
+      M4: |
+        某大都市城市用地紧缺，道路与居民区距离较近，交通排放颗粒物对居民区有一定的影响，绿化植被可减轻此影响。在该都市采样监测发现，不同植被类型对颗粒物的拦截效果不同。图 1 示意采样监测区基本情况，图 2 显示道路中心、自行车道、人行道与道路中心的颗粒物浓度的比值。据此完成 9～11 题。
+      M5: |
+        美国西南部某河源的小型谷地，气候较干旱。该地品尼松生长缓慢，分枝点低，雨水下渗为其生长提供水源，外力作用会影响其生长状态。1905 年后该地降水增多。图 3 示意谷底的品尼松生长演变过程，以及相应的年轮增长距平值。据此完成 12～14 题。
+      M6: |
+        2019 年 9 月 17—18 日西藏林芝地区出现了两次强降雨。研究表明，深入谷地的季风为该地降雨提供了充足的水汽，山谷风影响了降雨的时空变化，使降雨呈现明显的时段特征。图 4 示意两次强降雨时距地面 10 米处的风向与风速。据此完成 15～16 题。
+    questions:
+      - id: "1"
+        type: 单项选择题
+        score: 3
+        material_ref: M1
+        stem: 古时石牌镇豆腐声名远播，主要得益于（ ）
+        options: ["A. 历史悠久", "B. 交通便利", "C. 宣传有力", "D. 物美价廉"]
+        answer: B
+        analysis: |
+          材料“古时商贾云集，舟楫繁忙”说明水运交通便利，南来北往的人传播了豆腐的名声。故选 B。
+        answer_note: 网络整理版参考答案（非官方发布）。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "2"
+        type: 单项选择题
+        score: 3
+        material_ref: M1
+        stem: 当前有些“石牌豆腐郎”将豆制品加工企业迁回家乡发展，看重的是该镇的（ ）①产业基础 ②人才优势 ③劳动力数量 ④市场需求
+        options: ["A. ①②", "B. ①③", "C. ②④", "D. ③④"]
+        answer: A
+        analysis: |
+          本地黄豆品质好、工艺考究，产业基础好（①）；半数以上劳动力在外从事豆制品加工，人才优势明显（②）。故选 A。
+        answer_note: 网络整理版参考答案（非官方发布）。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "3"
+        type: 单项选择题
+        score: 3
+        material_ref: M1
+        stem: 随着产业规模的扩大，为保障“石牌豆腐”品质，可采取的有效举措是（ ）
+        options: ["A. 采购外地大豆", "B. 开发新产品", "C. 制定技术标准", "D. 举办文化节"]
+        answer: C
+        analysis: |
+          制定技术标准、统一规范生产流程，可在规模化生产中保障品质；采购外地大豆会削弱原料优势。故选 C。
+        answer_note: 网络整理版参考答案（非官方发布）。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "4"
+        type: 单项选择题
+        score: 3
+        material_ref: M2
+        stem: 测算人口数量与统计人口数量差异最显著的年龄段及该年龄段两者数量差异形成的原因（ ）
+        options: ["A. 15～21 岁 人口自然增长慢", "B. 36～42 岁 人口自然增长慢", "C. 15～21 岁 人口净流出量高", "D. 36～42 岁 人口净流出量高"]
+        answer: C
+        analysis: |
+          测算值以 2010 年人口按自然增长推算，统计值为实际常住人口，二者差值反映人口迁移；15～21 岁差值最大，说明该年龄段净流出量高。故选 C。
+        answer_note: 网络整理版参考答案（非官方发布）。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "5"
+        type: 单项选择题
+        score: 3
+        material_ref: M2
+        stem: 图示统计人口的年龄结构可能会给乡村振兴带来的影响是（ ）①阻碍农民增收 ②造成生态破坏 ③导致乡愁淡化 ④增加耕地撂荒
+        options: ["A. ①②", "B. ②③", "C. ①④", "D. ③④"]
+        answer: C
+        analysis: |
+          乡村青壮年人口大量外流，缺乏产业生力军，阻碍农民增收（①）；劳动力不足使耕地撂荒增加（④）。人地矛盾缓解，生态破坏减轻。故选 C。
+        answer_note: mp.weixin.qq.com「老王说地理」另给 D；按多数来源与解析逻辑采用 C。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "6"
+        type: 单项选择题
+        score: 3
+        material_ref: M3
+        stem: 西庄村形成图示空间次序，是因为（ ）
+        options: ["A. 地形地势", "B. 河流分布", "C. 生产流程", "D. 宗族关系"]
+        answer: C
+        analysis: |
+          采石—转运—切割—清洗—粗雕—精雕的空间次序对应石雕生产流程，由生产流程决定。故选 C。
+        answer_note: mp.weixin.qq.com「全卷精讲」另给 A；按 renrendoc.com、985ks.com、21cnjy.com 解析版一致意见采用 C。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "7"
+        type: 单项选择题
+        score: 3
+        material_ref: M3
+        stem: “精雕”选择在以厅堂为中心的院落中进行，主要是为了（ ）
+        options: ["A. 石材堆放", "B. 陈列展览", "C. 技艺保密", "D. 交流合作"]
+        answer: C
+        analysis: |
+          材料指出当地为保持家族垄断优势采取子承父业的传承方式，精雕是核心技艺，在院落中进行主要为技艺保密。故选 C。
+        answer_note: 网络整理版参考答案（非官方发布）。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "8"
+        type: 单项选择题
+        score: 3
+        material_ref: M3
+        stem: 该村石雕生产由分散的家庭作坊集聚到工业园，有利于（ ）①形成合理的功能分区 ②融合生产和生活空间 ③限制生态空间的扩张 ④营造良好的人居环境
+        options: ["A. ①③", "B. ①④", "C. ②③", "D. ②④"]
+        answer: B
+        analysis: |
+          集聚至工业园使生产与生活空间分离、功能分区更合理（①），粉尘噪音远离居住区改善人居环境（④）。故选 B。
+        answer_note: 网络整理版参考答案（非官方发布）。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "9"
+        type: 单项选择题
+        score: 3
+        material_ref: M4
+        stem: 理想的采样监测天气是（ ）
+        options: ["A. 晴朗微风", "B. 逆温天气", "C. 阴雨少光", "D. 风向多变"]
+        answer: A
+        analysis: |
+          晴朗微风天气气流稳定、无降水冲刷，最能反映植被本身对颗粒物的拦截效果。故选 A。
+        answer_note: 网络整理版参考答案（非官方发布）。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "10"
+        type: 单项选择题
+        score: 3
+        material_ref: M4
+        stem: 与自行车道相比，关于人行道上积累最明显的颗粒物及其对应的植被类型，判断正确的是（ ）
+        options: ["A. 细颗粒 茂密植被", "B. 粗颗粒 茂密植被", "C. 细颗粒 稀疏植被", "D. 粗颗粒 稀疏植被"]
+        answer: B
+        analysis: |
+          据图 2，茂密植被前人行道的粗颗粒浓度比值最高，说明粗颗粒在茂密植被前积累最明显。故选 B。
+        answer_note: 网络整理版参考答案（非官方发布）。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "11"
+        type: 单项选择题
+        score: 3
+        material_ref: M4
+        stem: 在优先考虑降低颗粒物对居民区影响的同时，为尽量减少其对行人的影响，该都市从人行道到居民区绿化植被配置合理的是（ ）
+        options: ["A. 从稀疏到茂密", "B. 从茂密到稀疏", "C. 均用稀疏植被", "D. 均用茂密植被"]
+        answer: A
+        analysis: |
+          茂密植被拦截颗粒物效果好，靠近居民区一侧用茂密；但茂密植被前粗颗粒在人行道积累多，靠近人行道一侧用稀疏，故从人行道到居民区为从稀疏到茂密。故选 A。
+        answer_note: 网络整理版参考答案（非官方发布）。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "12"
+        type: 单项选择题
+        score: 3
+        material_ref: M5
+        stem: 关于甲、乙两时期谷底品尼松的生长状态和影响其生长的外力作用，推断正确的是（ ）
+        options: ["A. 甲时期生长较慢 沉积为主", "B. 甲时期生长较快 侵蚀为主", "C. 乙时期生长较快 沉积为主", "D. 乙时期生长较慢 侵蚀为主"]
+        answer: A
+        analysis: |
+          甲时期年轮增长距平小于 0（生长较慢），剖面显示沉积层增厚（沉积为主）；乙时期冲沟下切、侵蚀为主，距平转正。故选 A。
+        answer_note: 网络整理版参考答案（非官方发布）。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "13"
+        type: 单项选择题
+        score: 3
+        material_ref: M5
+        stem: 在谷底冲沟附近，有部分品尼松树干下半部原有枝条消失，最可能是因为（ ）
+        options: ["A. 常受干热风影响", "B. 土壤养分流失", "C. 曾被沉积物掩埋", "D. 遭受低温冻害"]
+        answer: C
+        analysis: |
+          仅树干下半部枝条消失，说明是局部性因素——曾被沉积物掩埋，被埋枝条枯落，后经侵蚀出露。故选 C。
+        answer_note: 网络整理版参考答案（非官方发布）。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "14"
+        type: 单项选择题
+        score: 3
+        material_ref: M5
+        stem: 在乙时期，谷坡的品尼松年轮增长距平值与谷底的相反，可能原因是谷坡（ ）
+        options: ["A. 降水增加改善了水分条件", "B. 坡面有利于阳光照射", "C. 地下水位上升加剧盐碱化", "D. 被侵蚀导致根系裸露"]
+        answer: D
+        analysis: |
+          乙时期谷底生长快（距平为正），谷坡相反即生长慢；降水增多使坡面径流侵蚀加剧、根系裸露，吸水吸肥能力下降。故选 D。
+        answer_note: 网络整理版参考答案（非官方发布）。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "15"
+        type: 单项选择题
+        score: 3
+        material_ref: M6
+        stem: 第一次和第二次强降雨可能出现的时段分别为（ ）
+        options: ["A. 17 日 00:00—01:00 / 18 日 12:00—13:00", "B. 17 日 07:00—08:00 / 18 日 12:00—13:00", "C. 17 日 22:00—23:00 / 18 日 01:00—02:00", "D. 17 日 13:00—14:00 / 18 日 00:00—01:00"]
+        answer: D
+        analysis: |
+          第一次强降雨近地面风向由谷底吹向山坡，为白天谷风；第二次由山坡吹向谷底，为夜间山风。故分别为 17 日午后与 18 日凌晨，选 D。
+        answer_note: 网络整理版参考答案（非官方发布）。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "16"
+        type: 单项选择题
+        score: 3
+        material_ref: M6
+        stem: 两次强降雨时谷地风速差异显著，主要原因是（ ）
+        options: ["A. 地形阻挡", "B. 东南风影响", "C. 气温变化", "D. 摩擦力作用"]
+        answer: B
+        analysis: |
+          两次降雨地点相同，地形与摩擦力不变；第一次有深入谷地的东南季风加持，风速大，第二次仅局地山风，风速小。故选 B。
+        answer_note: 网络整理版参考答案（非官方发布）。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+  - name: 非选择题
+    note: 本题共 3 小题，共 52 分。第 17 题 16 分，第 18、19 题各 18 分。
+    questions:
+      - id: "17"
+        type: 综合题
+        score: 16
+        material: |
+          印度尼西亚的沙哇伦多是十九世纪末因荷兰人开采煤炭而兴起的一座城市，吸引了印度尼西亚不同地区、不同民族的人口迁入。随着该地区煤炭资源枯竭，城市发展陷入困境。为摆脱困境，该城市依托煤炭开采的遗产发展旅游业，逐渐成为印度尼西亚著名的采矿文化旅游城市。图 7 示意沙哇伦多城市发展生命周期。
+        stem: 阅读图文材料，完成下列要求。
+        sub_questions:
+          - id: "17(1)"
+            type: 简答题
+            score: 6
+            stem: 说明“煤炭开采”在该城市不同发展阶段的作用。
+            answer: |
+              兴起与繁荣期：煤炭开采促进人口迁入，加快区域城镇化进程，带动矿产加工等相关产业发展；衰退期：煤炭开采导致资源枯竭，且长期以来形成的以重工业为主的产业结构转型困难，人口流失，经济衰退；再兴期：煤炭开采遗留的工业遗产成为特色旅游的资源禀赋，促进人口回流与经济转型。
+            analysis: |
+              按城市生命周期的兴起繁荣、衰退、再兴三阶段，分别说明煤炭开采的带动作用、资源枯竭后的负面影响与工业遗产的旅游价值。
+            answer_note: 网络整理版参考答案（非官方发布）；部分来源有“衰逐”“域镇化”等讹字，已订正。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索 renrendoc.com、985ks.com、gaokaozhitongche.com、mip.21cnjy.com、mp.weixin.qq.com，未见官方评分细则。
+            verified: true
+          - id: "17(2)"
+            type: 简答题
+            score: 4
+            stem: 该城市选择采矿文化旅游作为城市转型发展的方向，试分析其独特条件。
+            answer: |
+              历史上的大型煤矿提供特色旅游资源，具有较高的历史文化价值；利用废弃矿山、工厂等设施，满足基础设施利用需求；废弃矿山的土地成本较低，降低旅游开发成本；与东南亚传统旅游资源差异较大，吸引力强。
+            analysis: |
+              从采矿遗产的独特性与历史文化价值、现有设施可利用、土地成本低、与传统旅游资源的差异四个方面分析。
+            answer_note: 网络整理版参考答案（非官方发布）；mp.weixin.qq.com「老王说地理」另有“多文化交融形成独特地域文化”版。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索上述来源，未见官方评分细则。
+            verified: true
+          - id: "17(3)"
+            type: 简答题
+            score: 6
+            stem: 指出该城市成功转型为采矿文化旅游城市所带来的好处。
+            answer: |
+              摆脱对非可再生资源的依赖，促进产业转型和升级；吸引人口回流与增长，带动就业，促进区域活力提升；减轻对自然环境的破坏，保护城市生态环境；保护和传承当地的矿产开采历史和文化；带动基础设施修复与建设。
+            analysis: |
+              从产业结构升级、人口与就业、生态环境、文化传承与基础设施建设五方面归纳。
+            answer_note: 网络整理版参考答案（非官方发布）。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索上述来源，未见官方评分细则。
+            verified: true
+      - id: "18"
+        type: 综合题
+        score: 18
+        material: |
+          湿地包括湖泊、沼泽、河流等类型。甲区域曾是里海的一部分，现为淡水湿地，有狭窄水道与里海相连。该湿地流域位于伊朗北部，年均降水量超过 1000 毫米。据预测，21 世纪 60 年代该湿地将全部变为沼泽。图 8 示意该湿地位置及湿地流域的土地利用状况。
+        stem: 阅读图文材料，完成下列要求。
+        sub_questions:
+          - id: "18(1)"
+            type: 简答题
+            score: 6
+            stem: 简述甲区域演变为淡水湿地的过程。
+            answer: |
+              河流挟带泥沙等物质注入里海后，不断发生沉积，后经流水的搬运作用逐渐发育成水下沙坝；随着水下沙坝逐渐抬高，出露水面，将甲区域与里海隔开；随着河水不断注入，湖水盐度逐渐下降，泥沙不断淤积，最终形成淡水湿地。
+            analysis: |
+              从泥沙沉积形成水下沙坝、沙坝出露分隔水域、河流淡水持续注入降低盐度三个阶段说明演变过程。
+            answer_note: 网络整理版参考答案（非官方发布）；mp.weixin.qq.com「老王说地理」另有“与里海分离、淡水补给量大且有外泄通道”版本。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索上述来源，未见官方评分细则。
+            verified: true
+          - id: "18(2)"
+            type: 简答题
+            score: 6
+            stem: 推测从现在到 21 世纪 60 年代，该湿地类型结构的变化及主要原因。
+            answer: |
+              变化：湿地中的湖泊消失，全部变成沼泽，湖水变浅变咸。理由：气候变暖，蒸发加剧；流域内生产生活用水需求增加，导致湿地中水量不断减少。
+            analysis: |
+              从气候变暖蒸发加剧与流域生产生活用水增加两方面说明水量减少、湖泊萎缩咸化并向沼泽演替。
+            answer_note: 网络整理版参考答案（非官方发布）。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索上述来源，未见官方评分细则。
+            verified: true
+          - id: "18(3)"
+            type: 简答题
+            score: 6
+            stem: 为减缓该湿地变成沼泽的速度，请提出可行的措施。
+            answer: |
+              发展滴灌等节水农业，调整农业结构，提高水资源利用率；修筑水利工程，调节径流；优化流域水资源分配，保障下游用水和生态用水；流域内植树种草，加强水土保持；人工或机械清淤，保持湖盆深度。
+            analysis: |
+              从节水农业、水利工程调蓄、流域水资源分配、水土保持与清淤等方面提出措施。
+            answer_note: 网络整理版参考答案（非官方发布）。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索上述来源，未见官方评分细则。
+            verified: true
+      - id: "19"
+        type: 综合题
+        score: 18
+        material: |
+          四川贡嘎山国家级自然保护区位于青藏高原东缘，野生动植物丰富，是国家级风景名胜区。中华斑羚和中华鬣羚是近缘物种，主要栖息地为针叶林和针阔混交林，在贡嘎山和秦岭均有分布。两物种日活动高峰都出现在清晨和傍晚，但中华鬣羚的活动早高峰早于中华斑羚，晚高峰晚于中华斑羚，且夜间活动强度高于中华斑羚。图 9 示意两物种在贡嘎山自然保护区主要栖息地的分布。
+        stem: 阅读图文材料，完成下列要求。
+        sub_questions:
+          - id: "19(1)"
+            type: 简答题
+            score: 6
+            stem: 两物种主要栖息地空间分布重叠程度较高且能共存，试分析其原因。
+            answer: |
+              两物种具有亲缘关系和较为相似的生活习性；两物种生态位在空间维度上高度重叠，但在时间维度上分离程度较大；自然保护区内发育良好的植被和较少的人类活动，能够提供充足的食物资源和良好的隐蔽条件。
+            analysis: |
+              从亲缘关系与相似习性、生态位时空分化（活动高峰错开）、保护区植被与人类干扰少三方面分析共存原因。
+            answer_note: 网络整理版参考答案（非官方发布）。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索上述来源，未见官方评分细则。
+            verified: true
+          - id: "19(2)"
+            type: 简答题
+            score: 4
+            stem: 与中华斑羚相比，中华鬣羚环境适应能力更强，请从其活动时间和空间的角度给出依据。
+            answer: |
+              时间上，两物种的日活动高峰均出现在清晨和傍晚，但两物种对晨昏时间段的利用区间和强度存在差异，中华鬣羚的早、晚活动高峰分别早于和晚于中华斑羚，且对夜晚时间段的利用强度更高；空间上，中华鬣羚适宜栖息地大于中华斑羚。
+            analysis: |
+              活动时间上中华鬣羚利用时段更长、 nighttime 活动强度更高；空间上适宜栖息地范围更大。
+            answer_note: 网络整理版参考答案（非官方发布）；analysis 中 nighttime 为英文术语，指夜间。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索上述来源，未见官方评分细则。
+            verified: true
+          - id: "19(3)"
+            type: 简答题
+            score: 4
+            stem: 判断中华斑羚主要栖息地在贡嘎山与秦岭分布的海拔高低，并分析原因。
+            answer: |
+              中华斑羚主要栖息地在贡嘎山海拔高于秦岭山区。主要原因是贡嘎山纬度相对较低，气温较高，秦岭纬度相对较高，气温较低，不同纬度与不同海拔的组合形成了相似的局部水热条件，从而均形成了适宜中华斑羚栖息的环境条件。
+            analysis: |
+              两物种主要栖息于针叶林和针阔混交林；纬度低的贡嘎山该类植被分布海拔较高，纬度高的秦岭分布海拔较低，水热组合相似。
+            answer_note: 网络整理版参考答案（非官方发布）。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索上述来源，未见官方评分细则。
+            verified: true
+          - id: "19(4)"
+            type: 简答题
+            score: 4
+            stem: 请从降低人类活动强度的角度，提出加强该保护区两物种保护的合理建议。
+            answer: |
+              建议管控无关人员进入保护区，以降低人为干扰的负面影响；建议在该区域建立生物廊道，扩大两物种的适宜栖息地。
+            analysis: |
+              从限制人为进入减少干扰、建设生物廊道扩大栖息地两方面提出建议。
+            answer_note: 网络整理版参考答案（非官方发布）；mp.weixin.qq.com「老王说地理」另有生态移民、退耕、禁猎等措施版。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索上述来源，未见官方评分细则。
+            verified: true

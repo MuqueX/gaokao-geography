@@ -1,0 +1,512 @@
+meta:
+  year: 2025
+  paper: 安徽卷
+  region: 安徽
+  subject: 地理
+  exam_type: 新高考
+  total_score: 100
+  source:
+    name: 高考直通车
+    url: https://app.gaokaozhitongche.com/newsexam/pc/aD30G68M
+    accessed: 2026-11-29
+  completeness: full
+  notes: |
+    2025 年安徽省普通高中学业水平选择性考试地理卷。选择题 16 小题×3 分＝48 分；
+    非选择题 17 题 18 分、18 题 16 分、19 题 18 分，共 52 分，满分 100 分，考试用时 75 分钟。
+    题干、题号、选项、分值由高考直通车网页与 PDF、人人文库解析版两域名逐题核对，答案一致；原始文件见 papers/2025/安徽卷/。
+    参考答案为网络整理版，非安徽省教育招生考试院官方发布。官方评分细则未找到，综合题各小问一律 rubric_status: not_found。
+    另有 book118.com 一篇题为“2025年普通高中学业水平选择性考试 地理(安徽)”的文档，正文为“伏羲一号”风渔融合等内容，
+    与本卷（广交会、智慧农场等）完全不同，且页眉标“白卷·地理试题(安徽)”，判定为模拟/白卷误标，未采用，详见 verification.discrepancies。
+
+verification:
+  method: dual_domain
+  status: verified
+  checked_at: 2026-11-29
+  rule: 两个不同域名来源的同名试卷，题干、题号、选项与分值逐题一致，即判定试卷真实；答案另行多源比对。
+  sources:
+    - domain: gaokaozhitongche.com
+      title: 2025安徽高考（新高考Ⅰ卷）地理真题及参考答案
+      url: https://app.gaokaozhitongche.com/newsexam/pc/aD30G68M
+      format: 网页文本 + PDF（7 页试题）
+      used_for: 题干、题号、选项、分值、答案、图
+    - domain: renrendoc.com
+      title: 安徽卷2025年高考地理真题含解析
+      url: https://www.renrendoc.com/paper/459162699.html
+      format: 网页文字版（解析卷）
+      used_for: 题干、答案、解析核对
+    - domain: doc88.com
+      title: 2025年安徽高考地理真题(解析版)
+      url: https://www.doc88.com/p-64268422853989.html
+      format: 网页预览
+      used_for: 题干与答案旁证
+  question_text: 逐题一致（高考直通车网页/PDF 与人人文库解析版，16 道选择题题干与选项、17—19 题材料与设问一致）
+  answer_key: 1 B、2 D、3 A、4 C、5 A、6 B、7 D、8 D、9 B、10 B、11 C、12 C、13 A、14 C、15 D、16 D
+  discrepancies: |
+    两主源 16 道选择题答案完全一致：1 B、2 D、3 A、4 C、5 A、6 B、7 D、8 D、9 B、10 B、11 C、12 C、13 A、14 C、15 D、16 D。
+    book118.com《2025年普通高中学业水平选择性考试 地理(安徽)》（https://max.book118.com/html/2025/0609/5314122013012222.shtm）
+    正文以“伏羲一号”风渔融合网箱平台开篇，与本卷以第 137 届广交会开篇完全不同，页眉标“白卷·地理试题(安徽)”，
+    判定为模拟/白卷误标为真题，未采用；renrendoc.com 另有 521682175 号解析卷与本卷内容一致。
+  rubric_note: |
+    高考直通车参考答案仅含总体“评分说明”（言之有理可酌情给分、地名错别字处理等）与各小问参考答案，
+    未给出逐点分值的官方评分细则；人人文库、道客巴巴解析版亦只有答案与解析。
+    故 17—19 题各小问一律 rubric_status: not_found，rubric: null，不以解析冒充细则。
+
+sections:
+  - name: 选择题
+    note: 本题共 16 小题，每小题 3 分，共 48 分。在每小题给出的四个选项中，只有一项符合题目要求。
+    materials:
+      M1: |
+        2025 年 4 月 15 日至 5 月 5 日，第 137 届中国进出口商品交易会在广州成功举办。纺织新面料、多国语言翻译机、机器狗等产品“圈粉”全球客商，中国制造展现出新样貌。本届交易会境外采购商到会人数同比增长 17.3%，现场意向出口成交额同比增长 3%，这凸显了中国经济的强大韧性。据此完成下面 1—2 题。
+      M2: |
+        春光正好，我国南方某智慧农场里，竖立田间的监测站随处可见，低空飞行的无人机正在作业。该农场智慧系统包括数字化感知、智能化决策、精准化作业、智慧化管理四个组成部分。据此完成下面 3—5 题。
+      M3: |
+        老城南地区位于南京市内城南部，经过持续更新改造，已成为城市新名片。下图示意老城南地区历史要素的空间分布，下表为老城南地区四种更新方式及案例。
+        更新方式——案例：复建——仿古建筑群、历史文化空间的整体仿真；夫子庙——复原传统民居，发展时尚餐饮、文博展览、文旅节庆等产业；老门东——改造工业遗址，创新多元化的文创业态；新门西文化生态创意园——利用闲置名人故居、游园绿地等创建公共阅读休憩空间“转角·遇见”系列空间。据此完成下面 6—8 题。
+      M4: |
+        勐波罗河流域（图 1）大部分位于云南省保山市，河流发源地海拔 2860m。2023 年 9 月 2 日该流域经历大范围短时强降雨。图 2 表示勐波罗河流域柯街和旧城两个水文站 9 月 1—5 日流量变化。据此完成下面 9—10 题。
+      M5: |
+        西伯利亚某山区的林线过渡带分布有树篱景观。该景观的形成多始于山坡上大石块后或微洼地内的第一棵树（先锋树），随后生长的植物（后生植物）种类和数量逐渐增多，整体形态呈现为条带状（下图）。据此完成下面 11—13 题。
+      M6: |
+        2020 年 1 月 1 日前后，澳大利亚东南部发生大面积高强度森林野火，引发强烈上升气流，在一定的天气形势下，烟尘上升至对流层顶附近，形成积雨云状烟柱。下图表示该区域野火强度与积雨云状烟柱高度随时间变化情况。据此完成下面 14—16 题。
+    questions:
+      - id: "1"
+        type: 单项选择题
+        score: 3
+        material_ref: M1
+        stem: 中国制造展现出新样貌，主要源于（  ）
+        options:
+          - A. 人力资源丰富
+          - B. 创新能力提升
+          - C. 国际贸易增加
+          - D. 产业协作发展
+        answer: B
+        analysis: “新面料、翻译机、机器狗”等创新产品体现科技创新成果，创新能力提升是中国制造展现新样貌的主要原因；国际贸易增加是结果，人力资源丰富是传统制造业优势。
+        figures:
+          - id: 第137届广交会材料
+            image: papers/2025/安徽卷/pages/page-01.png
+            note: 第 1—2 题材料，见第 1 页
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "2"
+        type: 单项选择题
+        score: 3
+        material_ref: M1
+        stem: 中国经济的强大韧性主要是由于（  ）
+        options:
+          - A. ①②③
+          - B. ①②④
+          - C. ①③④
+          - D. ②③④
+        answer: D
+        analysis: 产业链、供应链完备，国内外市场广阔，产业结构不断高端化，是经济韧性的支撑；我国经济增长速度放缓，①错误。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "3"
+        type: 单项选择题
+        score: 3
+        material_ref: M2
+        stem: 智慧农场的核心生产要素是（  ）
+        options:
+          - A. 数据、算法
+          - B. 种子、肥料
+          - C. 农地、农机
+          - D. 技术、市场
+        answer: A
+        analysis: 智慧农场以数字化感知、智能化决策、精准化作业、智慧化管理为核心，数据与算法是其核心生产要素。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "4"
+        type: 单项选择题
+        score: 3
+        material_ref: M2
+        stem: 该农场智慧系统应用地理信息技术开展农田施肥作业，三者匹配合理的是（  ）
+        options:
+          - A. 数字化感知——遥感技术——确定施肥方案
+          - B. 智能化决策——地理信息系统——测定土壤有机质含量
+          - C. 精准化作业——全球卫星导航系统——实施定点施肥
+          - D. 智慧化管理——遥感技术——评估土壤肥力
+        answer: C
+        analysis: 全球卫星导航系统用于定位，可实现精准化作业中的定点施肥；确定施肥方案属智能化决策（GIS），测定土壤有机质含量需实地采样，评估土壤肥力亦非遥感 alone 完成。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "5"
+        type: 单项选择题
+        score: 3
+        material_ref: M2
+        stem: 相较于北方，我国南方智慧农场对决策系统的多样性、灵活度要求更高，这是因为南方（  ）
+        options:
+          - A. ①②
+          - B. ①③
+          - C. ②④
+          - D. ③④
+        answer: A
+        analysis: 南方耕作地貌复杂、作物种类多样，需要更复杂灵活的决策系统；水热资源丰富与农田建设标准高不是主要原因。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "6"
+        type: 单项选择题
+        score: 3
+        material_ref: M3
+        stem: 老城南更新成为商贸文旅区的主要优势条件是（  ）
+        options:
+          - A. 位于城市中心，位置优越
+          - B. 文化底蕴深厚，特色鲜明
+          - C. 位于老旧城区，地价较低
+          - D. 发展历史悠久，商贸发达
+        answer: B
+        analysis: 老城南历史要素丰富，复建、文创、公共阅读空间等更新方式均依托其深厚底蕴与鲜明特色。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "7"
+        type: 单项选择题
+        score: 3
+        material_ref: M3
+        stem: “转角·遇见”系列空间的设计意图是（  ）
+        options:
+          - A. 尊重自然
+          - B. 提升审美情趣
+          - C. 增加就业
+          - D. 增加社会福利
+        answer: D
+        analysis: 利用闲置名人故居、游园绿地创建公共阅读休憩空间，旨在为居民提供公共文化服务，增加社会福利。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "8"
+        type: 单项选择题
+        score: 3
+        material_ref: M3
+        stem: 老城南的城市更新方式对城市空间优化的意义主要体现在（  ）
+        options:
+          - A. 激发城市产业活力
+          - B. 改善城市生态环境
+          - C. 优化城市职住空间
+          - D. 提升城市空间品质
+        answer: D
+        analysis: 复建仿古建筑、文创业态与公共阅读休憩空间等更新，重点是提升城市空间品质。
+        figures:
+          - id: 老城南历史要素分布图与更新方式表
+            image: papers/2025/安徽卷/pages/page-02.png
+            note: 第 6—8 题图表，见第 2—3 页
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "9"
+        type: 单项选择题
+        score: 3
+        material_ref: M4
+        stem: 柯街站径流补给（  ）
+        options:
+          - A. ①时以季节性积雪融水补给为主
+          - B. ②时以大气降水补给为主
+          - C. ③时以地下水补给为主
+          - D. ④时以冰川融水补给为主
+        answer: B
+        analysis: 流域位于云南保山（海拔 2860m），2023 年 9 月 2 日大范围短时强降雨后，②时流量陡增，以大气降水补给为主；该地无季节性积雪融水与冰川融水补给。
+        figures:
+          - id: 图1、图2
+            image: papers/2025/安徽卷/pages/page-03.png
+            note: 勐波罗河流域与两水文站流量变化，见第 3 页
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "10"
+        type: 单项选择题
+        score: 3
+        material_ref: M4
+        stem: 旧城站流量最大峰值出现时间早于柯街站，其原因可能是旧城站（  ）
+        options:
+          - A. 在柯街站上游
+          - B. 受附近支流影响大
+          - C. 雨前流量较大
+          - D. 流量峰值相对较大
+        answer: B
+        analysis: 旧城站峰值早且高，可能是距强降雨中心近、受附近支流汇入影响大；若在柯街站上游则与流域示意图不符。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "11"
+        type: 单项选择题
+        score: 3
+        material_ref: M5
+        stem: 树篱形态的塑造主要是由于（  ）
+        options:
+          - A. 降水稀少
+          - B. 土层浅薄
+          - C. 风力强劲
+          - D. 光照不足
+        answer: C
+        analysis: 西伯利亚山区林线过渡带风力强劲，先锋树在大石块后或微洼地内定居并形成条带状树篱，风力是形态塑造主因。
+        figures:
+          - id: 树篱景观照片
+            image: papers/2025/安徽卷/pages/page-04.png
+            note: 树篱景观照片与形成过程示意，见第 4 页
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "12"
+        type: 单项选择题
+        score: 3
+        material_ref: M5
+        stem: 下图示意树篱景观形成过程。图中 ①②③④分别代表（  ）
+        options:
+          - A. 先锋树、后生植物、微生境、树篱
+          - B. 先锋树、微生境、树篱、后生植物
+          - C. 后生植物、树篱、微生境、先锋树
+          - D. 后生植物、先锋树、树篱、微生境
+        answer: C
+        analysis: 材料指出先有先锋树，后生植物逐渐增多；据箭头关系可判定①为后生植物、②为树篱、③为微生境、④为先锋树。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "13"
+        type: 单项选择题
+        score: 3
+        material_ref: M5
+        stem: 基于全球气候变化的背景，推测该山区未来最可能出现（  ）
+        options:
+          - A. 树篱分布区上移，原树篱演化为森林
+          - B. 树篱分布区上移，原树篱演化为苔原
+          - C. 树篱分布区下移，原树篱演化为森林
+          - D. 树篱分布区下移，原树篱演化为苔原
+        answer: A
+        analysis: 全球气候变暖，林线上移，树篱分布区随之上移，原树篱处水热条件改善，后生植物增多，逐渐演化为森林。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "14"
+        type: 单项选择题
+        score: 3
+        material_ref: M6
+        stem: 图中积雨云状烟柱最早出现时间为当地（  ）
+        options:
+          - A. 黎明前后
+          - B. 正午前后
+          - C. 傍晚前后
+          - D. 午夜前后
+        answer: C
+        analysis: 图示烟柱高度在格林尼治时间约 12 时开始出现，澳大利亚东南部当地时间比格林尼治时间早约 10 小时，故为傍晚前后。
+        figures:
+          - id: 野火强度与烟柱高度变化图
+            image: papers/2025/安徽卷/pages/page-04.png
+            note: 第 14—16 题图表，见第 4—5 页
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "15"
+        type: 单项选择题
+        score: 3
+        material_ref: M6
+        stem: 1 月 1—3 日没有产生积雨云状烟柱，其原因最可能是（  ）
+        options:
+          - A. 野火强度低
+          - B. 大气湿度高
+          - C. 野火持续时间短
+          - D. 大气较为稳定
+        answer: D
+        analysis: 该时段野火强度并不低，但未形成强上升气流，最可能是大气较为稳定，抑制对流。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "16"
+        type: 单项选择题
+        score: 3
+        material_ref: M6
+        stem: 积雨云状烟柱突破对流层顶，将使得（  ）
+        options:
+          - A. 平流层气温骤降
+          - B. 平流层强降雨增加
+          - C. 大气中 CO2 含量减少
+          - D. 烟尘扩散范围增大
+        answer: D
+        analysis: 烟柱突破对流层顶进入平流层，平流层大气以水平运动为主，烟尘可随高空气流扩散到更大范围。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+  - name: 非选择题
+    note: 本题共 3 小题，共 52 分。17 题 18 分、18 题 16 分、19 题 18 分，各小问分值原卷已标注。
+    questions:
+      - id: "17"
+        type: 综合题
+        score: 18
+        material: |
+          湘潭市是一座重要的钢铁工业城市。近年来该市积极转变发展思路，以“锰矿+锂云母”资源为基础，瞄准东部沿海地区新能源汽车及相关产业转移的机遇，通过“整车+电池+研发”全产业链布局，实施“链式承接”；同时与深圳高校共建异地联合实验室，将沿海地区研发成果在湘潭市孵化。下图示意湘潭市地理位置。
+        stem: 阅读图文材料，完成下列要求。
+        figures:
+          - id: 湘潭市地理位置图
+            image: papers/2025/安徽卷/pages/page-05.png
+            note: 湘潭市地理位置示意，见第 5 页
+        sub_questions:
+          - id: "17(1)"
+            type: 简答题
+            score: 6
+            stem: 分析湘潭市围绕新能源汽车产业实施链式承接的地理位置优势。
+            answer: |
+              多条铁路交汇，对外联系便利；位于中部地区，距离东部沿海地区较近，便于承接产业转移；南临广东省，便于与深圳高校开展技术合作；临近省会长沙，能获得技术、人才、市场支持。
+            answer_note: 网络整理版参考答案，非官方发布。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索高考直通车、人人文库、道客巴巴，未见官方评分细则原文。
+            verified: true
+          - id: "17(2)"
+            type: 简答题
+            score: 6
+            stem: 从产业关联的角度，为湘潭市新能源汽车产业链式承接提出针对性策略，并简要说明理由。
+            answer: |
+              策略：加强锰矿、锂云母等战略性资源的保护性开采。理由：锰矿、锂云母为新能源汽车电池生产必备原料，属于上游产业。
+              策略：培育本地人才，开展技术研究。理由：便于将异地联合实验室的成果孵化，实现产学研结合。
+              策略：扩大生产规模，提高整车生产能力。理由：整车生产关联性强，带动面广。
+            answer_note: 网络整理版参考答案，非官方发布。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索多个来源，未见官方评分细则原文。
+            verified: true
+          - id: "17(3)"
+            type: 简答题
+            score: 6
+            stem: 从创新发展的视角，为湘潭市新能源汽车产业高质量发展提出建议。
+            answer: |
+              积极研发锰矿、锂云母的保护性开采技术，提高原材料利用率；拓展新材料，部分实现对不可再生资源的替代；积极引进东部沿海地区的人才与技术，引进消化吸收再创新；加大人工智能、互联网等技术投入，降本增效；研发新产品，开拓高端市场，增强市场竞争力；加强废旧整车和电池回收再利用体系研发，实现绿色发展。
+            answer_note: 网络整理版参考答案，非官方发布。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索多个来源，未见官方评分细则原文。
+            verified: true
+
+      - id: "18"
+        type: 综合题
+        score: 16
+        material: |
+          5 月某日，天气晴朗，某研学小组在江苏如东“光氢储一体化”海上光伏示范项目基地开展研学活动。当地利用大面积的滩涂，建设集海上光伏发电、制氢加氢和储能电站于一体的综合性项目，实现绿电就地消纳、转化应用。图 1 示意如东地理位置，图 2 为光伏项目景观照片。
+        stem: 阅读图文材料，完成下列要求。
+        figures:
+          - id: 图1、图2
+            image: papers/2025/安徽卷/pages/page-06.png
+            note: 如东地理位置与光伏项目景观，见第 6 页
+        sub_questions:
+          - id: "18(1)"
+            type: 简答题
+            score: 4
+            stem: 研学小组利用传感器测量当天到达地表的太阳辐射量日变化。请在下图中用平滑曲线画出预期实验结果示意图。
+            answer: |
+              曲线起点在 4—6 时之间，终点在 18—20 时之间，峰值在 12 时附近（呈单峰形态）。
+            answer_note: 网络整理版参考答案，非官方发布；该题原卷要求作图，所录为答案要点。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索多个来源，未见官方评分细则原文。
+            verified: true
+          - id: "18(2)"
+            type: 简答题
+            score: 6
+            stem: 分析该项目实施光氢储一体化的必要性。
+            answer: |
+              长三角地区经济发达，传统能源供应不足，能源需求量大；沿海滩涂广阔，用地空间充足；光伏发电具有低碳环保的优势，但受天气条件影响大，发电量不稳定；临近黄海，便于海水电解制氢，而临近发电站能降低成本；储能电站能够调节光伏发电，提高能源利用率，保护光伏发电设备。
+            answer_note: 网络整理版参考答案，非官方发布。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索多个来源，未见官方评分细则原文。
+            verified: true
+          - id: "18(3)"
+            type: 简答题
+            score: 6
+            stem: 研学小组想从碳减排角度了解该光伏项目带来的生态价值，计划访谈相关生态环境专家，请为他们拟一份访谈提纲（要求至少列出 3 条）。
+            answer: |
+              该项目的年发电量；该项目配套年制氢量；传统能源相同发电量造成的碳排放量；氢能替代的传统能源造成的碳排放量；该项目建设与运营过程中自身产生的碳排放量。
+            answer_note: 网络整理版参考答案，非官方发布。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索多个来源，未见官方评分细则原文。
+            verified: true
+
+      - id: "19"
+        type: 综合题
+        score: 18
+        material: |
+          通常把中高纬大陆冷空气突然向南爆发，南海一带东北风迅速加强的现象称为“冷涌”。2021 年 12 月 15—20 日，南海一带经历了一次强冷涌过程，马来西亚出现了持续性强降雨天气。下图表示北京时间 12 月 17 日 8 时海平面等压线分布，图中箭头示意此次冷涌气流移动路径。
+        stem: 阅读图文材料，完成下列要求。
+        figures:
+          - id: 海平面等压线分布图
+            image: papers/2025/安徽卷/pages/page-07.png
+            note: 冷涌气流移动路径与等压线分布，见第 7 页
+        sub_questions:
+          - id: "19(1)"
+            type: 简答题
+            score: 6
+            stem: 说明此次冷涌形成的动力条件。
+            answer: |
+              亚欧大陆中高纬气温低，冷高压强度大；南海一带气温较高，气压较低；南北方向气压差大，水平气压梯度力大，风速快；冷涌流经路径以海域为主，摩擦力小；低纬度东北信风叠加冷涌，风速加强。
+            answer_note: 网络整理版参考答案，非官方发布。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索多个来源，未见官方评分细则原文。
+            verified: true
+          - id: "19(2)"
+            type: 简答题
+            score: 6
+            stem: 指出冷涌南下过程中气流温湿性质的变化，并运用海—气相互作用原理解释变化原因。
+            answer: |
+              温度上升，湿度增大。
+              原因：冬季海洋温度高于陆地，表层海温高于南下冷空气的气温，海气温差为正值。海洋通过蒸发吸收热量，水汽进入空气中冷凝，给冷空气加热，并补充水汽；海洋通过放出长波辐射加热冷空气；海洋通过感热输送，直接将热量传导给冷空气底部。
+            answer_note: 网络整理版参考答案，非官方发布。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索多个来源，未见官方评分细则原文。
+            verified: true
+          - id: "19(3)"
+            type: 简答题
+            score: 6
+            stem: 结合材料，分析马来西亚此次强降雨的成因。
+            answer: |
+              冷涌源源不断从海上携带充沛的水汽登陆；与陆地上的气团相遇，辐合抬升；且遇到马来半岛的山脉阻挡，迎风坡抬升多地形雨；水汽凝结释放潜热，降低气压，吸引气流上升，强化降雨。
+            answer_note: 网络整理版参考答案，非官方发布。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索多个来源，未见官方评分细则原文。
+            verified: true

@@ -1,0 +1,445 @@
+meta:
+  year: 2023
+  paper: 湖北卷
+  region: 湖北
+  province: [湖北]
+  subject: 地理
+  exam_type: 新高考
+  total_score: 100
+  source:
+    name: 金课件（2023年高考真题 地理 湖北卷）
+    url: https://kimooc.com/moni-show-8535.html
+    accessed: 2026-11-29
+  completeness: full
+  notes: |
+    2023 年湖北省普通高中学业水平选择性考试地理。选择题 15 题×3 分=45 分，非选择题 3 题共 55 分（16 题 18 分、17 题 16 分、18 题 21 分），满分 100 分。
+    题干、题号、选项、分值以 kimooc.com 与 gaokaozhitongche.com 两源逐题核对一致；参考答案为网络整理版，非考试院原件。
+    未找到官方评分细则，综合题各小问一律 rubric_status: not_found。
+
+verification:
+  method: dual_domain
+  status: verified
+  checked_at: 2026-11-29
+  rule: 两个不同域名来源的同名试卷，题干、题号、选项、分值逐题一致即判定试卷真实；答案另行多源比对。
+  sources:
+    - domain: kimooc.com
+      title: 2023年高考真题 地理 (湖北卷)
+      url: https://kimooc.com/moni-show-8535.html
+      format: 网页文字版
+      used_for: 题干、题号、分值、答案、解析
+    - domain: gaokaozhitongche.com
+      title: 2023湖北高考（新高考Ⅰ卷）地理真题及参考答案
+      url: https://app.gaokaozhitongche.com/newsexam/h/QMmoGong
+      format: 网页文字版
+      used_for: 题干核对、答案
+    - domain: 21cnjy.com
+      title: 2023年湖北卷地理高考真题(原卷+解析卷)
+      url: https://zy.21cnjy.com/16234815
+      format: 网页文字版
+      used_for: 答案核对
+  question_text: 逐题一致（kimooc.com、gaokaozhitongche.com、21cnjy.com 三源的选择题 1—15 与非选择题 16—18 题干、题号、选项、分值相符）
+  answer_key: 1 D、2 B、3 C、4 B、5 A、6 D、7 A、8 A、9 C、10 C、11 D、12 B、13 C、14 B、15 C
+  discrepancies: |
+    第 14 题设问，gaokaozhitongche.com 作"内地气压夏季高于冬季"，kimooc.com 作"丙地气压夏季高于冬季"；结合第 13 题四站点（甲乙丙丁）语境与解析，应为"丙地"，本库采用 kimooc 文字。
+    第 1 题 D 选项 gaokaozhitongche.com 截断为"资源禀"、第 2 题 D 选项截断为"电子商"、第 7 题 D 选项截断为"地面车"，据 kimooc.com 补全为"资源禀赋""电子商务推广""地面车流多"。
+  rubric_note: |
+    已检索 kimooc.com、gaokaozhitongche.com、21cnjy.com、985ks.com，仅见参考答案与解析，未找到湖北省教育考试院官方评分细则原文，故 16—18 题各小问一律 rubric_status: not_found。
+
+sections:
+  - name: 选择题
+    note: 本题共 15 小题，每小题 3 分，共 45 分。在每小题给出的四个选项中，只有一项是符合题目要求的。
+    materials:
+      M1: |
+        "产村景"一体化融合是我国乡村振兴过程中形成的一种具有地域特色的发展模式。图示意该模式中"产、村、景"各要素之间的互动关系。完成下面小题。
+      M2: |
+        浙江嘉兴水果市场创办于 1992 年，21 世纪初随着上海部分水果批发市场的迁入，规模不断壮大，目前已成为长三角地区交易规模最大的果品集散中心。近年来，嘉兴积极拓展进口水果市场，打造世界水果交易中心。图示意嘉兴交通运输布局。完成下面小题。
+      M3: |
+        由大数据和智能算法加持的智慧交通"大脑"正助力重庆市交通管理部门打通城市交通"肠梗阻"。图示意重庆市城区局部街景。完成下面小题。
+      M4: |
+        藏色岗日位于羌塘高原（青藏高原主体）中北部。表示意 2006～2015 年藏色岗日不同朝向冰川数量和面积变化。完成下面小题。
+        表：冰川朝向（2006 年数量/面积 km²；2015 年数量/面积 km²）：西北 18/22.3、19/21.9；北 12/13.4、12/12.9；东北 13/89.3、13/87.9；东 12/64.5、13/63.6；东南 5/9.4、5/9.1；南 5/72.9、5/72.2；西南 6/8.0、6/8.2；西 11/22.0、11/21.8。
+      M5: |
+        图示意我国四个国家气象观测站测得的 2018～2022 年地面站点各月平均气压状况。完成下面小题。
+    questions:
+      - id: "1"
+        type: 单项选择题
+        score: 3
+        material_ref: M1
+        stem: 该模式发展的基础是（ ）
+        options: ["A. 人口规模", "B. 基础设施", "C. 生产水平", "D. 资源禀赋"]
+        answer: D
+        analysis: |
+          "产村景"一体化根植于特定地理环境，依托人地关系地域系统及农业农村资源禀赋，以农村一二三产业融合发展为核心，故发展基础是资源禀赋。故选 D。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "2"
+        type: 单项选择题
+        score: 3
+        material_ref: M1
+        stem: |
+          "产、村、景"各要素融合的主要途径是（ ）
+        options: ["A. 乡村旅游开发", "B. 生态环境建设", "C. 农副产品加工", "D. 电子商务推广"]
+        answer: B
+        analysis: |
+          在乡村振兴战略背景下，产业融合、绿色发展、田园综合体、特色小镇等受到关注，"产、村、景"各要素融合的主要途径是生态环境建设；电子商务推广只是宣传与销售手段。故选 B。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "3"
+        type: 单项选择题
+        score: 3
+        material_ref: M1
+        stem: 该模式的特色在于（ ）
+        options:
+          - "A. 推动城镇服务业逐渐向周边传统村落转移"
+          - "B. 促进传统村落人口的城镇化水平不断提升"
+          - "C. 体现农村生产、生活、生态空间高度融合"
+          - "D. 协调农村第一、第二、第三产业均衡发展"
+        answer: C
+        analysis: |
+          该模式核心在于乡村产业链、产业功能区域、生活功能区域及生态景观的空间集聚，达到生产、生活、生态空间融合，这是其特色；强调一二三产业融合而非均衡发展。故选 C。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "4"
+        type: 单项选择题
+        score: 3
+        material_ref: M2
+        stem: 21 世纪初上海部分水果批发市场迁入嘉兴的原因是（ ）①产业附加值低 ②运输成本较高 ③城市规划调整 ④市场竞争激烈
+        options: ["A. ①②", "B. ①③", "C. ②④", "D. ③④"]
+        answer: B
+        analysis: |
+          21 世纪初上海产业结构升级，保留高附加值产业，将附加值低的水果批发市场迁往周边，属城市规划调整，①③正确；沪嘉交通通达度高，运输成本变化小，②错误；市场竞争激烈非主要原因，④错误。故选 B。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "5"
+        type: 单项选择题
+        score: 3
+        material_ref: M2
+        stem: 嘉兴作为长三角地区交易规模最大的果品集散中心，其优势是（ ）①交通便利 ②市场广阔 ③资金雄厚 ④信息通达
+        options: ["A. ①②", "B. ①③", "C. ②④", "D. ③④"]
+        answer: A
+        analysis: |
+          嘉兴临近上海、苏州、杭州等地，市场广阔，②正确；位于交通线路交汇处，铁路、公路、航空、航运方式众多，交通便利，①正确；与上海相比资金、信息不具优势，③④错误。故选 A。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "6"
+        type: 单项选择题
+        score: 3
+        material_ref: M2
+        stem: 嘉兴打造世界水果交易中心应重点采取的措施是（ ）
+        options:
+          - "A. 大量引进外资，扩大产业规模"
+          - "B. 扩大种植面积，丰富水果种类"
+          - "C. 对接水果产地，降低市场价格"
+          - "D. 提升物流能级，注重品牌建设"
+        answer: D
+        analysis: |
+          水果对保鲜和运输要求高，打造世界水果交易中心应重点提升物流能级、保障新鲜度，并注重品牌建设扩大市场。故选 D。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "7"
+        type: 单项选择题
+        score: 3
+        material_ref: M3
+        stem: 重庆城区高空人行天桥多的主要原因是（ ）
+        options: ["A. 地势起伏大", "B. 高层建筑多", "C. 河网密度大", "D. 地面车流多"]
+        answer: A
+        analysis: |
+          重庆多山地地形，地势起伏大，交通线路修建难度大、落差大，高空人行天桥可完善行人交通、减少人车争道。高层建筑多并非重庆特有；河网密度大、地面车流多宜修建立交桥。故选 A。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "8"
+        type: 单项选择题
+        score: 3
+        material_ref: M3
+        stem: 支撑重庆智慧交通"大脑"运行的关键数据包括（ ）①交通基础设施布局、土地利用和人口分布数据 ②居民出行时空动态数据 ③不同路段的即时车流量和人流量 ④物流企业数量和规模
+        options: ["A. ①②③", "B. ①②④", "C. ①③④", "D. ②③④"]
+        answer: A
+        analysis: |
+          智慧交通"大脑"需要交通基础设施布局、土地利用与人口分布等静态数据，居民出行时空动态数据，以及各路段即时车流量、人流量数据，①②③正确；物流车辆占比小，④意义不大。故选 A。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "9"
+        type: 单项选择题
+        score: 3
+        material_ref: M3
+        stem: 为缓解重庆市交通堵点压力，下列应用智慧交通"大脑"可实时做到的是（ ）
+        options:
+          - "A. 分析高层建筑的数量和高度，预测交通出行人数"
+          - "B. 分析居民出行的习惯和频率，优化居民出行方式"
+          - "C. 分析过江通道的数量和交通量，给出车辆通行建议"
+          - "D. 分析多层立交桥的通行出错率，合理布置交通指示牌"
+        answer: C
+        analysis: |
+          利用智慧交通"大脑"可实时获得过江通道数量和交通量，给出车辆通行建议、规划线路，缓解拥堵，C 正确；其余选项或无关、或无法实时做到、或不能直接缓解堵点。故选 C。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "10"
+        type: 单项选择题
+        score: 3
+        material_ref: M4
+        stem: 据表中数据分析可知，在 2006～2015 年期间，该区（ ）
+        options:
+          - "A. 北朝向冰川面积退缩率较南朝向小，平均面积较大"
+          - "B. 南朝向冰川面积退缩率较北朝向小，平均面积较小"
+          - "C. 北朝向冰川面积退缩率较南朝向大，平均面积较小"
+          - "D. 南朝向冰川面积退缩率较北朝向大，平均面积较大"
+        answer: C
+        analysis: |
+          北朝向冰川面积由 13.4 降至 12.9 km²，退缩率约 3.7%；南朝向由 72.9 降至 72.2 km²，退缩率约 0.9%。北朝向退缩率更大、平均面积较小。故选 C。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "11"
+        type: 单项选择题
+        score: 3
+        material_ref: M4
+        stem: 与其他朝向相比，西南朝向冰川面积增加，原因可能是（ ）
+        options:
+          - "A. 受全球变暖影响较小"
+          - "B. 受人类活动影响较小"
+          - "C. 山地植被覆盖率较高"
+          - "D. 受西风影响降水较多"
+        answer: D
+        analysis: |
+          该地位于青藏高原，夏季受西南季风/西风影响，西南方向降水可能增多，使冰川面积增加；各朝向受全球变暖影响接近，人类活动与植被覆盖无直接关联。故选 D。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "12"
+        type: 单项选择题
+        score: 3
+        material_ref: M4
+        stem: 表中数据变化反映出，该区冰川整体上（ ）
+        options: ["A. 保持稳定不变", "B. 处于退缩状态", "C. 正向山麓延伸", "D. 处于扩张状态"]
+        answer: B
+        analysis: |
+          除西南朝向外，其他朝向冰川面积均缩小，冰川整体呈退缩态势，向海拔较高处退缩。故选 B。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "13"
+        type: 单项选择题
+        score: 3
+        material_ref: M5
+        stem: 甲、乙、丙、丁四个站点分别位于（ ）
+        options:
+          - "A. 海口、武汉、乌鲁木齐、拉萨"
+          - "B. 武汉、海口、拉萨、乌鲁木齐"
+          - "C. 乌鲁木齐、武汉、拉萨、海口"
+          - "D. 武汉、乌鲁木齐、海口、拉萨"
+        answer: C
+        analysis: |
+          丙气压值最低，对应海拔最高的拉萨；1 月甲气压大于乙，甲纬度高于乙；乌鲁木齐纬度最高、距蒙古—西伯利亚高压最近，气压最大，故甲为乌鲁木齐，乙为武汉，丁为海口。故选 C。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "14"
+        type: 单项选择题
+        score: 3
+        material_ref: M5
+        note: gaokaozhitongche.com 设问作"内地气压夏季高于冬季"，按 kimooc.com 及解析语境更正为"丙地"。
+        stem: 丙地气压夏季高于冬季的主要原因是（ ）①夏季热，气流辐合 ②夏季热，气流辐散 ③冬季冷，气流辐合 ④冬季冷，气流辐散
+        options: ["A. ①③", "B. ①④", "C. ②③", "D. ②④"]
+        answer: B
+        analysis: |
+          丙地为拉萨，海拔高、大气稀薄。夏季强太阳辐射加热地面进而向上加热大气，近地面表现为辐合风场，①正确；冬季近地面气温低，气流辐散，④正确。故选 B。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "15"
+        type: 单项选择题
+        score: 3
+        material_ref: M5
+        stem: 影响四地气压年变化差异的主要因素有（ ）①地理纬度 ②天气状况 ③海拔高度 ④海陆性质
+        options: ["A. ①②③", "B. ①②④", "C. ①③④", "D. ②③④"]
+        answer: C
+        analysis: |
+          乌鲁木齐纬度高、深居内陆、距冬季亚洲高压近，1 月气压大；拉萨海拔高，气压值最低；海口纬度低、临海，气压较小。故纬度、海拔、海陆性质是主要因素，天气影响较小。故选 C。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+  - name: 非选择题
+    note: 本题共 3 小题，共 55 分。16 题 18 分（6+6+6）、17 题 16 分（4+8+4）、18 题 21 分（12+6+3）。
+    questions:
+      - id: "16"
+        type: 综合题
+        score: 18
+        material: |
+          近些年，国家出台一系列措施，大力促进新能源汽车产业发展。2023 年 5 月 5 日，国务院召开常务会议，指出要进一步推动产业向高端化、智能化、绿色化转型，并支持新能源汽车下乡。A 公司是一家国内新能源汽车龙头企业，坚持"EV（纯电动）+ICV（智能网联）"路线；加大研发力度，开发高端产品；全面打通上下游资源，实现了自主可控的产业链布局；能耗持续降低，耗电量的 1/4 来自工厂太阳能屋顶。图示意新能源汽车工业产业链。
+        stem: 阅读图文材料，完成下列要求。
+        answer_note: 参考答案为网络整理版（非考试院原件）。
+        sub_questions:
+          - id: "16(1)"
+            type: 简答题
+            score: 6
+            stem: 说明 A 公司全面打通上下游资源的好处。
+            answer: |
+              直接对接企业用户，减少无价值的中间环节，实现供应链全链条信息实时流通，让资源精准匹配、供应链流程高效运转；采用自研模式，实现从零部件到整车的全产业链覆盖，降低对外部供应商依赖，提高生产效率和质量控制能力；通过规模化生产和技术创新降低单位产品成本、提高利润率；树立国内外消费者认可和信赖的品牌形象；拥有领先技术水平和自主知识产权，为产品提供高效、安全、智能化解决方案。
+            analysis: |
+              从减少中间环节、全产业链自主可控、降本增效、品牌与技术优势四方面说明。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索多源，仅见网络整理版参考答案，未见官方评分细则。
+            verified: false
+          - id: "16(2)"
+            type: 简答题
+            score: 6
+            stem: 简述 A 公司向高端化、智能化、绿色化转型的做法。
+            answer: |
+              加强技术创新和研发投入；推动产业升级和结构调整；加强人才培养和引进；提高企业管理水平和效率；加大投资力度，提高技术水平和产品质量，打造高端产品。积极响应国家"碳达峰、碳中和"目标，加快推进绿色低碳技术创新和应用，构建企业绿色制造体系，推动低碳产品、低碳制造、低碳产业发展，实现"传统制造"向"绿色制造"转变。推进智能化汽车产品研发制造，打造智能驾驶平台，打造汽车面向移动生活空间的智能座舱；推进智能网联技术研发应用。
+            analysis: |
+              分别对应高端化（技术、人才、管理、高端产品）、绿色化（低碳技术、绿色制造）、智能化（智能驾驶、智能座舱、智能网联）作答。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索多源，仅见网络整理版参考答案，未见官方评分细则。
+            verified: false
+          - id: "16(3)"
+            type: 简答题
+            score: 6
+            stem: 提出促进新能源汽车下乡的措施。
+            answer: |
+              建设公共充电设施与社区充电设施；加大充电网络建设运营支持力度；提升充电基础设施运维服务体验；鼓励企业针对农村地区消费者特点开发更多经济实用、适销对路的车型；鼓励有条件的地方对农村户籍居民给予消费券等支持；鼓励有条件地方加大对公交、道路客运、出租汽车、执法、环卫、物流配送等领域新能源汽车应用支持力度；鼓励新能源汽车企业下沉销售服务网络，引导加快建设联合营业网点、建立配套售后服务体系；鼓励高职院校面向农村地区培养新能源汽车维保技术人员；提升新能源汽车及电池质量安全水平，严格配套供电、集中充电场所安全条件，定期对存量充电桩进行隐患排查。
+            analysis: |
+              从充电设施、车型供给、消费补贴、公共领域应用、销售服务网络、人才培养、安全监管等方面提出措施。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索多源，仅见网络整理版参考答案，未见官方评分细则。
+            verified: false
+
+      - id: "17"
+        type: 综合题
+        score: 16
+        material: |
+          西班牙加泰罗尼亚地区森林茂密，但多为结构相似的低龄次生林。该地区林冠层主要由松树组成，光线可穿透到地面，促进了林下植物生长，这些植物富含油脂，野火风险很高。研究人员在该地区开展了一项火灾应对试验项目，图左示意试验区位置，图右示意项目技术方案。
+        stem: 阅读图文材料，完成下列要求。
+        answer_note: 参考答案为网络整理版（非考试院原件）。
+        sub_questions:
+          - id: "17(1)"
+            type: 简答题
+            score: 4
+            stem: 说明该地野火高发的原因。
+            answer: |
+              夏季受副热带高压控制，高温干燥；森林茂密，枯落物积累多；植物富含油脂，易燃。
+            analysis: |
+              从气候（地中海气候夏季高温干燥）、可燃物（森林茂密、枯落物多）、植物特性（富含油脂易燃）三方面说明。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索多源，仅见网络整理版参考答案，未见官方评分细则。
+            verified: false
+          - id: "17(2)"
+            type: 简答题
+            score: 8
+            stem: 据图描述该项目技术方案，并分析这些策略对林下自然环境的影响。
+            answer: |
+              方案：冬季采用机械有选择性采伐部分林木，春季用机械移除地表枯枝落叶等可燃物，放牧通过牲畜食草，减少地表枯落物的数量。影响：减少地表枯落物数量，降低野火发生频率；利于减轻干扰，维持生态系统的稳定性；林下光照增加，利于幼苗萌发与群落更新；不利于枯落物归还，土壤有机质含量降低。
+            analysis: |
+              先按季节描述"冬季疏伐—春季移除枯落物—放牧"的技术方案，再从火灾频率、生态稳定、光照与更新、土壤有机质四方面分析影响。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索多源，仅见网络整理版参考答案，未见官方评分细则。
+            verified: false
+          - id: "17(3)"
+            type: 简答题
+            score: 4
+            stem: 列举该方案的推广条件。
+            answer: |
+              林下光照要充足；落叶具有季节性，相对集中；干湿季分明，湿季降水充足；森林群落结构复杂；资金充裕。
+            analysis: |
+              从光照、落叶季节性、降水季节分配、群落结构、资金五方面列举推广条件。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索多源，仅见网络整理版参考答案，未见官方评分细则。
+            verified: false
+
+      - id: "18"
+        type: 综合题
+        score: 21
+        material: |
+          四川绵（竹）茂（县）公路属于汶川地震灾后恢复重建项目，于 2009 年 9 月 9 日正式动工，2022 年 12 月 27 日建成通车。公路起于绵竹市汉旺镇，沿绵远河上行，与茂北公路相接，全长 56 公里。沿线穿越龙门山 4 条断裂带，岩石破碎，暴雨多发，地质灾害频繁，河道演变剧烈，水文条件复杂，给项目选线、设计和施工建设带来严重影响。图左示意绵茂公路位置，图右示意绵茂公路局部景观。
+        stem: 阅读图文材料，完成下列要求。
+        answer_note: 参考答案为网络整理版（非考试院原件）。
+        sub_questions:
+          - id: "18(1)"
+            type: 简答题
+            score: 12
+            stem: 分析震后绵茂公路沿线河床发生的变化及形成原因。
+            answer: |
+              变化：河床下切，坡度更陡，危岩峭壁增加；多堰塞湖，宽窄交替。原因：地震导致山体岩石破碎，抗蚀能力减弱，流水侵蚀增强；诱发滑坡、泥石流堵河，形成堰塞湖，局部水位上升，河面展宽，宽窄交替。
+            analysis: |
+              先描述河床下切、坡陡、危岩、堰塞湖与宽窄交替等变化，再从岩石破碎、流水侵蚀增强、滑坡泥石流堵河等方面分析原因。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索多源，仅见网络整理版参考答案，未见官方评分细则。
+            verified: false
+          - id: "18(2)"
+            type: 简答题
+            score: 6
+            stem: 绵茂公路不可避免地要穿越大熊猫国家公园，工程该如何协调建设与保护的关系？请谈谈你的看法。
+            answer: |
+              协同多部门，建立有序的管理机制，统筹交通建设与生态保护的关系。规划路径时尽量以桥梁、隧道代路，减少对大熊猫栖息地的分割；施工期间减少破坏林地、渣土堆放，控制施工时间和范围；运行时加强巡护，控制车速，在大熊猫活动期间可以局部封路。
+            analysis: |
+              从管理机制、规划设计（桥隧代路）、施工控制、运营巡护四方面谈协调建设与保护。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 开放性试题，无官方评分细则原文；所录为网络整理版参考答案。
+            verified: false
+          - id: "18(3)"
+            type: 简答题
+            score: 3
+            stem: 该工程攻克了一系列世界级难题，创造了又一个中国奇迹，被新华社评为 2021 年度"大国工程"。假设你是评委，请你给出推荐理由。
+            answer: |
+              攻克了若干设计、工程与运维技术难题；实现了交通建设与生态保护的统筹；为生态脆弱地区基础设施建设与经济发展提供中国经验；通过保护"国宝"熊猫，展示了负责任的大国形象，体现中国智慧、中国力量。
+            analysis: |
+              开放性试题，从技术难题攻克、建设与生态统筹、中国经验、大国形象四方面给出推荐理由。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 开放性试题，无官方评分细则原文；所录为网络整理版参考答案。
+            verified: false

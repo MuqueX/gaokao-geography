@@ -1,0 +1,468 @@
+meta:
+  year: 2026
+  paper: 河南卷
+  region: 河南
+  province: [河南]
+  subject: 地理
+  exam_type: 新高考
+  total_score: 100
+  source:
+    name: 高考直通车（img.gaokaozhitongche.com）
+    url: https://img.gaokaozhitongche.com/resource/pdf/paper/202608/20260825012537_W258DE.pdf
+    accessed: 2026-11-29
+  completeness: full
+  notes: |
+    河南 2026 年新高考地理单科卷（河南省普通高中学业水平选择性考试）。选择题 16 小题×3 分＝48 分，非选择题 3 小题＝52 分（17 题 16 分、18 题 16 分、19 题 20 分），满分 100 分，考试时间 75 分钟。
+    题干、题号、选项与分值以 gaokaozhitongche.com 原卷图片版（8 页）为主，已与 51jiaoxi.com 网页文字版逐题核对一致；book118.com 页面预览提供第 1 题的文字佐证。
+    选择题答案三源一致（gaokaozhitongche.com 标注“官方答案”、51jiaoxi.com、微信“答案参考”）。综合题答案存在来源分歧，详见 verification.discrepancies，本库采用三个来源一致的答案版本。
+    参考答案为网络整理版，非河南省教育考试院官方发布版本；未见官方评分细则，综合题各小问一律标 not_found。
+    原始 PDF、提取文本与页面图见 papers/2026/河南卷/。
+
+verification:
+  method: dual_domain
+  status: verified
+  checked_at: 2026-11-29
+  rule: 两个不同注册域名来源的同名试卷，题干、题号、选项与分值逐题一致，即判定试卷真实；答案另行多源比对，冲突如实记录。
+  sources:
+    - domain: gaokaozhitongche.com
+      title: 2026 年河南省普通高中学业水平选择性考试（地理）
+      url: https://img.gaokaozhitongche.com/resource/pdf/paper/202608/20260825012537_W258DE.pdf
+      format: PDF 图片版（8 页：原卷 6 页 + 答案 2 页）
+      used_for: 题干、题号、选项、分值；选择题官方答案
+    - domain: 51jiaoxi.com
+      title: 2026年高考真题——地理（河南卷）试卷（Word版附答案）
+      url: https://m.51jiaoxi.com/doc-18531085.html
+      format: 网页文字版（含答案）
+      used_for: 题干、题号、选项；综合题答案
+    - domain: book118.com
+      title: 2026年河南省高考地理真题卷（含答案与解析）.pdf
+      url: https://max.book118.com/html/2026/0629/6050000030012153.shtm
+      format: 网页预览（文字版）
+      used_for: 题干旁证（第 1 题及卷首信息）
+    - domain: mp.weixin.qq.com
+      title: 高考试卷 || 2026年高考【河南地理】试题及答案参考
+      url: http://mp.weixin.qq.com/s?__biz=MjM5NTYyODkyMg==&mid=2650484637&idx=4&sn=90db745b0f55cb4d785987ebcef06f7f
+      format: 微信公众号全文（经 WebSearch 读取全文）
+      used_for: 题干与答案旁证
+    - domain: sjds.net
+      title: 2026年高考河南卷地理高考真题
+      url: https://sjds.net/771253.html
+      format: 网页文字版（答案）
+      used_for: 综合题答案旁证
+  question_text: |
+    已核对 gaokaozhitongche.com 原卷图片版与 51jiaoxi.com 文字版：16 道选择题的题号、题干、四个选项、分值全部一致；
+    17、18、19 题材料、小问设置及各小问分值（4/6/6、4/6/6、4/6/6/4）一致，卷面结构（48+52=100 分）一致。
+  answer_key: 1 B、2 A、3 C、4 A、5 D、6 B、7 D、8 D、9 C、10 B、11 A、12 C、13 A、14 B、15 D、16 C
+  discrepancies: |
+    选择题答案在 gaokaozhitongche.com、51jiaoxi.com、微信“答案参考”三个来源中完全一致。
+    综合题答案存在来源分歧：gaokaozhitongche.com PDF 第 8 页所载 17/18/19 题答案与 51jiaoxi.com、微信、sjds.net 三个来源不一致。
+    经比对，gaokaozhitongche.com 版 17 题的第(2)(3)项内容分别对应他源第(1)(2)问（“产业转型升级特征”“布局研发中心原因”），疑似答案错位；
+    其 19(1) 答案含“生长期延长”等与“冻土台地”设问不吻合的内容。故判定该页为错误版本，未采用。
+    本库综合题答案采用 51jiaoxi.com、微信、sjds.net 三个来源一致的文本；各题 answer_note 已注明此分歧。
+  rubric_note: |
+    已检索 gaokaozhitongche.com、51jiaoxi.com、book118.com、微信、sjds.net 等公开来源，未见河南省教育考试院发布的 2026 河南卷地理官方评分细则原文。
+    网络资料中的“答案要点”未逐点标注分值，按规范不得作为评分细则。因此 17、18、19 题各小问一律标 rubric_status: not_found，rubric: null。
+
+sections:
+  - name: 选择题
+    note: 本题共 16 小题，每小题 3 分，共 48 分。在每小题给出的四个选项中，只有一项是符合题目要求的。
+    materials:
+      M1: |
+        秦巴山区腹地，汉江沿岸，襄渝铁路依山傍水蜿蜒穿行。蜀河站（位置如图）是襄渝铁路陕西段的四等小站，站里只有一名客运员，每天有两趟普通列车停靠，却是陕西和湖北两省交界处多个乡镇居民出行的重要选择。据此完成下面小题。
+      M2: |
+        委内瑞拉是世界上石油储量最丰富的国家，曾是重要的移民迁入国。2015 年以来，受国际油价暴跌等影响，该国出现了大规模的人口外流现象。截至 2023 年末，超过 700 万人离开该国，占国内总人口近四分之一。如图示意 2015 年和 2020 年委内瑞拉不同年龄分性别的迁出率。据此完成下面小题。
+      M3: |
+        双湖县位于青藏高原腹地，是我国海拔最高的县，作为羌塘国家级自然保护区的重要组成部分，也是藏羚羊、藏野驴等野生动物的重要栖息地。2005 年，为促使传统畜牧业向现代畜牧业转变，当地进行大规模草场围栏和交通建设，但加剧了人与野生动物的冲突。2018 年以来，当地实施围栏拆除等系列措施，藏羚羊种群数量逐年增长。如图示意双湖县居民点分布和藏羚羊迁徙路线。据此完成下面小题。
+      M4: |
+        波士顿市地处美国东部沿海，风能资源开发潜力大。研究显示，城市热岛效应对波士顿市风能产生显著影响，城区和郊区风能变化呈现相反的特征。如图示意城市热岛效应引起的 200m 高度风能密度变化量随距市中心距离的变化。据此完成下面小题。
+      M5: |
+        冰川退缩后，曾被冰川覆盖的区域暴露出来并开始发育土壤。某冰川退缩区土壤中累积的重金属汞主要来自大气沉降。甲、乙、丙三地位于该退缩区，海拔分别为 2774m、2583m、2519m。如图示意甲、乙、丙三地土壤剖面不同深度汞浓度。据此完成下面小题。
+      M6: |
+        为探究某盆地的地貌演化过程，科考队开展了野外地质考察。科考队在盆地南部发现了厚约 300m 的沉积地层，观察到：该地层以砾岩为主，层理构造不明显（如图）。分析后，科考队认为该地层为白垩纪古洪积扇沉积，砾岩中的砾石可能来自盆地中央隆起带。据此完成下面小题。
+    questions:
+      - id: "1"
+        type: 单项选择题
+        score: 3
+        material_ref: M1
+        stem: 该段襄渝铁路依山傍水布局的主要目的是（  ）
+        options: ["A. 联系更多乡镇", "B. 降低修建难度", "C. 提高通行速度", "D. 减少耕地占用"]
+        answer: B
+        figures:
+          - id: "图1"
+            image: papers/2026/河南卷/pages/page-01.png
+            note: 蜀河站位置及襄渝铁路沿线地形图，见该页
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "2"
+        type: 单项选择题
+        score: 3
+        material_ref: M1
+        stem: 蜀河站周边居民选择铁路出行的主要原因是（  ）①票价亲民②开行准时③车次灵活④低碳环保
+        options: ["A. ①②", "B. ①③", "C. ②④", "D. ③④"]
+        answer: A
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "3"
+        type: 单项选择题
+        score: 3
+        material_ref: M1
+        stem: 蜀河站“坚守”深山，服务周边乡镇，体现了交通发展的（  ）
+        options: ["A. 经济性原则", "B. 时效性原则", "C. 公平性原则", "D. 网络化原则"]
+        answer: C
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "4"
+        type: 单项选择题
+        score: 3
+        material_ref: M2
+        stem: 与 2015 年相比，2020 年该国（  ）
+        options: ["A. 人口出生率下降", "B. 人口密度增大", "C. 男性迁出率降低", "D. 迁出人口减少"]
+        answer: A
+        figures:
+          - id: "图2"
+            image: papers/2026/河南卷/pages/page-01.png
+            note: 2015 年与 2020 年委内瑞拉不同年龄分性别迁出率图，见该页
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "5"
+        type: 单项选择题
+        score: 3
+        material_ref: M2
+        stem: 受人口外流影响，该国（  ）
+        options: ["A. 石化工业就业增长", "B. 住房供应紧张", "C. 经济发展活力增强", "D. 养老负担加重"]
+        answer: D
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "6"
+        type: 单项选择题
+        score: 3
+        material_ref: M3
+        stem: 自然保护区分为核心区、缓冲区和实验区三个功能区。Ⅰ、Ⅱ、Ⅲ分别表示（  ）
+        options:
+          - "A. 缓冲区、实验区、核心区"
+          - "B. 缓冲区、核心区、实验区"
+          - "C. 核心区、实验区、缓冲区"
+          - "D. 核心区、缓冲区、实验区"
+        answer: B
+        figures:
+          - id: "图3"
+            image: papers/2026/河南卷/pages/page-02.png
+            note: 双湖县居民点分布和藏羚羊迁徙路线图，见该页
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "7"
+        type: 单项选择题
+        score: 3
+        material_ref: M3
+        stem: 随着草场围栏建设，藏羚羊（  ）①活动范围扩大②迁徙路线受阻③食物来源增加④栖息地破碎化
+        options: ["A. ①③", "B. ①④", "C. ②③", "D. ②④"]
+        answer: D
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "8"
+        type: 单项选择题
+        score: 3
+        material_ref: M3
+        stem: 为实现人与自然和谐共生，除拆除围栏外，其他可行措施有（  ）①减少藏羚羊天敌的数量②在北部建设人工草场③持续实施退牧还草工程④推动居民点适度集中
+        options: ["A. ①②", "B. ①④", "C. ②③", "D. ③④"]
+        answer: D
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "9"
+        type: 单项选择题
+        score: 3
+        material_ref: M4
+        stem: 波士顿城区风能变化的主要原因是城区（  ）
+        options: ["A. 水平气流增强", "B. 上升气流减弱", "C. 水平气流减弱", "D. 下沉气流增强"]
+        answer: C
+        figures:
+          - id: "图4"
+            image: papers/2026/河南卷/pages/page-03.png
+            note: 城市热岛效应引起的 200m 高度风能密度变化量随距市中心距离变化图，见该页
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "10"
+        type: 单项选择题
+        score: 3
+        material_ref: M4
+        stem: 波士顿郊区 100m 高度风能变化小于 200m 高度。导致该现象的关键因素是（  ）
+        options: ["A. 云量差异", "B. 地面摩擦力", "C. 城郊温差", "D. 地转偏向力"]
+        answer: B
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "11"
+        type: 单项选择题
+        score: 3
+        material_ref: M4
+        stem: 受城市热岛效应影响，波士顿城区（  ）
+        options:
+          - "A. 东侧海风增强、陆风减弱"
+          - "B. 东侧海风减弱、陆风增强"
+          - "C. 西侧海风增强、陆风增强"
+          - "D. 西侧海风减弱、陆风减弱"
+        answer: A
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "12"
+        type: 单项选择题
+        score: 3
+        material_ref: M5
+        stem: 甲地土壤汞浓度较低的主要原因是（  ）
+        options: ["A. 大气中汞浓度低", "B. 淋溶作用较弱", "C. 土壤发育时间短", "D. 土壤质地黏重"]
+        answer: C
+        figures:
+          - id: "图5"
+            image: papers/2026/河南卷/pages/page-03.png
+            note: 甲、乙、丙三地土壤剖面不同深度汞浓度图，见该页
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "13"
+        type: 单项选择题
+        score: 3
+        material_ref: M5
+        stem: 图中最能说明汞主要来自大气沉降的是（  ）
+        options:
+          - "A. 0～5cm 汞浓度三地差异大"
+          - "B. 5～10cm 汞浓度甲地最低"
+          - "C. 40cm 汞浓度三地差异小"
+          - "D. 40cm 汞浓度丙地最高"
+        answer: A
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "14"
+        type: 单项选择题
+        score: 3
+        material_ref: M6
+        stem: 该地层层理构造不明显的主要原因是碎屑物质（  ）
+        options: ["A. 来源丰富", "B. 沉积速率快", "C. 结构松散", "D. 搬运距离长"]
+        answer: B
+        figures:
+          - id: "图6"
+            image: papers/2026/河南卷/pages/page-04.png
+            note: 白垩纪古洪积扇沉积砾岩照片，见该页
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "15"
+        type: 单项选择题
+        score: 3
+        material_ref: M6
+        stem: 下列特征可用于判断该地层为洪积扇沉积的是（  ）
+        options: ["A. 砾岩风化严重", "B. 砾岩固结程度高", "C. 砾石磨圆度好", "D. 砾石粒径不均一"]
+        answer: D
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "16"
+        type: 单项选择题
+        score: 3
+        material_ref: M6
+        stem: 为进一步确定砾石来源，科考队还应开展的野外工作是（  ）
+        options:
+          - "A. 采集观察点附近河流上游的砾石"
+          - "B. 采集观察点附近河流下游的砾石"
+          - "C. 采集盆地中央隆起带出露的基岩"
+          - "D. 采集盆地中央隆起带的松散沉积物"
+        answer: C
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+  - name: 非选择题
+    note: 本题共 3 小题，共 52 分。第 17 题 16 分，第 18 题 16 分，第 19 题 20 分。
+    questions:
+      - id: "17"
+        type: 综合题
+        score: 16
+        material: |
+          闵行经济技术开发区位于上海市西南部，是 1986 年批准设立的首批国家级开发区，总面积仅 3.5km²。在发展过程中，开发区建立企业用地效益评估制度，通过回购低效用地并实施精准招商，不断打造高端产业引领高地。如图示意闵行经济技术开发区产业转型升级过程。
+        stem: 阅读图文材料，完成下列要求。
+        figures:
+          - id: "图7"
+            image: papers/2026/河南卷/pages/page-04.png
+            note: 闵行经济技术开发区产业转型升级过程示意图，见该页
+        answer_note: 综合题答案存在来源分歧，本库采用 51jiaoxi.com、微信、sjds.net 三个来源一致的答案；gaokaozhitongche.com 版疑似答案错位，详见 verification.discrepancies。
+        sub_questions:
+          - id: "17(1)"
+            type: 简答题
+            score: 4
+            stem: 归纳闵行经济技术开发区产业转型升级的特征。
+            answer: |
+              产业由劳动密集型向技术导向型升级，研发实力提升；产业结构由以轻工业为主向轻、重工业并举，再到高端制造业发展；主导产业中生物医药逐渐明确，产业特色增强。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索多个公开来源，未见官方评分细则原文，不以解析要点冒充细则。
+            verified: true
+          - id: "17(2)"
+            type: 简答题
+            score: 6
+            stem: 分析 2010 年后闵行经济技术开发区积极布局研发中心的原因。
+            answer: |
+              上海打造全球科创中心，产业高端化转型对提升技术水平需求迫切；促进产学研结合，加快研发成果转化；延长产业链，聚焦高附加值环节；人才、交通、协作等基础条件良好。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索多个公开来源，未见官方评分细则原文，不以解析要点冒充细则。
+            verified: true
+          - id: "17(3)"
+            type: 简答题
+            score: 6
+            stem: 说明闵行经济技术开发区回购低效用地并精准招商的目的。
+            answer: |
+              盘活存量空间，提高土地利用效率；清理传统企业，为新兴产业腾出空间，优化产业结构；精准引进配套产业，完善产业链协同，促进产业集群合作。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索多个公开来源，未见官方评分细则原文，不以解析要点冒充细则。
+            verified: true
+
+      - id: "18"
+        type: 综合题
+        score: 16
+        material: |
+          漳河是流经河南省北部的重要河流，发源于太行山区，含沙量大。战国时期，如图所示的古漳河沿岸土地贫瘠，土壤盐碱化严重，“恶田”广布。西门豹在漳河出山口处修建引漳十二渠，开创了我国多渠首大型引水工程的先河，引漳水灌溉使“恶田”逐渐成为“膏腴之地”。新中国成立后，河南省建成漳南灌区灌溉工程。近年来，河南省应用信息化手段，对该灌溉工程的水位、流量、水质等进行自动化实时监测，积极推进数字孪生灌区建设。
+        stem: 阅读图文材料，完成下列要求。
+        figures:
+          - id: "图8"
+            image: papers/2026/河南卷/pages/page-05.png
+            note: 战国时期漳河及引漳十二渠示意图，见该页
+        answer_note: 综合题答案存在来源分歧，本库采用 51jiaoxi.com、微信、sjds.net 三个来源一致的答案；详见 verification.discrepancies。
+        sub_questions:
+          - id: "18(1)"
+            type: 简答题
+            score: 4
+            stem: 说明西门豹在漳河出山口处建渠并采用多渠首引水的原因。
+            answer: |
+              出山口处建渠原因：地势较高且平坦开阔，便于大规模自流引水，水源充足。
+              多渠首引水原因：适应地势落差，分散水流能量，扩大灌区面积，满足泄洪需求，分散泥沙输送路径。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索多个公开来源，未见官方评分细则原文，不以解析要点冒充细则。
+            verified: true
+          - id: "18(2)"
+            type: 简答题
+            score: 6
+            stem: 分析引漳十二渠建成后，“恶田”能够成为“膏腴之地”的原因。
+            answer: |
+              保障灌溉用水，改善墒情；雨季排涝，减轻洪水威胁；带来肥沃泥沙，提高土壤肥力；淋洗表土盐分，抑制盐碱化。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索多个公开来源，未见官方评分细则原文，不以解析要点冒充细则。
+            verified: true
+          - id: "18(3)"
+            type: 简答题
+            score: 6
+            stem: 简述数字孪生灌区建设对漳南灌区水资源利用与管理的意义。
+            answer: |
+              加强水文要素监测，提供数据支持；协调水量分配，统筹上下游用水；调整水沙下泄和清淤，延长灌渠寿命；精准调控闸门，防汛抗旱。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索多个公开来源，未见官方评分细则原文，不以解析要点冒充细则。
+            verified: true
+
+      - id: "19"
+        type: 综合题
+        score: 20
+        material: |
+          位于 60°N～65°N 的某低平原区多年冻土广布，地表广泛分布独特的森林台地—沼泽景观：多年冻土台地上生长着森林，台地间散布着生长泥炭藓的沼泽。近几十年来，受气候变暖影响，该地区多年冻土出现了不同程度的融化，地表景观正在经历森林台地转变为沼泽，后重新形成森林的变化过程（如图所示），部分区域森林恢复显著。
+        stem: 阅读图文材料，完成下列要求。
+        figures:
+          - id: "图9"
+            image: papers/2026/河南卷/pages/page-06.png
+            note: 森林台地—沼泽—森林恢复演化过程示意图，见该页
+        answer_note: 综合题答案存在来源分歧，本库采用 51jiaoxi.com、微信、sjds.net 三个来源一致的答案；gaokaozhitongche.com 版要点不同，详见 verification.discrepancies。
+        sub_questions:
+          - id: "19(1)"
+            type: 简答题
+            score: 4
+            stem: 说明气候变暖对多年冻土台地的影响。
+            answer: |
+              冻土消融，不饱和土壤减少，饱和土壤增加；连续平坦的多年冻土台地趋于破碎，出现低洼沼泽；多年冻土层变薄，融化层、土壤层变厚。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索多个公开来源，未见官方评分细则原文，不以解析要点冒充细则。
+            verified: true
+          - id: "19(2)"
+            type: 简答题
+            score: 6
+            stem: 分析水分条件在森林消失和恢复过程中的作用。
+            answer: |
+              短期，冻土消融，土壤饱和渍水，沼泽化，影响根系生长，森林退化。长期，随着蒸发加剧、沼泽连通排水，水量收支逐渐平衡，且泥炭藓丘堆高，土壤透气性改善，满足乔木生长需要，森林逐渐恢复。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索多个公开来源，未见官方评分细则原文，不以解析要点冒充细则。
+            verified: true
+          - id: "19(3)"
+            type: 简答题
+            score: 6
+            stem: 说明该地区的南部、中部和北部，哪一区域最早出现森林显著恢复现象。
+            answer: |
+              南部率先恢复。
+              理由：纬度相对较低，热量条件最好；蒸发相对旺盛，沼泽率先排干；演替开始最早，已度过沼泽阶段。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索多个公开来源，未见官方评分细则原文，不以解析要点冒充细则。
+            verified: true
+          - id: "19(4)"
+            type: 简答题
+            score: 4
+            stem: 指出目前该地区森林覆盖率随纬度的变化特征。
+            answer: |
+              由南向北树木密度先减后增。
+              理由：南部最早进入森林重建期，森林恢复显著；中部正处于冻土大规模融化阶段，森林向沼泽退化；北部温度较低，多年冻土台地退化较慢，森林台地保存较好。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索多个公开来源，未见官方评分细则原文，不以解析要点冒充细则。
+            verified: true

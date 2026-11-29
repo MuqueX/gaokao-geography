@@ -1,0 +1,99 @@
+https://app.gaokaozhitongche.com/newsexam/pc/aD30G68M
+访问日期：2026-11-29
+
+2025年安徽省普通高中学业水平选择性考试
+地理参考答案
+一、选择题：本题共16小题，每小题3分，共48分。
+1. B2. D3. A4. C5. A6. B7. D8. D9. B10. B11. C12. C13. A14. C15. D16. D
+二、非选择题：本题共3小题，共52分。
+评分说明：
+①非选择题部分，若考生答案与本答案不完全相同，但言之有理，可酌情给分，但不得超过该题所分配的分数。
+②考生答案中，中国地名出现错别字一般不给分；外国地名应以地图出版社出版的世界地图集为依据评分，若出现同音字可酌情给分。
+17. （18分）
+(1) （6分）多条铁路交汇，对外联系便利；位于中部地区，距离东部沿海地区较近，便于承接产业转移；南临广东省，便于与深圳高校开展技术合作；临近省会长沙，能获得技术、人才、市场支持。
+(2) （6分）策略：加强锰矿、锂云母等战略性资源的保护性开采。
+理由：锰矿、锂云母为新能源汽车电池生产必备原料，属于上游产业。
+策略：培育本地人才，开展技术研究。
+理由：便于将异地联合实验室的成果孵化，实现产学研结合。
+策略：扩大生产规模，提高整车生产能力。
+理由：整车生产关联性强，带动面广。
+(3) （6分）积极研发锰矿、锂云母的保护性开采技术，提高原材料利用率；拓展新材料，部分实现对不可再生资源的替代；积极引进东部沿海地区的人才与技术，引进消化吸收再创新；加大人工智能、互联网等技术投入，降本增效；研发新产品，开拓高端市场，增强市场竞争力；加强废旧整车和电池回收再利用体系研发，实现绿色发展。
+18. （16分）
+(1) （4分）
+（注意曲线起点在4-6时之间，终点在18-20时之间，峰值在12时附近。）
+(2) （6分）长三角地区经济发达，传统能源供应不足，能源需求量大；沿海滩涂广阔，用地空间充足；光伏发电具有低碳环保的优势，但受天气条件影响大，发电量不稳定；临近黄海，便于海水电解制氢，而临近发电站能降低成本；储能电站能够调节光伏发电，提高能源利用率，保护光伏发电设备。
+(3) （6分）该项目的年发电量；该项目配套年制氢量；传统能源相同发电量造成的碳排放量；氢能替代的传统能源造成的碳排放量；该项目建设与运营过程中自身产生的碳排放量。
+19. （18分）
+(1) （6分）亚欧大陆中高纬气温低，冷高压强度大；南海一带气温较高，气压较低；南北方向气压差大，水平气压梯度力大，风速快；冷涌流经路径以海域为主，摩擦力小；低纬度东北信风叠加冷涌，风速加强。
+(2) （6分）温度上升，湿度增大。
+原因：冬季海洋温度高于陆地，表层海温高于南下冷空气的气温，海气温差为正值。海洋通过蒸发吸收热量，水汽进入空气中冷凝，给冷空气加热，并补充水汽；海洋通过放出长波辐射加热冷空气；海洋通过感热输送，直接将热量传导给冷空气底部。
+(3) （6分）冷涌源源不断从海上携带充沛的水汽登陆；与陆地上的气团相遇，辐合抬升；且遇到马来半岛的山脉阻挡，迎风坡抬升多地形雨；水汽凝结释放潜热，降低气压，吸引气流上升，强化降雨。
+展开▼
+资源详情
+参考答案
+地理
+相关推荐
+2024安徽天域全国名校协作体高三3月联考地理试题及参考答案
+最新相关
+2022百师联盟高三开学摸底联考（全国卷）地理试题及参考答案
+最新相关
+2027广东上进联考高三11月供题训练
+热门相关
+2027广东衡水高三11月联考
+热门相关
+2021安徽全省名校实验班大联考地理试题及参考答案
+相似考试
+APP
+微信扫一扫
+高考直通车
+小程序
+微信扫一扫
+夏考志愿
+小程序
+微信扫一扫
+春考志愿
+小程序
+友情链接
+高考直通车App
+高校录取难度排行榜
+粤ICP备13030184号-4
+粤ICP证：粤B2-20190183
+粤公网安备44010602011988号
+举报邮箱：hello@gaokaozhitongche.com
+                 商务电话：020-85647163
+© 2013-2026 高考直通车 All Rights Reserved.
+// 正文图片延迟加载，提升首屏性能
+        (function () {
+            var imgs = document.querySelectorAll('.ne-content img');
+            for (var i = 0; i < imgs.length; i++) {
+                imgs[i].setAttribute('loading', 'lazy');
+                imgs[i].setAttribute('decoding', 'async');
+            }
+        })();
+// GEO 资源简介展开/收起：本页 jQuery 为 defer 加载，故用原生 JS 事件委托。
+        // 与 H5 共用 summary-wrap / summary-content / summary-toggle，展开态只切 is-expanded，
+        // 文本始终完整留在 DOM 中，纯 CSS 裁切、不加省略号，便于 AI 爬虫读取。
+        (function () {
+            document.addEventListener('click', function (e) {
+                var toggle = e.target.closest ? e.target.closest('.summary-toggle') : null;
+                if (!toggle) { return; }
+                var wrap = toggle.closest('.summary-wrap');
+                var content = wrap ? wrap.querySelector('.summary-content') : null;
+                if (!content) { return; }
+                var expanded = content.classList.toggle('is-expanded');
+                toggle.textContent = expanded ? '收起▲' : '展开▼';
+            });
+        })();
+(function () {
+            var gotop = document.getElementById('gotop');
+            if (!gotop) return;
+            gotop.style.display = 'none';
+            var toggle = function () {
+                gotop.style.display = (window.pageYOffset > 100) ? 'block' : 'none';
+            };
+            window.addEventListener('scroll', toggle, { passive: true });
+            toggle();
+            gotop.addEventListener('click', function () {
+                window.scrollTo({ top: 0, behavior: 'smooth' });
+            });
+        })();
