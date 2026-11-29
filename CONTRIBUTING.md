@@ -49,25 +49,34 @@ cd gaokao-geography
 python3 -m pip install pyyaml
 
 # 2. 新建分支
-git checkout -b data/2024-全国甲卷
+git checkout -b data/2024-浙江卷6月
 
-# 3. 复制模板并填写
+# 3. 先看看还缺哪些卷（按优先级排序）
+python3 scripts/coverage.py --missing | sort -k4,4 | head
+
+# 4. 归档证据：每份试卷至少两个不同域名
+python3 scripts/fetch_source.py 2024 "浙江卷（6月）" <URL1> \
+    --title "页面标题" --domain gaokzx.com --used-for 题干
+python3 scripts/fetch_source.py 2024 "浙江卷（6月）" <URL2> \
+    --title "页面标题" --domain zizzs.com --used-for 答案
+
+# 5. 复制模板并填写
 mkdir -p data/2024
-cp templates/paper.yaml data/2024/全国甲卷.yaml
+cp templates/paper.yaml "data/2024/浙江卷（6月）.yaml"
 
-# 4. 本地校验（必须 0 错误）
+# 6. 本地校验（必须 0 错误）
 python3 scripts/validate.py
 
-# 5. 更新索引
+# 7. 更新索引与覆盖率
 python3 scripts/build_index.py
+python3 scripts/coverage.py
 
-# 6. 归档原始来源（放在 papers/<年份>/<卷别>/ 下）
-#    并补写该目录的 README.md，记录域名、标题、URL、比对结论
+# 8. 补写 papers/<年份>/<卷别>/README.md（来源表、比对结论、版权说明）
 
-# 7. 提交
-git add data/2024/全国甲卷.yaml papers/2024/全国甲卷 INDEX.md
-git commit -m "data(2024): 新增全国甲卷地理（双源验证，题目+答案，评分细则缺失）"
-git push origin data/2024-全国甲卷
+# 9. 提交
+git add data/2024 "papers/2024/浙江卷（6月）" INDEX.md docs/COVERAGE.md
+git commit -m "data(2024): 新增浙江卷（6月）地理（双源验证，含采分点）"
+git push origin data/2024-浙江卷6月
 ```
 
 然后在 GitHub 发起 Pull Request，说明使用的来源与核对范围。
@@ -111,6 +120,7 @@ git push origin data/2024-全国甲卷
 
 - [ ] `python3 scripts/validate.py` 无错误
 - [ ] `python3 scripts/build_index.py` 已执行，`INDEX.md` 已更新
+- [ ] `python3 scripts/coverage.py` 已执行，`docs/COVERAGE.md` 已更新
 - [ ] 有两个不同域名的来源，且已登记在 `verification.sources`
 - [ ] 原始 PDF / 页面图已归档到 `papers/<年份>/<卷别>/`，附来源 README
 - [ ] 每道小题都有 `rubric_status`

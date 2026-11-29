@@ -18,3 +18,5 @@ jobs:
         run: python scripts/validate.py
       - name: 检查索引是否最新
         run: python scripts/build_index.py --check
+      - name: 检查覆盖率报告是否最新
+        run: python scripts/coverage.py --check

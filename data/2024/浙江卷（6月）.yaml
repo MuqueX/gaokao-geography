@@ -1,0 +1,812 @@
+meta:
+  year: 2024
+  paper: 浙江卷（6月）
+  region: 浙江
+  subject: 地理
+  exam_type: 新高考
+  total_score: 100
+  source:
+    name: 浙江省教育考试院（试题）；北京高考在线转载参考答案及采分点
+    url: https://cdn.gaokzx.com/17236920711482024浙江高考地理试题及答案.pdf
+    accessed: 2026-11-29
+  completeness: full
+  notes: |
+    卷头原文：浙江省 2024 年 6 月普通高中学业水平等级性考试 地理。满分 100 分，考试时间 90 分钟。
+    选择题 25 小题×2 分＝50 分，非选择题 26（15 分）、27（15 分）、28（20 分）共 50 分。
+    题干以 cdn.gaokzx.com 文字版 PDF 为准，并用 img.gaokaozhitongche.com 的同卷扫描版核对卷头与第 1—4 题；
+    选择题答案与 static-gkcx.gaokao.cn（掌上高考）答案页逐题一致。
+    非选择题的“采分点/说明”来自 gaokzx 转载的网络整理版，属二手评分参考，已在 rubric_source 标注，
+    不等同于浙江省教育考试院原始评分细则。
+
+verification:
+  method: dual_domain
+  status: verified
+  checked_at: 2026-11-29
+  rule: 两个不同注册域名的同名试卷，题干、题号、选项与分值逐题一致，即判定试卷真实；答案另行多源比对。
+  sources:
+    - domain: gaokzx.com
+      title: 2024 浙江高考真题 地理（6 月）
+      url: https://cdn.gaokzx.com/17236920711482024浙江高考地理试题及答案.pdf
+      format: PDF 文字版（7 页试卷 + 答案与采分点）
+      used_for: 题干、题号、分值、参考答案、采分点
+    - domain: gaokao.cn
+      title: 浙江省 2024 年 6 月普通高中学业水平等级性考试 地理（答案页）
+      url: https://static-gkcx.gaokao.cn/upload/zhenti/20240820/1724117692_3066.pdf
+      format: PDF（2 页答案）
+      used_for: 选择题答案、非选择题参考答案核对
+    - domain: gaokaozhitongche.com
+      title: 浙江省 2024 年 6 月普通高中学业水平等级性考试 地理
+      url: https://img.gaokaozhitongche.com/resource/pdf/paper/202408/20240812022415_KuGU1p.pdf
+      format: 扫描版 PDF（11 页）
+      used_for: 卷头、第 1—4 题题干与选项
+  question_text: |
+    gaokzx 文字版与 gaokaozhitongche 扫描版逐字核对：卷头（浙江省 2024 年 6 月普通高中学业水平等级性考试）、
+    大题说明（25 小题×2 分＝50 分）、第 1—4 题题干与选项完全一致；两版仅分组提示语不同
+    （文字版作“完成 1、2 题”，扫描版作“完成下面小题”），不影响题意。
+  answer_key: 1 C、2 B、3 A、4 C、5 C、6 D、7 D、8 A、9 A、10 B、11 A、12 A、13 B、14 B、15 D、16 A、17 C、18 A、19 B、20 C、21 B、22 D、23 B、24 C、25 D
+  discrepancies: |
+    未发现题干或答案冲突。掌上高考答案页第 13、20 题的排版为“【13 题答案】B”“20 C 21. B”，
+    解析脚本按行提取时易漏，已人工核对，与 gaokzx 答案键一致。
+  rubric_note: |
+    检索“2024 浙江 地理 评分细则/阅卷 给分点/评分标准”，可得的均为网络整理版参考答案，
+    其中 gaokzx 转载版逐点标注分值并附“说明”“典型错误及分析”，按 DATA_SPEC 以二手评分参考收录（found），
+    并在 rubric_source 注明“二手”。未获得浙江省教育考试院原始评分细则文件。
+
+sections:
+  - name: 选择题
+    note: 本大题共 25 小题，每小题 2 分，共 50 分。每小题列出的四个备选项中只有一个是符合题目要求的。
+    materials:
+      M1: |
+        下图为世界局部海域 8 月份表层海水盐度和洋流分布图。
+      M2: |
+        黑龙江是我国商品粮生产大省，耕地非粮化在全国处于较低水平。该省某企业收购当地优质玉米，
+        采用真空包装，制成鲜食玉米，通过网络平台销售到全国各地。
+      M3: |
+        下图为某地喀斯特地貌发育区的岩层分布示意图。在该地地下河沉积物中，发现有大熊猫、剑齿象等
+        哺乳动物骨骼化石。
+      M4: |
+        无人机遥感是近年来应用于水生态环境监测的新技术。下图为 2021～2023 年鄱阳湖总氮含量监测数据
+        和总氮Ⅱ、Ⅲ、Ⅳ类水质标准示意图。
+      M5: |
+        有机土在我国分布广泛，其有机质累积量超过分解量，有机质含量极高。下图为青藏高原有机土主要
+        分布区示意图。
+      M6: |
+        光伏装备制造业包括晶体硅制造、光伏组件生产、光伏电站建设等多个环节。我国大型光伏企业大多
+        位于东部核心城市，目前主要通过设立子公司的形式向中西部地区扩张。下图为我国光伏装备制造业
+        扩张模式示意图。
+      M7: |
+        下表为 2022 年上海、宁夏、河南和黑龙江四省（市、区）GDP、人均 GDP 和三次产业比重构成统计表。
+
+        | 省（市、区） | GDP（万亿元） | 人均 GDP（元） | 第一产业比重（%） | 第二产业比重（%） | 第三产业比重（%） |
+        | --- | --- | --- | --- | --- | --- |
+        | 甲 | 1.59 | 51096 | 22.7 | 29.2 | 48.1 |
+        | 乙 | 4.46 | 179907 | 0.2 | 25.7 | 74.1 |
+        | 丙 | 6.13 | 62106 | 9.5 | 41.5 | 49.0 |
+        | 丁 | 0.51 | 69781 | 8.0 | 48.3 | 43.7 |
+      M8: |
+        甲、乙两地为北美大陆西岸中纬度沿海城市。下图为两地逐月降水量累计图。
+      M9: |
+        榆林市地处农牧交错地带，耕地后备资源充足。近年来，该市加大高标准基本农田建设，推广玉米、
+        薯类等高产粮食作物种植。下图为 2000～2019 年陕西省耕地重心和粮食生产重心变化图。
+      M10: |
+        下图为某都市主城区就业人口密度与居住人口密度示意图。
+      M11: |
+        我国某中学地理教师给地理社团成员布置模拟天文观测作业，给出以下条件。
+      M12: |
+        锂是我国战略性矿产资源，也是重要的能源金属。下图为 2006～2022 年全球锂应用行业市场份额图。
+      M13: |
+        亚洲的天气、气候与气压场的分布及变化直接相关。下图为沿 100°E 海平面气压（单位：hPa）年变化图。
+    questions:
+      - id: "1"
+        type: 单项选择题
+        score: 2
+        material_ref: M1
+        stem: 从河口到阿拉伯海，表层海水盐度（ ）
+        options:
+          - "A. 持续升高"
+          - "B. 持续降低"
+          - "C. 先升后降"
+          - "D. 先降后升"
+        answer: C
+        figures:
+          - id: 图1
+            image: papers/2024/浙江卷（6月）/pages/page-01.jpg
+            note: 世界局部海域 8 月表层海水盐度与洋流分布图，整页影印
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "2"
+        type: 单项选择题
+        score: 2
+        material_ref: M1
+        stem: 图中洋流属于（ ）
+        options:
+          - "A. 西风漂流"
+          - "B. 北印度洋季风洋流"
+          - "C. 中低纬海区大洋环流"
+          - "D. 中高纬海区大洋环流"
+        answer: B
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "3"
+        type: 单项选择题
+        score: 2
+        material_ref: M2
+        stem: 该省耕地非粮化水平较低的主要影响因素是（ ）
+        options:
+          - "A. 土地"
+          - "B. 劳动力"
+          - "C. 资金"
+          - "D. 技术"
+        answer: A
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "4"
+        type: 单项选择题
+        score: 2
+        material_ref: M2
+        stem: 该企业生产带来的影响是（ ）
+        options:
+          - "A. 降低玉米的商品率"
+          - "B. 促进生产企业小而精"
+          - "C. 提高玉米生产收益"
+          - "D. 增加销售交易的环节"
+        answer: C
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "5"
+        type: 单项选择题
+        score: 2
+        material_ref: M3
+        stem: 最有可能发育大型溶洞的位置是（ ）
+        options:
+          - "A. ①"
+          - "B. ②"
+          - "C. ③"
+          - "D. ④"
+        answer: C
+        figures:
+          - id: 图2
+            image: papers/2024/浙江卷（6月）/pages/page-02.jpg
+            note: 喀斯特地貌发育区岩层分布示意图，整页影印
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "6"
+        type: 单项选择题
+        score: 2
+        material_ref: M3
+        stem: 大熊猫、剑齿象等骨骼化石来自（ ）
+        options:
+          - "A. 古生代砂页岩"
+          - "B. 古生代石灰岩"
+          - "C. 中生代砂砾岩"
+          - "D. 新生代沉积物"
+        answer: D
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "7"
+        type: 单项选择题
+        score: 2
+        material_ref: M4
+        stem: 从 2021～2023 年总氮含量变化看，鄱阳湖水质（ ）
+        options:
+          - "A. 冬半年优于夏半年"
+          - "B. 受水量影响较小"
+          - "C. 全年优于Ⅱ类水质标准"
+          - "D. 受气温影响明显"
+        answer: D
+        figures:
+          - id: 图3
+            image: papers/2024/浙江卷（6月）/pages/page-02.jpg
+            note: 鄱阳湖总氮含量监测数据与水质标准示意图，整页影印
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "8"
+        type: 单项选择题
+        score: 2
+        material_ref: M4
+        stem: 在水生态环境监测中，利用无人机遥感技术可（ ）
+        options:
+          - "A. 获取水质信息数据"
+          - "B. 获取水体流量数据"
+          - "C. 制定污染处理方案"
+          - "D. 判断水体污染类型"
+        answer: A
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "9"
+        type: 单项选择题
+        score: 2
+        material_ref: M5
+        stem: 图示有机土的成土环境特征是（ ）
+        options:
+          - "A. 冷湿"
+          - "B. 冷干"
+          - "C. 暖湿"
+          - "D. 暖干"
+        answer: A
+        figures:
+          - id: 图4
+            image: papers/2024/浙江卷（6月）/pages/page-03.jpg
+            note: 青藏高原有机土主要分布区示意图，整页影印
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "10"
+        type: 单项选择题
+        score: 2
+        material_ref: M5
+        stem: 图示有机土分布区的主要植被是（ ）
+        options:
+          - "A. 稀树草原"
+          - "B. 沼泽草甸"
+          - "C. 山地针叶林"
+          - "D. 荒漠草原"
+        answer: B
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "11"
+        type: 单项选择题
+        score: 2
+        material_ref: M6
+        stem: 光伏装备制造业在东部地区的布局变化特征是（ ）
+        options:
+          - "A. 聚集并向周边地区扩散"
+          - "B. 主要布局在普通城市"
+          - "C. 通过中心城市向外转移"
+          - "D. 均匀布局在各类城市"
+        answer: A
+        figures:
+          - id: 图5
+            image: papers/2024/浙江卷（6月）/pages/page-03.jpg
+            note: 我国光伏装备制造业扩张模式示意图，整页影印
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "12"
+        type: 单项选择题
+        score: 2
+        material_ref: M6
+        stem: 东部光伏产业首选中西部核心城市进行扩张的主要原因是这些城市（ ）
+        options:
+          - "A. ①②"
+          - "B. ②③"
+          - "C. ③④"
+          - "D. ①④"
+        note: 原卷题干后附列项：①拥有较好产业基础 ②邻近光伏装机市场 ③拥有低廉成本土地 ④具备良好资源禀赋。
+        answer: A
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "13"
+        type: 单项选择题
+        score: 2
+        material_ref: M7
+        stem: 表中甲、乙、丙、丁分别代表的省（市、区）是（ ）
+        options:
+          - "A. 宁夏、上海、黑龙江、河南"
+          - "B. 黑龙江、上海、河南、宁夏"
+          - "C. 上海、宁夏、河南、黑龙江"
+          - "D. 上海、河南、宁夏、黑龙江"
+        answer: B
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "14"
+        type: 单项选择题
+        score: 2
+        material_ref: M8
+        stem: 与甲地相比，乙地（ ）
+        options:
+          - "A. 雨季持续时间较长"
+          - "B. 冬季降水比例较高"
+          - "C. 夏季降水概率较高"
+          - "D. 降水季节变化较小"
+        answer: B
+        figures:
+          - id: 图6
+            image: papers/2024/浙江卷（6月）/pages/page-04.jpg
+            note: 甲、乙两地逐月降水量累计图，整页影印
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "15"
+        type: 单项选择题
+        score: 2
+        material_ref: M8
+        stem: 影响两地降水季节变化的主要因素是（ ）
+        options:
+          - "A. 地形"
+          - "B. 洋流"
+          - "C. 海陆位置"
+          - "D. 大气环流"
+        answer: D
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "16"
+        type: 单项选择题
+        score: 2
+        material_ref: M9
+        stem: 陕西省粮食生产重心移动原因是陕西北部（ ）
+        options:
+          - "A. ①②"
+          - "B. ②④"
+          - "C. ①③"
+          - "D. ③④"
+        note: 原卷题干后附列项：①土地开发整理，耕地面积增加 ②种植结构调整，粮食单产提高 ③育种技术改进，粮食品质提升 ④技术装备应用，生产效率提高。
+        answer: A
+        figures:
+          - id: 图7
+            image: papers/2024/浙江卷（6月）/pages/page-04.jpg
+            note: 2000～2019 年陕西省耕地重心与粮食生产重心变化图，整页影印
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "17"
+        type: 单项选择题
+        score: 2
+        material_ref: M9
+        stem: 榆林市高标准基本农田建设的关键是（ ）
+        options:
+          - "A. 提高土地平整度"
+          - "B. 增加耕作层厚度"
+          - "C. 提升灌溉保证率"
+          - "D. 完善田间道路网"
+        answer: C
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "18"
+        type: 单项选择题
+        score: 2
+        material_ref: M10
+        stem: 该都市主城区（ ）
+        options:
+          - "A. 地形以平原为主"
+          - "B. 地形以山地丘陵为主"
+          - "C. 沿河谷地带布局"
+          - "D. 呈多核心的空间结构"
+        answer: A
+        figures:
+          - id: 图8
+            image: papers/2024/浙江卷（6月）/pages/page-04.jpg
+            note: 某都市主城区就业人口密度与居住人口密度示意图，跨页，另见第 5 页
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "19"
+        type: 单项选择题
+        score: 2
+        material_ref: M10
+        stem: 该都市有四条环路，居民上下班（ ）
+        options:
+          - "A. 以一环路为界，内外通勤"
+          - "B. 以二环路为界，内外通勤"
+          - "C. 以三环路为界，内外通勤"
+          - "D. 以四环路为界，内外通勤"
+        answer: B
+        figures:
+          - id: 图9
+            image: papers/2024/浙江卷（6月）/pages/page-05.jpg
+            note: 四条环路与人口密度示意，见该页
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "20"
+        type: 单项选择题
+        score: 2
+        material_ref: M11
+        stem: 这一天，下列现象可信的是（ ）
+        options:
+          - "A. 日落时，月亮的亮面朝东"
+          - "B. 月出时，当地地方时为 6 点"
+          - "C. 日出时，月亮高度角最大"
+          - "D. 月落时，天空出现满天星星"
+        answer: C
+        figures:
+          - id: 图10
+            image: papers/2024/浙江卷（6月）/pages/page-05.jpg
+            note: 模拟天文观测作业条件图，整页影印
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "21"
+        type: 单项选择题
+        score: 2
+        material_ref: M11
+        stem: 当天可见直立杆的月影范围最有可能的是（ ）
+        options:
+          - "A. ①"
+          - "B. ②"
+          - "C. ③"
+          - "D. ④"
+        answer: B
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "22"
+        type: 单项选择题
+        score: 2
+        material_ref: M12
+        stem: 2006～2022 年锂应用行业结构变化的主要原因是（ ）
+        options:
+          - "A. 全球锂开发进程加快"
+          - "B. 传统行业对锂需求量下降"
+          - "C. 全球锂产品产能释放"
+          - "D. 新能源汽车拉动用锂需求"
+        answer: D
+        figures:
+          - id: 图11
+            image: papers/2024/浙江卷（6月）/pages/page-05.jpg
+            note: 2006～2022 年全球锂应用行业市场份额图，整页影印
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "23"
+        type: 单项选择题
+        score: 2
+        material_ref: M12
+        stem: 全球锂产业形成“海外资源＋中国加工”模式，最主要原因是我国（ ）
+        options:
+          - "A. 锂原矿和锂精矿供给充足"
+          - "B. 拥有提锂技术和成本优势"
+          - "C. 锂初级产品企业竞争力弱"
+          - "D. 锂产业链下游产业较集中"
+        answer: B
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "24"
+        type: 单项选择题
+        score: 2
+        material_ref: M13
+        stem: 甲、乙气压系统分别为（ ）
+        options:
+          - "A. 赤道低压、极地高压"
+          - "B. 印度低压、副热带高压"
+          - "C. 亚洲低压、西伯利亚高压"
+          - "D. 副极地低压、亚洲高压"
+        answer: C
+        figures:
+          - id: 图12
+            image: papers/2024/浙江卷（6月）/pages/page-06.jpg
+            note: 沿 100°E 海平面气压年变化图，整页影印
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "25"
+        type: 单项选择题
+        score: 2
+        material_ref: M13
+        stem: 图中气压年变化最大的地方（ ）
+        options:
+          - "A. 春季气压变化，能减少沙尘灾害天气"
+          - "B. 夏季气压控制，易出现东南季风降水"
+          - "C. 秋季气压变化，可降低气旋出现频率"
+          - "D. 冬季气压控制，常形成低空逆温现象"
+        answer: D
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+  - name: 非选择题
+    note: 本大题共 3 小题，共 50 分。
+    materials:
+      M26: |
+        材料一  印度尼西亚是世界主要的森林碳汇和碳排放国，2021 年该国可再生能源仅占全国能源消费总量的
+        11.7%。交通运输业是该国主要的碳排放行业，物流配送成本高，碳排放量较大。近年该国制定碳减排
+        “国家自主贡献”计划，推动能源结构转型，承诺到 2060 年实现碳净零排放。
+        材料二  下图为东南亚部分地区略图。
+      M27: |
+        材料一  长江流域的降水主要受夏季风控制，从海陆位置和大气环流看，影响上游和中下游的季风环流不同。
+        从流域东部输出的水汽相对集中在冬春季节，主要受近地面和高空不同气流影响。
+        材料二  图 1 为长江流域四个方位水汽输入和输出占比。图 2 为长江流域年内各季水汽输入和输出数量
+        对比关系。
+      M28: |
+        材料一  滦河三角洲潟湖—沙坝海岸是由滨岸沙坝与其内侧的潟湖和陆域海岸组成，曹妃甸岛原为该海岸
+        滨岸沙坝中的沙岛。2003 年对曹妃甸岛以北的浅海滩涂（潟湖）实施围海造陆工程，在带来巨大社会和
+        经济效益的同时，也对周边海区潮流等环境产生影响，改变了自然岸线形态特征，挤占了生态空间。
+        近年来部分岸线实施了生态修复项目，取得了良好的效果。
+        材料二  图 1 为曹妃甸围海造陆工程范围示意图。图 2 为岸线（海堤和岸滩）生态修复项目设计示意图。
+    questions:
+      - id: "26"
+        type: 综合题
+        score: 15
+        material_ref: M26
+        stem: 阅读材料，完成下列问题。（15 分）
+        figures:
+          - id: 图13
+            image: papers/2024/浙江卷（6月）/pages/page-06.jpg
+            note: 东南亚部分地区略图，整页影印
+        sub_questions:
+          - id: "26(1)"
+            type: 简答题
+            score: 4
+            stem: 简述该国森林碳汇量大的气候原因。（4 分）
+            answer: |
+              ① 热带雨林气候，全年高温多雨；
+              ② 太阳辐射强（或光合作用强），植物生长快；
+              ③ 风力弱（或水热组合好），植物茂盛高大。
+            rubric: |
+              ① 热带雨林气候，全年高温多雨（1 分）（采分点：高温多雨）；
+              ② 太阳辐射强，光合作用强，植物生长快（2 分）（采分点：太阳辐射强或光合作用强）；
+              ③ 风力弱，植物茂盛高大（1 分）（采分点：风力弱或水热组合好）。
+            rubric_source: 二手：cdn.gaokzx.com《2024 浙江高考真题 地理（6月）》参考答案（含采分点）
+            rubric_status: found
+            verified: true
+
+          - id: "26(2)"
+            type: 简答题
+            score: 4
+            stem: 从岛间运输角度，简析该国物流配送碳排放量较大的原因。（4 分）
+            answer: |
+              ① 岛屿众多，运输距离远；
+              ② 人口少，海运和空运为主，能效低，能源消耗量大；
+              ③ 能源以化石能源（煤、石油、天然气）为主。
+            rubric: |
+              ① 岛屿众多，运输距离远（1 分）（采分点：岛屿多/运输距离远）；
+              ② 人口少，海运和空运为主，能效低，能源消耗量大（2 分）（采分点：海运/空运/能效低/能源
+                 消耗量大；注：航运不得分）；
+              ③ 能源以化石能源或煤石油、天然气为主（1 分）（注：写传统能源等其他都不得分）。
+            rubric_source: 二手：cdn.gaokzx.com《2024 浙江高考真题 地理（6月）》参考答案（含采分点）
+            rubric_status: found
+            verified: true
+
+          - id: "26(3)"
+            type: 简答题
+            score: 7
+            stem: 从资源禀赋角度，说明该国能源结构的形成与转型的原因。（7 分）
+            answer: |
+              ① 煤、石油等化石能源丰富且廉价；
+              ② 全球变暖、海平面上升，沿海低地易受海水淹没威胁；
+              ③ 水能、地热能、太阳能等可再生能源丰富；
+              ④ 可再生能源互补性强。
+            rubric: |
+              ① 煤、石油等化石能源丰富且廉价（2 分）；
+              ② 全球变暖，海平面上升，沿海低地易受海水淹没威胁（2 分）；
+              ③ 水能、地热能、太阳能等可再生能源丰富（2 分）；
+              ④ 可再生能源互补性强（1 分）。
+
+              说明：
+              ① 煤/石油/化石能源丰富即可得 2 分；
+              ② 全球变暖/温室效应/海平面上升即可得 2 分；
+              ③ 水能/地热能/太阳能/海洋能/生物质能丰富/可再生能源丰富即可得 2 分；
+              ④ 可再生能源互补性强/可再生能源碳排放少/非可再生能源碳排放多得 1 分。
+            rubric_source: 二手：cdn.gaokzx.com《2024 浙江高考真题 地理（6月）》参考答案（含采分点）
+            rubric_status: found
+            verified: true
+
+      - id: "27"
+        type: 综合题
+        score: 15
+        material_ref: M27
+        stem: 阅读材料，完成下列问题。（15 分）
+        figures:
+          - id: 图14
+            image: papers/2024/浙江卷（6月）/pages/page-06.jpg
+            note: 长江流域水汽输入输出占比图与季节对比图，跨页，另见第 7 页
+        sub_questions:
+          - id: "27(1)"
+            type: 简答题
+            score: 6
+            stem: |
+              长江流域水汽输入最多的方位是________。大气降水最少的季节是________，从大气环流角度分析
+              该季节降水少的原因。（6 分）
+            answer: |
+              南（南方/南部/南面）；冬季。
+              ① 冬季（该季节）受偏北（西北）风影响，水汽输入少；
+              ② 受冷高压控制，天气晴朗；
+              ③ 高空西风强，水汽输出多。
+            rubric: |
+              ① 南（南方/南部/南面）；冬季（其它均不给分，如季节填写错误，后面原因不看）；
+              ② 冬季（该季节）受偏北（西北）风影响，水汽输入少（2 分）（采分点：偏北/西北风）；
+              ③ 受冷高压控制，天气晴朗（1 分）（采分点：冷高压/高压/下沉运动）；
+              ④ 高空西风强，水汽输出多（1 分）（采分点：高空西风强/水汽输出多/水汽含量少）。
+            rubric_source: 二手：cdn.gaokzx.com《2024 浙江高考真题 地理（6月）》参考答案（含采分点）
+            rubric_status: found
+            verified: true
+
+          - id: "27(2)"
+            type: 简答题
+            score: 6
+            stem: 夏季长江上游和中下游地区水汽输送途径不同，试从季风环流成因、水汽源地分别加以说明。（6 分）
+            answer: |
+              上游：南半球东南信风越过赤道，偏转成西南季风，把水汽输入到长江上游；水汽源地为孟加拉湾
+              （印度洋）或阿拉伯海。
+              中下游：受海陆热力性质差异影响，形成偏南风，把水汽输入到长江中下游；水汽源地为南海、
+              太平洋或东海。
+            rubric: |
+              上游：
+              ① 南半球东南信风越过赤道，偏转成西南季风，把水汽输入到长江上游（2 分）；
+              ② 水汽源地为：孟加拉湾（印度洋）/阿拉伯海（3 选 1 得 1 分）。
+              说明：气压带/风带移动（北移）影响或东南信风（风）偏转即得 2 分；如果写东南季风或风向错误不得分。
+
+              下游（中下游）：
+              ① 受海陆热力性质差异影响，形成偏南风，把水汽输入到长江中下游（2 分）；
+              ② 水汽源地：南海/太平洋/东海（3 选 1 得 1 分）。
+              说明：见海陆性质差异影响/海陆热力性质差异/海洋比热容大/陆地比热容小（2 分）。
+              注：上游和下游（中下游）不写清楚，本题得 0 分。
+            rubric_source: 二手：cdn.gaokzx.com《2024 浙江高考真题 地理（6月）》参考答案（含采分点）
+            rubric_status: found
+            verified: true
+
+          - id: "27(3)"
+            type: 简答题
+            score: 3
+            stem: 长江流域每年有较稳定水汽净输入，但季节性缺水仍然存在，试从水循环角度提出应对措施。（3 分）
+            answer: |
+              ① 蓄积多雨期地表水（修建水库）；
+              ② 区域间调水；
+              ③ 利用地下水；
+              ④ 适时开展人工降水。（四选三）
+            rubric: |
+              ① 蓄积多雨期地表水（修建水库）（1 分）；② 区域间调水（1 分）；③ 利用地下水（1 分）；
+              ④ 适时开展人工降水（1 分）（四选三，共 3 分）。
+
+              说明：
+              ① 蓄积雨季地表水/积蓄雨水/修建水库/修建蓄水池/植树造林，即给 1 分；
+              ②（跨）流域调水/区间调水，只要看到调水即给 1 分，但只写南水北调不给分；
+              ③ 开采地下水/使用地下水等得 1 分；
+              ④ 人工降水/人工增雨，即得 1 分。
+            rubric_source: 二手：cdn.gaokzx.com《2024 浙江高考真题 地理（6月）》参考答案（含采分点）
+            rubric_status: found
+            verified: true
+
+      - id: "28"
+        type: 综合题
+        score: 20
+        material_ref: M28
+        stem: 阅读材料，完成下列问题。（20 分）
+        figures:
+          - id: 图15
+            image: papers/2024/浙江卷（6月）/pages/page-07.jpg
+            note: 曹妃甸围海造陆工程范围图与岸线生态修复设计图，整页影印
+        sub_questions:
+          - id: "28(1)"
+            type: 简答题
+            score: 4
+            stem: 图中带状沙岛的分布走向是________，并简析其形成过程。（4 分）
+            answer: |
+              走向：东北—西南（平行于海岸线）。
+              形成过程：河流带来泥沙沉积于沿海地区，潮流推动泥沙向岸边运动；受沿岸流影响，形成沙坝，
+              部分露出海面，形成沙岛。
+            rubric: |
+              ① 东北—西南（平行于海岸线）（1 分）；
+              ② 河流带来泥沙沉积于沿海地区，潮流推动泥沙向岸边运动（1 分）；
+              ③ 受沿岸流影响，形成沙坝，部分露出海面，形成沙岛（2 分）。
+
+              说明：
+              ① 东北西南/西南—东北/平行海岸线/沿海岸，即给 1 分；东北流向西南、东北向西南、向西南延伸等
+                 有表示方向的都不给分，区别走向和流向；
+              ② 河流带来泥沙/携带泥沙，即给 1 分；
+              ③ 受沿岸流/洋流/潮流影响/作用（作用具体，如搬运、侵蚀、冲刷都可以）得 1 分；泥沙沉积，即给 1 分；
+              注：河流携带泥沙必须写在前面才能得 1 分，后面洋流作用和泥沙沉积可互换位置。
+            rubric_source: 二手：cdn.gaokzx.com《2024 浙江高考真题 地理（6月）》参考答案（含采分点）
+            rubric_status: found
+            verified: true
+            note: 来源原文误植“露出海绵”，按文意录为“露出海面”，并保留此说明。
+
+          - id: "28(2)"
+            type: 简答题
+            score: 3
+            stem: 围海造陆工程实施后，甲海域表层沉积物的粒径变粗，解释其形成原因。（3 分）
+            answer: |
+              ① 围海造陆后，甲海域附近水动力变强；
+              ② 细颗粒物不易沉积；
+              ③ 不断的冲刷分选，细颗粒物被带走。
+            rubric: |
+              ① 围海造陆后，甲海域附近水动力变强（1 分）；
+              ② 细颗粒物不易沉积（1 分）；
+              ③ 不断的冲刷分选，细颗粒物被带走（1 分）。
+
+              说明：
+              ① 水动力（水流/水速）强（快/大/加剧），即给 1 分，写出河流不得分；
+              ② 粗/大颗粒沉积；细小颗粒不沉积，即给 1 分；
+              ③ 细颗粒带走（携走/冲走/搬运）/粗颗粒难带走，即给 1 分；
+              注：②③采分点是“沉积”和“带走”，不是粗细。
+            rubric_source: 二手：cdn.gaokzx.com《2024 浙江高考真题 地理（6月）》参考答案（含采分点）
+            rubric_status: found
+            verified: true
+
+          - id: "28(3)"
+            type: 简答题
+            score: 7
+            stem: 分析围海造陆工程对潟湖生态环境的不利影响。（7 分）
+            answer: |
+              ① 围海占用潟湖空间；
+              ② 潮流减弱，淤积增加，潟湖萎缩；
+              ③ 潟湖内纳潮量减少，水体交换能力减弱，水质下降；
+              ④ 生物多样性减弱，生态功能退化。
+            rubric: |
+              ① 围海占用（1 分）；
+              ② 潮流减弱，淤积增加，潟湖萎缩（2 分）；
+              ③ 潟湖内纳潮量减少，水体交换能力减弱，水质下降（2 分）；
+              ④ 生物多样性减弱，生态功能退化（2 分）。
+
+              说明：
+              ① 围海占用、挤占、侵占、占据潟湖空间（生态空间），即给 1 分；
+              ② 潮流（海流、沿岸流、潮汐）减弱/淤积增加（泥沙淤积增加、增多）/潟湖萎缩（浅海滩涂面积、
+                 湖泊面积减少等），即给 2 分；
+              ③ 湖泊水量减少/水体交换能力减弱/排污增加/水体自净能力下降/水质下降（变差、恶化），即给 2 分；
+              ④ 生物多样性减少（物种、生态、植被多样性不给分）/潟湖生态功能退化，即给 2 分。
+            rubric_source: 二手：cdn.gaokzx.com《2024 浙江高考真题 地理（6月）》参考答案（含采分点）
+            rubric_status: found
+            verified: true
+
+          - id: "28(4)"
+            type: 简答题
+            score: 6
+            stem: 列举评估岸线生态修复效果的主要指标。（6 分）
+            answer: |
+              ① 岸线修复：修复海岸线长度、滨海湿地面积、岸线形态（地形）、沉积物类型及分布（任答两点）；
+              ② 环境及生境：物种多样性、滨海湿地水质、湿地植被面积（种类）、湿地生物种类（密度）、
+                 植物成活率、植被覆盖率、潮汐幅度、外来物种数量和种类（任答四点）。
+            rubric: |
+              ① 岸线修复：修复海岸线长度、滨海湿地面积，岸线形态（地形）、沉积物类型及分布（任答两点，得 2 分）；
+              ② 环境及生境：物种多样性、滨海湿地水质、湿地植被面积（种类）、湿地生物种类（密度）、植物成活率、
+                 植被覆盖率、潮汐幅度、外来物种数量和种类（任答四点，得 4 分）。
+
+              说明：关于①②采分点“①海岸（海堤/岸滩）长度 ②海岸形态（地形）③湿地面积 ④沉积物状况
+              ⑤生物多样性（生物种类/生物密度/植被种类）⑥湿地水质 ⑦植被面积 ⑧植被覆盖率（植物成活率）
+              ⑨外来物种 ⑩潮汐幅度（强度）”。答出其中六点，给 6 分。
+            rubric_source: 二手：cdn.gaokzx.com《2024 浙江高考真题 地理（6月）》参考答案（含采分点）
+            rubric_status: found
+            verified: true
