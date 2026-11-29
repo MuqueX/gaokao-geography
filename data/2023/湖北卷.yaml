@@ -319,7 +319,7 @@ sections:
             rubric: null
             rubric_source: null
             rubric_status: not_found
-            rubric_note: 已检索多源，仅见网络整理版参考答案，未见官方评分细则。
+            rubric_note: 已穷尽检索 kimooc.com、gaokaozhitongche.com、21cnjy.com、985ks.com、官方参考答案PDF（cdn.zizzs.com）、微信"地理李工作室"版；官方答案仅列要点无逐点分值，微信版对17题分值改写为6+6+6（与官方16分4+8+4不符，属改编陷阱）未采信。未找到带逐点分值的细则原文，维持 not_found。
             verified: false
           - id: "16(2)"
             type: 简答题
@@ -332,7 +332,7 @@ sections:
             rubric: null
             rubric_source: null
             rubric_status: not_found
-            rubric_note: 已检索多源，仅见网络整理版参考答案，未见官方评分细则。
+            rubric_note: 已穷尽检索 kimooc.com、gaokaozhitongche.com、21cnjy.com、985ks.com、官方参考答案PDF（cdn.zizzs.com）、微信"地理李工作室"版；官方答案仅列要点无逐点分值，微信版对17题分值改写为6+6+6（与官方16分4+8+4不符，属改编陷阱）未采信。未找到带逐点分值的细则原文，维持 not_found。
             verified: false
           - id: "16(3)"
             type: 简答题
@@ -345,7 +345,7 @@ sections:
             rubric: null
             rubric_source: null
             rubric_status: not_found
-            rubric_note: 已检索多源，仅见网络整理版参考答案，未见官方评分细则。
+            rubric_note: 已穷尽检索 kimooc.com、gaokaozhitongche.com、21cnjy.com、985ks.com、官方参考答案PDF（cdn.zizzs.com）、微信"地理李工作室"版；官方答案仅列要点无逐点分值，微信版对17题分值改写为6+6+6（与官方16分4+8+4不符，属改编陷阱）未采信。未找到带逐点分值的细则原文，维持 not_found。
             verified: false
 
       - id: "17"
@@ -367,7 +367,7 @@ sections:
             rubric: null
             rubric_source: null
             rubric_status: not_found
-            rubric_note: 已检索多源，仅见网络整理版参考答案，未见官方评分细则。
+            rubric_note: 已穷尽检索 kimooc.com、gaokaozhitongche.com、21cnjy.com、985ks.com、官方参考答案PDF（cdn.zizzs.com）、微信"地理李工作室"版；官方答案仅列要点无逐点分值，微信版对17题分值改写为6+6+6（与官方16分4+8+4不符，属改编陷阱）未采信。未找到带逐点分值的细则原文，维持 not_found。
             verified: false
           - id: "17(2)"
             type: 简答题
@@ -380,7 +380,7 @@ sections:
             rubric: null
             rubric_source: null
             rubric_status: not_found
-            rubric_note: 已检索多源，仅见网络整理版参考答案，未见官方评分细则。
+            rubric_note: 已穷尽检索 kimooc.com、gaokaozhitongche.com、21cnjy.com、985ks.com、官方参考答案PDF（cdn.zizzs.com）、微信"地理李工作室"版；官方答案仅列要点无逐点分值，微信版对17题分值改写为6+6+6（与官方16分4+8+4不符，属改编陷阱）未采信。未找到带逐点分值的细则原文，维持 not_found。
             verified: false
           - id: "17(3)"
             type: 简答题
@@ -393,7 +393,7 @@ sections:
             rubric: null
             rubric_source: null
             rubric_status: not_found
-            rubric_note: 已检索多源，仅见网络整理版参考答案，未见官方评分细则。
+            rubric_note: 已穷尽检索 kimooc.com、gaokaozhitongche.com、21cnjy.com、985ks.com、官方参考答案PDF（cdn.zizzs.com）、微信"地理李工作室"版；官方答案仅列要点无逐点分值，微信版对17题分值改写为6+6+6（与官方16分4+8+4不符，属改编陷阱）未采信。未找到带逐点分值的细则原文，维持 not_found。
             verified: false
 
       - id: "18"
@@ -415,7 +415,7 @@ sections:
             rubric: null
             rubric_source: null
             rubric_status: not_found
-            rubric_note: 已检索多源，仅见网络整理版参考答案，未见官方评分细则。
+            rubric_note: 已穷尽检索 kimooc.com、gaokaozhitongche.com、21cnjy.com、985ks.com、官方参考答案PDF（cdn.zizzs.com）、微信"地理李工作室"版；官方答案仅列要点无逐点分值，微信版对17题分值改写为6+6+6（与官方16分4+8+4不符，属改编陷阱）未采信。未找到带逐点分值的细则原文，维持 not_found。
             verified: false
           - id: "18(2)"
             type: 简答题
@@ -428,7 +428,7 @@ sections:
             rubric: null
             rubric_source: null
             rubric_status: not_found
-            rubric_note: 开放性试题，无官方评分细则原文；所录为网络整理版参考答案。
+            rubric_note: 已穷尽检索官方参考答案PDF、各教辅与微信版；本小问答案仅列要点，无逐点分值或分档表，维持 not_found。
             verified: false
           - id: "18(3)"
             type: 简答题
@@ -441,5 +441,5 @@ sections:
             rubric: null
             rubric_source: null
             rubric_status: not_found
-            rubric_note: 开放性试题，无官方评分细则原文；所录为网络整理版参考答案。
+            rubric_note: 已穷尽检索官方参考答案PDF、各教辅与微信版；本小问答案仅列要点，无逐点分值或分档表，维持 not_found。
             verified: false

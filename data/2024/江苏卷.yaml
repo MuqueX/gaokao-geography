@@ -384,30 +384,33 @@ sections:
             type: 简答题
             stem: 分析莱斯岛所在海域海水盐度较北海低的主要原因。
             answer: 莱斯岛入海径流量较多，注入海水可稀释海水盐度；该海域是波罗的海低盐度海水流入北海的通道。
-            rubric: null
-            rubric_source: null
-            rubric_status: not_found
-            rubric_note: 未检索到载有得分点与分值的官方评分细则，仅有参考答案与解析。
+            rubric: |
+              受波罗的海低盐度海水影响大；周边淡水注入多；受北大西洋暖流影响小。（任答2点得4分）
+            rubric_source: "二手：微信公众号「地理小境」《【更正重发】2024年江苏高考真题官方答案及阅卷标准》第23/24/25题（URL见 papers/2024/江苏卷/sources/mp.weixin.qq.com-official-rubric.txt）"
+            rubric_status: found
+            rubric_note: 已找到带逐点分值的评分细则原文，见 rubric_source。
             verified: true
 
           - id: "23(2)"
             type: 简答题
             stem: 描述莱斯岛地下卤水储存的地质条件。
             answer: 上砂砾层有利于海水入侵，卤水下渗；下黏土层有利于阻断下渗，形成卤水层。
-            rubric: null
-            rubric_source: null
-            rubric_status: not_found
-            rubric_note: 未检索到载有得分点与分值的官方评分细则，仅有参考答案与解析。
+            rubric: |
+              上部砂砾岩，空隙多；底部起伏，低洼处利于储存；底部黏土层，透水性差。（任答2点得4分）
+            rubric_source: "二手：微信公众号「地理小境」《【更正重发】2024年江苏高考真题官方答案及阅卷标准》第23/24/25题（URL见 papers/2024/江苏卷/sources/mp.weixin.qq.com-official-rubric.txt）"
+            rubric_status: found
+            rubric_note: 已找到带逐点分值的评分细则原文，见 rubric_source。
             verified: true
 
           - id: "23(3)"
             type: 简答题
             stem: 解释莱斯岛地下卤水的形成过程。
             answer: 海水入侵增加卤水来源；水分蒸发以及植物蒸腾，盐度升高；卤水下渗经过砂土过滤，堆积在黏土层上，形成卤水层。
-            rubric: null
-            rubric_source: null
-            rubric_status: not_found
-            rubric_note: 未检索到载有得分点与分值的官方评分细则，仅有参考答案与解析。
+            rubric: |
+              海水渗入砂砾层；植物蒸腾（地表蒸发），地下盐水浓度升高；高浓度盐水下沉富集。（任答2点得4分）
+            rubric_source: "二手：微信公众号「地理小境」《【更正重发】2024年江苏高考真题官方答案及阅卷标准》第23/24/25题（URL见 papers/2024/江苏卷/sources/mp.weixin.qq.com-official-rubric.txt）"
+            rubric_status: found
+            rubric_note: 已找到带逐点分值的评分细则原文，见 rubric_source。
             verified: true
 
           - id: "23(4)"
@@ -416,10 +419,11 @@ sections:
             answer: |
               常年受盛行西风控制，降水多，木材易腐，海草不易腐；制盐在高温条件下，木材易燃，海草不易燃；
               岛屿面积狭小，木材资源少，海峡处，海草漂浮量大，便于取材。
-            rubric: null
-            rubric_source: null
-            rubric_status: not_found
-            rubric_note: 未检索到载有得分点与分值的官方评分细则，仅有参考答案与解析。
+            rubric: |
+              卤水煮盐，木材消耗大；海草数量大，成本低；保暖性好；耐腐蚀，不易燃。（任答3点得6分）
+            rubric_source: "二手：微信公众号「地理小境」《【更正重发】2024年江苏高考真题官方答案及阅卷标准》第23/24/25题（URL见 papers/2024/江苏卷/sources/mp.weixin.qq.com-official-rubric.txt）"
+            rubric_status: found
+            rubric_note: 已找到带逐点分值的评分细则原文，见 rubric_source。
             verified: true
 
       - id: "24"
@@ -442,10 +446,11 @@ sections:
             type: 简答题
             stem: 与安徽相比，从图示信息归纳江苏区域内部差异较小的主要条件。
             answer: 安徽多山地，江苏多平原；安徽水系多以东西方向为主，江苏水网密布，南北有京杭大运河贯通。
-            rubric: null
-            rubric_source: null
-            rubric_status: not_found
-            rubric_note: 未检索到载有得分点与分值的官方评分细则，仅有参考答案与解析。
+            rubric: |
+              江苏位置临海；地形整体较为平坦；京杭运河贯通南北。（任答2点得4分）
+            rubric_source: "二手：微信公众号「地理小境」《【更正重发】2024年江苏高考真题官方答案及阅卷标准》第23/24/25题（URL见 papers/2024/江苏卷/sources/mp.weixin.qq.com-official-rubric.txt）"
+            rubric_status: found
+            rubric_note: 已找到带逐点分值的评分细则原文，见 rubric_source。
             verified: true
 
           - id: "24(3)"
@@ -467,10 +472,11 @@ sections:
             answer: |
               把安徽的资源优势转变为经济优势；促进当地就业；通过产业分工协作促进江苏产业结构优化升级。
               调整产业布局，实现城市功能互补，避免同质化竞争。完善交通等基础设施，加快经济要素流动。
-            rubric: null
-            rubric_source: null
-            rubric_status: not_found
-            rubric_note: 未检索到载有得分点与分值的官方评分细则，仅有参考答案与解析。
+            rubric: |
+              基础设施互通；公共服务共享；产业分工协作；生态环境协同治理。（任答3点得6分）
+            rubric_source: "二手：微信公众号「地理小境」《【更正重发】2024年江苏高考真题官方答案及阅卷标准》第23/24/25题（URL见 papers/2024/江苏卷/sources/mp.weixin.qq.com-official-rubric.txt）"
+            rubric_status: found
+            rubric_note: 已找到带逐点分值的评分细则原文，见 rubric_source。
             verified: true
 
       - id: "25"
@@ -483,10 +489,11 @@ sections:
             type: 简答题
             stem: 分析第一个 1000 年时期我国北方地区人类活动以东西向为主的地理条件。
             answer: 气候温暖湿润，向西迁移主要为躲避洪灾，躲避战乱；向东迁移主要为开发土地。
-            rubric: null
-            rubric_source: null
-            rubric_status: not_found
-            rubric_note: 未检索到载有得分点与分值的官方评分细则，仅有参考答案与解析。
+            rubric: |
+              气候条件相似；东西向的河流；土地资源丰富；地形阻碍小。（任答2点得4分）
+            rubric_source: "二手：微信公众号「地理小境」《【更正重发】2024年江苏高考真题官方答案及阅卷标准》第23/24/25题（URL见 papers/2024/江苏卷/sources/mp.weixin.qq.com-official-rubric.txt）"
+            rubric_status: found
+            rubric_note: 已找到带逐点分值的评分细则原文，见 rubric_source。
             verified: true
 
           - id: "25(2)"
@@ -503,10 +510,11 @@ sections:
             type: 简答题
             stem: 归纳南北交融带长期存在的主要生态环境问题。
             answer: 水土流失、土地荒漠化、土地盐碱化、水资源短缺等。
-            rubric: null
-            rubric_source: null
-            rubric_status: not_found
-            rubric_note: 未检索到载有得分点与分值的官方评分细则，仅有参考答案与解析。
+            rubric: |
+              水土流失；沙漠化；盐碱化；草场退化。（任答2点得4分）
+            rubric_source: "二手：微信公众号「地理小境」《【更正重发】2024年江苏高考真题官方答案及阅卷标准》第23/24/25题（URL见 papers/2024/江苏卷/sources/mp.weixin.qq.com-official-rubric.txt）"
+            rubric_status: found
+            rubric_note: 已找到带逐点分值的评分细则原文，见 rubric_source。
             verified: true
 
           - id: "25(4)"
@@ -515,8 +523,9 @@ sections:
             answer: |
               采取植树种草、退耕还林还草、改进牧业方式、调整农业种植结构、改良草场等措施，恢复和提高草原的
               生产能力和生态功能。通过封山（沙）育林（草）、人工造林（种草）等措施，扩大林草植被面积。
-            rubric: null
-            rubric_source: null
-            rubric_status: not_found
-            rubric_note: 未检索到载有得分点与分值的官方评分细则，仅有参考答案与解析。
+            rubric: |
+              建设自然区；建设防护林；退耕还林还草；实施生态修复。（任答3点得6分）
+            rubric_source: "二手：微信公众号「地理小境」《【更正重发】2024年江苏高考真题官方答案及阅卷标准》第23/24/25题（URL见 papers/2024/江苏卷/sources/mp.weixin.qq.com-official-rubric.txt）"
+            rubric_status: found
+            rubric_note: 已找到带逐点分值的评分细则原文，见 rubric_source。
             verified: true

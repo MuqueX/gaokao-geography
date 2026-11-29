@@ -315,10 +315,11 @@ sections:
             analysis: |
               浴场与场镇有距离、规模小，污染影响小；位于流经场镇河流下游，废水不影响居民用水；利用废弃采石场、洞穴式设计，对地表环境破坏少。（解析原文：gaokzx.com；renrendoc.com 另给出“取自地热资源与地下水、环保理念”等要点）
             answer_note: 两个来源的参考答案表述不同但要点一致，本库以 gaokzx.com 原卷 PDF 为准。
-            rubric: null
-            rubric_source: null
-            rubric_status: not_found
-            rubric_note: 已检索多个来源，仅见参考答案与解析，未见含得分点与分值的官方评分细则。
+            rubric: |
+              坐落山谷，环境相对封闭（密闭／闭塞均可）(2分）；取自地热资源与地下水（任1点），对地表干扰小（2分）；开发强度小，接待人数有限（2分）；具有先进的环保和循环用水设施（或理念先进／技术先进／环保投入大）(2分）。（答对3点得6分）
+            rubric_source: "二手：微信公众号「大森林」转载「鄂甬地理人」《【地理学习 | 25年真题】2025年重庆市普通高校招生全国统一考试地理试题及参考答案》，http://mp.weixin.qq.com/s?__biz=Mzg2Mjg2NjUzNg==&mid=2247493157&idx=1&sn=b6f672e5e99b3ac86cb79f1f3ef677c3"
+            rubric_status: found
+            rubric_note: 已找到逐点分值评分细则（每点2分、答对3点得6分），详见 papers/2025/重庆卷/sources/mp.weixin.qq.com-daselin.txt。
             verified: true
 
           - id: "16(2)"
@@ -328,10 +329,11 @@ sections:
               温泉浴场所在区域河谷较宽，洪水位相对较低；温泉浴场位置相对于河床有一定高差，受洪水威胁小；距河流较远，受洪水威胁小。
             analysis: |
               河谷较宽、洪水位较低；浴场相对河床有一定高差、距河流较远；位于河流西北侧山坡便于排水，洞穴式浴场水源来自地下水、受地表水影响小。（解析原文：gaokzx.com）
-            rubric: null
-            rubric_source: null
-            rubric_status: not_found
-            rubric_note: 已检索多个来源，仅见参考答案与解析，未见含得分点与分值的官方评分细则。
+            rubric: |
+              降水季节变化小，旱涝少发（回答降水稳定给分，海洋性气候不给分）(2分）；山谷具有一定的坡度，利于排水（回答有坡度，汇水速度快不给分）(2分）；汇水面积有限，河流径流量较小（流域面积小／支流较少均可）(2分）；松散岩层深厚，蓄水空间大（2分）。
+            rubric_source: "二手：微信公众号「大森林」转载「鄂甬地理人」《【地理学习 | 25年真题】2025年重庆市普通高校招生全国统一考试地理试题及参考答案》，http://mp.weixin.qq.com/s?__biz=Mzg2Mjg2NjUzNg==&mid=2247493157&idx=1&sn=b6f672e5e99b3ac86cb79f1f3ef677c3"
+            rubric_status: found
+            rubric_note: 已找到逐点分值评分细则（每点2分），详见 papers/2025/重庆卷/sources/mp.weixin.qq.com-daselin.txt。
             verified: true
 
           - id: "16(3)"
@@ -344,7 +346,7 @@ sections:
             rubric: null
             rubric_source: null
             rubric_status: not_found
-            rubric_note: 已检索多个来源，仅见参考答案与解析，未见含得分点与分值的官方评分细则。
+            rubric_note: 已检索微信公众号「大森林/鄂甬地理人」2025重庆卷评分细则及「讲地理的乔老师」官方答案课件，本小问仅有三个采分角度（对外交通不便、劳动力短缺、建设用地条件差），均无逐点分值，按规范维持 not_found。
             verified: true
 
       - id: "17"
@@ -360,10 +362,11 @@ sections:
               该地属丘陵山区，土地利用类型为林地更合理，林地中灌丛、野草等可作为黑山羊丰富的饲草来源；喀斯特地貌广布，土壤贫瘠，不适合发展种植业；林地多，分布广，山区居民点分散，方便较多农户就近利用林地放养；黑山羊养殖为放养模式，饲料、劳动力等投入少，养殖成本低，经济效益好。
             analysis: |
               丘陵山区宜发展林地，灌丛野草提供饲草；喀斯特地貌土壤贫瘠不宜种植业；林地广、居民点分散便于就近放养；放养投入少、成本低、效益好。（解析原文：gaokzx.com）
-            rubric: null
-            rubric_source: null
-            rubric_status: not_found
-            rubric_note: 已检索多个来源，仅见参考答案与解析，未见含得分点与分值的官方评分细则。
+            rubric: |
+              喀斯特地貌广布，土壤贫瘠（或土壤贫瘠），不适合种植业发展（2分）；山地丘陵多（或山地多平地少），适宜黑山羊活动（2分）；峰丛洼地提供良好的隔离条件，减轻疫病传播（2分）;提高土地空间利用率，发展农业生产，践行“大食物观”（保障粮食安全给1分）(2分）。黑山羊养殖为放养模式，饲料、劳动力等投入少，养殖成本较低，经济效益好（2分）。（答对3点得6分）
+            rubric_source: "二手：微信公众号「大森林」转载「鄂甬地理人」《【地理学习 | 25年真题】2025年重庆市普通高校招生全国统一考试地理试题及参考答案》，http://mp.weixin.qq.com/s?__biz=Mzg2Mjg2NjUzNg==&mid=2247493157&idx=1&sn=b6f672e5e99b3ac86cb79f1f3ef677c3"
+            rubric_status: found
+            rubric_note: 已找到逐点分值评分细则（每点2分、答对3点得6分），详见 papers/2025/重庆卷/sources/mp.weixin.qq.com-daselin.txt。
             verified: true
 
           - id: "17(2)"
@@ -373,10 +376,11 @@ sections:
               ②可获得更高的利润；③经济发达（购买力强/消费能力强）；黑山羊的消费市场更为广阔。
             analysis: |
               销往粤港澳是为获得更高利润；粤港澳人口众多、经济发达、消费能力强，黑山羊消费市场广阔，完善逻辑链。（解析原文：gaokzx.com）
-            rubric: null
-            rubric_source: null
-            rubric_status: not_found
-            rubric_note: 已检索多个来源，仅见参考答案与解析，未见含得分点与分值的官方评分细则。
+            rubric: |
+              马山县黑山羊品质高，市场竞争力强（价格高不给分）(2分）；马山县劳动力、土地成本较低（生产成本低也可给分），其产品与粤港澳大湾区成本差异大（2分）；马山县离粤港澳大湾区较近，运输成本较低（2分）；粤港澳大湾区人口密集、经济发达，市场需求量大（消费水平高也可）(2分）。
+            rubric_source: "二手：微信公众号「大森林」转载「鄂甬地理人」《【地理学习 | 25年真题】2025年重庆市普通高校招生全国统一考试地理试题及参考答案》，http://mp.weixin.qq.com/s?__biz=Mzg2Mjg2NjUzNg==&mid=2247493157&idx=1&sn=b6f672e5e99b3ac86cb79f1f3ef677c3"
+            rubric_status: found
+            rubric_note: 已找到逐点分值评分细则（每点2分），详见 papers/2025/重庆卷/sources/mp.weixin.qq.com-daselin.txt。
             verified: true
 
           - id: "17(3)"
@@ -386,10 +390,11 @@ sections:
               喀斯特地区，岩石裂隙发育，地表水较为缺乏，黑山羊啃食后，植被因水分不足，生长缓慢；丘陵山地地区海拔较高，坡度大，水土易流失，导致土壤瘠薄，黑山羊啃食后，植被因养分缺乏，生长缓慢。
             analysis: |
               喀斯特地区岩石裂隙发育、地表水缺乏，植被水分不足生长慢；丘陵山区海拔高、坡度大、水土流失导致土壤瘠薄，植被养分不足生长慢。（解析原文：gaokzx.com）
-            rubric: null
-            rubric_source: null
-            rubric_status: not_found
-            rubric_note: 已检索多个来源，仅见参考答案与解析，未见含得分点与分值的官方评分细则。
+            rubric: |
+              喀斯特地貌，土层浅薄，土壤贫瘠（2分）；丘陵多，坡度大，地表径流较快，侵蚀较强（2分）；峰丛洼地互相隔离，种子传播与扩散较慢（种源少也可）(2分）。
+            rubric_source: "二手：微信公众号「大森林」转载「鄂甬地理人」《【地理学习 | 25年真题】2025年重庆市普通高校招生全国统一考试地理试题及参考答案》，http://mp.weixin.qq.com/s?__biz=Mzg2Mjg2NjUzNg==&mid=2247493157&idx=1&sn=b6f672e5e99b3ac86cb79f1f3ef677c3"
+            rubric_status: found
+            rubric_note: 已找到逐点分值评分细则（每点2分），详见 papers/2025/重庆卷/sources/mp.weixin.qq.com-daselin.txt。
             verified: true
 
       - id: "18"
@@ -410,10 +415,11 @@ sections:
               理由：沙土粒径大于粉土，更易沉积在上游河段；河流自西向东注入乌伦古湖，上游颗粒大，甲位于上游，下游颗粒小，乙位于下游（流水沉积具有分选性）。
             analysis: |
               流水沉积具有分选性：上游粒径大、下游粒径小。沙土粒径大于粉土，甲位于上游应为沙土，乙位于下游应为粉土。（解析原文：gaokzx.com）
-            rubric: null
-            rubric_source: null
-            rubric_status: not_found
-            rubric_note: 已检索多个来源，仅见参考答案与解析，未见含得分点与分值的官方评分细则。
+            rubric: |
+              甲对应第二个图例（2分）、乙对应第四个图例（2分）。
+            rubric_source: "二手：微信公众号「大森林」转载「鄂甬地理人」《【地理学习 | 25年真题】2025年重庆市普通高校招生全国统一考试地理试题及参考答案》，http://mp.weixin.qq.com/s?__biz=Mzg2Mjg2NjUzNg==&mid=2247493157&idx=1&sn=b6f672e5e99b3ac86cb79f1f3ef677c3"
+            rubric_status: found
+            rubric_note: 已找到逐点分值评分细则（甲2分、乙2分），详见 papers/2025/重庆卷/sources/mp.weixin.qq.com-daselin.txt。
             verified: true
 
           - id: "18(2)"
@@ -423,10 +429,13 @@ sections:
               该河段所在区域降水稀少，地表径流补给少，蒸发与下渗较强，径流量小；农牧业发展迅速，生产生活大量用水，导致下游河段径流量更少；下游径流量季节和年际变化大，易断流，蒙新河狸无法正常生存。因此，蒙新河狸栖息地范围小，食物来源少，活动空间小，蒙新河狸更为稀少。
             analysis: |
               气候干旱、补给少、蒸发下渗强，径流量小；农牧业用水使下游径流更少；径流变化大易断流，栖息地、食物与活动空间减少。（解析原文：gaokzx.com）
-            rubric: null
-            rubric_source: null
-            rubric_status: not_found
-            rubric_note: 已检索多个来源，仅见参考答案与解析，未见含得分点与分值的官方评分细则。
+            rubric: |
+              该河段所在区域气候干旱，降水稀少，地表径流补给少，蒸发与下渗较强，径流量小；（2分）
+              该地区农牧业发展迅速，生产生活大量用水，导致下游河段径流量进一步减少；（2分）
+              下游径流量季节和年际变化大，河流容易断流，蒙新河狸栖息地范围小，食物来源少，活动空间小，蒙新河狸更为稀少。（2分）
+            rubric_source: "二手：微信公众号「大森林」转载「鄂甬地理人」《【地理学习 | 25年真题】2025年重庆市普通高校招生全国统一考试地理试题及参考答案》，http://mp.weixin.qq.com/s?__biz=Mzg2Mjg2NjUzNg==&mid=2247493157&idx=1&sn=b6f672e5e99b3ac86cb79f1f3ef677c3"
+            rubric_status: found
+            rubric_note: 已找到逐点分值评分细则（每点2分），详见 papers/2025/重庆卷/sources/mp.weixin.qq.com-daselin.txt。
             verified: true
 
           - id: "18(3)"
@@ -436,10 +445,13 @@ sections:
               M 地地表沉积物为沙土，有利于接收大气降水、凝结水下渗；地下水水位较高，能够满足灌木柳对水分的需求；但 M 地地处干旱区，地下水补给主要为河流和上游地下含水层，地下水补给量小；不透水层距地表近，地下含水层薄，储存空间小；地下水水位比下游高，易于流向下游，地下水资源较为贫乏，种植灌木柳时灌溉水源不足。
             analysis: |
               沙土利于降水下渗、地下水位较高可满足需求；但补给量小、含水层薄易流向下游，地下水资源贫乏、灌溉水源不足。（解析原文：gaokzx.com）
-            rubric: null
-            rubric_source: null
-            rubric_status: not_found
-            rubric_note: 已检索多个来源，仅见参考答案与解析，未见含得分点与分值的官方评分细则。
+            rubric: |
+              M地地处干旱区，地下水补给主要为河流和上流地下含水层，地下水补给量小（2分）;
+              不透水层距地表近，地下含水层薄，储存空间小（2分）;
+              地下水水位比下游高，易于流向下游，地下水资源较为缺乏，种植灌木柳时灌溉水源不足（2分）。
+            rubric_source: "二手：微信公众号「大森林」转载「鄂甬地理人」《【地理学习 | 25年真题】2025年重庆市普通高校招生全国统一考试地理试题及参考答案》，http://mp.weixin.qq.com/s?__biz=Mzg2Mjg2NjUzNg==&mid=2247493157&idx=1&sn=b6f672e5e99b3ac86cb79f1f3ef677c3"
+            rubric_status: found
+            rubric_note: 已找到逐点分值评分细则（每点2分），官方答案强调地下水条件差，与网传答案相反。详见 papers/2025/重庆卷/sources/mp.weixin.qq.com-daselin.txt。
             verified: true
 
           - id: "18(4)"
@@ -452,8 +464,19 @@ sections:
             analysis: |
               开放性试题，需给出“行动—投入—措施—数量增长”的完整地理过程链。（解析原文：gaokzx.com）
             answer_note: 开放性试题，所录为来源提供的三种参考示例，非唯一答案。
-            rubric: null
-            rubric_source: null
-            rubric_status: not_found
-            rubric_note: 开放性试题，已检索多个来源，未见含得分点与分值的官方评分细则。
+            rubric: |
+              略。（活动2分，过程5分）
+              示例：①行动：捐款（2分）
+              过程：捐款→增加资金积累→增加灌木柳种植的数量和完善河狸保护的其他措施→河狸数量增加（2分）。
+              示例②行动：宣传
+              过程：宣传→更多人参与保护行动→增加保护的资金、劳动力和技术等投入→增加灌木柳种植的数量和完善河狸保护的其他措施→河狸数量增加（2分）。
+              行动：到该地调研（2分）
+              过程：调研→了解河狸生长习性及环境特点等→为河狸保护提供合理的决策建议→更好地保护河狸→河狸数量增加（2分）。
+              （答上一条行动得2分，答出行动对应的地理过程得2分；总分不超过4分）
+              示例③：活动：人工修复受损的河狸坝（2分）。
+              过程：通过调整河狸坝的枝条，将其完整的置于河流横剖面上（2分）；增强拦截径流的能力，抬高河狸坝上游水位，扩大河狸越冬空间（3分）。
+              其他答案言之有理酌情给分。
+            rubric_source: "二手：微信公众号「大森林」转载「鄂甬地理人」《【地理学习 | 25年真题】2025年重庆市普通高校招生全国统一考试地理试题及参考答案》，http://mp.weixin.qq.com/s?__biz=Mzg2Mjg2NjUzNg==&mid=2247493157&idx=1&sn=b6f672e5e99b3ac86cb79f1f3ef677c3"
+            rubric_status: found
+            rubric_note: 已找到开放题分档给分标准（行动2分、过程2分、总分不超过4分），详见 papers/2025/重庆卷/sources/mp.weixin.qq.com-daselin.txt。
             verified: true

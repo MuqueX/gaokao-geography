@@ -543,7 +543,7 @@ sections:
             rubric: null
             rubric_source: null
             rubric_status: not_found
-            rubric_note: 同上。
+            rubric_note: 已检索 newdu.com、qq.com、kimooc.com、huixiang.com、51jiaoxi.com、renrendoc.com 等来源，仅见参考答案与整题分值；教习网PPT仅29(2)(3)给出逐采分点分值，本小问未给出逐点细则，按铁律维持 not_found。
             verified: false
 
           - id: "26(3)"
@@ -556,7 +556,7 @@ sections:
             rubric: null
             rubric_source: null
             rubric_status: not_found
-            rubric_note: 同上。
+            rubric_note: 已检索 newdu.com、qq.com、kimooc.com、huixiang.com、51jiaoxi.com、renrendoc.com 等来源，仅见参考答案与整题分值；教习网PPT仅29(2)(3)给出逐采分点分值，本小问未给出逐点细则，按铁律维持 not_found。
             verified: false
 
       - id: "27"
@@ -574,7 +574,7 @@ sections:
             rubric: null
             rubric_source: null
             rubric_status: not_found
-            rubric_note: 同上。
+            rubric_note: 已检索 newdu.com、qq.com、kimooc.com、huixiang.com、51jiaoxi.com、renrendoc.com 等来源，仅见参考答案与整题分值；教习网PPT仅29(2)(3)给出逐采分点分值，本小问未给出逐点细则，按铁律维持 not_found。
             verified: false
 
           - id: "27(2)"
@@ -586,7 +586,7 @@ sections:
             rubric: null
             rubric_source: null
             rubric_status: not_found
-            rubric_note: 同上。
+            rubric_note: 已检索 newdu.com、qq.com、kimooc.com、huixiang.com、51jiaoxi.com、renrendoc.com 等来源，仅见参考答案与整题分值；教习网PPT仅29(2)(3)给出逐采分点分值，本小问未给出逐点细则，按铁律维持 not_found。
             verified: false
 
           - id: "27(3)"
@@ -598,7 +598,7 @@ sections:
             rubric: null
             rubric_source: null
             rubric_status: not_found
-            rubric_note: 同上。
+            rubric_note: 已检索 newdu.com、qq.com、kimooc.com、huixiang.com、51jiaoxi.com、renrendoc.com 等来源，仅见参考答案与整题分值；教习网PPT仅29(2)(3)给出逐采分点分值，本小问未给出逐点细则，按铁律维持 not_found。
             verified: false
 
       - id: "28"
@@ -616,7 +616,7 @@ sections:
             rubric: null
             rubric_source: null
             rubric_status: not_found
-            rubric_note: 同上。
+            rubric_note: 已检索 newdu.com、qq.com、kimooc.com、huixiang.com、51jiaoxi.com、renrendoc.com 等来源，仅见参考答案与整题分值；教习网PPT仅29(2)(3)给出逐采分点分值，本小问未给出逐点细则，按铁律维持 not_found。
             verified: false
 
           - id: "28(2)"
@@ -628,7 +628,7 @@ sections:
             rubric: null
             rubric_source: null
             rubric_status: not_found
-            rubric_note: 同上。
+            rubric_note: 已检索 newdu.com、qq.com、kimooc.com、huixiang.com、51jiaoxi.com、renrendoc.com 等来源，仅见参考答案与整题分值；教习网PPT仅29(2)(3)给出逐采分点分值，本小问未给出逐点细则，按铁律维持 not_found。
             verified: false
 
           - id: "28(3)"
@@ -641,7 +641,7 @@ sections:
             rubric: null
             rubric_source: null
             rubric_status: not_found
-            rubric_note: 同上。
+            rubric_note: 已检索 newdu.com、qq.com、kimooc.com、huixiang.com、51jiaoxi.com、renrendoc.com 等来源，仅见参考答案与整题分值；教习网PPT仅29(2)(3)给出逐采分点分值，本小问未给出逐点细则，按铁律维持 not_found。
             verified: false
 
       - id: "29"
@@ -659,7 +659,7 @@ sections:
             rubric: null
             rubric_source: null
             rubric_status: not_found
-            rubric_note: 同上。
+            rubric_note: 已检索 newdu.com、qq.com、kimooc.com、huixiang.com、51jiaoxi.com、renrendoc.com 等来源，仅见参考答案与整题分值；教习网PPT仅29(2)(3)给出逐采分点分值，本小问未给出逐点细则，按铁律维持 not_found。
             verified: false
 
           - id: "29(2)"
@@ -669,10 +669,10 @@ sections:
             answer: |
               中俄东线天然气管道重要节点；油气藏资源丰富，密闭性好，安全性高；
               充分利用已有设施，节约生产成本；人才储备丰富。
-            rubric: null
-            rubric_source: null
-            rubric_status: not_found
-            rubric_note: 同上。
+            rubric: |
+              ①中俄天然气管道重要节点（1分）②油气藏资源丰富，密闭性好，安全性高（1分）③充分利用已有设施，节约生产成本（1分）④人才储备丰富（1分）
+            rubric_source: "二手：教习网《浙江省2022年1月地理选考非选择题分析》PPT 29(2)（https://www.51jiaoxi.com/doc-13579373.html，人人文库镜像 https://www.renrendoc.com/paper/297168370.html）"
+            rubric_status: found
             verified: false
 
           - id: "29(3)"
@@ -682,8 +682,8 @@ sections:
             note: qq.com 转载作「天然气市杨」，据 kimooc.com、huixiang.com 更正为「天然气市场」。
             answer: |
               增加供给，缓解天然气短缺；推动天然气替代煤炭，优化能源供应结构；改变供气格局。
-            rubric: null
-            rubric_source: null
-            rubric_status: not_found
-            rubric_note: 同上。
+            rubric: |
+              ①增加供给，缓解天然气短缺（2分）②推动天然气替代煤炭，优化能源供给结构（1分）③改变供气格局（1分）
+            rubric_source: "二手：教习网《浙江省2022年1月地理选考非选择题分析》PPT 29(3)（https://www.51jiaoxi.com/doc-13579373.html，人人文库镜像 https://www.renrendoc.com/paper/297168370.html）"
+            rubric_status: found
             verified: false

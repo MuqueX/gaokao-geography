@@ -322,7 +322,7 @@ sections:
         rubric: null
         rubric_source: null
         rubric_status: not_found
-        rubric_note: 仅找到参考答案与解析，未获得福建省教育考试院评分细则原件。
+        rubric_note: 仅找到参考答案与解析，未获得福建省教育考试院评分细则原件。2026-11-30复检985ks.com、docin.com、cgzdl.com、gaokaozhitongche.com，均仅参考答案/解析无逐点给分。
         verified: true
       - id: "18"
         type: 综合题
@@ -338,7 +338,7 @@ sections:
             rubric: null
             rubric_source: null
             rubric_status: not_found
-            rubric_note: 仅找到参考答案与解析，未获得福建省教育考试院评分细则原件。
+            rubric_note: 仅找到参考答案与解析，未获得福建省教育考试院评分细则原件。2026-11-30复检985ks.com、docin.com、cgzdl.com、gaokaozhitongche.com，均仅参考答案/解析无逐点给分。
             verified: true
           - id: "18(2)"
             type: 简答题
@@ -350,7 +350,7 @@ sections:
             rubric: null
             rubric_source: null
             rubric_status: not_found
-            rubric_note: 仅找到参考答案与解析，未获得福建省教育考试院评分细则原件。
+            rubric_note: 仅找到参考答案与解析，未获得福建省教育考试院评分细则原件。2026-11-30复检985ks.com、docin.com、cgzdl.com、gaokaozhitongche.com，均仅参考答案/解析无逐点给分。
             verified: true
           - id: "18(3)"
             type: 简答题
@@ -363,7 +363,7 @@ sections:
             rubric: null
             rubric_source: null
             rubric_status: not_found
-            rubric_note: 仅找到参考答案与解析，未获得福建省教育考试院评分细则原件。
+            rubric_note: 仅找到参考答案与解析，未获得福建省教育考试院评分细则原件。2026-11-30复检985ks.com、docin.com、cgzdl.com、gaokaozhitongche.com，均仅参考答案/解析无逐点给分。
             verified: true
       - id: "19"
         type: 综合题
@@ -381,7 +381,7 @@ sections:
             rubric: null
             rubric_source: null
             rubric_status: not_found
-            rubric_note: 仅找到参考答案与解析，未获得福建省教育考试院评分细则原件。
+            rubric_note: 仅找到参考答案与解析，未获得福建省教育考试院评分细则原件。2026-11-30复检985ks.com、docin.com、cgzdl.com、gaokaozhitongche.com，均仅参考答案/解析无逐点给分。
             verified: true
           - id: "19(2)"
             type: 简答题
@@ -393,7 +393,7 @@ sections:
             rubric: null
             rubric_source: null
             rubric_status: not_found
-            rubric_note: 仅找到参考答案与解析，未获得福建省教育考试院评分细则原件。
+            rubric_note: 仅找到参考答案与解析，未获得福建省教育考试院评分细则原件。2026-11-30复检985ks.com、docin.com、cgzdl.com、gaokaozhitongche.com，均仅参考答案/解析无逐点给分。
             verified: true
           - id: "19(3)"
             type: 简答题
@@ -403,7 +403,7 @@ sections:
             rubric: null
             rubric_source: null
             rubric_status: not_found
-            rubric_note: 仅找到参考答案与解析，未获得福建省教育考试院评分细则原件。
+            rubric_note: 仅找到参考答案与解析，未获得福建省教育考试院评分细则原件。2026-11-30复检985ks.com、docin.com、cgzdl.com、gaokaozhitongche.com，均仅参考答案/解析无逐点给分。
             verified: true
           - id: "19(4)"
             type: 简答题
@@ -416,5 +416,5 @@ sections:
             rubric: null
             rubric_source: null
             rubric_status: not_found
-            rubric_note: 仅找到参考答案与解析，未获得福建省教育考试院评分细则原件。
+            rubric_note: 仅找到参考答案与解析，未获得福建省教育考试院评分细则原件。2026-11-30复检985ks.com、docin.com、cgzdl.com、gaokaozhitongche.com，均仅参考答案/解析无逐点给分。
             verified: true
