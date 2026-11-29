@@ -52,6 +52,13 @@ def collect() -> tuple[list[dict], dict[str, list[int]]]:
             status = leaf.get("rubric_status")
             if status in stats:
                 stats[status] += 1
+        verification = data.get("verification") or meta.get("verification")
+        verify_status = (
+            str(verification.get("status")) if isinstance(verification, dict) else "—"
+        )
+        source_count = (
+            len(verification.get("sources") or []) if isinstance(verification, dict) else 0
+        )
         year = meta.get("year")
         region = str(meta.get("region") or "未知")
         record = {
@@ -61,6 +68,8 @@ def collect() -> tuple[list[dict], dict[str, list[int]]]:
             "questions": len(leaves),
             "verified": sum(1 for leaf in leaves if leaf.get("verified") is True),
             "stats": stats,
+            "verify_status": verify_status,
+            "source_count": source_count,
             "path": path.relative_to(ROOT).as_posix(),
         }
         papers.append(record)
@@ -79,6 +88,7 @@ def render(papers: list[dict], regions: dict[str, list[int]]) -> str:
     not_found = sum(p["stats"]["not_found"] for p in papers)
     pending = sum(p["stats"]["pending"] for p in papers)
     verified = sum(p["verified"] for p in papers)
+    dual_verified = sum(1 for p in papers if p["verify_status"] == "verified")
 
     lines = [
         "# 收录索引",
@@ -91,6 +101,7 @@ def render(papers: list[dict], regions: dict[str, list[int]]) -> str:
         "| 指标 | 数值 |",
         "| --- | --- |",
         f"| 试卷总数 | {len(papers)} |",
+        f"| 双源验证通过 | {dual_verified} |",
         f"| 覆盖年份数 | {len(years)} |",
         f"| 覆盖地区数 | {len(regions)} |",
         f"| 题目总数（含小问） | {total_questions} |",
@@ -128,14 +139,15 @@ def render(papers: list[dict], regions: dict[str, list[int]]) -> str:
         "",
         "## 试卷清单",
         "",
-        "| 年份 | 卷别 | 地区 | 题目数 | 评分细则（已收/缺失/待核查） | 已核验 | 文件 |",
-        "| --- | --- | --- | --- | --- | --- | --- |",
+        "| 年份 | 卷别 | 地区 | 题目数 | 评分细则（已收/缺失/待核查） | 已核验 | 双源验证 | 来源数 | 文件 |",
+        "| --- | --- | --- | --- | --- | --- | --- | --- | --- |",
     ]
     for p in papers:
         s = p["stats"]
         lines.append(
             f"| {p['year'] or '—'} | {p['paper']} | {p['region']} | {p['questions']} "
             f"| {s['found']}/{s['not_found']}/{s['pending']} | {p['verified']} "
+            f"| {p['verify_status']} | {p['source_count']} "
             f"| [{p['path']}]({p['path']}) |"
         )
     lines.append("")

@@ -3,11 +3,12 @@
 
 核心约束：
 1. 每道题必须有 id / type / stem / answer，且不得含占位符；
-2. 综合题的每个小问必须显式标注 rubric_status；
+2. 综合题、选考题的每个小问必须显式标注 rubric_status；
 3. rubric_status=found 时，rubric 与 rubric_source 必须同时非空；
 4. rubric_status 为 not_found / pending / not_applicable 时，rubric 必须为 null，
    以杜绝“未找到却填写内容”的编造行为；
-5. verified=true 的题目必须有可核对的来源链接。
+5. verification.status=verified 时，必须提供至少两个不同域名来源（双源验证）；
+6. 引用的材料（material_ref）与图片（figures）必须存在。
 
 用法：python3 scripts/validate.py [路径 ...]
 """
@@ -22,10 +23,21 @@ from typing import Any
 
 import yaml
 
+ROOT = Path(__file__).resolve().parent.parent
 RUBRIC_STATUSES = {"found", "not_found", "pending", "not_applicable"}
-COMPREHENSIVE_KEYWORDS = ("综合", "非选择", "材料", "论述", "简答", "分析")
+VERIFICATION_STATUSES = {"verified", "partial", "unverified"}
+COMPREHENSIVE_KEYWORDS = ("综合", "非选择", "材料", "论述", "简答", "分析", "选考")
 PLACEHOLDERS = ("TODO", "此处填写", "待填写", "PLACEHOLDER", "示例占位")
 REQUIRED_META = ("year", "paper", "region", "subject", "exam_type", "source", "completeness")
+
+
+def registrable_domain(raw: str) -> str:
+    """粗略归一化域名：去掉 www、协议、路径，取最后两段。"""
+    host = raw.strip().lower()
+    host = host.split("://", 1)[-1].split("/", 1)[0].split(":", 1)[0]
+    host = host.removeprefix("www.")
+    parts = [p for p in host.split(".") if p]
+    return ".".join(parts[-2:]) if len(parts) >= 2 else host
 
 
 class FileChecker:
@@ -59,22 +71,92 @@ class FileChecker:
         source = meta.get("source")
         if not isinstance(source, dict):
             self.err("meta.source", "必须是包含 name/url/accessed 的字典")
+        else:
+            for key in ("name", "url", "accessed"):
+                if key not in source:
+                    self.err("meta.source", f"缺少字段 {key}")
+            if not str(source.get("name") or "").strip():
+                self.err("meta.source.name", "来源名称不能为空")
+
+    def check_verification(self, verification: Any) -> None:
+        if verification is None:
             return
-        for key in ("name", "url", "accessed"):
-            if key not in source:
-                self.err("meta.source", f"缺少字段 {key}")
-        if not str(source.get("name") or "").strip():
-            self.err("meta.source.name", "来源名称不能为空")
+        if not isinstance(verification, dict):
+            self.err("verification", "必须是字典")
+            return
+        status = verification.get("status")
+        if status not in VERIFICATION_STATUSES:
+            self.err("verification.status", f"必须为 {sorted(VERIFICATION_STATUSES)} 之一")
+        sources = verification.get("sources")
+        if not isinstance(sources, list) or not sources:
+            self.err("verification.sources", "必须是非空列表")
+            return
+        domains: set[str] = set()
+        for idx, src in enumerate(sources):
+            loc = f"verification.sources[{idx}]"
+            if not isinstance(src, dict):
+                self.err(loc, "来源必须是字典")
+                continue
+            domain = str(src.get("domain") or "").strip()
+            if not domain:
+                self.err(loc, "缺少 domain")
+            else:
+                domains.add(registrable_domain(domain))
+            if not str(src.get("title") or "").strip():
+                self.err(loc, "缺少 title")
+            url = str(src.get("url") or "").strip()
+            if not url.startswith(("http://", "https://")):
+                self.err(loc, "url 必须是可访问的 http(s) 链接")
+        if status == "verified" and len(domains) < 2:
+            self.err(
+                "verification",
+                f"双源验证至少需要两个不同域名，当前仅有 {sorted(domains) or '无'}",
+            )
+        if status == "verified":
+            for key in ("question_text", "answer_key"):
+                if not str(verification.get(key) or "").strip():
+                    self.warn("verification", f"建议填写 {key} 验证结论")
+
+    # ---------- 材料与图片 ----------
+    def check_materials(self, materials: Any) -> set[str]:
+        if materials is None:
+            return set()
+        if not isinstance(materials, dict):
+            self.err("materials", "必须是 键: 文本 的字典")
+            return set()
+        for key, value in materials.items():
+            if not isinstance(value, str) or not value.strip():
+                self.err(f"materials.{key}", "材料内容不能为空")
+        return set(materials)
+
+    def check_figures(self, figures: Any, loc: str) -> None:
+        if figures is None:
+            return
+        if not isinstance(figures, list) or not figures:
+            self.err(loc, "figures 必须是非空列表")
+            return
+        for idx, fig in enumerate(figures):
+            floc = f"{loc}.figures[{idx}]"
+            if not isinstance(fig, dict):
+                self.err(floc, "必须是字典")
+                continue
+            if not str(fig.get("id") or "").strip():
+                self.err(floc, "缺少 id")
+            image = str(fig.get("image") or "").strip()
+            if not image:
+                self.err(floc, "缺少 image 路径")
+            elif not (ROOT / image).is_file():
+                self.err(floc, f"图片不存在：{image}")
 
     # ---------- 题目 ----------
-    def check_questions(self, questions: Any, loc: str, ids: set[str]) -> None:
+    def check_questions(self, questions: Any, loc: str, ids: set[str], materials: set[str]) -> None:
         if not isinstance(questions, list) or not questions:
             self.err(loc, "questions 必须是非空列表")
             return
         for idx, q in enumerate(questions):
-            self.check_question(q, f"{loc}[{idx}]", ids)
+            self.check_question(q, f"{loc}[{idx}]", ids, materials)
 
-    def check_question(self, q: Any, loc: str, ids: set[str]) -> None:
+    def check_question(self, q: Any, loc: str, ids: set[str], materials: set[str]) -> None:
         if not isinstance(q, dict):
             self.err(loc, "题目必须是字典")
             return
@@ -97,6 +179,19 @@ class FileChecker:
             self.err(loc, "题干 stem 不能为空")
         elif any(token in stem for token in PLACEHOLDERS):
             self.err(loc, "题干含占位符，说明尚未录入真实内容")
+
+        material = q.get("material")
+        if material is not None:
+            if not isinstance(material, str) or not material.strip():
+                self.err(loc, "material 不能为空")
+            elif any(token in material for token in PLACEHOLDERS):
+                self.err(loc, "材料含占位符")
+        ref = q.get("material_ref")
+        if ref is not None and str(ref) not in materials:
+            self.err(loc, f"material_ref 指向不存在的材料：{ref}")
+
+        self.check_figures(q.get("figures"), loc)
+
         if "verified" in q and not isinstance(q["verified"], bool):
             self.err(loc, "verified 必须是布尔值")
 
@@ -106,7 +201,7 @@ class FileChecker:
                 self.err(loc, "sub_questions 必须是列表")
                 return
             for sub in sub_questions:
-                self.check_question(sub, f"{loc}.sub", ids)
+                self.check_question(sub, f"{loc}.sub", ids, materials)
             return
 
         self.questions += 1
@@ -142,6 +237,8 @@ class FileChecker:
                 self.warn(loc, "未找到评分细则却填写了 rubric_source，请确认")
             if status == "not_applicable" and is_comprehensive:
                 self.err(loc, "综合类题目不允许标注 not_applicable，请改为 found / not_found / pending")
+            if status == "not_found" and not str(q.get("rubric_note") or "").strip():
+                self.warn(loc, "not_found 建议在 rubric_note 说明检索范围")
 
         if q.get("verified") is True and status == "found":
             if not str(rubric_source or "").strip():
@@ -163,11 +260,12 @@ def check_file(path: Path) -> FileChecker:
         checker.err("root", "文件根节点必须是字典")
         return checker
 
-    unknown = set(data) - {"meta", "sections"}
+    unknown = set(data) - {"meta", "verification", "sections"}
     for key in sorted(unknown):
         checker.warn("root", f"未知字段 {key}")
 
     checker.check_meta(data.get("meta"))
+    checker.check_verification(data.get("verification"))
     meta = data.get("meta") or {}
     if isinstance(meta, dict):
         year = meta.get("year")
@@ -188,7 +286,8 @@ def check_file(path: Path) -> FileChecker:
             continue
         if not str(section.get("name") or "").strip():
             checker.err(f"sections[{idx}]", "缺少 name")
-        checker.check_questions(section.get("questions"), f"sections[{idx}]", ids)
+        materials = checker.check_materials(section.get("materials"))
+        checker.check_questions(section.get("questions"), f"sections[{idx}]", ids, materials)
         for q in section.get("questions") or []:
             if isinstance(q, dict) and isinstance(q.get("score"), (int, float)):
                 total_score += q["score"]

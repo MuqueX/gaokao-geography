@@ -17,8 +17,9 @@
 ## 2. 顶层结构
 
 ```yaml
-meta:      # 试卷元信息
-sections:  # 题型分区（选择题、综合题等）
+meta:          # 试卷元信息
+verification:  # 双源验证记录（必填，见 3.1）
+sections:      # 题型分区（选择题、综合题等）
 ```
 
 ## 3. meta 字段
@@ -38,16 +39,45 @@ sections:  # 题型分区（选择题、综合题等）
 | `completeness` | 枚举 | 是 | `full`：题目与答案解析已收全；`partial`：仍在补充 |
 | `notes` | 字符串 | 否 | 缺漏说明、版本差异、二手来源说明等 |
 
+## 3.1 根级 verification 验证块
+
+| 字段 | 类型 | 必填 | 说明 |
+| --- | --- | --- | --- |
+| `method` | 字符串 | 是 | 目前固定为 `dual_domain` |
+| `status` | 枚举 | 是 | `verified`（双源逐题一致）/ `partial`（部分一致）/ `unverified` |
+| `checked_at` | 日期 | 是 | 完成比对的时间 |
+| `rule` | 字符串 | 是 | 本次采用的判定规则 |
+| `sources` | 列表 | 是 | 至少两个来源；`status: verified` 时域名必须不同 |
+| `sources[].domain` | 字符串 | 是 | 注册域名，如 `gk100.com` |
+| `sources[].title` | 字符串 | 是 | 来源页面标题原文 |
+| `sources[].url` | 字符串 | 是 | http(s) 链接 |
+| `sources[].format` | 字符串 | 否 | `PDF` / `图片版` / `网页预览` |
+| `sources[].used_for` | 字符串 | 否 | 用于核对题干、答案或图 |
+| `question_text` | 字符串 | 建议 | 题干比对结论 |
+| `answer_key` | 字符串 | 建议 | 答案比对结论 |
+| `discrepancies` | 多行文本 | 否 | 冲突与错误版本的完整记录 |
+| `rubric_note` | 多行文本 | 否 | 评分细则检索范围与结论 |
+
+> `status: verified` 时，校验脚本要求 `sources` 中至少有两个**不同注册域名**；否则报错。
+> 详细标准见 [VERIFICATION.md](VERIFICATION.md)。
+
 ## 4. 题目字段
 
 `sections[].questions[]` 为题目列表；综合题可在 `sub_questions` 中嵌套小问，小问字段与题目相同。
+`section` 还可包含 `note`（题型与分值说明）与 `materials`（多题共用材料字典，键名自定）。
 
 | 字段 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
 | `id` | 字符串 | 是 | 题号，如 `1`、`36`、`36(1)`；同一试卷内唯一 |
 | `type` | 字符串 | 是 | `单项选择题`、`综合题`、`简答题` 等 |
 | `score` | 数字 | 否 | 该题分值 |
-| `stem` | 多行文本 | 是 | 题干与材料原文 |
+| `stem` | 多行文本 | 是 | 题干与材料原文（设问部分） |
+| `material` | 多行文本 | 否 | 本题专属材料；多题共用材料见 `materials` + `material_ref` |
+| `material_ref` | 字符串 | 否 | 引用 `sections[].materials` 中的材料键 |
+| `figures` | 列表 | 否 | 图片引用，元素含 `id` / `image` / `note`，`image` 为仓库内相对路径 |
+| `note` | 字符串 | 否 | 题目校对说明（如原卷排版问题） |
+| `answer_note` | 字符串 | 否 | 答案来源、示例性质或分歧说明 |
+| `rubric_note` | 字符串 | 否 | 评分细则检索说明（`not_found` 时强烈建议填写） |
 | `options` | 列表 | 否 | 选择题选项 |
 | `answer` | 字符串/多行文本 | 是 | 参考答案原文 |
 | `analysis` | 多行文本 | 否 | 解析原文（须注明来源，不得自撰后冒充官方） |

@@ -1,0 +1,472 @@
+meta:
+  year: 2024
+  paper: 全国甲卷
+  region: 全国
+  province: [四川, 西藏, 陕西, 青海, 宁夏, 内蒙古]
+  subject: 地理
+  exam_type: 普通高考
+  source:
+    name: 掌上高考（中国教育在线）
+    url: https://static-gkcx.gaokao.cn/upload/zhenti/20250605/1749090039_6355.pdf
+    accessed: 2026-11-29
+  completeness: full
+  notes: |
+    仅收录 2024 年全国甲卷文科综合中的地理部分（第 1～11 题、36～37 题、43～44 题）。
+    选择题 44 分 + 必考题 46 分 + 选考题 10 分（43/44 二选一），满分 100 分。
+    题干与题号以 gk100 图片版逐页核对，并以 book118 文字版复核；原始文件与页面图见 papers/2024/全国甲卷/。
+    参考答案非官方发布，来自网络整理版，详见 verification.answer_key 与各题 answer_note。
+
+verification:
+  method: dual_domain
+  status: verified
+  checked_at: 2026-11-29
+  rule: 两个不同域名来源的同名试卷，题干、题号、选项与分值逐题一致，即判定试卷真实；答案另行多源比对。
+  sources:
+    - domain: gk100.com
+      title: 2024全国甲卷文综试卷真题及答案
+      url: https://www.gk100.com/read_21437714.htm
+      format: 图片版（地理部分 6 页）
+      used_for: 题干、题号、分值、图
+    - domain: book118.com
+      title: 高考全国甲卷：《地理》科目高考真题与参考答案（2024 年）
+      url: https://max.book118.com/try_down/507154024200006163.pdf
+      format: PDF 文字版
+      used_for: 题干、参考答案
+    - domain: docin.com
+      title: 2024年高考真题 全国甲卷地理（解析版）
+      url: https://www.docin.com/touch_new/preview_new.do?id=4928566275
+      format: 网页预览
+      used_for: 答案、解析
+    - domain: gaokao.cn
+      title: 2024年普通高等学校招生全国统一考试（全国甲卷）文科综合 参考答案
+      url: https://static-gkcx.gaokao.cn/upload/zhenti/20250605/1749090039_6355.pdf
+      format: PDF
+      used_for: 答案核对
+  question_text: 逐题一致（gk100 与 book118）
+  answer_key: 1 A、2 C、3 A、4 B、5 D、6 C、7 B、8 A、9 D、10 A、11 C；book118、docin、gaokao.cn 三源一致
+  discrepancies: |
+    gk100 答案页给出 3 D、5 C、6 A、7 D、10 C，与其余三个域名及解析逻辑不符，判定为错误版本，未采用。
+    gk100 与 book118 的第 3 题选项均印作 A.①③ B.①④ C.②③ D.①④（B、D 重复），保留原样并在题目 note 中注明，不做臆改。
+  rubric_note: |
+    已检索 gk100、book118、docin、学科网、中国教育报及教育部试题分析，未找到 2024 全国甲卷地理的官方评分细则原文。
+    因此 36、37、43、44 题一律标记 rubric_status: not_found，不以解析或答案冒充评分细则。
+
+sections:
+  - name: 选择题
+    note: 本题共 11 小题，每小题 4 分，共 44 分。在每小题给出的四个选项中，只有一项是符合题目要求的。
+    materials:
+      M1: |
+        苏州工业园区是中国和新加坡两国政府间的重要合作项目。图 1 示意苏州工业园区中的中新合作区 1994—2000 年实施的功能区布局规划。规划思路是通过基础设施建设，优先开发工业用地；当人口集聚到一定规模后，加大开发居住用地；当人口进一步集聚后，再重点开发商业用地。据此完成 1～3 题。
+      M2: |
+        位于三江平原的某大型农场开垦沼泽地，最初主要种植小麦，近年来主要种植水稻。该农场抽取地下水注入露天水池，蓄存一段时间后引入稻田灌溉。据此完成 4～5 题。
+      M3: |
+        阿拉斯加某冰川前端（61.5°N，142.9°W 附近）的冰面上，呈斑块状分布着少量的矿物质，并生长着一种苔藓球。这种苔藓球内部由生物体和有机残体交织，形成相对独立的生存环境。它们靠暖季在冰面上滚动方能维持生存，被形象地称为“冰川老鼠”。图 2 是冰面上的苔藓球照片。据此完成 6～8 题。
+      M4: |
+        图 3 所示剖面位于青藏高原东缘的黄河岸边，该剖面含有丰富的环境演化信息。剖面中的泥沼土层是在相对静水环境下形成的。据此完成 9～11 题。
+    questions:
+      - id: "1"
+        type: 单项选择题
+        score: 4
+        material_ref: M1
+        stem: 中新合作区的工业区对商业区形成强力支撑的原因是工业区带动了（ ）
+        options:
+          - "A. ①②"
+          - "B. ②③"
+          - "C. ③④"
+          - "D. ①④"
+        answer: A
+        analysis: |
+          工业区建成后吸引大量人口在居住区集中，为商业区带来人流量，①正确；工业区就业人数多，带动服务业在商业区集聚，②正确；人才集聚与技术集聚对商业区的支撑作用弱，③④错误。故选 A。
+        figures:
+          - id: "图1"
+            image: papers/2024/全国甲卷/pages/page-01.png
+            note: 苏州工业园区中新合作区功能区布局规划，见该页
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "2"
+        type: 单项选择题
+        score: 4
+        material_ref: M1
+        stem: 将中新合作区的住宅区规划在商业区和工业区之间，主要有利于（ ）
+        options:
+          - "A. 节约土地资源"
+          - "B. 增加绿地面积"
+          - "C. 组织内外交通"
+          - "D. 完善市政设施"
+        answer: C
+        analysis: |
+          住宅区位于商业区与工业区之间，主干道贯穿三者，主要便于居民通勤与休闲，即组织内外交通；节约土地、增加绿地、完善市政设施均非区位安排的主要目的。故选 C。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "3"
+        type: 单项选择题
+        score: 4
+        material_ref: M1
+        note: 原始来源中 B、D 选项均印作“①④”，疑似原卷排版或转录重影，此处保留原样。
+        stem: 从苏州老城主干道向东延伸串联中新合作区各功能区，体现的布局思路是（ ）
+        options:
+          - "A. ①③"
+          - "B. ①④"
+          - "C. ②③"
+          - "D. ①④"
+        answer: A
+        analysis: |
+          功能分区沿主干道向东延伸，体现轴向发展，①正确；串联各功能区可促进新区发展、平衡老城与新城，③正确；材料未体现职住平衡与地租递减，②④错误。故选 A。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "4"
+        type: 单项选择题
+        score: 4
+        material_ref: M2
+        stem: 该农场开垦沼泽地种植小麦，首先需要（ ）
+        options:
+          - "A. 提高土壤肥力"
+          - "B. 降低地下水位"
+          - "C. 提高土壤温度"
+          - "D. 控制土壤侵蚀"
+        answer: B
+        analysis: |
+          三江平原地势低平、沼泽广布，小麦需要较干旱的土壤，开垦沼泽地首先要降低地下水位；当地黑土肥沃，无需优先提高肥力；沼泽地初期侵蚀较弱。故选 B。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "5"
+        type: 单项选择题
+        score: 4
+        material_ref: M2
+        stem: 将抽取的地下水在露天水池蓄存一段时间后再引入稻田灌溉的目的是（ ）
+        options:
+          - "A. 营造景观"
+          - "B. 积蓄水量"
+          - "C. 沉淀泥沙"
+          - "D. 提高水温"
+        answer: D
+        analysis: |
+          三江平原纬度高，地下水温低（约 5～6℃），直接灌溉会刺激水稻根系；露天水池蓄存可提高水温。当地不缺水，地下水含沙量低，主要目的不是蓄水或沉淀泥沙。故选 D。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "6"
+        type: 单项选择题
+        score: 4
+        material_ref: M3
+        stem: 最能增加该地冰面矿物质的是（ ）
+        options:
+          - "A. 冰蚀洼地冻融"
+          - "B. 冰川两侧河流沉积"
+          - "C. 大气粉尘沉降"
+          - "D. 冰面砾石物理风化"
+        answer: C
+        analysis: |
+          风力可将冰面以外的粉尘沉降到冰面，增加矿物质，并成为“冰川老鼠”的养分来源；冰蚀洼地冻融与冰川两侧河流沉积不能增加冰面矿物质；冰面砾石长期风化已趋稳定，再增加的可能性低。故选 C。
+        figures:
+          - id: "图2"
+            image: papers/2024/全国甲卷/pages/page-02.png
+            note: 冰面上的苔藓球照片，见该页
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "7"
+        type: 单项选择题
+        score: 4
+        material_ref: M3
+        stem: “冰川老鼠”在暖季滚动使其（ ）
+        options:
+          - "A. 排出水分"
+          - "B. 获得养分"
+          - "C. 躲避阳光"
+          - "D. 保持热量"
+        answer: B
+        analysis: |
+          滚动使球体各面接受光照，并吸收冰面少量融水与矿物质，即获取生长所需养分；滚动不利于保持热量，也不是为了排水或避光。故选 B。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "8"
+        type: 单项选择题
+        score: 4
+        material_ref: M3
+        stem: 暖季“冰川老鼠”内部比周边大气（ ）
+        options:
+          - "A. 平均温度高"
+          - "B. 氧气含量高"
+          - "C. 水汽含量低"
+          - "D. 气压波动大"
+        answer: A
+        analysis: |
+          苔藓球内部有机残体形成保温层，储存白天获得的热量，内部平均温度较高；与外部大气交换少，氧气含量较低；暖季吸收冰面水分，内部水汽较高；气压相对稳定。故选 A。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "9"
+        type: 单项选择题
+        score: 4
+        material_ref: M4
+        stem: 风沙与泥沼土互层中，与风沙层相比，泥沼土层沉积物（ ）
+        options:
+          - "A. 颗粒较粗，有机质较少"
+          - "B. 颗粒较细，有机质较少"
+          - "C. 颗粒较粗，有机质较多"
+          - "D. 颗粒较细，有机质较多"
+        answer: D
+        analysis: |
+          泥沼土形成于相对静水环境，流速低，沉积物颗粒较细；水体生物量较多，有机质来源丰富且分解较慢，有机质含量较高。故选 D。
+        figures:
+          - id: "图3"
+            image: papers/2024/全国甲卷/pages/page-03.png
+            note: 青藏高原东缘黄河岸边剖面，见该页
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "10"
+        type: 单项选择题
+        score: 4
+        material_ref: M4
+        stem: 推测灰绿色泥沼土层上部（深度约 230～260 厘米）出现的波状形变形成于（ ）
+        options:
+          - "A. 冻融造成的变形"
+          - "B. 构造挤压变形"
+          - "C. 流水不均匀沉积"
+          - "D. 风沙差异沉积"
+        answer: A
+        analysis: |
+          冻融作用使泥沼土冻胀、接受沉积出现差异，形成波状形变；构造挤压不会只作用于该层上部；泥沼土形成于静水环境，流水不均匀沉积与风沙差异沉积不成立。故选 A。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "11"
+        type: 单项选择题
+        score: 4
+        material_ref: M4
+        stem: 距今约 15～8 千年，该地区气候变化总体趋势是（ ）
+        options:
+          - "A. 持续升温"
+          - "B. 持续降温"
+          - "C. 波动升温"
+          - "D. 波动降温"
+        answer: C
+        analysis: |
+          剖面自下而上由冰水扇—洪积扇砂砾石层、灰绿色泥沼土层、风沙与泥沼土互层变为土壤层，反映由陆地到水生再到陆生环境的变化；结合冻融现象，气候总体呈波动升温。故选 C。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+  - name: 非选择题（必考题）
+    note: 第 36～37 题为必考题，每个试题考生都必须作答，共 46 分。
+    questions:
+      - id: "36"
+        type: 综合题
+        score: 24
+        material: |
+          厄瓜多尔（位置见图 4、图 5）沿海及附近低海拔地区出产的托奎拉草，新叶质地柔软且富有韧性。用托奎拉草新叶编织的草帽防晒、防雨、透气，很久前就被当地居民普遍使用。19 世纪 30 年代，蒙特克里斯蒂开始规模化生产托奎拉草帽，并在地处国际交通要道的巴拿马建立贸易公司，将草帽销往其他国家。之后，受政府重视，昆卡发展成为托奎拉草帽产量最大的地区。托奎拉草帽主要依靠手工制作，工序复杂、耗时长，因而售价较高。近年来，受替代产品、消费习惯以及其他国家同类商品的影响，托奎拉草帽的出口压力增大。
+        stem: 阅读图文材料，完成下列要求。
+        figures:
+          - id: "图4"
+            image: papers/2024/全国甲卷/pages/page-04.png
+            note: 厄瓜多尔位置示意图，见该页
+          - id: "图5"
+            image: papers/2024/全国甲卷/pages/page-04.png
+            note: 厄瓜多尔地形与水系示意图，见该页
+        sub_questions:
+          - id: "36(1)"
+            type: 简答题
+            score: 6
+            stem: 很久前厄瓜多尔沿海居民就普遍使用托奎拉草编织的草帽，分析其自然原因。
+            answer: |
+              厄瓜多尔地处安第斯山脉，赤道线横贯其国土，气候炎热多雨，人们需要防晒防雨的物品；托奎拉草质地柔软，富有韧性，经久耐用，透气性强；厄瓜多尔西部地势低平广阔，水热充足，托奎拉草分布广泛，为当地居民草帽编织提供丰富且优质的材料来源。
+            analysis: |
+              从气候需求（炎热多雨、需防晒防雨）与原料供给（托奎拉草特性、西部低地水热充足、分布广易采集）两方面作答。
+            answer_note: book118 原文“地势地平”按语义订正为“地势低平”。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索多个来源，未见官方评分细则。
+            verified: true
+          - id: "36(2)"
+            type: 简答题
+            score: 6
+            stem: 说明蒙特克里斯蒂在巴拿马建立贸易公司销售托奎拉草帽的原因。
+            answer: |
+              巴拿马地理位置优越；是国际交通要道，交通便利，利于产品的集散，海洋运输，运输成本低；利用巴拿马位置和交通优势打开国际市场，市场广阔；政府政策支持。
+            analysis: |
+              侧重巴拿马作为国际交通要道的区位优势、水运成本低、便于开拓国际市场以及政策支持。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索多个来源，未见官方评分细则。
+            verified: true
+          - id: "36(3)"
+            type: 简答题
+            score: 6
+            stem: 指出昆卡发展托奎拉草帽产业初期需要解决的主要问题。
+            answer: |
+              对外交通运输；劳动力不足，技术水平低；品质品牌影响力低；开拓市场。
+            analysis: |
+              昆卡位于山区，初期基础设施与对外交通不便；手工制作需大量熟练劳动力；产品知名度低、价格高，市场开拓不足。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索多个来源，未见官方评分细则。
+            verified: true
+          - id: "36(4)"
+            type: 简答题
+            score: 6
+            stem: 近年来厄瓜多尔托奎拉草帽出口压力增大，对此提出应对措施。
+            answer: |
+              加大技术研发创新新产品，满足市场对产品多样化需求，提高市场竞争力；利用独特的文化特色，灵活设计产品，可满足私人订制需求，开发国内、外市场；利用互联网电子销售平台，拓宽销售渠道和销售范围，扩大销售市场；依托科技精简工序，利用机械化自动化生产以降低成本，降低价格，提高市场竞争力。
+            analysis: |
+              从产品创新、文化特色与定制化、电商渠道、机械化降本四个方面提出措施。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索多个来源，未见官方评分细则。
+            verified: true
+
+      - id: "37"
+        type: 综合题
+        score: 22
+        material: |
+          新石器时代以后，今洞庭湖地区一直在沉降。先秦汉晋时期，该地区为河网交错、局部有小湖分布的平原地貌景观。东晋、南朝之际，受长江荆江段兴筑堤坝等因素的影响，长江水分两股进入该地区，干扰该地区水系，在该地区迅速形成大湖景观。之后洞庭湖不断扩张，在宋代达历史最深。研究表明，宋代以来，长江含沙量持续增加；洞庭湖洪水特征逐渐由以“春溜满涨”为主转变为以“夏秋连涨”为主。至清代中叶，洪水期洞庭湖面积扩张至历史鼎盛。图 6 示意先秦汉晋时期该地区水系，图 7 示意宋朝时期该地区水系，图 8 示意明末清初该地区水系。
+        stem: 阅读材料，完成下列要求。
+        figures:
+          - id: "图6"
+            image: papers/2024/全国甲卷/pages/page-05.png
+            note: 先秦汉晋时期该地区水系，见该页
+          - id: "图7"
+            image: papers/2024/全国甲卷/pages/page-05.png
+            note: 宋朝时期该地区水系，见该页
+          - id: "图8"
+            image: papers/2024/全国甲卷/pages/page-05.png
+            note: 明末清初该地区水系，见该页
+        sub_questions:
+          - id: "37(1)"
+            type: 简答题
+            score: 6
+            stem: 据图 6，用遗址分布说明与新石器时代相比，汉代该地区河网湖沼广布。
+            answer: |
+              与新石器时代相比，汉代该地区遗址分布数量更多，分布范围更广泛，而且远离河流，说明该地区气候更湿润，河湖广布，取水方便；受河湖影响，耕地更破碎，聚落靠近耕地，分布分散等。
+            analysis: |
+              读取图 6 中遗址点的数量、分布范围与距河距离：数量增多、范围扩大且远离河流，说明水域扩大、取水点增多；耕地被水网分割，聚落分散。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索多个来源，未见官方评分细则。
+            verified: true
+          - id: "37(2)"
+            type: 简答题
+            score: 4
+            stem: 说明荆江堤坝修筑致荆江河床相对堤外不断增高的原因。
+            answer: |
+              荆江河段地势低平且河道弯曲，流速减缓，泥沙易沉积；堤坝阻挡水流，水流分汊，流速减慢，加剧泥沙淤积等。
+            analysis: |
+              地形低平、河道弯曲使流速慢、泥沙沉积；筑堤后水流被约束并分汊，堤内淤积加剧，河床相对抬高。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索多个来源，未见官方评分细则。
+            verified: true
+          - id: "37(3)"
+            type: 简答题
+            score: 8
+            stem: 简述宋代以来洞庭湖洪水由“春溜满涨”为主逐渐转变为“夏秋连涨”为主的原因。
+            answer: |
+              随着荆江河床泥沙淤积，洪水位持续抬升，使得洞庭湖受长江来水的影响越来越大；长江夏秋季节的水量增大，导致洞庭湖洪水过程也相应发生显著变化；宋代以后，洞庭湖与长江的江湖关系演变为“江高湖低、江水入湖”，使得洞庭湖更易受到长江洪水的影响等。
+            analysis: |
+              荆江淤积抬高洪水位，长江夏秋水量大；江湖关系由“湖高江低”转为“江高湖低、江水入湖”，洞庭湖洪水主汛期随之由春转夏秋。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索多个来源，未见官方评分细则。
+            verified: true
+          - id: "37(4)"
+            type: 简答题
+            score: 4
+            stem: 解释宋代以后洞庭湖在面积扩张的同时深度变浅的原因。
+            answer: |
+              长江携带的泥沙量增多，在洞庭湖内沉积，导致湖底逐渐抬高，湖泊深度变浅；荆江四口分流入湖加剧了洞庭湖区的洪水灾害，而且将大量泥沙带入洞庭湖；围湖造田改变了湖泊的自然形态，使得湖泊的岸线变得不规则，湖泊面积变大，深度变浅。
+            analysis: |
+              长江含沙量增加、四口分流带沙入湖使湖底淤高；围湖造田改变岸线形态，面积扩大而水深变浅。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索多个来源，未见官方评分细则。
+            verified: true
+
+  - name: 非选择题（选考题）
+    note: 共 10 分。请考生从 2 道题中任选一题作答。如果多做，则按所做的第一题计分。
+    questions:
+      - id: "43"
+        type: 选考题（旅游地理）
+        score: 10
+        material: |
+          以前到了旅游目的地，看山、看水、看风景。现在只“看”是不够的，各种参与感强、互动度高、体验性好的旅游产品不断涌现，使得旅游空间变成可消费、可体验的场景。这样的旅游产品越来越受游客的青睐，逐渐成为旅游消费的新热点。例如，上海天文馆智慧旅游沉浸式体验新空间，运用 5G 高清、虚拟现实及增强现实等现代技术，结合专业天文仪器、天文馆科普知识、全新交互理念，打造全国首个天文元宇宙沉浸式体验产品，为游客开启元宇宙与星辰大海的探索征程。
+        stem: 以某一世界文化遗产地为例，设计一个参与感强、互动度高、体验性好的文化旅游产品。（10 分）
+        answer: |
+          示例：徽州古城“寻宝之旅”方案
+          1. 产品介绍：徽州古城位于安徽省黄山市徽州区，是中国历史文化名城之一。徽派建筑、徽菜、徽剧等都是该地区的代表文化。设计“寻宝之旅”产品，将探访古城的过程融入其中，让游客通过解谜和任务的形式了解徽州的历史文化。
+          2. 产品特点：通过解谜和任务，让游客身临其境地参与寻宝活动；在寻宝过程中了解徽州历史文化，深度体验当地特色；设计互动游戏和道具，增加参与感与乐趣。
+          3. 实施方案：制作寻宝地图，将古城分成若干区域并标记“宝藏”位置；编写寻宝剧情，设定任务、谜题和线索；结合徽州历史文化设计系列任务（如解开古城墙上的密码、寻找徽派建筑中的藏宝图）；准备放大镜、望远镜、手电筒等道具；培训工作人员；通过社交媒体、旅游网站、旅行社宣传推广。
+        analysis: |
+          开放性试题，答案不唯一。所录为参考示例；另一来源给出“长城文化体验之旅”“北京故宫博物院情境体验”等示例。
+        answer_note: 开放性试题，所录为参考示例，非唯一答案；不同来源示例不同。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_found
+        rubric_note: 已检索多个来源，未见官方评分细则。
+        verified: false
+
+      - id: "44"
+        type: 选考题（环境保护）
+        score: 10
+        material: |
+          我国西北某地年降水量 300 毫米左右。某研究小组在“以水定绿”思想指导下，探索通过条带状种植灌木和草本植物防风阻沙的合理方式。表 1 对比了当地生态建设中常用灌木与草本植物的特征。
+          表 1
+          特征指标：植株高度、根系深度、水分消耗
+          灌木：高、深、大
+          草：低、浅、小
+        stem: 设计实验，探索当地水资源约束下具有最佳阻沙效果的灌草种植方式。（10 分）
+        figures:
+          - id: "表1"
+            image: papers/2024/全国甲卷/pages/page-06.png
+            note: 灌木与草本植物特征对比表，见该页
+        answer: |
+          实验名称：探索西北地区在水资源约束下具有最佳阻沙效果的灌草种植方式。
+          实验目的：验证不同植物种植方式对阻沙的效果，寻求在水资源有限背景下最佳的种植方式。
+          实验材料和设备：西北某试验场、若干灌木和草类、模拟风沙的设备。
+          实验步骤：
+          （1）准备工作：在试验场内分成若干实验样田，设置灌草结合种植（外围灌木、中间草类；外围草类、中间灌木；灌草相间分布）、单独灌木种植田及单独草类种植田。
+          （2）实验操作：待各试验田种植成活后，模拟自然环境生长条件，利用风沙装置模拟沙尘运动，测量不同环境下的沙尘漂移数量，同时测试灌木和草类在当地成活度。
+          （3）数据处理：比较不同组数据，得出阻沙效果最显著的一组。
+          实验注意事项：尽可能模拟自然环境，减少人为干预；可适当增加同类试验田数量，以确保数据准确性。
+        analysis: |
+          开放性实验设计题，答案不唯一，需体现变量控制、对照设置与可测量的阻沙指标。
+        answer_note: 开放性试题，所录为参考示例，非唯一答案。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_found
+        rubric_note: 已检索多个来源，未见官方评分细则。
+        verified: false

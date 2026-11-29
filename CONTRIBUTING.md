@@ -27,6 +27,19 @@
 - 把「解析」「答案要点」当作「评分细则」；
 - 把未核实的网络版本直接标 `verified: true`。
 
+## 2.1 双源验证与原始文件归档
+
+判定一份试卷为真，必须满足：**两个不同注册域名的来源，同名试卷的题干、题号、选项、分值逐题一致**。操作步骤：
+
+1. 选定两个可公开访问的来源（域名不同，如 gk100.com 与 book118.com）；
+2. 下载原始 PDF，或保存图片版页面；
+3. 逐题对照题干、题号、选项、分值，记录差异；
+4. 在数据文件的 `verification` 块中登记来源、结论与冲突；
+5. 在 `papers/<年份>/<卷别>/` 下归档原始文件与页面图，并写 README 说明来源；
+6. 仅一个来源、或关键字段不一致时，`verification.status` 只能填 `partial`。
+
+答案与评分细则的处理规则见 [docs/VERIFICATION.md](docs/VERIFICATION.md)。
+
 ## 3. 录入流程
 
 ```bash
@@ -48,9 +61,12 @@ python3 scripts/validate.py
 # 5. 更新索引
 python3 scripts/build_index.py
 
-# 6. 提交
-git add data/2024/全国甲卷.yaml INDEX.md
-git commit -m "data(2024): 新增全国甲卷地理（题目+答案，评分细则部分缺失）"
+# 6. 归档原始来源（放在 papers/<年份>/<卷别>/ 下）
+#    并补写该目录的 README.md，记录域名、标题、URL、比对结论
+
+# 7. 提交
+git add data/2024/全国甲卷.yaml papers/2024/全国甲卷 INDEX.md
+git commit -m "data(2024): 新增全国甲卷地理（双源验证，题目+答案，评分细则缺失）"
 git push origin data/2024-全国甲卷
 ```
 
@@ -95,6 +111,8 @@ git push origin data/2024-全国甲卷
 
 - [ ] `python3 scripts/validate.py` 无错误
 - [ ] `python3 scripts/build_index.py` 已执行，`INDEX.md` 已更新
+- [ ] 有两个不同域名的来源，且已登记在 `verification.sources`
+- [ ] 原始 PDF / 页面图已归档到 `papers/<年份>/<卷别>/`，附来源 README
 - [ ] 每道小题都有 `rubric_status`
 - [ ] `found` 的细则均为原文，且 `rubric_source` 可核查
 - [ ] 未编造任何题干、答案、解析或细则
