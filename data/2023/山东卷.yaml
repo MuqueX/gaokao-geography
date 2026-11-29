@@ -1,0 +1,536 @@
+meta:
+  year: 2023
+  paper: 山东卷
+  region: 山东
+  subject: 地理
+  exam_type: 新高考
+  total_score: 100
+  source:
+    name: 2023年全省普通高中学业水平等级考试 地理（掌上高考官方参考答案 PDF）
+    url: https://static-gkcx.gaokao.cn/upload/zhenti/20230623/1687516485_1232.pdf
+    accessed: 2026-11-29
+  completeness: full
+  notes: |
+    卷头原文：2023 年全省普通高中学业水平等级考试 地理；选择题 15 小题×3 分＝45 分；
+    非选择题 16（12 分）、17（14 分）、18（13 分）、19（16 分）共 55 分，合计 100 分。
+    题干以 21cnjy.com、renrendoc.com 全文与 gengsan.com 原卷 PDF 三方核对；小问分值以 gengsan.com
+    原卷 PDF 为准，与 qq.com 转载的含分值卷头一致；答案以 static-gkcx.gaokao.cn 官方参考答案 PDF 为底本，
+    与多源冲突处见 verification.discrepancies，冲突题 verified: false。
+    未检索到山东省教育招生考试院评分细则原件，综合题全部标 not_found。
+
+verification:
+  method: dual_domain
+  status: verified
+  checked_at: 2026-11-29
+  rule: 两个不同注册域名的同卷，逐题核对题干、题号、选项与分值一致；答案另行多源比对，冲突题标 verified:false。
+  sources:
+    - domain: gaokao.cn
+      title: 2023年全省普通高中学业水平等级考试 地理（参考答案）
+      url: https://static-gkcx.gaokao.cn/upload/zhenti/20230623/1687516485_1232.pdf
+      format: PDF 文字版（参考答案）
+      used_for: 官方答案键、非选择题参考答案
+    - domain: 21cnjy.com
+      title: 2023年新高考山东卷地理高考真题（含解析）
+      url: https://zy.21cnjy.com/16325053
+      format: 网页文本
+      used_for: 题干、题号、分值、答案与解析核对
+    - domain: renrendoc.com
+      title: 2023年山东高考地理真题（解析版）
+      url: https://renrendoc.com/paper/304114106.html
+      format: 网页文本（PDF 文字摘录）
+      used_for: 题干、题号、答案与解析核对
+    - domain: gengsan.com
+      title: 2023年全省普通高中学业水平等级考试 地理（原卷）
+      url: https://gsimg.gengsan.com/ziyuan/wenjian/tupian/2023/11/1700645054177648.pdf
+      format: PDF 文字版（原卷）
+      used_for: 卷头、各小问分值
+    - domain: 985ks.com
+      title: 2023年山东高考地理试题及答案
+      url: http://www.985ks.com/show/144283.html
+      format: 网页文本
+      used_for: 答案键旁证
+    - domain: qq.com
+      title: 【高考真题】2023年高考地理山东卷（附官方答案）
+      url: http://mp.weixin.qq.com/s?__biz=MzU4OTcyMjA3MA==&mid=2247553645&idx=1&sn=b4a21bf0d4e2bc164cf58349ce6e8cd2&chksm=fcd4bb6f8f605d20c6fd23adc6a45ec5df8d28d07878a0157c6cd139b3cc3821821868063cb8#rd
+      format: 网页文本（公众号转载）
+      used_for: 小问分值旁证、答案分歧记录
+    - domain: gaokzx.com
+      title: 2023年全省普通高中学业水平等级考试 地理
+      url: https://cdn.gaokzx.com/zixunzhan/202403/a7a59b6d-3aa9-4693-ad02-7b98bc8af0e4.pdf
+      format: PDF（试题+答案，扫描图片版）
+      used_for: 答案键旁证
+    - domain: gaokaozhitongche.com
+      title: 2023年全省普通高中学业水平等级考试 地理
+      url: http://imgs.app.gaokaozhitongche.com/resource/pdf/paper/202306/20230625014749_ZNMnCd.pdf
+      format: PDF（试题+答案，扫描图片版）
+      used_for: 答案键旁证
+  question_text: |
+    卷头“2023 年全省普通高中学业水平等级考试 地理”“选择题：本题共 15 小题，每小题 3 分，共 45 分”
+    “二、非选择题：本题共 4 小题，共 55 分”在 gengsan.com 原卷 PDF、21cnjy.com 与 renrendoc.com 三域一致。
+    第 1—15 题（亚寒带针叶林、某市常住人口、马德雷湖、广东工业设计城、抚顺市、十二生肖石像日影）的题干、
+    题号与 A—D 选项逐题一致；非选择题 16—19 材料与设问一致。小问分值 6/6、2/6/6、3/4/6、6/10 见
+    gengsan.com 原卷 PDF，与 qq.com 含分值卷头一致。
+  answer_key: 1 B、2 B、3 A、4 C、5 B、6 A、7 A、8 B、9 D、10 D、11 D、12 D、13 D、14 A、15 A
+  discrepancies: |
+    1. 答案键存在三组相互冲突的版本：
+       （甲）static-gkcx.gaokao.cn 官方参考答案 PDF 与 985ks.com：6 C、7 B、9 D、11 D、13 D；
+       （乙）21cnjy.com 解析版、renrendoc.com 解析版：6 A、7 A、9 A、11 C、13 C；
+       （丙）21cnjy.com 完全解读课件、qq.com 真题解析：6 A、7 A、9 A、11 C、12 C、13 C、14 D；
+       （丁）gaokzx.com 与 gaokaozhitongche.com 两份扫描 PDF 的搜索文本摘录：6 A、7 A、9 D、11 D、13 D。
+       按“多源一致 + 解析逻辑自洽”采用（丁）：6 A、7 A 有 6 个来源支持；9 D、11 D、13 D 有 5 个来源支持，
+       12 D、14 A 有多数来源支持。冲突题 6、7、9、11、12、13、14 均标 verified: false。
+    2. 第 16(1)、17(1)、18(2)、19(1)、19(2) 题的参考答案在 gaokao.cn 官方 PDF 与 qq.com 解析转载之间
+       表述不同（后者为教研解析改写），按规范采用官方参考答案 PDF 原文，并将 qq.com 版本保留归档。
+    3. 卷头在 renrendoc.com 作“2023年全省普通高中学业水平等级考试”，21cnjy.com 标题作“2023年新高考山东卷”，
+       实为同一份山东卷；按原卷卷头命名。
+  rubric_note: |
+    检索 gaokao.cn、21cnjy.com、renrendoc.com、qq.com、gaokzx.com 等来源，仅找到参考答案与逐题解析，
+    按 VERIFICATION.md 属“答案/解析”而非评分细则原件；未获得山东省教育招生考试院评分细则，
+    故综合题全部 not_found。原卷小问分值属题面分值，不是评分细则。
+
+sections:
+  - name: 选择题
+    note: 本题共 15 小题，每小题 3 分，共 45 分。每小题只有一个选项符合题目要求。
+    materials:
+      M1: |
+        在亚欧大陆与美洲大陆北部，有一条横贯东西、面积广大的亚寒带针叶林带，因其生态系统结构简单而被称为
+        “绿色荒漠”，但却具有巨大的生态价值，是全球重要的生物碳库之一。据此完成 1～2 题。
+      M2: |
+        我国地级市一般由市辖区和其他县级行政区组成。图 1 示意我国某地级市 2010 年和 2020 年的常住人口数量。
+        该市的常住人口变化状况在全国具有一定的代表性。据此完成 3～5 题。（图见来源原卷）
+      M3: |
+        马德雷湖位于墨西哥湾沿岸（图 3），水体较浅，湖水盐度通常维持在 50‰以上。据此完成 6～7 题。
+        （图见来源原卷）
+      M4: |
+        工业设计是以工业产品为对象，对产品的功能、形态等进行整合优化的活动。广东省佛山市是珠江三角洲地区
+        中小型制造企业集聚地之一。2010 年，广东工业设计城在佛山建成。经过十多年发展，该设计城已成为拥有
+        近 300 家企业的产业基地，从最初以承接产品外观设计为主，发展成为重要的原创产品发源地。据此完成 8～10 题。
+      M5: |
+        辽宁省抚顺市是我国北方重要的工业基地（图 4）。抚顺市早期城市中心和工矿区主要分布在浑河南岸。由于煤炭
+        开采与城市建设矛盾日益突出，1972 年城市发展重心开始向浑河北岸转移，然而 1983 年城市发展重心又转回
+        浑河南岸。近年来，抚顺市为推动城市高质量发展，不断优化城区功能布局。据此完成 11～13 题。（图见来源原卷）
+      M6: |
+        某文化广场（37°N，105°E）上的十二生肖石像均匀排列成圆形，生肖鼠位于正北方，小明在圆中心竖立一根细杆，
+        以观察太阳周日视运动变化。图 5 示意夏至日两个时刻的杆影指向。据此完成 14～15 题。（图见来源原卷）
+    questions:
+      - id: "1"
+        type: 单项选择题
+        score: 3
+        material_ref: M1
+        stem: 导致亚寒带针叶林带成为“绿色荒漠”的主要因素是（ ）
+        options:
+          - A. 光照
+          - B. 热量
+          - C. 水分
+          - D. 土壤
+        answer: B
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "2"
+        type: 单项选择题
+        score: 3
+        material_ref: M1
+        stem: 亚寒带针叶林碳储量较高的主要原因是（ ）
+        options:
+          - A. 生长季较长
+          - B. 有机物积累多
+          - C. 土壤肥力高
+          - D. 物种多样性高
+        answer: B
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "3"
+        type: 单项选择题
+        score: 3
+        material_ref: M2
+        stem: 图 2 示意四种人口流动情况，与该市 2010～2020 年情况相符的是（ ）
+        options:
+          - A. ①
+          - B. ②
+          - C. ③
+          - D. ④
+        answer: A
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "4"
+        type: 单项选择题
+        score: 3
+        material_ref: M2
+        stem: 与该市的其他县级行政区相比，市辖区（ ）
+        options:
+          - A. 老年人口比重大
+          - B. 老年人口数量大
+          - C. 劳动人口比重大
+          - D. 劳动人口平均年龄大
+        answer: C
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "5"
+        type: 单项选择题
+        score: 3
+        material_ref: M2
+        stem: 具有类似常住人口变化状况的地级市，一般具有相似的（ ）
+        options:
+          - A. 经济规模
+          - B. 经济发展趋势
+          - C. 人口规模
+          - D. 人口职业构成
+        answer: B
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "6"
+        type: 单项选择题
+        score: 3
+        material_ref: M3
+        stem: 该湖湖水盐度通常维持在 50‰以上的主要原因是（ ）
+        options:
+          - A. 气候相对干旱
+          - B. 河流带来盐分较多
+          - C. 沿岸流影响大
+          - D. 湖海水量交换较大
+        answer: A
+        answer_note: 官方参考答案 PDF 与本表不同（标 C），按多源一致采用 A，见 verification.discrepancies。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: false
+
+      - id: "7"
+        type: 单项选择题
+        score: 3
+        material_ref: M3
+        stem: 在帕德雷岛南北两侧的水体出入口处，表层水流动方向通常为（ ）
+        options:
+          - A. 由海向湖
+          - B. 南口由海向湖，北口由湖向海
+          - C. 由湖向海
+          - D. 北口由海向湖，南口由湖向海
+        answer: A
+        answer_note: 官方参考答案 PDF 与本表不同（标 B），按多源一致采用 A，见 verification.discrepancies。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: false
+
+      - id: "8"
+        type: 单项选择题
+        score: 3
+        material_ref: M4
+        stem: 影响诸多工业设计企业落户广东工业设计城的主导因素是（ ）
+        options:
+          - A. 政策
+          - B. 市场
+          - C. 科技
+          - D. 劳动力
+        answer: B
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "9"
+        type: 单项选择题
+        score: 3
+        material_ref: M4
+        stem: 工业设计城建成后，当地制造企业积极与工业设计企业开展合作，其直接目的是（ ）
+        options:
+          - A. 提高产品的竞争力
+          - B. 扩大产品销售市场
+          - C. 扩大企业生产规模
+          - D. 降低企业生产成本
+        answer: D
+        answer_note: 部分解析版标 A，按官方参考答案 PDF 与多数来源采用 D，见 verification.discrepancies。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: false
+
+      - id: "10"
+        type: 单项选择题
+        score: 3
+        material_ref: M4
+        stem: 工业设计城发展为原创产品发源地，主要体现在（ ）
+        options:
+          - A. 用地规模变化
+          - B. 订单数量变化
+          - C. 管理模式改变
+          - D. 人才结构改变
+        answer: D
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "11"
+        type: 单项选择题
+        score: 3
+        material_ref: M5
+        stem: 影响抚顺市早期城市形态呈带状分布的主要因素是（ ）
+        options:
+          - A. 风向
+          - B. 地形
+          - C. 资源
+          - D. 河流
+        answer: D
+        answer_note: 部分解析版标 C，按官方参考答案 PDF 与多数来源采用 D，见 verification.discrepancies。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: false
+
+      - id: "12"
+        type: 单项选择题
+        score: 3
+        material_ref: M5
+        stem: 1983 年抚顺市城市发展重心转回浑河南岸，主要因为（ ）
+        options:
+          - A. 南岸生态环境优美
+          - B. 城区煤炭资源枯竭
+          - C. 北岸发展空间狭小
+          - D. 经济依赖重化工业
+        answer: D
+        answer_note: 21cnjy 课件与 qq.com 解析标 C，按多数来源采用 D，见 verification.discrepancies。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: false
+
+      - id: "13"
+        type: 单项选择题
+        score: 3
+        material_ref: M5
+        stem: 为优化功能布局，抚顺市城区宜（ ）
+        options:
+          - A. 向东建设新城镇发展带
+          - B. 向南建设宜居宜业新区
+          - C. 向西承接沈阳产业外延
+          - D. 向北拓展工业发展空间
+        answer: D
+        answer_note: 部分解析版标 C，按官方参考答案 PDF 与多数来源采用 D，见 verification.discrepancies。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: false
+
+      - id: "14"
+        type: 单项选择题
+        score: 3
+        material_ref: M6
+        stem: 该地夏至日地方时 16：00 时，杆影指向（ ）
+        options:
+          - A. 生肖虎
+          - B. 生肖虎与兔之间
+          - C. 生肖兔
+          - D. 生肖兔与龙之间
+        answer: A
+        answer_note: 21cnjy 课件与 qq.com 解析标 D，按多数来源采用 A，见 verification.discrepancies。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: false
+
+      - id: "15"
+        type: 单项选择题
+        score: 3
+        material_ref: M6
+        stem: 11 月至次年 2 月，一日内被杆影指向的生肖石像个数最多为（ ）
+        options:
+          - A. 5 个
+          - B. 6 个
+          - C. 7 个
+          - D. 8 个
+        answer: A
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+  - name: 非选择题
+    note: 本题共 4 小题，共 55 分（16 题 12 分、17 题 14 分、18 题 13 分、19 题 16 分）。
+    materials:
+      M16: |
+        图 6 为滇池流域示意图。海口河为滇池湖水的惟一出口，元代以来多次疏浚。明代，滇池南岸有大量移民迁入，
+        水稻种植面积逐渐增加。清代，人们在柴河下游相继开挖了十余条沟渠。明清时期，柴河三角洲面积显著扩大。
+        图 7 示意明清时期柴河三角洲的聚落分布。（图见来源原卷）
+      M17: |
+        为研究某地焚风的发展变化，研究人员在该地设 A、B 两处气象观测点进行观测（图 8）。图 9 为某年 1 月 28 日
+        在 A 观测点获取的气象数据。另据 B 观测点数据显示，当日地方时 14：00 左右该处出现一个锋面，停留了
+        一段时间后，15：30 左右开始移动。（图见来源原卷）
+      M18: |
+        M 乡位于我国西南山区，其集镇区由上下两片区组成（图 10）。上片区主要为居住区，居民多从事农业活动；
+        下片区为乡政府所在地，居民主要从事联系松散的非农业活动，图 11 示意下片区居民主要收入来源。历史上的
+        茶马古道从下片区内的河流一级阶地经过。（图见来源原卷）
+      M19: |
+        白浆化棕壤是指在土壤表层以下存在白浆层的棕壤，白浆层底部常见坚硬的铁锰结核层。白浆化棕壤分布区
+        地下水位较低，年降水量 800～950 mm，降水主要集中于 6～9 月。目前，白浆化棕壤大部分被辟为农田，
+        以种植花生、地瓜、冬小麦为主，是低产土壤之一。图 13 示意白浆化棕壤的剖面构型及各土层主要理化性质。
+        （图见来源原卷）
+    questions:
+      - id: "16"
+        type: 综合题
+        score: 12
+        material_ref: M16
+        stem: 阅读图文资料，完成下列要求。（12 分）
+        sub_questions:
+          - id: "16(1)"
+            type: 简答题
+            score: 6
+            stem: 说明明清时期人类活动对柴河三角洲面积扩大的影响。（6 分）
+            answer: |
+              开垦耕地，破坏了植被，使河流含沙量增大，三角洲沉积的泥沙量增多；开挖沟渠，利于地表水流动，
+              带入三角洲沉积的泥沙量增多。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 仅见官方参考答案与解析转载，未取得省考试院评分细则原件。
+            verified: false
+
+          - id: "16(2)"
+            type: 简答题
+            score: 6
+            stem: 分析与 A 区域相比，B 区域聚落密度大的原因。（6 分）
+            answer: |
+              A 区域位于河流下游，地势更为平坦，水流不畅，多洪涝灾害；河汊越多，耕地更为破碎；而 B 地地势更高，
+              洪涝灾害的隐患更小，同时土地更加集中成片，利于耕作。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 仅见官方参考答案与解析转载，未取得省考试院评分细则原件。
+            verified: false
+
+      - id: "17"
+        type: 综合题
+        score: 14
+        material_ref: M17
+        stem: 阅读图文资料，完成下列要求。（14 分）
+        sub_questions:
+          - id: "17(1)"
+            type: 简答题
+            score: 2
+            stem: 指出 A 观测点焚风出现的时间（地方时）。（2 分）
+            answer: 6 时。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 仅见官方参考答案与解析转载，未取得省考试院评分细则原件。
+            verified: false
+
+          - id: "17(2)"
+            type: 简答题
+            score: 6
+            stem: 分析 AB 段地形对焚风发展变化的影响。（6 分）
+            answer: 从 A 至 B 地势逐渐降低，有利于气流下沉增温，使焚风势力增强。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 仅见官方参考答案与解析转载，未取得省考试院评分细则原件。
+            verified: false
+
+          - id: "17(3)"
+            type: 简答题
+            score: 6
+            stem: 解释 B 处锋面形成的原因并指出 15：30 后锋面的移动方向。（6 分）
+            answer: |
+              B 位于湖泊沿岸地区，湖泊增温速度较慢，气温较低；陆地增温快，气温较高，冷暖气团相遇形成锋面。
+              锋面向东南方向移动。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 仅见官方参考答案与解析转载，未取得省考试院评分细则原件。
+            verified: false
+
+      - id: "18"
+        type: 综合题
+        score: 13
+        material_ref: M18
+        stem: 阅读图文资料，完成下列要求。（13 分）
+        sub_questions:
+          - id: "18(1)"
+            type: 简答题
+            score: 3
+            stem: 图 12 示意图 10 中 AC 一线的地形剖面，在虚线框内将缺失部分补充完整。（3 分）
+            answer: 作图题，缺失部分见来源原卷参考答案配图（河谷低于两岸，茶马古道所在一级阶地较平坦）。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 仅见官方参考答案配图与解析转载，未取得省考试院评分细则原件。
+            verified: false
+
+          - id: "18(2)"
+            type: 简答题
+            score: 4
+            stem: M 乡集镇区对全乡经济增长的带动能力较弱，分析其原因。（4 分）
+            answer: |
+              该乡地处山区，地形崎岖，交通不便；非农业活动联系松散；采砂、采石等活动附加值低，
+              对经济发展的带动作用小。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 仅见官方参考答案与解析转载，未取得省考试院评分细则原件。
+            verified: false
+
+          - id: "18(3)"
+            type: 简答题
+            score: 6
+            stem: |
+              有人建议将现有汽修厂升级为公路驿站。从服务业发展的角度，对升级的方向进行概括，并提出相应的
+              具体措施。（6 分）
+            answer: |
+              升级方向：服务群众出行、宣传公路文化、展示地方特色。具体措施：完善停车、休憩、餐饮、购物、
+              加油加气（充电）等基础设施的建设；加强公路文化建设，通过挂图、宣传栏、液晶显示屏等弘扬先进的
+              社会主义文化；展示地方特色文化、特产，加大宣传，提高区域知名度。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 仅见官方参考答案与解析转载，未取得省考试院评分细则原件。
+            verified: false
+
+      - id: "19"
+        type: 综合题
+        score: 16
+        material_ref: M19
+        stem: 阅读图文资料，完成下列要求。（16 分）
+        sub_questions:
+          - id: "19(1)"
+            type: 简答题
+            score: 6
+            stem: 分析白浆化棕壤“上砂下黏”的剖面构型在不同季节对土壤水分的影响。（6 分）
+            answer: 雨季降水多，下层黏土不利于水分下渗，导致土壤水分含量过高；旱季降水稀少，上部砂土透气性好，
+              有利于土壤水蒸发，导致土壤含水量过低。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 仅见官方参考答案与解析转载，未取得省考试院评分细则原件。
+            verified: false
+
+          - id: "19(2)"
+            type: 简答题
+            score: 10
+            stem: |
+              针对白浆化棕壤低产的原因，江苏北部某地农民在长期生产实践过程中，摸索出了一种改良及合理利用
+              白浆化棕壤的农田工程措施——丰产沟（图 14）。说明丰产沟如何克服白浆化棕壤对农业生产的不利影响。
+              （10 分）
+            answer: |
+              丰产沟通过挖沟培垄，加高了垄的高度，改善了土壤的排水条件，夏季降水多的季节土壤不会过湿，
+              利于花生、地瓜等春种秋收的作物生长；沟底变深，利于获得地下水补给，提高了土壤水分含量，
+              利于旱季越冬作物（如冬小麦）的生长。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 仅见官方参考答案与解析转载，未取得省考试院评分细则原件。
+            verified: false

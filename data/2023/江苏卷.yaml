@@ -1,0 +1,482 @@
+meta:
+  year: 2023
+  paper: 江苏卷
+  region: 江苏
+  subject: 地理
+  exam_type: 新高考
+  total_score: 100
+  source:
+    name: 夜雨聆风（解析卷全文）；掌上高考 gaokao.cn（答案 PDF）；自主选拔在线 zizzs.com（参考答案和评分标准 PDF）
+    url: https://www.yeyulingfeng.com/wendang/84677.html
+    accessed: 2026-11-30
+  completeness: full
+  notes: |
+    卷头原文（yeyulingfeng.com 解析卷与 gaokao.cn 答案 PDF 一致）：
+    “江苏省2023年普通高中学业水平选择性考试 地理”；
+    “一、单项选择题：共22题，每题2分，共44分。每题只有一个选项最符合题意。”
+    “二、非选择题：共3小题，共56分。”23题18分、24题18分、25题20分。
+    题干、题号、选项在 yeyulingfeng.com、21cnjy.com 两域逐题一致；答案以 gaokao.cn
+    （掌上高考）答案 PDF 为主并与 yeyulingfeng.com 解析、zizzs.com 评分标准互校。
+    第18题答案存在来源分歧（C / B），按三源多数采用 C 并在 verification.discrepancies
+    与该题 answer_note 留痕，该题 verified: false。
+    未检索到省级考试院评分细则原件；zizzs.com 虽名“参考答案和评分标准”且给出逐点分值，
+    属二手整理，按任务铁律一律 not_found + rubric: null。
+
+verification:
+  method: dual_domain
+  status: verified
+  checked_at: 2026-11-30
+  rule: 两个不同注册域名的同名试卷，题干、题号、选项与分值逐题一致即判定试卷真实；答案另行多源比对。
+  sources:
+    - domain: yeyulingfeng.com
+      title: 2023年高考地理试卷（江苏）（解析卷）
+      url: https://www.yeyulingfeng.com/wendang/84677.html
+      format: 网页全文（PDF 预览文字抽取）
+      used_for: 题干、题号、选项、分值、答案、解析
+    - domain: 21cnjy.com
+      title: 2023年新高考江苏卷地理真题(含答案)
+      url: https://zy.21cnjy.com/21969272
+      format: 网页全文
+      used_for: 题干、题号、选项核对
+    - domain: gaokao.cn
+      title: 江苏省2023年普通高中学业水平选择性考试 地理参考答案
+      url: https://static-gkcx.gaokao.cn/upload/zhenti/20230915/1694756719_6953.pdf
+      format: PDF 文字版（答案）
+      used_for: 卷头、答案、非选择题分值
+    - domain: zizzs.com
+      title: 江苏省2023年地理试题参考答案和评分标准
+      url: https://cdn.zizzs.com/zixunzhan/202310/885e2046-4eb9-417c-b27f-2e1fa9757785.pdf
+      format: PDF（评分标准）
+      used_for: 答案与分值旁证
+  question_text: |
+    卷头“22题×2分＝44分”“非选择题共3小题56分”及第1—22题题干与A—D选项在
+    yeyulingfeng.com 与 21cnjy.com 两域逐题一致；第23—25题材料与小问一致，
+    23题18分、24题18分、25题20分与 gaokao.cn 答案 PDF 的“共56分”吻合。
+  answer_key: 1 C、2 A、3 C、4 D、5 B、6 A、7 D、8 D、9 B、10 C、11 B、12 C、13 C、14 B、15 A、16 C、17 D、18 C、19 A、20 D、21 A、22 D
+  discrepancies: |
+    第18题答案分歧：gaokao.cn 答案 PDF、yeyulingfeng.com 解析卷及多数转载为 C（中亚地区的适农生产区域
+    整体向东移），并有解析论证；zizzs.com 评分标准与 21cnjy.com 答案页为 B（河西走廊以东农业生产模式
+    更加多样），21cnjy.com 一份课件亦注明“答案存在争议”。按三源多数采用 C，该题 verified: false。
+  rubric_note: |
+    检索 yeyulingfeng.com、21cnjy.com、gaokao.cn、zizzs.com 等来源，获得的均为参考答案、
+    解析或二手“评分标准”整理，未见省级考试院评分细则原件。按任务铁律，综合题各小问
+    一律 rubric_status: not_found、rubric: null，不以解析或二手细则反推。
+    第23、24题小问分值据 zizzs.com 二手评分标准录入；第25题小问分值（6/6/8）据该来源
+    给出的20分总分拆分，仅作结构标注，不作为官方细则采用。
+
+sections:
+  - name: 选择题
+    note: 一、单项选择题：共22题，每题2分，共44分。每题只有一个选项最符合题意。
+    materials:
+      M1: 澳大利亚西海岸的蒙基米亚拥有典型的砂质海岸，该地是游客全年与野生海豚互动的最佳地点。下图为“游客与野生海豚互动照片”（图见来源）。
+      M2: 2022年4月27日黎明时分，某地出现金星、火星、木星与土星“四星伴月”的天文现象。此时中国空间站过境该地上空，与“四星伴月”同框，形成壮美景观。下图为“某时刻中国空间站在轨位置上方俯视示意图”（图见来源）。
+      M3: 下图为“我国某山地垂直带谱及云杉林亚带的植被垂直分层示意图”（图见来源）。
+      M4: 西风漂流绕过南美大陆南端后部分向北形成北上寒流，与巴西暖流交汇后东流。下图为“1993—2016年西南大西洋海区36°S和41°S附近两个截面逐月洋流流量及变化趋势图”（数值表示流量大小；正负表示流向，北向为正，南向为负，图见来源）。
+      M5: 蒙古气旋是发源于蒙古国的温带气旋。下图为“某年4月9日某时刻亚洲局部地区海平面天气图”（图见来源）。
+      M6: 古村落的研究与保护既有利于传统文化的传承，又有利于我国乡村振兴战略的实施。下图为“我国中部山区某传统村寨土地利用结构示意图”（图见来源）。
+      M7: 考古研究发现，从距今6000年到距今2200多年，欧亚大陆东西方交流和农牧业扩散先后形成了“草原之路”和“绿洲之路”两个主要通道。下图为“欧亚大陆农牧业扩散路径示意图”（图见来源）。
+      M8: 目前，江苏省13个设区市实现了高铁（各类型动车组）市市相通。下图为“江苏省高铁线路分布示意图”（图见来源）。
+    questions:
+      - id: "1"
+        type: 单项选择题
+        score: 2
+        material_ref: M1
+        stem: 游客在蒙基米亚全年都能与野生海豚互动，主要取决于（ ）
+        options: ["A. 海水密度", "B. 海水盐度", "C. 海水温度", "D. 海水水质"]
+        answer: C
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "2"
+        type: 单项选择题
+        score: 2
+        material_ref: M1
+        stem: 最有利于游客与野生海豚互动的蒙基米亚海底剖面形态是（ ）
+        options: ["A. 图A", "B. 图B", "C. 图C", "D. 图D"]
+        note: 原卷四个选项为海底剖面示意图，纯文本来源无法还原图形，选项以图号代替。
+        answer: A
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "3"
+        type: 单项选择题
+        score: 2
+        material_ref: M2
+        stem: 与图示时刻中国空间站在轨位置相符的是（ ）
+        options: ["A. 图A", "B. 图B", "C. 图C", "D. 图D"]
+        note: 原卷四个选项为空间站在轨位置示意图，纯文本来源无法还原图形，选项以图号代替。
+        answer: C
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "4"
+        type: 单项选择题
+        score: 2
+        material_ref: M2
+        stem: “四星伴月”这一天文现象难得一见，主要是因为各天体（ ）
+        options: ["A. 自转周期不同", "B. 体积大小不同", "C. 自转方向不同", "D. 公转周期不同"]
+        answer: D
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "5"
+        type: 单项选择题
+        score: 2
+        material_ref: M3
+        stem: 图中不同坡向山地草原带分布高度存在差异，主要是由水分决定的，其推断依据是（ ）
+        options: ["A. 山地坡度", "B. 上部林带", "C. 山体海拔", "D. 基带类型"]
+        answer: B
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "6"
+        type: 单项选择题
+        score: 2
+        material_ref: M3
+        stem: 该山地高山灌丛草甸带坡向差异不明显，原因是山体顶部（ ）
+        options: ["A. 面积小", "B. 降水多", "C. 风力大", "D. 气温低"]
+        answer: A
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "7"
+        type: 单项选择题
+        score: 2
+        material_ref: M3
+        stem: 该山地Ⅲ2、Ⅲ3、Ⅲ4中的植被垂直分层结构不同，其主要影响因子是（ ）
+        options: ["A. 水分", "B. 土壤", "C. 温度", "D. 光照"]
+        answer: D
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "8"
+        type: 单项选择题
+        score: 2
+        material_ref: M4
+        stem: 从总体上看，1993—2016年西南大西洋海区（ ）
+        options:
+          - A. 北上寒流和巴西暖流都增强
+          - B. 北上寒流和巴西暖流都减弱
+          - C. 北上寒流增强，巴西暖流减弱
+          - D. 北上寒流减弱，巴西暖流增强
+        answer: D
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "9"
+        type: 单项选择题
+        score: 2
+        material_ref: M4
+        stem: 与该海区洋流强弱变化趋势直接相关的是（ ）
+        options:
+          - A. 极地东风带向南极方向收缩
+          - B. 盛行西风带向南极方向移动
+          - C. 极地东风带向低纬方向扩张
+          - D. 盛行西风带向低纬方向移动
+        answer: B
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "10"
+        type: 单项选择题
+        score: 2
+        material_ref: M4
+        stem: 下图中反映北上寒流和巴西暖流交汇处纬度位置年内变化的曲线是（ ）
+        options: ["A. ①", "B. ②", "C. ③", "D. ④"]
+        note: 原卷四个选项为曲线图，纯文本来源以曲线编号代替。
+        answer: C
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "11"
+        type: 单项选择题
+        score: 2
+        material_ref: M5
+        stem: 图中蒙古气旋总体上（ ）
+        options:
+          - A. 气压梯度小，冷锋活动弱
+          - B. 气压梯度大，冷锋活动强
+          - C. 气压梯度小，暖锋活动弱
+          - D. 气压梯度大，暖锋活动强
+        answer: B
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "12"
+        type: 单项选择题
+        score: 2
+        material_ref: M5
+        stem: 此刻影响乌尔特地区的气团性质是（ ）
+        options: ["A. 冷干", "B. 冷湿", "C. 暖干", "D. 暖湿"]
+        answer: C
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "13"
+        type: 单项选择题
+        score: 2
+        material_ref: M5
+        stem: 未来我国受该气旋过境影响最大的地区是（ ）
+        options: ["A. 华中地区", "B. 华北地区", "C. 东北地区", "D. 西北地区"]
+        answer: C
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "14"
+        type: 单项选择题
+        score: 2
+        material_ref: M6
+        stem: 早期铁索桥位置选择在两河交汇处的上游，主要考虑的是（ ）
+        options: ["A. 村寨布局", "B. 洪水威胁", "C. 地形坡度", "D. 方便劳作"]
+        answer: B
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "15"
+        type: 单项选择题
+        score: 2
+        material_ref: M6
+        stem: 早期风雨桥成为村寨重要公共建筑空间的原因是（ ）
+        options: ["A. 日常使用频率高", "B. 远离村民的住宅", "C. 便于接待外村人", "D. 建筑成本比较低"]
+        answer: A
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "16"
+        type: 单项选择题
+        score: 2
+        material_ref: M6
+        stem: 该村寨在落实乡村振兴战略的过程中，恢复村寨传统特色的最大挑战是（ ）
+        options: ["A. 街巷景观还原", "B. 传统住宅修缮", "C. 精神家园重塑", "D. 基础设施完善"]
+        answer: C
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "17"
+        type: 单项选择题
+        score: 2
+        material_ref: M7
+        stem: 距今4000多年以前，“草原之路”成为东西方农牧业扩散主要通道的原因是其（ ）
+        options:
+          - A. 地广人稀有利于东西方农牧业扩散
+          - B. 距离东亚和西亚农牧业中心位置近
+          - C. 与东西方农牧业中心生产条件相似
+          - D. 环境对东西方农牧业扩散的阻碍小
+        answer: D
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "18"
+        type: 单项选择题
+        score: 2
+        material_ref: M7
+        stem: 距今2200年以前，随着“绿洲之路”贯通，东西方农牧业进一步交融。据此可推断出（ ）
+        options:
+          - A. “草原之路”农业生产规模达到极限
+          - B. 河西走廊以东农业生产模式更加多样
+          - C. 中亚地区的适农生产区域整体向东移
+          - D. 西亚种植业规模超过畜牧业生产规模
+        answer: C
+        answer_note: gaokao.cn、yeyulingfeng.com 等为 C 并附解析；zizzs.com、21cnjy.com 为 B，按三源多数采用 C。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: false
+      - id: "19"
+        type: 单项选择题
+        score: 2
+        material_ref: M7
+        stem: 早期农牧文明交融过程中，“草原之路”和“绿洲之路”沿线人地关系演变的主要驱动力是（ ）
+        options: ["A. 人口扩散迁移", "B. 交通工具变化", "C. 文化语言交流", "D. 聚落规模扩大"]
+        answer: A
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "20"
+        type: 单项选择题
+        score: 2
+        material_ref: M8
+        stem: 江苏省高铁选线途经哪些城市，常有多种优选方案，其原因最可能是（ ）
+        options: ["A. 替代交通方式多样", "B. 城市等级体系完善", "C. 人口流动方向多变", "D. 城市发展比较均衡"]
+        answer: D
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "21"
+        type: 单项选择题
+        score: 2
+        material_ref: M8
+        stem: 徐州至苏州的高铁线基本与京杭运河走向一致，主要考虑的是（ ）
+        options:
+          - A. 已有城市分布格局的影响
+          - B. 能够避开大型湖泊的影响
+          - C. 京杭运河对铁路工程影响
+          - D. 利于铁路与京杭运河联运
+        answer: A
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "22"
+        type: 单项选择题
+        score: 2
+        material_ref: M8
+        stem: 未来构建覆盖更广的江苏全域高铁网，其主要目的是（ ）
+        options: ["A. 降低物流运输成本", "B. 优化城市空间结构", "C. 加快乡村城镇化进程", "D. 促进区域发展一体化"]
+        answer: D
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+  - name: 非选择题
+    note: 二、非选择题：共3小题，共56分。23题18分、24题18分、25题20分。
+    materials:
+      M23: 某地规划的铁路穿过一冲积扇。下图为“某地地形及规划铁路位置示意图”（图见来源）。
+      M24: |
+        材料一  第七次全国人口普查资料显示：江苏昆山、福建晋江、浙江慈溪和义乌4个县级市的城市人口规模
+        均超100万，跃居我国大城市之列。
+        材料二  下表为“2021年4个县级市人口与经济指标统计表”：常住人口（万人）昆山211.2、晋江206.9、
+        慈溪185.9、义乌188.5；GDP（亿元）昆山4748.1、晋江2986.4、慈溪2379.2、义乌1730.2；
+        规模以上工业企业平均产值（亿元）昆山4.34、晋江2.71、慈溪2.25、义乌1.47；
+        优势产业分别为电子信息、体育鞋服、小家电、小商品。
+      M25: |
+        材料一  希腊萨索斯岛位于爱琴海北部，地形以山地为主。萨索斯岛历史悠久，早期居民多从事农矿业；
+        20世纪60年代后旅游业发展，居民逐渐移居新镇，形成古镇—新镇的“双子镇”模式。古镇的传统建筑
+        大多坐北朝南，依山而建，排列紧密，建筑材料为天然石材和木材；新镇多为现代建筑。
+        材料二  左图为“萨索斯岛古镇与新镇分布示意图”，右图为“萨索斯岛古镇传统建筑景观图”（图见来源）。
+    questions:
+      - id: "23"
+        type: 综合题
+        score: 18
+        material_ref: M23
+        stem: 某地规划的铁路穿过一冲积扇。据此回答下列问题。（18分）
+        sub_questions:
+          - id: "23(1)"
+            type: 简答题
+            score: 4
+            stem: 在图中用给定图例符号标出陡崖位置，并写出判断理由。
+            answer: 陡崖位于中间山峰北侧等高线重叠（重合）处；判断理由为等高线重叠。绘图见来源答案图。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 未检索到省级考试院评分细则原件，按铁律标 not_found。
+            verified: true
+          - id: "23(2)"
+            type: 简答题
+            score: 8
+            stem: 描述图中冲积扇的主要地貌特征，并从物质来源、动力机制等角度简析冲积扇的形成条件。
+            answer: |
+              地貌特征：呈扇状；扇顶高，扇缘低（中间高，两侧低）；扇面发育沟谷，地形起伏大；
+              沉积物由扇顶到扇缘逐渐变细。
+              形成条件：上游有丰富的碎屑物质，提供物质来源；河流出山口后流速变缓，泥沙大量堆积；
+              扇面受流水侵蚀形成沟谷；存在较宽的地形平台，利于沉积物堆积。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 未检索到省级考试院评分细则原件，按铁律标 not_found。
+            verified: true
+          - id: "23(3)"
+            type: 简答题
+            score: 6
+            stem: 从地貌角度，分析图中冲积扇区域建设铁路面临的不利条件。
+            answer: 地形起伏大，不利于施工；存在山洪风险，威胁铁路安全；地基物质松散，不利于建设。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 未检索到省级考试院评分细则原件，按铁律标 not_found。
+            verified: true
+      - id: "24"
+        type: 综合题
+        score: 18
+        material_ref: M24
+        stem: 阅读材料，回答下列问题。（18分）
+        sub_questions:
+          - id: "24(1)"
+            type: 简答题
+            score: 6
+            stem: 从产业发展的角度，简述4个县级市优势产业形成的相似条件。
+            answer: 对外开放早，产业起步早（产业区位好）；产业基础好，产业发展快；专业化生产协作好，生产效率高；产业集聚强，产业创新环境好。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 未检索到省级考试院评分细则原件，按铁律标 not_found。
+            verified: true
+          - id: "24(2)"
+            type: 简答题
+            score: 6
+            stem: 依据晋江、慈溪和义乌的优势产业类型，分析其人均GDP较昆山存在的差异及其主要原因。
+            answer: 相对较低。三市均以劳动密集型产业为主，技术含量低；产品附加值较小；企业规模相对较小，规模以上工业企业平均产值较低。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 未检索到省级考试院评分细则原件，按铁律标 not_found。
+            verified: true
+          - id: "24(3)"
+            type: 简答题
+            score: 6
+            stem: 说明优势产业对4个县级市发展成为大城市的促进作用。
+            answer: 产业规模大，产业集聚；对第三产业以及基础设施建设带动强，容纳劳动力多，城镇化进程快。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 未检索到省级考试院评分细则原件，按铁律标 not_found。
+            verified: true
+      - id: "25"
+        type: 综合题
+        score: 20
+        material_ref: M25
+        stem: 阅读图文材料，回答下列问题。（20分）
+        sub_questions:
+          - id: "25(1)"
+            type: 简答题
+            score: 6
+            stem: 简述萨索斯岛古镇和新镇的空间分布特征。
+            answer: 古镇：多位于内部山区，沿河谷分布；新镇：多位于沿海。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 未检索到省级考试院评分细则原件，按铁律标 not_found。
+            verified: true
+          - id: "25(2)"
+            type: 简答题
+            score: 6
+            stem: 分析萨索斯岛古镇传统建筑特点与当地自然环境的关系。
+            answer: 建筑坐北朝南，利于采光；依山而建，利用山地地形；建筑排列紧密，节省土地；坡面屋顶，利于排水；石木建筑，就地取材。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 未检索到省级考试院评分细则原件，按铁律标 not_found。
+            verified: true
+          - id: "25(3)"
+            type: 简答题
+            score: 8
+            stem: 评价“双子镇”模式对萨索斯岛旅游业发展的影响。
+            answer: |
+              有利：新镇与古镇并存，增加旅游资源多样性，吸引更多游客；新镇的生活设施相对完善，提高旅游舒适度；
+              新镇基础设施相对完善，提高旅游环境质量；古镇保留传统建筑风貌，有利于保护旅游资源独特性。
+              不利：古镇人口流失，不利于传统建筑的保护；不利于传统文化传承。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 未检索到省级考试院评分细则原件，按铁律标 not_found。
+            verified: true

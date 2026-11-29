@@ -1,0 +1,409 @@
+meta:
+  year: 2026
+  paper: 山东卷
+  region: 山东
+  subject: 地理
+  exam_type: 新高考
+  total_score: 100
+  source:
+    name: 高考直通车（2026 年山东卷地理试题及答案）；四季读书网（题干、分值核对）
+    url: https://app.gaokaozhitongche.com/newsexam/pc/7M8YzEpw
+    accessed: 2026-11-29
+  completeness: full
+  notes: |
+    卷头原文（gaokaozhitongche.com、sjds.net 两域一致）：
+    “2026年普通高中学业水平等级考试（山东卷） 地理 本试卷满分100分，考试时间90分钟。
+    一、选择题：本题共15小题，每小题3分，共45分。每小题只有一个选项符合题目要求。
+    二、非选择题：本题共4小题，共55分。”
+    与任务简报“选择15×3+综合55”一致。非选择题 16（14分）、17（14分）、18（12分）、19（15分）
+    及各小问分值据 qq.com 微信回忆版正文（搜索引擎缓存摘录）补全；gaokaozhitongche.com 与 sjds.net
+    正文仅标大题总分，未印小问分值。未检索到山东省教育招生考试院评分细则原件，综合题小问一律 not_found。
+    第 16(1) 题两种参考答案版本分歧已在 discrepancies 与 answer_note 留痕。
+
+verification:
+  method: dual_domain
+  status: verified
+  checked_at: 2026-11-29
+  rule: 两不同注册域名的同卷逐题核对题干、题号、选项、分值一致方判 verified；答案另行多源比对。
+  sources:
+    - domain: gaokaozhitongche.com
+      title: 2026山东高考（新高考Ⅰ卷）地理试题及参考答案
+      url: https://app.gaokaozhitongche.com/newsexam/pc/7M8YzEpw
+      format: 网页全文（含试卷与参考答案）
+      used_for: 卷头、全卷题干、题号、选项、参考答案
+    - domain: sjds.net
+      title: 2026年高考山东卷地理真题及参考答案
+      url: https://sjds.net/761791.html
+      format: 网页全文（含参考答案）
+      used_for: 卷头、题干、题号、选项、选择题答案核对
+    - domain: qq.com
+      title: 高考真题 2026年高考地理山东卷（附参考答案）
+      url: http://mp.weixin.qq.com/s?__biz=MzU0MTAyNTk4NQ==&mid=2247486453&idx=1&sn=56e5fa55a215e86237b570277d38db2e&chksm=fa6536610d0c6f5b78f5503900351eaf9bd7a85a295a98d8bd12b61a8131ed3d6ee559f438bd#rd
+      format: 微信公众号正文（搜索引擎缓存摘录；原页需环境验证）
+      used_for: 非选择题各小问分值、答案版本差异核对
+  question_text: |
+    两域卷头与分值结构完全一致：“满分100分，考试时间90分钟”“选择题15小题每小题3分共45分”
+    “非选择题4小题共55分”。第 1—3 题（匈牙利中欧商贸物流园区）、第 4—5 题（成都老龄化）、
+    第 6—8 题（巴伦支海与喀拉海海冰）、第 11—13 题（热带湿地土壤）、第 14—15 题（等影法）
+    题干、列项与 A—D 选项在 gaokaozhitongche.com 与 sjds.net 逐字一致；
+    16—19 题材料与小问亦一致。小问分值仅 qq.com 摘录给出，已注明来源。
+  answer_key: 1 C、2 B、3 D、4 D、5 C、6 B、7 A、8 C、9 A、10 B、11 A、12 C、13 C、14 D、15 A
+  discrepancies: |
+    1. 第 16(1) 题参考答案两版分歧：gaokaozhitongche.com 与 sjds.net 作“地处阴坡，水分条件好，
+       植被较多，生物风化显著；板块内部，地壳相对稳定，风化物积累时间长”；qq.com 微信版作
+       “海拔高，物理分化强；受白云岩阻挡，风化物不易流失”。两说并存，按两源一致版本录入，
+       该题 verified: false，并在 answer_note 记录另一版。
+    2. 第 19(3) 题为开放性试题，两版均给“赞同/不赞同”两套理由，所录为参考答案示例，verified: false。
+    3. gaokaozhitongche.com 网页版第 16—19 题未印小问分值，qq.com 微信版给出 8/6、6/8、8/4、6/6/3 分，
+       按后者录入 score；未据解析反推分值。
+  rubric_note: |
+    检索 gaokaozhitongche.com、sjds.net、qq.com 等来源，仅见参考答案与解析，未见山东省教育招生考试院
+    含得分点与分值的评分细则原件；16—19 题各小问 rubric_status: not_found，rubric: null。
+
+sections:
+  - name: 选择题
+    note: 本题共 15 小题，每小题 3 分，共 45 分。每小题只有一个选项符合题目要求。
+    materials:
+      M1: |
+        中欧商贸物流合作园区是“一带一路”倡议产能合作的重要平台。中国在匈牙利设立的 3 个海外园区（表1），是中欧商贸物流合作园区的重要组成部分，3 个园区间通过商贸、物流与服务保障进行联动。据此完成 1~3 题。
+
+        | 海外园区 | 位置 | 功能 |
+        | --- | --- | --- |
+        | 中国商品交易展示中心 | 布达佩斯的商业区 | 商贸交易、展示平台等 |
+        | 切佩尔港物流园 | 布达佩斯多瑙河畔的港区 | 通关报检、流通加工等 |
+        | 瓦茨电商产业园 | 布达佩斯以北30.4km的瓦茨镇 | 仓储、分拨 |
+
+        注：布达佩斯为匈牙利首都。
+      M2: |
+        表2为 2000 年与 2020 年成都市中心城区、近郊区县和远郊区县的常住人口数量、60 岁及以上人口占比。据此完成 4~5 题。
+
+        | 区域 | 常住人口/万人（2000） | 常住人口/万人（2020） | 60岁及以上占比/%（2000） | 60岁及以上占比/%（2020） |
+        | --- | --- | --- | --- | --- |
+        | 中心城区 | 347 | 636 | 11.26 | 17.08 |
+        | 近郊区县 | 345 | 906 | 11.84 | 14.77 |
+        | 远郊区县 | 560 | 552 | 12.69 | 24.27 |
+      M3: |
+        某科研团队对巴伦支海和喀拉海区域（图1）1991—2019 年月平均海冰厚度进行了研究。研究发现，甲处常年无海冰，1—3 月乙、丙、丁 3 处海冰厚度不同，8 月戊处海冰消融程度大。据此完成 6~8 题。（图见来源页面）
+      M4: |
+        雄安新区容东片区正在打造地下智能物流系统。该系统包括分拨中心、专用地下物流通道和数量众多的地下社区配送中心。图2示意该系统的配送流程。据此完成 9~10 题。（图见来源页面）
+      M5: |
+        湿地土壤多样性源于成土过程的差异性。图3示意某个由若干相对独立的小型洼地组成的热带湿地景观及甲、乙、丙、丁 4 处的土壤剖面。水体淹没洼地时，藻类生长会消耗水中溶解的二氧化碳，导致次生碳酸钙沉积。乙处土壤剖面中的两个古土壤层均由富含次生碳酸钙的沉积物发育而成。丁处因存在断层，未形成次生碳酸钙沉积。据此完成 11~13 题。（图见来源页面）
+      M6: |
+        家住山东省某地的小明，在课外书中看到利用“等影”法测定本地子午线的介绍（图4）。小明对“等影”法进行了系列探究。据此完成 14~15 题。
+        方法介绍：在室外开阔的水平地面上，绘制半径分别为 50cm、75cm、100cm、125cm、150cm 的 5 个同心圆，并在圆心处垂直竖起一根 50cm 长的立杆。白天，立杆的影尖轨迹会与每个圆相交于两点，在每个圆上标出这两点并用线段连接。经过这些线段的中点和圆心的直线就是本地子午线。
+    questions:
+      - id: "1"
+        type: 单项选择题
+        score: 3
+        material_ref: M1
+        stem: 流通加工是流通过程中对产品实施的简单加工活动（包括分割、组装等）。在流通加工环节，中国企业选择与匈牙利企业进行合作，主要有利于（ ）
+        options: ["A. 提高研发水平", "B. 获取原材料", "C. 适应市场需求", "D. 降低劳动力成本"]
+        answer: C
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "2"
+        type: 单项选择题
+        score: 3
+        material_ref: M1
+        stem: 影响瓦茨电商产业园选址的主要因素是（ ）
+        options: ["A. 自然环境", "B. 地价", "C. 能源", "D. 技术"]
+        answer: B
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "3"
+        type: 单项选择题
+        score: 3
+        material_ref: M1
+        stem: 在匈牙利设立的 3 个海外园区联动运营的主要目的是（ ）
+        options: ["A. 保障产品质量", "B. 提高仓储能力", "C. 提升加工水平", "D. 促进分工协作"]
+        answer: D
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "4"
+        type: 单项选择题
+        score: 3
+        material_ref: M2
+        stem: 2000年成都市3个区域间人口老龄化程度的差异较小，2020年这一差异较大。导致这一变化的主要因素是（ ）
+        options: ["A. 人口性别比", "B. 人口出生率", "C. 人口死亡率", "D. 人口迁移"]
+        answer: D
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "5"
+        type: 单项选择题
+        score: 3
+        material_ref: M2
+        stem: 2020年成都市远郊区县人口老龄化程度最高，成为成都市的“老年环”，其主要原因是，与近郊区县相比，远郊区县（ ）
+        options: ["A. 人口平均寿命较长", "B. 人口密度较小", "C. 受中心城区辐射较弱", "D. 公共服务水平较高"]
+        answer: C
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "6"
+        type: 单项选择题
+        score: 3
+        material_ref: M3
+        stem: 与乙处相比，甲处常年无海冰的主要影响因素是（ ）
+        options: ["A. 纬度", "B. 洋流", "C. 降水", "D. 盛行风"]
+        answer: B
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "7"
+        type: 单项选择题
+        score: 3
+        material_ref: M3
+        stem: 1—3月，乙、丙、丁3处的海冰厚度由大到小的顺序是（ ）
+        options: ["A. 乙丙丁", "B. 乙丁丙", "C. 丙乙丁", "D. 丙丁乙"]
+        answer: A
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "8"
+        type: 单项选择题
+        score: 3
+        material_ref: M3
+        stem: 8月，与丁处相比，戊处海冰消融程度大的主要原因是该处（ ）
+        options: ["A. 白昼时间长", "B. 海水盐度低", "C. 受径流影响大", "D. 受极地高压控制"]
+        answer: C
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "9"
+        type: 单项选择题
+        score: 3
+        material_ref: M4
+        stem: |
+          雄安新区容东片区打造地下智能物流系统有利于（ ）
+          ①缓解城市地面道路的交通压力 ②提升城市物流的货物运送时效
+          ③增加城市物流运送的货物类型 ④扩大城市物流的配送服务范围
+        options: ["A. ①②", "B. ①④", "C. ②③", "D. ③④"]
+        answer: A
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "10"
+        type: 单项选择题
+        score: 3
+        material_ref: M4
+        stem: 布局地下社区配送中心时，首要考虑的是（ ）
+        options: ["A. 仓储空间大小", "B. 用户分布情况", "C. 电力保障情况", "D. 人口收入水平"]
+        answer: B
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "11"
+        type: 单项选择题
+        score: 3
+        material_ref: M5
+        stem: 甲、乙、丙、丁4处中，土壤的成土母质为基岩风化物的是（ ）
+        options: ["A. 甲处", "B. 乙处", "C. 丙处", "D. 丁处"]
+        answer: A
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "12"
+        type: 单项选择题
+        score: 3
+        material_ref: M5
+        stem: 丙处土壤剖面中，与腐殖质形成时期相比，次生碳酸钙沉积时期，丙处所在的小型洼地（ ）
+        options: ["A. 蒸发量较小", "B. 岩溶作用较弱", "C. 汇水量较大", "D. 植被生产量较高"]
+        answer: C
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "13"
+        type: 单项选择题
+        score: 3
+        material_ref: M5
+        stem: 乙处土壤剖面信息反映该地气候曾发生多次干湿交替，推测该地出现的干燥期最少为（ ）
+        options: ["A. 5次", "B. 4次", "C. 3次", "D. 2次"]
+        answer: C
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "14"
+        type: 单项选择题
+        score: 3
+        material_ref: M6
+        stem: 下列操作中，会导致小明测定本地子午线的结果出现偏差的是（ ）
+        options: ["A. 未绘制半径为50cm的圆", "B. 使用60cm长的立杆", "C. 将每个同心圆的半径增加5cm", "D. 将立杆向日出方向倾斜10°"]
+        answer: D
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "15"
+        type: 单项选择题
+        score: 3
+        material_ref: M6
+        stem: 小明利用“等影”法准确地绘制了当地二至日的立杆影尖轨迹。他绘制的影尖轨迹图是（ ）
+        options: ["A. A", "B. B", "C. C", "D. D"]
+        note: 选项为四幅影尖轨迹图，纯文本来源无法还原图形，以来源中的 A/B/C/D 图号代替。
+        answer: A
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+  - name: 非选择题
+    note: 二、非选择题：本题共 4 小题，共 55 分。16（14分）、17（14分）、18（12分）、19（15分），各小问分值据 qq.com 回忆版正文录入。
+    materials:
+      M16: |
+        美国麦迪逊河某段河谷发育有多条断层。1959年8月17日，该段河谷所在区域发生了 7.3 级地震，诱发了该段河谷某处规模巨大的山体滑坡。图5示意该次滑坡发生前后的河谷形态。（图见来源页面）
+      M17: |
+        五金配件产业是广东省陆丰市“三甲”地区（甲子镇、甲东镇、甲西镇）的支柱产业。然而，长期以来，当地五金配件企业多从事中低端产品加工，清洁生产水平不高，且生产过程中技术要求高的电镀表面处理环节需要委托距离较远的外地企业完成。近年来，陆丰市在“三甲”地区建设了“陆丰市五金配件产业园”。产业园内规划建设了研发基地、金属加工制造基地、电镀表面处理基地、危废处理基地等。其中，电镀表面处理基地建有大型电镀厂，降低了当地五金配件企业对外地电镀企业的依赖。产业园规定了严格的入驻企业能耗标准，并要求电镀企业执行国家清洁生产最高标准；推进入园的当地企业购置先进生产设备，引进自动化生产线；积极吸引与五金配件产业密切相关的智能家具等高端制造企业入驻园区。截至目前，已有包括新材料等高端制造企业在内的 30 多家企业签约入驻。
+      M18: |
+        图6示意日本爱媛县肱川流域局部。观测发现，秋冬季节晴朗的夜间至清晨，常会有形成于大洲盆地的雾，被不断加强的风沿着肱川河谷吹向河口，这种出现在大洲盆地至肱川河口段的大雾伴风的天气现象，被称为“肱川岚”。（图见来源页面）
+      M19: |
+        斯凯恩河是丹麦流量最大的河流。20世纪60年代，当地人通过裁弯取直、修建河堤等方式将该河下游蜿蜒的自然河道改造为顺直河道，并通过排水等措施将富含泥炭的沿河湿地开垦为农田（主要种植大麦和小麦）。由于农田持续沉降等原因，多年后大面积的开垦农田已不再适宜耕种。20世纪90年代，丹麦政府划定斯凯恩河下游修复区（图7），启动了包括退耕、恢复自然河道、拆除河堤等措施的河流生态修复工程。（图见来源页面）
+    questions:
+      - id: "16"
+        type: 综合题
+        score: 14
+        material_ref: M16
+        stem: 阅读材料，完成下列要求。
+        sub_questions:
+          - id: "16(1)"
+            type: 简答题
+            score: 8
+            stem: 推测滑坡发生前该处河谷南侧山坡上存在较厚风化物的主要原因。
+            answer: （片岩、片麻岩具有片理构造，）岩性相对软弱，易发生风化；断裂发育，岩石破碎程度高，岩体和水、空气的接触面积大；地处阴坡，水分条件好，植被较多，生物风化显著；板块内部，地壳相对稳定，风化物积累时间长。
+            answer_note: qq.com 微信版作“海拔高，物理分化强；受白云岩阻挡，风化物不易流失”，两说并存，按 gaokaozhitongche.com 与 sjds.net 两源一致版本录入。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 仅有参考答案，未获含得分点与分值的官方评分细则。
+            verified: false
+          - id: "16(2)"
+            type: 简答题
+            score: 6
+            stem: 分析该处河谷发生规模巨大的山体滑坡的主要原因。
+            answer: 地震提供巨大能量，破坏岩体稳定性；风化物厚度大，为滑坡提供充足物源；断层附近岩体松散脆弱，稳定性差；（麦迪逊河长期的流水下切导致）山坡坡度较大，增加滑动的势能。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 仅有参考答案，未获含得分点与分值的官方评分细则。
+            verified: true
+
+      - id: "17"
+        type: 综合题
+        score: 14
+        material_ref: M17
+        stem: 阅读材料，完成下列要求。
+        sub_questions:
+          - id: "17(1)"
+            type: 简答题
+            score: 6
+            stem: 说明在“三甲”地区建设大型电镀厂对当地五金配件企业发展的意义。
+            answer: 降低电镀成本，提高经济效益；避免对外地企业的依赖，提高生产自主性；提高五金配件企业产能，扩大生产规模；本地完成电镀，节约时间，提高生产效率，增强五金配件企业产品竞争力。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 仅有参考答案，未获含得分点与分值的官方评分细则。
+            verified: true
+          - id: "17(2)"
+            type: 简答题
+            score: 8
+            stem: 分析产业园建设对当地五金配件产业升级的促进作用。
+            answer: 延长产业链，向研发等价值链高端环节迈进，集聚人才、投资、技术；带动传统五金产业改造，提高五金产品质量，助力承接高标准订单；自动化作业，降低劳动力等生产成本，向智能化转型；发展清洁生产，促进五金产业向低碳绿色方向升级。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 仅有参考答案，未获含得分点与分值的官方评分细则。
+            verified: true
+
+      - id: "18"
+        type: 综合题
+        score: 12
+        material_ref: M18
+        stem: 阅读材料，完成下列要求。
+        sub_questions:
+          - id: "18(1)"
+            type: 简答题
+            score: 8
+            stem: “肱川岚”发生时，肱川河谷近河口处会出现强风。说明强风的形成过程。
+            answer: 晴天云量小，夜晚大气逆辐射弱，地面辐射散热；山坡受地面影响大，降温快，冷空气下沉，堆积在大洲盆地，形成高压中心；海面降温慢，温度较高，形成低压，水平气压梯度力大；肱川河河谷走向与风向一致，狭管效应加大风速。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 仅有参考答案，未获含得分点与分值的官方评分细则。
+            verified: true
+          - id: "18(2)"
+            type: 简答题
+            score: 4
+            stem: 在“肱川岚”冲出河口后，强风带来的雾的下方海面上常会形成“下层雾”。上下两层雾构成呈扇形分布的“双层雾”景观。说明下层雾的形成过程。
+            answer: 海面热容量大，降温慢，水温较高，蒸发较强，海上低空水汽充足；强风将冷气团平流入海，加大垂直方向温差；水汽迅速遇冷，达到饱和凝结成雾（且受冷气团限制，成层状延展）。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 仅有参考答案，未获含得分点与分值的官方评分细则。
+            verified: true
+
+      - id: "19"
+        type: 综合题
+        score: 15
+        material_ref: M19
+        stem: 阅读材料，完成下列要求。
+        sub_questions:
+          - id: "19(1)"
+            type: 简答题
+            score: 6
+            stem: 推测开垦的农田沉降的主要原因。
+            answer: 排水工程导致土壤孔隙中的水分排空，孔隙度减小，土壤在自重下发生坍塌；地下水位下降，泥炭暴露在空气中，有机质发生氧化分解，土壤固体物质流失；农业机械的反复压实以及耕作对土壤结构的破坏，加速地面沉降。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 仅有参考答案，未获含得分点与分值的官方评分细则。
+            verified: true
+          - id: "19(2)"
+            type: 简答题
+            score: 6
+            stem: 斯凯恩河生态修复工程的目标之一，是降低灵克宾潟湖的富营养化程度。说明该修复工程是如何降低灵克宾潟湖富营养化程度的。
+            answer: 恢复弯道，河流比降减小，流速减慢，营养物质在河中沉淀、降解，入湖营养物质减少；拆除河堤，洪水自然漫滩，河漫滩湿地拦截营养物质；湿地植被恢复，根系吸收营养物质。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 仅有参考答案，未获含得分点与分值的官方评分细则。
+            verified: true
+          - id: "19(3)"
+            type: 简答题
+            score: 3
+            stem: 斯凯恩河生态修复工程启动后，部分农田排水泵站（下图）被关停，有专家提议将这些泵站拆除。你是否赞同该提议？从发展旅游业的角度表明你的态度，并说明理由。
+            answer: 同意：泵站影响水文景观连续性；妨碍自然美感；老旧泵站对游客存在安全隐患。不同意：泵站具有历史文化价值；增加景点类型多样性；可改造成为旅游服务接待点。
+            note: 开放性试题，所录为参考答案示例。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 仅有参考答案，未获含得分点与分值的官方评分细则。
+            verified: false

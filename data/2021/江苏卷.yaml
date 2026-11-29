@@ -1,0 +1,460 @@
+meta:
+  year: 2021
+  paper: 江苏卷
+  region: 江苏
+  subject: 地理
+  exam_type: 新高考
+  total_score: 100
+  source:
+    name: 人人文库（试卷全文）；地理研学吧微信公众号（WebFetch 摘录核对）
+    url: https://m.renrendoc.com/paper/325717013.html
+    accessed: 2026-11-30
+  completeness: full
+  notes: |
+    卷头原文（人人文库 PDF 全文与 qq.com 地理研学吧转载一致）：
+    “江苏省2021年普通高中学业水平选择性考试 地理”；
+    “一、单项选择题：共22题，每题2分，共44分。每题只有一个选项最符合题意。”
+    “二、非选择题：共3题，共56分。”23题18分、24题18分、25题20分。
+    第1—22题题干、题号、A—D选项与分值在 renrendoc.com、qq.com 两域逐题一致，并与
+    jyeoo.com 组卷页互校。另有转载（强说地理）将“三大城市外来人口/乡村聚落/郑和
+    航海/粤港澳大湾区”四组题号依次前移三位，属重排版本，按两源一致的原卷题号录入
+    并在 verification.discrepancies 留痕。
+    综合题：有转载附“评分细则”文字（含分值），但非省级考试院原件，按铁律一律
+    rubric_status: not_found、rubric: null，不以二手细则或解析反推。
+
+verification:
+  method: dual_domain
+  status: verified
+  checked_at: 2026-11-30
+  rule: 两个不同注册域名的同名试卷，题干、题号、选项与分值逐题一致即判定试卷真实；答案另行多源比对。
+  sources:
+    - domain: renrendoc.com
+      title: 2021年江苏普通高中学业水平选择性考试地理真题及答案
+      url: https://m.renrendoc.com/paper/325717013.html
+      format: 网页全文（PDF OCR 文本）
+      used_for: 题干、题号、选项、分值、答案
+    - domain: qq.com
+      title: 【真题回顾】江苏省2021年普通高中学业水平选择性考试地理
+      url: http://mp.weixin.qq.com/s?__biz=MzU4OTcyMjA3MA==&mid=2247523537&idx=1&sn=6c0486a69f27615b21da5dbf41b67f22
+      format: 网页全文（微信反爬，经 WebFetch 摘录）
+      used_for: 题干、题号、选项、分值、答案核对
+    - domain: jyeoo.com
+      title: 2021年江苏省高考地理试卷(选择性)
+      url: https://www.jyeoo.com/sj/b67dbda9-72c2-44b7-aa95-107c8ca41a58
+      format: 网页组卷页
+      used_for: 题干、题号旁证
+  question_text: |
+    卷头说明与第1—22题题干、四个选项在 renrendoc.com 与 qq.com 两域逐题一致；
+    第23—25题材料与小问及括号分值（4/8/6、10/8、8/6/6）一致。个别转载把第11—13题
+    （三大城市外来人口）、第14—16题（乡村聚落）、第17—19题（郑和航海）、第20—22题
+    （粤港澳大湾区）整体前移三位，本文件按两源一致的原卷题号录入。
+  answer_key: 1 D、2 A、3 C、4 B、5 C、6 B、7 A、8 C、9 D、10 B、11 C、12 A、13 C、14 B、15 D、16 A、17 A、18 B、19 D、20 A、21 C、22 D
+  discrepancies: |
+    转载版（强说地理 / mp.weixin.qq.com 另一篇）将第11—22题四组材料题号依次前移三位，
+    属重排而非异卷；按 renrendoc.com 与 qq.com 两源一致的原卷题号录入。
+    第11题选项在 qq.com 转载中出现两个“C.”标号，按原卷恢复为“C. 经济活动方式 / D. 人口迁移政策”。
+  rubric_note: |
+    检索 renrendoc.com、qq.com、jyeoo.com、ksft.cn 等来源；有转载附“评分细则”文字并标注分值，
+    但均非省级考试院发布的评分细则原件，属二手整理。按任务铁律“无官方含分值细则一律
+    not_found + rubric: null”，第23—25题各小问一律 not_found，不以解析或二手细则反推。
+
+sections:
+  - name: 选择题
+    note: 一、单项选择题：共22题，每题2分，共44分。每题只有一个选项最符合题意。
+    materials:
+      M1: 2016年12月8日游客在悉尼（33°55′S，150°53′E）15时15分拍摄的照片（图见来源）。
+      M2: 某日14时亚洲部分地区地面天气简图（图见来源）。
+      M3: 北美大草原某地曲流景观图（图见来源）。
+      M4: 2021年由遥感影像解译转绘的“安徽省某地土地利用示意图”（图见来源）。
+      M5: 某年我国三大城市（北京、上海、广州）外来人口占比位列前十位的省区分布示意图，直径大小代表外来人口占比（图见来源）。
+      M6: 江南丘陵某区域四种乡村聚落空间演化模式示意图（图见来源）。
+      M7: 郑和船队航海路线示意图（图见来源）。
+      M8: 粤港澳大湾区范围图（图见来源）。
+    questions:
+      - id: "1"
+        type: 单项选择题
+        score: 2
+        material_ref: M1
+        stem: 该日悉尼的正午太阳高度角大约是（ ）
+        options: ["A. 32°", "B. 58°", "C. 66°", "D. 79°"]
+        answer: D
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "2"
+        type: 单项选择题
+        score: 2
+        material_ref: M1
+        stem: 此时月球的方位是（ ）
+        options: ["A. 偏东", "B. 偏南", "C. 偏西", "D. 偏北"]
+        answer: A
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "3"
+        type: 单项选择题
+        score: 2
+        material_ref: M2
+        stem: 与大风速区相比，M地区风速较小，主要是因为（ ）
+        options: ["A. 水平气压梯度力较小", "B. 水平地转偏向力较小", "C. 地表的摩擦作用较大", "D. 气旋的中心气压较高"]
+        answer: C
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "4"
+        type: 单项选择题
+        score: 2
+        material_ref: M2
+        stem: 此时我国新疆地区气温明显高于内蒙古中东部地区的主要原因是（ ）
+        options:
+          - A. 正值当地正午前后，太阳辐射较强
+          - B. 受降温过程影响小，天气晴朗少云
+          - C. 受盆地地形的影响，空气下沉增温
+          - D. 位于天山的背风坡，焚风效应显著
+        answer: B
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "5"
+        type: 单项选择题
+        score: 2
+        material_ref: M2
+        stem: 此时下列站点上空最可能存在逆温的是（ ）
+        options: ["A. 长春", "B. 太原", "C. 呼伦贝尔", "D. 乌鲁木齐"]
+        answer: C
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "6"
+        type: 单项选择题
+        score: 2
+        material_ref: M3
+        stem: 决定该地林地分布的生态因子是（ ）
+        options: ["A. 气温", "B. 水分", "C. 光照", "D. 风向"]
+        answer: B
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "7"
+        type: 单项选择题
+        score: 2
+        material_ref: M3
+        stem: 在河道变迁过程中，河道景观的演化过程是（ ）
+        options:
+          - A. 曲流→牛轭湖→林地→草地
+          - B. 牛轭湖→曲流→草地→林地
+          - C. 林地→草地→曲流→牛轭湖
+          - D. 草地→林地→牛轭湖→曲流
+        answer: A
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "8"
+        type: 单项选择题
+        score: 2
+        material_ref: M4
+        stem: 图示区域地势总体上（ ）
+        options:
+          - A. 从中间向四周降低
+          - B. 从四周向中间降低
+          - C. 从西北向东南降低
+          - D. 从东南向西北降低
+        answer: C
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "9"
+        type: 单项选择题
+        score: 2
+        material_ref: M4
+        stem: 住宅分散分布有利于（ ）
+        options: ["A. 交通出行", "B. 防洪避险", "C. 生活取水", "D. 田间管理"]
+        answer: D
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "10"
+        type: 单项选择题
+        score: 2
+        material_ref: M4
+        stem: 图示区域农业生产模式是（ ）
+        options:
+          - A. 高度集约的设施农业
+          - B. 精耕细作的水田农业
+          - C. 规模经营的商品农业
+          - D. 休闲观光的城郊农业
+        answer: B
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "11"
+        type: 单项选择题
+        score: 2
+        material_ref: M5
+        stem: 同为长三角地区的江苏、浙江和安徽三省，迁移至上海人口相差较大，其主导因素是（ ）
+        options: ["A. 对外交通条件", "B. 文化交流习惯", "C. 经济活动方式", "D. 人口迁移政策"]
+        answer: C
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "12"
+        type: 单项选择题
+        score: 2
+        material_ref: M5
+        stem: 从全国看，三大城市的外来人口省区分布具有明显的（ ）
+        options: ["A. 地域性", "B. 等距性", "C. 均衡性", "D. 同向性"]
+        answer: A
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "13"
+        type: 单项选择题
+        score: 2
+        material_ref: M5
+        stem: 据第七次人口普查数据，北京外来人口增幅下降，其主要原因是北京（ ）
+        options: ["A. 政府机构外迁", "B. 城市规模扩大", "C. 首都功能优化", "D. 公共服务升级"]
+        answer: C
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "14"
+        type: 单项选择题
+        score: 2
+        material_ref: M6
+        stem: 模式Ⅰ中乡村聚落迁移的主要目的是（ ）
+        options: ["A. 增强功能区竞争力", "B. 保护环境敏感区域", "C. 促进劳动力就业", "D. 提高城镇化水平"]
+        answer: B
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "15"
+        type: 单项选择题
+        score: 2
+        material_ref: M6
+        stem: 反映乡村聚落空间演化过程从受自然要素影响转向受经济社会要素影响的模式是（ ）
+        options: ["A. Ⅰ", "B. Ⅱ", "C. Ⅲ", "D. Ⅳ"]
+        answer: D
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "16"
+        type: 单项选择题
+        score: 2
+        material_ref: M6
+        stem: 在我国重大战略实施的背景下，乡村聚落空间演化的总趋势是（ ）
+        options: ["A. 集聚扩大", "B. 原地保护", "C. 均衡布局", "D. 分散迁移"]
+        answer: A
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "17"
+        type: 单项选择题
+        score: 2
+        material_ref: M7
+        stem: 公元8世纪基尔瓦作为商贸中心兴起时，其对外贸易的主要地区是（ ）
+        options: ["A. 阿拉伯海沿岸", "B. 南海沿岸", "C. 几内亚湾沿岸", "D. 地中海沿岸"]
+        answer: A
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "18"
+        type: 单项选择题
+        score: 2
+        material_ref: M7
+        stem: 郑和船队若每天航行190千米，从科伦坡经摩加迪沙至基尔瓦的最短时间约（ ）
+        options: ["A. 2周", "B. 4周", "C. 6周", "D. 8周"]
+        answer: B
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "19"
+        type: 单项选择题
+        score: 2
+        material_ref: M7
+        stem: 公元17、18世纪基尔瓦商贸地位逐渐衰落的主要原因是（ ）
+        options: ["A. 资源枯竭", "B. 风沙影响", "C. 气候变暖", "D. 航道变迁"]
+        answer: D
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "20"
+        type: 单项选择题
+        score: 2
+        material_ref: M8
+        stem: 相比京津冀、长三角城市群，珠三角城市群更易建立区域统一大市场的有利条件是（ ）
+        options: ["A. 行政管辖关系", "B. 经济发展水平", "C. 风俗习惯差异", "D. 人口规模结构"]
+        answer: A
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "21"
+        type: 单项选择题
+        score: 2
+        material_ref: M8
+        stem: 粤港澳大湾区空间结构更接近（ ）
+        options: ["A. 单核多中心结构", "B. 双核多中心结构", "C. 多中心网络结构", "D. 核心边缘结构"]
+        answer: C
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "22"
+        type: 单项选择题
+        score: 2
+        material_ref: M8
+        stem: 将粤港澳大湾区定位为世界级城市群，香港发挥的最大优势体现在（ ）
+        options: ["A. 旅游观光", "B. 生产加工", "C. 消费市场", "D. 对外联系"]
+        answer: D
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+  - name: 非选择题
+    note: 二、非选择题：共3题，共56分。23题18分、24题18分、25题20分。
+    materials:
+      M23: |
+        材料一  柑橘是原产于我国的热带、亚热带水果，在我国有4000多年的栽培历史。“橘生淮南为橘，
+        生于淮北为枳”，大致反映了古人对柑橘分布的认识。目前淮河依然是我国柑橘分布的北界。
+        材料二  下图为“柑橘在世界的传播过程及分布北界示意图”（图见来源）。
+      M24: |
+        材料一  2005年前，某大型汽车制造企业的整车厂和零部件厂大多集中在上海，此后逐渐向周边
+        城市扩散，有四大整车厂和90%以上的零部件厂分布在长三角城市群，并形成了完整的供应链体系。
+        材料二  为推动区域一体化，江苏省组织引领苏南苏北对口共建优质、绿色产业园区。共建以来，
+        园区引入高素质管理与技术人才，促进人口就业，推动当地GDP快速增长。
+        材料三  2018年某大型汽车制造企业主要零部件厂在长三角城市群分布示意图（图见来源）。
+      M25: |
+        材料一  南泥湾位于陕西省延安市，地处典型的黄土高原丘陵地带，云岩河上游。1941年春，
+        八路军第三五九旅赴南泥湾开展大生产运动，使昔日荒凉的南泥湾变成了“平川稻谷香，肥鸭遍
+        池塘。到处是庄稼，遍地是牛羊”的陕北好江南。
+        材料二  下图为“南泥湾俯瞰景观图”（图见来源）。
+    questions:
+      - id: "23"
+        type: 综合题
+        score: 18
+        material_ref: M23
+        stem: 阅读材料，回答下列问题。（18分）
+        sub_questions:
+          - id: "23(1)"
+            type: 简答题
+            score: 4
+            stem: 写出柑橘从我国传播到国外的两种路径。
+            answer: 海路、陆路。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 未检索到省级考试院评分细则原件，仅有参考答案与二手转载，按铁律标 not_found。
+            verified: true
+          - id: "23(2)"
+            type: 简答题
+            score: 8
+            stem: 分析亚欧大陆东西两岸柑橘分布北界的差异及其原因。
+            answer: |
+              差异：亚欧大陆西岸柑橘分布北界的纬度较东岸高。
+              原因：西岸受盛行西风影响，冬季温和多雨，地中海气候分布北界纬度较高；东岸受冬季风影响较大，
+              冬季气温较低，亚热带季风气候分布北界纬度较低。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 未检索到省级考试院评分细则原件，仅有参考答案与二手转载，按铁律标 not_found。
+            verified: true
+          - id: "23(3)"
+            type: 简答题
+            score: 6
+            stem: 从①②③④四线中选出柑橘在日本分布的北界，并简述理由。
+            answer: ③线。我国柑橘分布北界在淮河一线；日本气候海洋性突出，受日本暖流影响，柑橘分布北界纬度较我国淮河一线更高。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 未检索到省级考试院评分细则原件，仅有参考答案与二手转载，按铁律标 not_found。
+            verified: true
+      - id: "24"
+        type: 综合题
+        score: 18
+        material_ref: M24
+        stem: 阅读材料，回答下列问题。（18分）
+        sub_questions:
+          - id: "24(1)"
+            type: 简答题
+            score: 10
+            stem: 分析该大型汽车制造企业主要零部件厂的分布格局及其形成的主要原因。
+            answer: |
+              分布格局：沿海、沿江、沿铁路线分布；总部与整车厂所在城市多，周边城市变少。
+              主要原因：位置临近，信息交流方便；交通发达，物流成本低；科技人才多，利于技术创新；
+              产业基础好，生产协作便利。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 未检索到省级考试院评分细则原件，仅有参考答案与二手转载，按铁律标 not_found。
+            verified: true
+          - id: "24(2)"
+            type: 简答题
+            score: 8
+            stem: 简述该大型汽车制造企业向外扩展形成的供应链体系对苏南苏北共建产业园的启示。
+            answer: |
+              依据比较优势，优化生产要素配置；加强分工协作，形成产业体系；利于技能培训，提高产品质量；
+              加强技术改造，提高资源利用率；共创优质品牌，联合招商。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 未检索到省级考试院评分细则原件，仅有参考答案与二手转载，按铁律标 not_found。
+            verified: true
+      - id: "25"
+        type: 综合题
+        score: 20
+        material_ref: M25
+        stem: 阅读材料，回答下列问题。（20分）
+        sub_questions:
+          - id: "25(1)"
+            type: 简答题
+            score: 8
+            stem: 简述八路军在南泥湾开展大生产运动时面临的不利自然条件。
+            answer: 地处黄土高原丘陵区，地形破碎，平地少；温带季风气候，降水较少，水源不足；夏季降水集中，多暴雨，旱涝灾害多发，水土流失严重。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 未检索到省级考试院评分细则原件，仅有参考答案与二手转载，按铁律标 not_found。
+            verified: true
+          - id: "25(2)"
+            type: 简答题
+            score: 6
+            stem: 解读“平川稻谷香，肥鸭遍池塘。到处是庄稼，遍地是牛羊”的陕北好江南所描述的农业生产布局。
+            answer: 平川：沟谷平地种植谷物，水田种稻；池塘：筑坝蓄水，养鱼养鸭；山坡：林下草地，放牛放羊。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 未检索到省级考试院评分细则原件，仅有参考答案与二手转载，按铁律标 not_found。
+            verified: true
+          - id: "25(3)"
+            type: 简答题
+            score: 6
+            stem: 比较南泥湾所在地区与江南地区在农业生产特点方面的差异。
+            answer: |
+              耕作制度：南泥湾一年一熟，江南一年两熟至三熟；
+              农作物品种：南泥湾以旱作农作物为主，江南以水田农作物为主；
+              农业类型：南泥湾以农牧结合为主，江南以种植业和水产养殖业为主。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 未检索到省级考试院评分细则原件，仅有参考答案与二手转载，按铁律标 not_found。
+            verified: true

@@ -1,0 +1,486 @@
+meta:
+  year: 2026
+  paper: 上海卷
+  region: 上海
+  subject: 地理
+  exam_type: 学业水平考试
+  total_score: 100
+  source:
+    name: 高考直通车（2026 上海高考地理试题及参考答案，回忆版整理）；book118（另一回忆版）；申教在线微信公众号（回忆版全文摘录）
+    url: https://app.gaokaozhitongche.com/newsexam/h/0gk1pkjM
+    accessed: 2026-11-29
+  completeness: partial
+  notes: |
+    2026 年上海市普通高中学业水平等级性考试（地理），五大主题满分依次为 17、19、17、20、27 分，合计 100 分。
+    上海官方不公开原题，网络流传者均为考生/编者回忆版：gaokaozhitongche.com 为五大题完整整理版（含参考答案），
+    qq.com（申教在线）与 book118.com 为另两份回忆版。三版在五大题主题、分值、多数题干上一致，但若干题目选项、
+    设问方式存在实质冲突（详见 verification.discrepancies），故 verification.status: partial、completeness: partial。
+    本卷以 gaokaozhitongche.com 完整回忆版为录入底本；冲突题 verified: false 且以 answer_note 记录异说。
+    各题分值按回忆版卷面所标录入； diagrams/表格为图片，纯文本来源无法还原，按来源文字说明记录。
+    未获上海市教育考试院评分细则，所有小问 rubric_status: not_found、rubric: null。
+
+verification:
+  method: dual_domain
+  status: partial
+  checked_at: 2026-11-29
+  rule: 两不同注册域名同场试卷须题干、题号、选项、分值逐题一致才判 verified；上海卷仅有回忆版且互有冲突，故降级 partial 并逐条记录差异。
+  sources:
+    - domain: gaokaozhitongche.com
+      title: 2026上海高考地理试题及参考答案
+      url: https://app.gaokaozhitongche.com/newsexam/h/0gk1pkjM
+      format: 网页全文（五大题完整回忆版，含参考答案）
+      used_for: 卷头、五大题分值、题干、选项、参考答案
+    - domain: book118.com
+      title: 2026年上海市普通高中学业水平等级性测试地理真题.docx
+      url: https://m.book118.com/html/2026/0716/8051142013010111.shtm
+      format: 网页预览（另一回忆版，F1 版块全文）
+      used_for: 第一大题题干与选项核对
+    - domain: qq.com
+      title: 【高考】2026年上海高考地理等级考试卷和参考答案（回忆版）
+      url: http://mp.weixin.qq.com/s?__biz=MzA3OTI3NDg2Nw==&mid=2247585234&idx=3&sn=768c1d0d6a2bee8434f3d19c1f4c968a&chksm=9e1b0c82fb843430b76fb1cca303dc7b30920be5be07cafbfbac78900485151632def2bcd22f#rd
+      format: 微信公众号正文（搜索引擎缓存摘录；原页 curl/WebFetch 触发环境验证）
+      used_for: 五大题主题、分值、题干与选项核对
+  question_text: |
+    三源一致处：五大主题依次为 F1 赛道与世界地理（17分）、长江经济带与区域协调发展（19分）、
+    海平面上升与洋流（17分）、人工智能与算力开发（20分）、区域能源与综合开发（27分），合计 100 分；
+    第一大题第 3 题（地中海沿岸植被叶片革质/覆蜡质）、第 4 题（吉达夜赛因昼夜温差大）等题干与选项一致。
+    实质冲突：第一大题第 1 题选项在 gaokaozhitongche.com/qq.com 作“10:00/20:00/22:00/次日8:00”，
+    book118.com 作“6:00/8:00/22:00/24:00”；第 2 题四组“日期—城市”组合两版不同；第三大题第 4 题
+    一版为“概括海平面变化特征并说明对风暴潮影响”，考生回忆版为“在图中标出风暴潮监测点位置”；
+    第五大题第 2 题一版设问为“河谷形态及主导侵蚀”，考生回忆版为“上游最易受侵蚀的岩层”。
+    因非官方原件且冲突无法裁定，判定 partial。
+  answer_key: |
+    一：1 C、2 B、3 D、4 B、5 ABC；6 示例（广州/珠海，合理即可）。
+    二：1 A、2 D、3 ACD、4 A、5 B、6 A；7 示例（上海—安徽，合理即可）。
+    三：1 A、2 下降/减少/减少、3 AC（来源注明原卷选项不全）、4 见题目、5 见题目。
+    四：1 B、2 A、3 A、4 上升；潮汐/海浪（洋流）、5 夏季+措施、6 不赞同。
+    五：1 A、2 A、3 来源未给唯一选项、4 B、5 来源选项缺失无法判定、6 ABD、7 南坡、8 见题目。
+  discrepancies: |
+    1. 第一大题第 1 题选项：gaokaozhitongche.com 与 qq.com 为 A.当日10:00 B.当日20:00 C.当日22:00 D.次日8:00；
+       book118.com 为 A.6:00 B.8:00 C.22:00 D.24:00。按两源一致版本录入，verified: false。
+    2. 第一大题第 2 题“日期—城市”组合：两版选项不同（A.11月1日新西兰/B.5月22日西班牙/C.11月1日加拿大/D.5月22日圣保罗
+       vs A.3月6日墨尔本/B.10月24日墨西哥城/C.5月22日蒙特利尔/D.11月6日圣保罗），按两源一致版本录入，verified: false。
+    3. 第一大题第 4 题选项措辞两版不同（“昼夜温差大，夜间相对凉爽” vs “热带沙漠气候，昼夜温差大”），语义一致，按完整版录入。
+    4. 第三大题第 3 题选项两版不同：完整版为“东格陵兰寒流/西部融冰多/东岸融水径流多/北大西洋暖流受阻”，
+       考生回忆版为“西部融冰多/北大西洋暖流阻碍/加拿大径流少/西欧降雨多”；答案据完整版录 AC，并注明选项不全。
+    5. 第三大题第 4 题与第五大题第 2 题设问方式在完整版与考生回忆版之间不一致，按完整版录入并在题目 note 记录异说。
+    6. 第五大题第 5 题（海相沉积距今年代）选项在所有来源中均缺失，无法判定字母答案，题面与答案按来源如实记录，verified: false。
+    7. gaokaozhitongche.com 参考答案含“抽象拓展/假设演绎”等编者解析性文字，仅摘录其中与答案直接相关的部分，
+       不以解析反推评分细则。
+  rubric_note: |
+    检索 gaokaozhitongche.com、book118.com、qq.com 等来源，均为回忆版试卷与参考答案/解析，
+    未见上海市教育考试院含得分点与分值的官方评分细则；所有小问 rubric_status: not_found、rubric: null。
+
+sections:
+  - name: 一、F1赛道与世界地理（满分17分）
+    note: 回忆版卷面标注各题分值：1—4 题每题 2 分，第 5 题 3 分，第 6 题 6 分，合计 17 分。
+    materials:
+      M1: |
+        材料一 国际赛车（F1）大奖赛在全球多地举办，不同赛道所在城市的经纬度与气候差异显著。图1为世界主要 F1 赛车场地分布示意图；英国银石赛道所在地区在比赛期间实行夏令时（较格林威治标准时间早1小时）。图1列有英国银石、加拿大蒙特利尔、西班牙巴塞罗那、中国上海、沙特吉达、墨西哥城、巴西圣保罗、澳大利亚墨尔本等赛道城市。
+    questions:
+      - id: "1"
+        type: 综合题
+        material_ref: M1
+        stem: 一、F1赛道与世界地理
+        sub_questions:
+          - id: "1(1)"
+            type: 简答题
+            score: 2
+            stem: 当英国银石赛道当地时间为当日15:00（该地实行夏令时）时，北京（东八区）时间为（ ）
+            options: ["A. 当日10:00", "B. 当日20:00", "C. 当日22:00", "D. 次日8:00"]
+            note: book118.com 另一回忆版选项为 6:00/8:00/22:00/24:00，按两源一致版本录入。
+            answer: C
+            answer_note: 英国当地15:00（夏令时 UTC+1）→格林威治14:00→北京时间（UTC+8）22:00。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 回忆版，仅有参考答案，未获官方评分细则。
+            verified: false
+          - id: "1(2)"
+            type: 简答题
+            score: 2
+            stem: 下列“日期-城市”组合中，当日白昼最长的是（ ）
+            options: ["A. 11月1日 新西兰（约40°S）", "B. 5月22日 西班牙（约40°N）", "C. 11月1日 加拿大（约50°N）", "D. 5月22日 巴西·圣保罗（约23°S）"]
+            note: book118.com 回忆版四组选项为“3月6日墨尔本/10月24日墨西哥城/5月22日蒙特利尔/11月6日圣保罗”，按两源一致版本录入。
+            answer: B
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 回忆版，仅有参考答案，未获官方评分细则。
+            verified: false
+          - id: "1(3)"
+            type: 简答题
+            score: 2
+            stem: 西班牙巴塞罗那地处地中海沿岸，其典型地带性植被的叶片特征为（ ）
+            options: ["A. 叶片针状细长", "B. 叶片薄而宽大", "C. 叶片小、呈鱼鳞状", "D. 叶片坚硬、覆蜡质（革质）"]
+            answer: D
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 回忆版，仅有参考答案，未获官方评分细则。
+            verified: true
+          - id: "1(4)"
+            type: 简答题
+            score: 2
+            stem: 沙特阿拉伯吉达赛道地处热带沙漠气候区，白昼酷热，却能选择举办夜间赛事，主要原因是（ ）
+            options: ["A. 温带海洋性气候，气温稳定", "B. 昼夜温差大，夜间相对凉爽", "C. 地中海气候，炎热干燥", "D. 热带草原气候，昼夜温差大"]
+            answer: B
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 回忆版，仅有参考答案，未获官方评分细则。
+            verified: true
+          - id: "1(5)"
+            type: 简答题
+            score: 3
+            stem: 近年来赛车运动在中国（以上海为代表）受众规模持续扩大，其主要社会经济原因是（ ）（不定项）
+            options: ["A. 新能源低碳技术不断成熟，赛事更“绿色”", "B. 人民生活水平提高，体育消费能力增强", "C. 公众对赛车运动的认知与兴趣显著提升", "D. 人口年龄结构明显年轻化，适龄人口增多"]
+            answer: ABC
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 回忆版，仅有参考答案，未获官方评分细则。
+            verified: true
+          - id: "1(6)"
+            type: 简答题
+            score: 6
+            stem: 除上海外，请提出一个适合建设国际级赛车场的中国城市，并结合区位条件分析其建设大型赛车场的有利条件。
+            answer: 示例：广州（或珠海）。珠三角经济发达、对外开放度高、消费市场大；国际机场与高铁枢纽交通便利；汽车/新能源产业与配套完善、专业人才充足；纬度较低、冬季较暖利于办赛。
+            note: 开放性试题，所录为参考答案示例。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 回忆版，仅有参考答案示例，未获官方评分细则。
+            verified: false
+
+  - name: 二、长江经济带与区域协调发展（满分19分）
+    note: 回忆版卷面标注：1、2、4、5、6 题每题 2 分，第 3 题 3 分，第 7 题 6 分，合计 19 分。
+    materials:
+      M2: |
+        材料二 长江经济带横贯东中西部，是我国重要的生态廊道与经济增长带。“胡焕庸线”沿线区域人口密度、开发强度差异显著。图2为长江经济带范围示意（源自沪教版必修2教材图4-13），图2-1为中国人口分布与“胡焕庸线”，图5、图6为长江经济带中游及上中下游城市群空间形态示意；图14为2023年攀枝花、武汉、上海三次产业结构对比。
+    questions:
+      - id: "2"
+        type: 综合题
+        material_ref: M2
+        stem: 二、长江经济带与区域协调发展
+        sub_questions:
+          - id: "2(1)"
+            type: 简答题
+            score: 2
+            stem: “胡焕庸线”（黑河—腾冲线）大致穿过长江经济带范围内的两个省级行政区是（ ）
+            options: ["A. 四川、云南", "B. 湖北、湖南", "C. 江苏、浙江", "D. 重庆、贵州"]
+            answer: A
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 回忆版，仅有参考答案，未获官方评分细则。
+            verified: true
+          - id: "2(2)"
+            type: 简答题
+            score: 2
+            stem: 茶树喜酸性土壤，适宜在温暖湿润、多云雾的环境中生长。长江中下游平原地区发展茶园种植的自然区位优势表现在（ ）①日照充足 ②地势平坦 ③土壤呈酸性 ④气候温暖湿润
+            options: ["A. ①②", "B. ②③", "C. ①④", "D. ③④"]
+            answer: D
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 回忆版，仅有参考答案，未获官方评分细则。
+            verified: true
+          - id: "2(3)"
+            type: 简答题
+            score: 3
+            stem: 下列地貌类型中，在长江经济带范围内有较大面积分布的是（ ）（不定项）
+            options: ["A. 流水地貌", "B. 黄土堆积累积地貌", "C. 冰川作用地貌", "D. 喀斯特地貌"]
+            answer: ACD
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 回忆版，仅有参考答案，未获官方评分细则。
+            verified: true
+          - id: "2(4)"
+            type: 简答题
+            score: 2
+            stem: 据图判断，2023年攀枝花、武汉、上海三市中，三次产业以第二产业为主导、呈资源型工业特征的城市是（ ）
+            options: ["A. 攀枝花", "B. 武汉", "C. 上海", "D. 三市相当"]
+            answer: A
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 回忆版，仅有参考答案，未获官方评分细则。
+            verified: true
+          - id: "2(5)"
+            type: 简答题
+            score: 2
+            stem: 图5中，长江中游城市群以武汉、长沙、南昌为核心，其空间形态特征最有可能是（ ）
+            options: ["A. 单核心辐射型", "B. 三角形三中心型", "C. 双核对称型", "D. 多节点均匀分散型"]
+            answer: B
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 回忆版，仅有参考答案，未获官方评分细则。
+            verified: true
+          - id: "2(6)"
+            type: 简答题
+            score: 2
+            stem: 图6中，长江经济带上游、中游、下游城市群的空间形态自上游至下游依次为（ ）
+            options: ["A. 线状-点状-网状", "B. 点状-线状-网状", "C. 线状-网状-点状", "D. 点状-网状-线状"]
+            answer: A
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 回忆版，仅有参考答案，未获官方评分细则。
+            verified: true
+          - id: "2(7)"
+            type: 简答题
+            score: 6
+            stem: 长江经济带实施流域生态补偿机制：由经济较发达的下游受益地区对生态功能重要的上游地区给予经济与技术支持。请写出一组“生态受益—生态保护”对应的省级行政区，并分别说明该省应采取的生态补偿或保护措施。
+            answer: 示例：上海—安徽。上游（生态保护省）退耕还林、封山育林、设水源涵养区、治理水土流失，从源头减少泥沙与污染入江；下游（生态受益省）通过横向生态补偿、转移支付、绿色产业与技术帮扶反哺上游。
+            note: 开放性试题，所录为参考答案示例。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 回忆版，仅有参考答案示例，未获官方评分细则。
+            verified: false
+
+  - name: 三、海平面上升与洋流（满分17分）
+    note: 回忆版卷面标注：第 1 题 2 分、第 2 题 4 分、第 3 题 3 分、第 4 题 2 分、第 5 题 6 分，合计 17 分。
+    materials:
+      M3: |
+        材料三 全球变暖导致海水体积受热膨胀、两极及高山冰川融化，进而引起海平面上升、洋流与海洋生态变化。图3为北大西洋海区洋流分布示意图（源自沪教版选必1教材图4-16），图7为1980—2024年中国沿海海平面变化（源自蔡榕硕等，《大气科学》2025，49(6)）。
+    questions:
+      - id: "3"
+        type: 综合题
+        material_ref: M3
+        stem: 三、海平面上升与洋流
+        sub_questions:
+          - id: "3(1)"
+            type: 简答题
+            score: 2
+            stem: 与同纬度的欧洲西海岸相比，加拿大东海岸冬季气温更低，其主要原因是受____影响（ ）
+            options: ["A. 洋流", "B. 地形", "C. 海陆位置", "D. 大气环流"]
+            answer: A
+            answer_note: 欧洲西岸受北大西洋暖流增温增湿，加拿大东岸受拉布拉多寒流降温减湿。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 回忆版，仅有参考答案，未获官方评分细则。
+            verified: true
+          - id: "3(2)"
+            type: 简答题
+            score: 4
+            stem: 全球变暖使海水受热膨胀，同时冰川融化使当地海水盐度____（下降/上升）；大量淡水注入导致海水垂直扰动____（增加/减少），深层营养物质____（增加/减少），进而使北海渔场渔业资源受到影响。
+            answer: 下降；减少；减少。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 回忆版，仅有参考答案，未获官方评分细则。
+            verified: true
+          - id: "3(3)"
+            type: 简答题
+            score: 3
+            stem: 图3中，格陵兰岛东海岸海平面总体较西海岸偏高的原因包括（ ）（不定项）
+            options: ["A. 受东格陵兰寒流影响，冷海水密度大、海面堆积", "B. 格陵兰西部冰川融化量更大", "C. 东岸冰雪融水与沿岸径流补给较多", "D. 北大西洋暖流在格陵兰东岸受阻堆积"]
+            note: 考生回忆版另作“西部融冰多/北大西洋暖流阻碍/加拿大径流少/西欧降雨多”，来源自注原卷选项不全。
+            answer: AC
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 回忆版，仅有参考答案，未获官方评分细则。
+            verified: false
+          - id: "3(4)"
+            type: 简答题
+            score: 2
+            stem: 图7为1980—2024年中国沿海海平面变化。据图概括中国沿海海平面变化的主要特征，并说明海平面上升对沿海风暴潮灾害的影响。
+            note: 考生回忆版该设问为“在图中用△标出风暴潮监测点最合适的位置”，两说并存，按完整回忆版录入。
+            answer: 中国沿海海平面总体呈波动上升趋势（速率约 3.5—4.0 mm/a，不同时段略有差异）；海平面上升使风暴潮起算基数抬高，增水更易漫过低堤岸，沿海淹没、咸水入侵风险加大。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 回忆版，仅有参考答案，未获官方评分细则。
+            verified: false
+          - id: "3(5)"
+            type: 简答题
+            score: 6
+            stem: 面对海平面上升与风暴潮灾害加剧，说明沿海地区“建设堤坝”与“修建湿地（生态修复）”两类措施对减轻水土流失、提升防灾能力的各自作用。
+            answer: 堤坝：拦截河流泥沙、减少入海流失；阻挡风暴潮咸水倒灌，防海水入侵与土地盐渍化；固定岸线、减缓海岸侵蚀。湿地（生态修复）：涵养水源、调节径流，消减潮汐冲蚀能量、促淤保滩，净化水质并维持生物多样性，形成生态护岸。两类工程与生态措施配套，方能综合提升海岸防灾能力。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 回忆版，仅有参考答案，未获官方评分细则。
+            verified: true
+
+  - name: 四、人工智能与算力开发（满分20分）
+    note: 回忆版卷面标注：1、2、3 题每题 2 分，第 4 题 3 分，第 5 题 7 分，第 6 题 4 分，合计 20 分。
+    materials:
+      M4: |
+        材料四 上海大力发展人工智能产业，徐汇滨江、张江等区域成为创新研发高地；为降低能耗，部分数据中心尝试利用深海低温海水与风能等自然能源进行冷却。图8为海底数据中心舱体示意图（圆柱舱体、内部服务器机架、向海水传热的热交换冷却，源自微软 Project Natick 海底数据中心），图13为数据中心多能互补（可再生能源+储能）供能系统示意（源自《计算机学报》2017年论文）。
+    questions:
+      - id: "4"
+        type: 综合题
+        material_ref: M4
+        stem: 四、人工智能与算力开发
+        sub_questions:
+          - id: "4(1)"
+            type: 简答题
+            score: 2
+            stem: 上海徐汇区成为人工智能创新研发高地，其研发机构选址的突出优势是（ ）①科技与人才 ②地价低廉 ③劳动力数量充足 ④应用市场广阔
+            options: ["A. ①③", "B. ①④", "C. ②③", "D. ③④"]
+            answer: B
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 回忆版，仅有参考答案，未获官方评分细则。
+            verified: true
+          - id: "4(2)"
+            type: 简答题
+            score: 2
+            stem: 与安置于深海海底相比，将AI研发中心设在上海市中心城区，主要原因是（ ）
+            options: ["A. 就近获取科研人才与成果转化市场，提升土地利用效益", "B. 大幅节约数据中心制冷能耗", "C. 远离海洋灾害影响", "D. 获得更稳定的电力供应"]
+            answer: A
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 回忆版，仅有参考答案，未获官方评分细则。
+            verified: true
+          - id: "4(3)"
+            type: 简答题
+            score: 2
+            stem: 利用深海低温海水直接冷却数据中心，并配合风能等自然能源，其突出优势是（ ）
+            options: ["A. 显著节约电能、减少碳排放", "B. 降低海底工程建设成本", "C. 提高数据远距离传输速度", "D. 增加数据中心单位占地"]
+            answer: A
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 回忆版，仅有参考答案，未获官方评分细则。
+            verified: true
+          - id: "4(4)"
+            type: 简答题
+            score: 3
+            stem: 海底数据中心在利用海水散热过程中，周围海水温度____（上升/下降）；其散热主要利用了____、____等海水运动形式实现热量交换。
+            answer: 上升；潮汐、海浪（洋流）。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 回忆版，仅有参考答案，未获官方评分细则。
+            verified: true
+          - id: "4(5)"
+            type: 简答题
+            score: 7
+            stem: 海底数据中心长期受海水侵蚀，据材料判断其受侵蚀最严重的季节为____季，请提出两个防治侵蚀的合理方案并说明理由。
+            answer: 夏季（夏季风浪大、风暴潮多发、海水运动强，冲蚀最重）。措施：采用耐海水腐蚀、抗冲刷材料加固并打桩固稳；外围设消浪（防波）结构削减水动力，定期清淤、监测与修复被侵蚀部位。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 回忆版，仅有参考答案，未获官方评分细则。
+            verified: true
+          - id: "4(6)"
+            type: 简答题
+            score: 4
+            stem: 有人主张在海底数据中心附近建设核电站以满足其电力需求。你是否赞同这一主张？请说明理由。（辨析题）
+            answer: 不赞同。海底核电站核安全风险高，一旦泄漏随洋流扩散难以控制，威胁海洋生态与人口密集区；海洋盐蚀、强侵蚀环境加剧事故风险，运维与退役成本极高；核电站温排水升高周边海水温度，反而削弱数据中心天然冷却效能。
+            note: 开放性辨析题，所录为参考答案示例。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 回忆版，仅有参考答案示例，未获官方评分细则。
+            verified: false
+
+  - name: 五、区域能源与综合开发（满分27分）
+    note: 回忆版卷面标注：1、2、3、4、5 题每题 2 分，第 6 题 3 分，第 7 题 8 分，第 8 题 6 分，合计 27 分。
+    materials:
+      M5: |
+        材料五 青海（黄河上游龙羊峡等）与福建（闽江水口水电站等）分别代表我国高寒内陆与东部沿海季风区的水能开发。图4为两水电站位置示意，图9为青海某水电站4月流量过程线（4月8日前后小峰、14日与24日两次峰值），图10为黄河上游龙羊峡段的黄河河谷剖面（源自《地理教学》2026年第6期图5），图11为河流阶地示意（源自沪教版必修1教材图4-4），图12为北半球某山地等高线示意图及南、北坡泥石流易发条件示意。
+    questions:
+      - id: "5"
+        type: 综合题
+        material_ref: M5
+        stem: 五、区域能源与综合开发
+        sub_questions:
+          - id: "5(1)"
+            type: 简答题
+            score: 2
+            stem: 图9中，青海某水电站4月8日前后小峰、特别是14日与24日出现两次流量峰值，主要是受____影响（ ）
+            options: ["A. 准静止锋", "B. 台风", "C. 副热带高压", "D. 单次快速冷锋过境"]
+            answer: A
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 回忆版，仅有参考答案，未获官方评分细则。
+            verified: true
+          - id: "5(2)"
+            type: 简答题
+            score: 2
+            stem: 图10为黄河上游龙羊峡段的黄河河谷剖面分析。据图判断，该河段河谷的主要形态特征及主导侵蚀作用为（ ）
+            options: ["A. 河谷窄深、岸壁陡峭，以河流下蚀（下切）为主", "B. 河谷宽浅、谷底平坦，以侧蚀与堆积为主", "C. 谷底平缓、开阔低平，以溯源侵蚀为主", "D. 河谷开阔平坦，以风力侵蚀为主"]
+            note: 考生回忆版该设问为“青海某水电站上游最易受水流侵蚀的岩层”（左岸砂岩/左岸板岩/右岸砂岩/右岸板岩），按完整回忆版录入。
+            answer: A
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 回忆版，仅有参考答案，未获官方评分细则。
+            verified: false
+          - id: "5(3)"
+            type: 简答题
+            score: 2
+            stem: 对比青海与福建两水电站所在河流，其径流时间变化特征正确的判断是（ ）
+            options: ["A. 青海年较差小、日较差大", "B. 青海年较差大、日较差小", "C. 福建年较差大、日较差小", "D. 福建年较差小、日较差大"]
+            answer: 来源未给出唯一选项字母；仅给出判读思路：福建为亚热带季风性补给，降水季节与年际变化大，径流年较差较大；青海以冰雪融水补给为主，年较差相对较小；日较差须结合题图流量过程线判读。
+            note: 按铁律不自行推定选项字母，如实记录来源答案状态。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 回忆版，来源未给唯一答案，未获官方评分细则。
+            verified: false
+          - id: "5(4)"
+            type: 简答题
+            score: 2
+            stem: 青海境内河段形成多级（三次）河流阶地，其形成的主要原因是（ ）
+            options: ["A. 地壳长期稳定、流水不断侧蚀", "B. 地壳间歇性抬升与河流下切", "C. 冰川反复刨蚀河谷", "D. 海平面周期性升降造成"]
+            answer: B
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 回忆版，仅有参考答案，未获官方评分细则。
+            verified: true
+          - id: "5(5)"
+            type: 简答题
+            score: 2
+            stem: 据相关地质与生物证据，青海某地过去曾处于海相沉积环境（曾在海下），推断该地脱离海洋、地壳经抬升形成现今地貌的过程距今约（ ）（依题图所给年代数据作答）。
+            note: 所有来源均缺该题材图年代数据或选项字母，无法判定答案，题面按来源如实保留。
+            answer: 来源选项年代数据缺失，无法判定具体选项；来源仅给出判读思路：由海相沉积界面与后期抬升幅度反推地质抬升年代。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 回忆版，来源缺选项与数据，未获官方评分细则。
+            verified: false
+          - id: "5(6)"
+            type: 简答题
+            score: 3
+            stem: 利用地理信息技术（GIS）模拟福建某区域洪涝灾害风险，除遥感影像外，还需要叠加的数据图层包括（ ）（不定项）
+            options: ["A. 降水量数据", "B. 地形高程（DEM）", "C. 土壤类型", "D. 人口分布"]
+            answer: ABD
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 回忆版，仅有参考答案，未获官方评分细则。
+            verified: true
+          - id: "5(7)"
+            type: 简答题
+            score: 8
+            stem: 图12为北半球某山地等高线示意图，图中指向标标注正北方向。判断该山地易发生泥石流的陡坡所对应的坡向（指出该坡是否为阳坡），并从气候、地形、物质来源三方面说明判断理由。
+            answer: 南坡（阳坡；等高线密集、坡度大）。气候：阳坡热量充足，若为东南季风迎风坡则降水多，积雪与冰川融水亦大，水源充足；地形：南坡坡度大、沟谷发育，利于松散物质快速下滑；物质：南坡日照强、风化侵蚀强烈，岩层破碎、松散堆积物多。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 回忆版，仅有参考答案，未获官方评分细则。
+            verified: true
+          - id: "5(8)"
+            type: 简答题
+            score: 6
+            stem: 下表对比福建水口水电站与青海某水电站（区域能源开发）的“建设理由”与“地理条件”，请将其补充完整。
+            answer: 福建水口水电站（闽江）：建设理由——水能资源丰富，发电并承担防洪调度；地理条件——亚热带季风气候、雨季降水集中，径流量大、落差较大。青海某水电站（黄河上游）：建设理由——风能、太阳能丰富，可与水电多能互补，缓解能源需求；地理条件——靠近冬季风源地风能充沛，海拔高晴天多太阳能丰富，水电供给不足存在需求。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 回忆版，仅有参考答案，未获官方评分细则。
+            verified: true

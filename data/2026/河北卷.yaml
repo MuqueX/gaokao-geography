@@ -1,0 +1,405 @@
+meta:
+  year: 2026
+  paper: 河北卷
+  region: 河北
+  subject: 地理
+  exam_type: 新高考
+  total_score: 100
+  source:
+    name: 高考直通车（2026 年河北卷地理真题及参考答案）；人人文库（教师版，含小问分值）
+    url: https://app.gaokaozhitongche.com/newsexam/pc/Eg6yd46w
+    accessed: 2026-11-29
+  completeness: full
+  notes: |
+    卷头原文（gaokaozhitongche.com、renrendoc.com 两域一致）：
+    “2026年普通高中学业水平选择性考试（河北卷） 地理 本试卷满分100分，考试时间75分钟。
+    一、选择题：本题共16小题，每小题3分，共48分。在每小题给出的四个选项中，只有一项是符合题目要求的。
+    二、非选择题：本题共3题，共52分。”
+    与任务简报“选择16×3+综合52”一致。非选择题 17（16分）、18（18分）、19（18分）及各小问分值
+    据 renrendoc.com 教师版正文录入；gaokaozhitongche.com 网页版仅标大题总分。
+    题干、题号、选项经三域核对；答案取 gaokaozhitongche.com 参考答案页并与 renrendoc.com 一致。
+    未检索到河北省教育考试院评分细则原件，综合题各小问一律 not_found。
+
+verification:
+  method: dual_domain
+  status: verified
+  checked_at: 2026-11-29
+  rule: 两不同注册域名的同卷逐题核对题干、题号、选项、分值一致方判 verified；答案另行多源比对。
+  sources:
+    - domain: gaokaozhitongche.com
+      title: 2026河北高考（新高考Ⅰ卷）地理真题及参考答案
+      url: https://app.gaokaozhitongche.com/newsexam/pc/Eg6yd46w
+      format: 网页全文（含试卷与参考答案）
+      used_for: 卷头、全卷题干、题号、选项、参考答案
+    - domain: renrendoc.com
+      title: 2026河北省高考真题地理（教师版）
+      url: https://www.renrendoc.com/paper/541235866.html
+      format: 网页预览（DOCX 正文）
+      used_for: 卷头、题干、小问分值、参考答案核对
+    - domain: chujuan.cn
+      title: 【高考真题】河北省2026年高考地理试题
+      url: https://www.chujuan.cn/paper/view-6675726.shtml
+      format: 网页组卷题面
+      used_for: 第 1—16 题题干与选项逐题核对
+  question_text: |
+    三域卷头与分值结构一致：“满分100分，考试时间75分钟”“选择题16小题每小题3分共48分”
+    “非选择题3题共52分”。第 1—2 题（年画）、第 5—6 题（深海生物群落）、第 9—10 题（低空急流）、
+    第 11—13 题（冀北山地徒步）、第 14—16 题（鄱阳湖）题干与 A—D 选项在
+    gaokaozhitongche.com、chujuan.cn 与 renrendoc.com 一致。
+    第 17—19 题材料与小问在 gaokaozhitongche.com 与 renrendoc.com 一致；小问分值仅后者给出。
+  answer_key: 1 C、2 D、3 C、4 B、5 A、6 C、7 A、8 C、9 B、10 D、11 B、12 C、13 D、14 A、15 B、16 D
+  discrepancies: |
+    1. 第 17 题材料工艺环节：gaokaozhitongche.com 作“取土—淘洗—制泥—捏坯—烧瓷”，
+       renrendoc.com 作“取土—淘洗—制泥—摆坯—烧瓷”，仅为同一字的转录差异，按多数源录“捏坯”并在 note 说明。
+    2. 第 18(1) 题答案“一##1”为来源答案页排版残痕，按文意录为“第一次活动”。
+    3. 第 11—16 题罗马数字选项在来源之间存在 I/Ⅰ、II/Ⅱ 等字形差异，仅排版差异，按来源录。
+    4. 第 17(3) 题文旅项目命名属开放性试题，所录为参考答案示例，verified: false。
+  rubric_note: |
+    检索 gaokaozhitongche.com、renrendoc.com、chujuan.cn 等来源，仅见参考答案与解析，未见河北省教育考试院
+    含得分点与分值的评分细则原件；17—19 题各小问 rubric_status: not_found，rubric: null。
+
+sections:
+  - name: 选择题
+    note: 本题共 16 小题，每小题 3 分，共 48 分。在每小题给出的四个选项中，只有一项是符合题目要求的。
+    materials:
+      M1: |
+        2026年春节期间，“新生活·新风尚·新年画”美术创作展示活动在全国多地开展。下图是一幅来自山东的入选作品。该作品在保留传统年画吉祥寓意的基础上，还描绘了城市物流促进乡村振兴的生动场景，深受群众喜爱。据此完成下面小题。
+      M2: |
+        人力资源是指一定区域所有可用的具备劳动能力（体质、智力、知识、技能）的人的总和，包括数量和质量两个方面。目前，我国已进入人口减量发展阶段，国家提出要加强人力资源开发利用。下表为“十四五”期间我国四个省份人口增长量统计结果。据此完成下面小题。
+
+        | 省份 | 人口自然增长量(万人) | 常住人口增长量(万人) |
+        | --- | --- | --- |
+        | 吉林 | -56 | -102 |
+        | 河南 | -26 | -197 |
+        | 浙江 | -92 | 33 |
+        | 贵州 | 6 | -1 |
+      M3: |
+        我国“奋斗者”号载人潜水器在西北太平洋的千岛—堪察加海沟考察时，首次在深达 9533 米的海底发现生物群落。研究表明，该生物群落不依赖阳光，而是依靠海底富含硫化氢和甲烷的流体来生存。据此完成下面小题。
+      M4: |
+        江苏兴化的湖荡平原地势低洼。数百年来，当地劳动人民克服自然环境制约，通过挖泥垫田，摆脱水涝灾害，进行农业生产。随着持续改造和耕作，农田微地形逐渐分化，土壤不断改良。下图示意该地改造后的荡田区微地形剖面（标注多年平均地下水位、堆垫层/耕作土）。据此完成下面小题。
+      M5: |
+        低空急流是对流层下部强而窄的风带。来自阿拉伯海的低空急流是南亚夏季风的重要组成部分。研究发现，1979年至2022年期间，甲地区春夏季的异常增温常引发阿拉伯海的低空急流异常北移（下图）。据此完成下面小题。
+      M6: |
+        春夏之交，时逢周末，青山老师带领学生来到冀北某山地徒步考察（下图）。上午登山途中，同学们依次看到了落叶阔叶林、针叶林和草甸等植被类型，并拍摄了“空中草甸，美丽家乡”的短视频。午后，西北风刮起，气温骤降，北部天空云渐起雨渐密。青山老师马上组织同学们下山乘车，平安返回。据此完成下面小题。
+      M7: |
+        鄱阳湖南部汇聚多条河流，北部由狭长的入江水道与长江连通。枯水期，湖床微地貌（深切河道、洲滩、岛屿、圩堤、干流分出的汊港、存留孤立水体的碟形湖等）尽显；丰水期，除岛屿外，其余皆没于水下，即“高水为湖，低水似河”。下图为某年水位上升时，不同高程区间湖面新增面积占当年湖泊最大面积的百分比。据此完成下面小题。
+    questions:
+      - id: "1"
+        type: 单项选择题
+        score: 3
+        material_ref: M1
+        stem: 在保留传统年画吉祥寓意的基础上，该作品还突出展现了（ ）
+        options: ["A. 农耕活动", "B. 传统民居", "C. 城乡融合", "D. 自然风光"]
+        answer: C
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "2"
+        type: 单项选择题
+        score: 3
+        material_ref: M1
+        stem: 图中城市物流直接助力了（ ）
+        options: ["A. 乡村旅游路线优化", "B. 农产品品牌价值提升", "C. 乡村人居环境改善", "D. 农产品销售市场拓展"]
+        answer: D
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "3"
+        type: 单项选择题
+        score: 3
+        material_ref: M2
+        stem: 据表判断，“十四五”期间（ ）
+        options: ["A. 浙江省人口净流出", "B. 河南省人口净流入", "C. 吉林省人口净流出", "D. 贵州省人口净流入"]
+        answer: C
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "4"
+        type: 单项选择题
+        score: 3
+        material_ref: M2
+        stem: 在人口减量发展的宏观背景下，提高人力资源总量的策略有（ ）①提高全民健康水平 ②加快城乡人口流动 ③提高城乡就业水平 ④提升全民文化素质
+        options: ["A. ①③", "B. ①④", "C. ②③", "D. ②④"]
+        answer: B
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "5"
+        type: 单项选择题
+        score: 3
+        material_ref: M3
+        stem: 相对于表层海水，该生物群落生存区域的海水（ ）
+        options: ["A. 密度大，温度低", "B. 密度小，温度高", "C. 密度小，温度低", "D. 密度大，温度高"]
+        answer: A
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "6"
+        type: 单项选择题
+        score: 3
+        material_ref: M3
+        stem: 海底流体中甲烷被该生物群落利用的过程会（ ）
+        options: ["A. 降低海底生物量", "B. 加剧全球变暖", "C. 增加有机碳储量", "D. 减弱千岛寒流"]
+        answer: C
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "7"
+        type: 单项选择题
+        score: 3
+        material_ref: M4
+        stem: 与Ⅱ区相比，Ⅰ区土壤（ ）
+        options: ["A. 排水能力好", "B. 盐渍化较严重", "C. 质地较黏重", "D. 有机质分解慢"]
+        answer: A
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "8"
+        type: 单项选择题
+        score: 3
+        material_ref: M4
+        stem: Ⅲ区适合种植（ ）
+        options: ["A. 小麦", "B. 玉米", "C. 莲藕", "D. 棉花"]
+        answer: C
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "9"
+        type: 单项选择题
+        score: 3
+        material_ref: M5
+        stem: 该低空急流异常北移是由于甲地区与阿拉伯海之间（ ）
+        options: ["A. 高差增大", "B. 气压梯度增大", "C. 温差变小", "D. 辐射差异变小"]
+        answer: B
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "10"
+        type: 单项选择题
+        score: 3
+        material_ref: M5
+        stem: 该低空急流异常北移至②的时期，乙地区（ ）
+        options: ["A. 降水较常年同期少", "B. 沿岸季风洋流减弱", "C. 远离季风水汽通道", "D. 暴雨洪涝次数增加"]
+        answer: D
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "11"
+        type: 单项选择题
+        score: 3
+        material_ref: M6
+        stem: 爬坡时，最需同学们相互助力的陡坡路段为（ ）
+        options: ["A. Ⅰ", "B. Ⅱ", "C. Ⅲ", "D. Ⅳ"]
+        note: 选项为图中路段编号，纯文本来源无法还原图形，按来源以罗马数字录入。
+        answer: B
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "12"
+        type: 单项选择题
+        score: 3
+        material_ref: M6
+        stem: 拍摄“空中草甸，美丽家乡”短视频的最佳路段为（ ）
+        options: ["A. Ⅰ", "B. Ⅱ", "C. Ⅲ", "D. Ⅳ"]
+        note: 选项为图中路段编号，纯文本来源无法还原图形，按来源以罗马数字录入。
+        answer: C
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "13"
+        type: 单项选择题
+        score: 3
+        material_ref: M6
+        stem: 产生该次风雨现象的天气系统是（ ）
+        options: ["A. 暖锋", "B. 台风", "C. 高压", "D. 冷锋"]
+        answer: D
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "14"
+        type: 单项选择题
+        score: 3
+        material_ref: M7
+        stem: 鄱阳湖枯水期，更新周期最长的水体位于（ ）
+        options: ["A. 碟形湖", "B. 深切河道", "C. 小汊港", "D. 入江水道"]
+        answer: A
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "15"
+        type: 单项选择题
+        score: 3
+        material_ref: M7
+        stem: 能整体反映材料中湖床形态的剖面图是（ ）
+        options: ["A. A", "B. B", "C. C", "D. D"]
+        note: 选项为四幅剖面图，纯文本来源无法还原图形，以来源中的 A/B/C/D 图号代替。
+        answer: B
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "16"
+        type: 单项选择题
+        score: 3
+        material_ref: M7
+        stem: 多年观测表明，鄱阳湖主汛期多在4—6月，长江干流主汛期多在7—9月，而鄱阳湖南北两端最小水位差常出现在7月，原因是（ ）
+        options: ["A. 湖水下泄加强", "B. 湖面蒸发", "C. 湖泊蓄水减少", "D. 长江顶托"]
+        answer: D
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+  - name: 非选择题
+    note: 二、非选择题：本题共 3 题，共 52 分。17（16分）、18（18分）、19（18分），各小问分值据 renrendoc.com 教师版录入。
+    materials:
+      M17: |
+        磁灶镇地处福建省泉州市南部高岭土资源丰富的丘陵地区。磁灶窑址是“泉州：宋元中国的世界海洋商贸中心”世界文化遗产的重要组成部分。当地先民就近取材，按照“取土—淘洗—制泥—捏坯—烧瓷”的工艺流程生产陶瓷。陶瓷经河流运至泉州港，销往海内外，宋元时期达到鼎盛。近年来，当地政府通过挖掘古代陶瓷文化，加速旅游开发，推动“美丽乡村”建设。下图示意古代生产型瓷业聚落景观。
+        （renrendoc.com 教师版该处作“摆坯”，系同一工序的转录差异。）
+      M18: |
+        我国西北诸造山带的大型河谷沟口常发育多期洪积扇。下图为某造山带边缘洪积扇形成演化综合模式图。图中显示，洪积扇扇顶均位于其受控的山前断层附近；山前断层下降盘沉降幅度的时空差异，不仅影响洪积扇发育的形态和规模，也影响洪积扇的叠置关系。
+      M19: |
+        围绕“水运与区域经济发展关系”主题，绿水老师组织学生以广西壮族自治区为例，运用点轴开发理论，分析区域经济发展的增长极和主要经济带。下图为同学们整理的广西流域分布图及背景资料卡片。
+        广西区位优势：西部唯一沿海省份；粤港澳大湾区的传统腹地；拥有北部湾港口群；北临长江经济带；海上丝绸之路重要节点；南邻东盟国家。
+        广西发展机遇：平陆运河即将建成；西部陆海新通道建设。
+    questions:
+      - id: "17"
+        type: 综合题
+        score: 16
+        material_ref: M17
+        stem: 阅读图文材料，完成下列要求。
+        sub_questions:
+          - id: "17(1)"
+            type: 简答题
+            score: 6
+            stem: 简析磁灶镇古代陶瓷生产的自然区位条件。
+            answer: 高岭土资源丰富，为陶瓷生产提供优质原料；森林茂密，提供薪柴燃料；临近河流，为陶瓷制作和运输提供水源；依托起伏的坡地建设古窑，利于火力传输和温度提升；气候温和，冬暖夏凉，利于全年生产。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 仅有参考答案，未获含得分点与分值的官方评分细则。
+            verified: true
+          - id: "17(2)"
+            type: 简答题
+            score: 6
+            stem: 概括古代“瓷窑—作坊—院落及家庭作坊”生产型瓷业聚落的空间结构特征。
+            answer: 瓷窑地势较高，方便就近获取高岭土原料；作坊位于瓷窑和家庭之间，工艺流程衔接紧密；家庭作坊位于沿河地带，临近船坞，便于产品外运；顺应地形起伏，产居一体，生产效率高。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 仅有参考答案，未获含得分点与分值的官方评分细则。
+            verified: true
+          - id: "17(3)"
+            type: 简答题
+            score: 4
+            stem: 为加强陶瓷文化遗产保护利用，当地政府拟利用瓷窑、船坞等文化遗产“符号”，策划文旅融合项目。请为当地拟定一个文旅融合项目的名称。（要求：围绕一种或两种文化遗产“符号”，明确项目内容，不超过20字）
+            answer: 示例1 古窑寻踪：古法陶瓷烧制体验工坊；示例2 窑埠风华：瓷窑遗址+古船坞航运研学线路；示例3 千年瓷窑：手工制瓷沉浸式体验项目。
+            note: 开放性试题，所录为参考答案示例。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 仅有参考答案，未获含得分点与分值的官方评分细则。
+            verified: false
+
+      - id: "18"
+        type: 综合题
+        score: 18
+        material_ref: M18
+        stem: 阅读图文材料，完成下列要求。
+        sub_questions:
+          - id: "18(1)"
+            type: 简答题
+            score: 6
+            stem: 图中河流沿线的两个洪积扇，受控于断层①的是洪积扇____（填“a”或“d”）；洪积扇 b 受控于断层②的第____次活动；洪积扇 c 的形成____（填“早”或“晚”）于洪积扇 d。
+            answer: a；第一次；早。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 仅有参考答案，未获含得分点与分值的官方评分细则。
+            verified: true
+          - id: "18(2)"
+            type: 简答题
+            score: 6
+            stem: 指出河流改道的时期，并说明改道的原因及对洪积扇发育的影响。
+            answer: 时期：洪积扇 c 形成之后，洪积扇 d 形成之前；原因：随着流水持续堆积，洪积扇 c 的表面升高，从扇顶往 e 的方向落差减小，导致洪水向地势更低的西侧转移，发生改道；影响：洪积扇 c 不再接纳物质堆积，停止发育，在风化、侵蚀作用下逐渐萎缩；快速形成新的洪积扇 d（并为后期形成洪积扇 a 奠定基础）。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 仅有参考答案，未获含得分点与分值的官方评分细则。
+            verified: true
+          - id: "18(3)"
+            type: 简答题
+            score: 6
+            stem: 根据各期洪积扇特征判断其受控断层下降盘的沉降幅度，按一一对应关系补充完成连线。（说明：沉降幅度为Ⅰ>Ⅱ>Ⅲ>Ⅳ）
+            answer: b——Ⅰ；c——Ⅱ；d——Ⅲ。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 仅有参考答案，未获含得分点与分值的官方评分细则。
+            verified: true
+
+      - id: "19"
+        type: 综合题
+        score: 18
+        material_ref: M19
+        stem: 阅读图文材料，完成下列要求。
+        sub_questions:
+          - id: "19(1)"
+            type: 简答题
+            score: 6
+            stem: 从流域范围角度推断广西各流域水运能力的差异，并指出目前制约北部湾沿海港口江海联运的瓶颈。
+            answer: 水运能力差异：西江（珠江）流域面积广、水量大、通航里程长，水运能力最强；湘江、红河、钦江等其他流域面积小、水量小、通航里程短，水运能力较弱。制约瓶颈：广西内河航道网与北部湾港口缺乏直接连通的通航水道，江海转运衔接不畅，转运效率低、整体通航能力不足。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 仅有参考答案，未获含得分点与分值的官方评分细则。
+            verified: true
+          - id: "19(2)"
+            type: 简答题
+            score: 6
+            stem: 立足区位优势和发展机遇，从加强对内联动、对外开放两个视角，提出优化广西水运建设的策略。
+            answer: 对内联动：加快平陆运河建设，打通西江内河与北部湾的直达水运通道，完善内河航运网，提升整体通航能力；对接粤港澳大湾区、长江经济带，联动西南内陆腹地，完善港口集疏运体系，推进水运与其他运输方式联运，拓展经济腹地。对外开放：依托北部湾港口群、毗邻东盟、海上丝绸之路节点的区位，升级沿海港口基础设施，打造面向东盟的国际航运枢纽；抓住西部陆海新通道建设机遇，开通面向东盟及全球的远洋航线，提升航运开放服务能力，打造西部对外开放水运门户。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 仅有参考答案，未获含得分点与分值的官方评分细则。
+            verified: true
+          - id: "19(3)"
+            type: 简答题
+            score: 6
+            stem: 从江海联运视角，指出广西应着力打造的区域中心增长极和主要经济带。
+            answer: 中心增长极：以北部湾港口群为核心的北部湾经济区（北部湾沿海城市群）。主要经济带：西江—平陆运河—北部湾江海联运经济带（连通西南内陆、粤港澳、东盟的沿江沿海经济带）。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 仅有参考答案，未获含得分点与分值的官方评分细则。
+            verified: true

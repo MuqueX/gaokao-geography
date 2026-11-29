@@ -1,0 +1,470 @@
+meta:
+  year: 2021
+  paper: 北京卷
+  region: 北京
+  subject: 地理
+  exam_type: 新高考
+  total_score: 100
+  source:
+    name: 2021年普通高中学业水平等级性考试 北京·地理（renrendoc.com 试题+答案）；21cnjy.com 解析版
+    url: https://www.renrendoc.com/paper/350863466.html
+    accessed: 2026-11-29
+  completeness: full
+  notes: |
+    卷头原文：2021年普通高中学业水平等级性考试 北京·地理；本试卷共9页，100分，考试时长90分钟。
+    第一部分共15题，每题3分，共45分；第二部分共5题（16—20），共55分。
+    本卷原卷各题及各小问均印有分值（16/17/18/19/20 题分别 15/11/8/8/13 分），故按原卷填写 score。
+    cdn.zizzs.com 试题 PDF 为图片版，无法抽取文字，已归档备查；题干、题号、分值与参考答案主要依据
+    renrendoc.com 转录版，并与 21cnjy.com 解析版逐题核对，book118.com 预览作旁证。
+    renrendoc.com 转录版有两处明显讹误：18 题题后误作“（3分）”（应为 8 分），20(2) 答案误写“第二次”
+    （应为“第三次”），均按 21cnjy.com 解析版与卷内逻辑更正并记入 discrepancies。
+    未检索到北京市教育考试院官方评分细则，综合题一律 not_found。
+    原卷含大量图（粮画小镇指示牌与路线图、气温分布图、地质演化图、垂直带谱图、生态搬迁图、
+    气压分布图、地铁站客流图、舟山群岛图、喀麦隆图、天水研学图、斯洛文尼亚图、蒙古高原图、
+    北京动物园图、洱海流域图等），本文件以文字转录题干，图片暂未逐张归档。
+
+verification:
+  method: dual_domain
+  status: verified
+  checked_at: 2026-11-29
+  rule: 多个不同注册域名（renrendoc.com、21cnjy.com、book118.com、zizzs.com）指向同一场考试，逐题核对卷头、题号、题干、选项与分值一致；答案另行多源比对。
+  sources:
+    - domain: renrendoc.com
+      title: 2021年普通高中学业水平等级性考试 北京·地理（试题+参考答案）
+      url: https://www.renrendoc.com/paper/350863466.html
+      format: 网页文本（试题+参考答案）
+      used_for: 卷头、题号、题干、选项、分值、参考答案
+    - domain: 21cnjy.com
+      title: 2021年北京市高考地理试卷考试版(word解析版)
+      url: https://zy.21cnjy.com/10841946
+      format: 网页文本（试题+参考答案与解析）
+      used_for: 题干、题号、选项、分值、参考答案、解析核对
+    - domain: book118.com
+      title: 2021年普通高中学业水平等级性考试 北京·地理
+      url: https://max.book118.com/html/2021/0907/6121100031004001.shtm
+      format: 网页文本预览
+      used_for: 卷头、第 1—5 题题干与选项旁证
+    - domain: zizzs.com
+      title: 北京市2021年普通高中学业水平等级性考试 地理
+      url: https://cdn.zizzs.com/zixunzhan/202310/1f1f18c2-bbe0-43e3-a32e-6c15aa1e26ae.pdf
+      format: 图片版 PDF（11 页，无文字层）
+      used_for: 原卷影像存档；分值说明旁证
+  question_text: |
+    renrendoc.com 与 21cnjy.com 两份文本逐题核对：卷头“2021年普通高中学业水平等级性考试 北京·地理”，
+    第一部分“15 题，每题 3 分，共 45 分”，第二部分“5 题，共 55 分”，16—20 题及各小问分值一致。
+    抽查第 1—4 题（粮画小镇、北纬27°气温）、第 12—15 题（舟山群岛、喀麦隆、海底电缆）
+    及第 16—20 题各小问的题干、选项、题号、分值逐字一致；book118.com 预览的第 1—5 题亦一致。
+  answer_key: 1 B、2 B、3 A、4 D、5 D、6 C、7 D、8 A、9 C、10 C、11 B、12 B、13 C、14 D、15 A
+  discrepancies: |
+    renrendoc.com 转录版第 18 题题后误印“（3分）”，21cnjy.com 与 zizzs.com 均为“8分”，按后者更正。
+    renrendoc.com 转录版参考答案处误印“19.（3分）”，21cnjy.com 与 zizzs.com 均为“8分”，按后者更正。
+    renrendoc.com 转录版第 20(2) 答案误写“第二次：减少了旅游活动污染”，21cnjy.com 为“第三次”，按后者更正。
+    zizzs.com PDF 答案页把“5. D”与“15. A”OCR 连排为“15. D…6. C”，按题号顺序与另两源还原。
+  rubric_note: |
+    检索范围：renrendoc.com 转录版、21cnjy.com 解析版、ksft.cn 试卷页、网络“评分细则/阅卷给分点/评分标准”关键词。
+    结果：仅得到参考答案与解析，无任何含得分点与分值的官方评分细则，全部综合题标 not_found。
+
+sections:
+  - name: 第一部分（选择题）
+    note: 本部分共 15 题，每题 3 分，共 45 分。在每题列出的四个选项中，选出最符合题目要求的一项。
+    materials:
+      M1: |
+        我国某镇利用当地主产的粮食制作粮画，打造粮画小镇。图1a是M学校设计的小镇地理位置指示牌，图1b是该校设计的四条“行走的思政课”精华路线示意图。读图，回答第1、2题。
+      M2: |
+        图2示意北纬27°附近部分地点某年的平均气温。读图，回答第3、4题。
+      M3: |
+        读图3（花岗岩、变质岩、松散沉积物、断层地质演化示意图），回答第5、6题。
+      M4: |
+        某科考队在我国暖温带某山地开展垂直自然带植被调查。图4是部分树种随高度出现的次数变化图。读图，回答第7题。
+      M5: |
+        M县在制定县域内精准扶贫方案时，规划将某个村实行生态搬迁。读图5，回答第8、9题。
+      M6: |
+        5月17日是世界高血压日。研究表明，气温下降、气压升高或空气污染等情况可诱发部分人群血压升高。图6为北京时间2021年5月16日20时亚洲局部地区海平面气压分布图。读图，回答第10题。
+      M7: |
+        图7为某特大城市四个地铁站（非换乘站）工作日进出站人数随时间变化示意图。读图，回答第11题。
+      M8: |
+        舟山群岛位于浙江省北部海域，主要地貌为山地丘陵。读图8，回答第12、13题。
+      M9: |
+        读图9（喀麦隆区域图），回答第14、15题。
+    questions:
+      - id: "1"
+        type: 单项选择题
+        score: 3
+        material_ref: M1
+        stem: 该镇（ ）
+        options:
+          - "A. 位于北京东南方向"
+          - "B. 地处华北平原"
+          - "C. 粮画原料主要是稻米"
+          - "D. 水路交通便捷"
+        answer: B
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "2"
+        type: 单项选择题
+        score: 3
+        material_ref: M1
+        stem: 图中最短的精华路线里程约为（ ）
+        options: ["A. 5千米", "B. 10千米", "C. 15千米", "D. 20千米"]
+        answer: B
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "3"
+        type: 单项选择题
+        score: 3
+        material_ref: M2
+        stem: 影响图中气温高低的主要因素是（ ）
+        options:
+          - "A. 海拔高度"
+          - "B. 大气环流"
+          - "C. 海陆位置"
+          - "D. 人类活动"
+        answer: A
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "4"
+        type: 单项选择题
+        score: 3
+        material_ref: M2
+        stem: 某地理小组连续多日在该纬线附近同一地点用木杆测量正午太阳高度角，记录的木杆影长数值先增大、后减小。该小组测量影长的时间段是（ ）
+        options:
+          - "A. 立春—惊蛰"
+          - "B. 芒种—小暑"
+          - "C. 白露—寒露"
+          - "D. 大雪—小寒"
+        answer: D
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "5"
+        type: 单项选择题
+        score: 3
+        material_ref: M3
+        stem: 图示地区地质地貌演化的顺序是（ ）
+        options: ["A. 甲乙丁丙", "B. 乙丙丁甲", "C. 丙丁甲乙", "D. 丁乙丙甲"]
+        answer: D
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "6"
+        type: 单项选择题
+        score: 3
+        material_ref: M3
+        stem: 甲图中，形成最晚的是（ ）
+        options: ["A. ①", "B. ②", "C. ③", "D. ④"]
+        answer: C
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "7"
+        type: 单项选择题
+        score: 3
+        material_ref: M4
+        stem: 图中为针叶树种的折线是（ ）
+        options: ["A. ①", "B. ②", "C. ③", "D. ④"]
+        answer: D
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "8"
+        type: 单项选择题
+        score: 3
+        material_ref: M5
+        stem: 考虑环境承载力等因素，该村最适宜选址在（ ）
+        options: ["A. 甲", "B. 乙", "C. 丙", "D. 丁"]
+        answer: A
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "9"
+        type: 单项选择题
+        score: 3
+        material_ref: M5
+        stem: 搬迁后，该村适宜重点开展的生产经营活动是（ ）
+        options:
+          - "A. 开采矿山"
+          - "B. 放养牛羊"
+          - "C. 种植棉花"
+          - "D. 水上漂流"
+        answer: C
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "10"
+        type: 单项选择题
+        score: 3
+        material_ref: M6
+        stem: 次日上午，对高血压人群来说（ ）
+        options:
+          - "A. 甲地天气阴沉，不适宜锻炼"
+          - "B. 乙地气压稳定，可正常活动"
+          - "C. 丙地降温显著，应添加衣物"
+          - "D. 丁地雾霾加剧，宜佩戴口罩"
+        answer: C
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "11"
+        type: 单项选择题
+        score: 3
+        material_ref: M7
+        stem: 最可能位于居住区的站点是（ ）
+        options: ["A. ①", "B. ②", "C. ③", "D. ④"]
+        answer: B
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "12"
+        type: 单项选择题
+        score: 3
+        material_ref: M8
+        stem: 舟山群岛（ ）
+        options:
+          - "A. 位于北纬30°附近，终年受副高控制"
+          - "B. 岛屿众多，自然与人文旅游资源兼备"
+          - "C. 距杭州湾近，由钱塘江泥沙淤积形成"
+          - "D. 主要河流自西向东汇入黄海"
+        answer: B
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "13"
+        type: 单项选择题
+        score: 3
+        material_ref: M8
+        stem: 舟山群岛传统民居外形低矮，屋檐短，窗户小，建造时主要考虑的因素是（ ）
+        options:
+          - "A. 植被状况"
+          - "B. 地形条件"
+          - "C. 气候条件"
+          - "D. 水源分布"
+        answer: C
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "14"
+        type: 单项选择题
+        score: 3
+        material_ref: M9
+        stem: 喀麦隆（ ）
+        options:
+          - "A. 地处东非高原，最高峰超过4000米"
+          - "B. 沿岸主要受寒流影响，多海雾"
+          - "C. 铁路线贯穿南北，与山脉平行"
+          - "D. 禁猎区数量多，加强物种保护"
+        answer: D
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "15"
+        type: 单项选择题
+        score: 3
+        material_ref: M9
+        stem: 2018年9月，连接喀麦隆克里比和巴西福塔雷萨的国际直连海底电缆全线贯通。该电缆由中喀两国企业合作修建，全长约6000千米。为保证海底电缆安全运行，需重点防范（ ）
+        options:
+          - "A. 大西洋洋中脊地震"
+          - "B. 印度洋海啸"
+          - "C. 环太平洋火山"
+          - "D. 北冰洋浮冰"
+        answer: A
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+  - name: 第二部分（非选择题）
+    note: 本部分共 5 题（16—20），共 55 分。原卷各题及各小问后均印有分值。
+    questions:
+      - id: "16"
+        type: 综合题
+        score: 15
+        material: |
+          某校学生到甘肃省天水市开展黄土高原水土流失治理的研学活动。读图10（含天水市气候、年平均温、年降水量与樱桃生长习性资料），回答下列问题。
+        stem: 阅读材料，完成下列任务。
+        sub_questions:
+          - id: "16(1)"
+            type: 简答题
+            score: 5
+            stem: |
+              任务一 对比流域的径流量变化。天水市桥子沟流域包括自然条件相似的东沟和西沟两个小流域。东沟通过修建梯田等措施进行治理，西沟基本保持原状。同学们根据水文站的观测数据得知，在每平方千米面积内，东沟、西沟年径流量分别为4700m³、12500m³。说出修建梯田对流域地表径流的影响，并分析原因。
+            answer: 径流量减少。截留雨水、径流，增加下渗。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 仅找到参考答案，未找到含得分点的官方评分细则。
+            verified: true
+          - id: "16(2)"
+            type: 简答题
+            score: 4
+            stem: 任务二 调查梯田利用方式。调查发现，天水市自2000年以来调整种植结构，在海拔1000—1500米的梯田上引种樱桃。该地种植的樱桃产量高，品质好，营养丰富。概述当地生产高品质樱桃的条件。
+            answer: 昼夜温差大；光照充足；土层深厚；环境质量好。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 仅找到参考答案，未找到含得分点的官方评分细则。
+            verified: true
+          - id: "16(3)"
+            type: 简答题
+            score: 6
+            stem: |
+              任务三 分析梯田减沙效益。表1为黄土高原小流域梯田减沙与梯田面积关系的相关数据（梯田占流域面积比例%：0、5、10、15、20、30、40、50、60；梯田减沙比例%：0、8、28、50、67、82、89、92、94；注：梯田减沙比例指修建梯田后减少的输沙量占治理前输沙量的比例）。绘制统计图，并说明梯田面积变化对梯田减沙的影响。
+            answer: 绘图略。随着流域梯田面积比例增加，梯田减沙比例增加，增加速度由快变慢。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 仅找到参考答案，未找到含得分点的官方评分细则。
+            verified: true
+      - id: "17"
+        type: 综合题
+        score: 11
+        material: |
+          读图11（斯洛文尼亚区域图），回答下列问题。斯洛文尼亚西南地区年降水量达1000—1500毫米。斯洛文尼亚森林覆盖率近60%，木材加工是该国传统产业，企业众多，门类齐全。近年来，生产纸浆、板材、家具等产品的品牌企业互动合作，形成高附加值的产业链条。该国木材加工职业教育发达，在卢布尔雅那、马里博尔等地高校设有木材科学、木制品设计等专业。斯洛文尼亚“干草架”（图12）用于风干、存放牧草和小麦等农作物，是当地常见的乡村文化景观。随着旅游业的发展，该国建立了“干草架”博物馆，“干草架”文化内涵得到扩展。
+        stem: 阅读材料，完成下列问题。
+        sub_questions:
+          - id: "17(1)"
+            type: 简答题
+            score: 4
+            stem: 若在雷卡河修建一座水电站，请评价选址的自然条件。
+            answer: |
+              有利条件：降水较丰富，河流径流量大；地势起伏，河流有落差，水能丰富。
+              不利条件：河流径流量季节变化明显，夏季流量小，水能不稳定；位于喀斯特地貌区，地质条件复杂，易渗漏。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 仅找到参考答案，未找到含得分点的官方评分细则。
+            verified: true
+          - id: "17(2)"
+            type: 简答题
+            score: 4
+            stem: 列举斯洛文尼亚发展木材加工业的优势。
+            answer: 森林资源丰富；产业基础好；劳动力技术水平高；行业创新能力强。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 仅找到参考答案，未找到含得分点的官方评分细则。
+            verified: true
+          - id: "17(3)"
+            type: 简答题
+            score: 3
+            stem: 说出“干草架”体现的农业生产类型，并阐述“干草架”在旅游发展中的作用。
+            answer: 畜牧业、种植业。丰富旅游资源，增强旅游吸引力，传承地域文化。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 仅找到参考答案，未找到含得分点的官方评分细则。
+            verified: true
+      - id: "18"
+        type: 综合题
+        score: 8
+        material: |
+          草地出现退化时，植被覆盖度降低。图13示意蒙古高原部分地区年降水量分布及采样点植被覆盖度。甲线附近区域多年来推行禁牧、休牧和划区轮牧等草地管理举措，乙线附近区域施行自由放牧。蒙古国面积156.65万平方千米，2020年全国人口约336万，其中乌兰巴托人口约160万。该国城乡人口比例约7∶3。
+        stem: 读图，回答下列问题。
+        sub_questions:
+          - id: "18(1)"
+            type: 简答题
+            score: 4
+            stem: 比较甲线和乙线植被覆盖度的差异。任选一线，分析造成这种差异的原因。
+            answer: 甲线比乙线植被覆盖度高。甲线：降水较多，合理放牧，防治草地退化效果好。或乙线：降水较少，草本植物难以生长，荒漠化严重。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 仅找到参考答案，未找到含得分点的官方评分细则。
+            verified: true
+          - id: "18(2)"
+            type: 简答题
+            score: 4
+            stem: 概述该国人口分布的特点。
+            answer: 人口密度小，人口分布极不均匀，近一半人口集中在首都，城乡人口差异大。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 仅找到参考答案，未找到含得分点的官方评分细则。
+            verified: true
+      - id: "19"
+        type: 综合题
+        score: 8
+        material: |
+          读图14（北京动物园与金科新区核心区周边示意图），回答下列问题。北京动物园目前展出的珍稀动物达500种、共5000余只。2021年五一国际劳动节5天假期，动物园共接待游客35.8万人。北京动物园南侧的西外南路交通便利，两侧曾是大型服装批发市场。随着城市功能的转变，2018年，北京金科新区的核心区在此诞生。通过改造原有楼宇，金科新区吸引金融科技、金融安全等相关企业进驻，推动金融与科技融合发展，促进区域联动。
+        stem: 读图，回答下列问题。
+        sub_questions:
+          - id: "19(1)"
+            type: 简答题
+            score: 4
+            stem: 说明2021年五一国际劳动节期间，北京动物园游客众多的主要原因。
+            answer: 旅游资源独特，知名度高；有闲暇时间；交通便利；疫情防控形势转好。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 仅找到参考答案，未找到含得分点的官方评分细则。
+            verified: true
+          - id: "19(2)"
+            type: 简答题
+            score: 4
+            stem: 简述在该地建设金科新区核心区的有利条件。
+            answer: 交通枢纽、购物中心等设施配套较好；与金融街、中关村科学城南北相联，区域协同、信息交流优势明显；邻近高校、研究机构，有利于专业人才汇集；周边有景点、公园，环境较好。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 仅找到参考答案，未找到含得分点的官方评分细则。
+            verified: true
+      - id: "20"
+        type: 综合题
+        score: 13
+        material: |
+          图15为洱海流域示意图。洱海流域面积约2565平方千米，2017年居住人口86万。该地农业生产涵盖种植、养殖和水产捕捞等，工业生产包括食品加工等，旅游业发展迅速。
+        stem: 读图，回答下列问题。
+        sub_questions:
+          - id: "20(1)"
+            type: 简答题
+            score: 4
+            stem: 说明洱海流域特征对水体污染的影响。
+            answer: 流域较封闭，河流数量多，人口密度大、居民点多，生产部门多，生产和生活污水汇入河湖，易造成污染。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 仅找到参考答案，未找到含得分点的官方评分细则。
+            verified: true
+          - id: "20(2)"
+            type: 简答题
+            score: 3
+            stem: |
+              居民老何从小在洱海边长大，他的就业与生活经历见证了洱海环境的变化。起初，他以打鱼为生。1996年，洱海蓝藻暴发，当地渔政部门取缔了机动渔船，老何改行从事水产养殖。2003年，蓝藻再次暴发，按照退田、退塘等要求，老何再次改行，开起了客栈。近几年，他响应保护洱海生态环境的号召，拆掉了被划入“红线”范围内的客房。概述老何经历的三次改变所对应的洱海污染治理成效。
+            answer: |
+              第一次：减少了汽柴油污染。
+              第二次：减少了鱼塘养殖等农业生产污染。
+              第三次：减少了旅游活动污染。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 仅找到参考答案，未找到含得分点的官方评分细则。
+            verified: true
+          - id: "20(3)"
+            type: 简答题
+            score: 6
+            stem: 2018年，在洱海湖滨地带实施生态修复与湿地工程，建设“洱海生态廊道”，其中12千米供游客参观体验，当地村民受聘负责生态廊道的管理和维护。阐述洱海生态廊道的生态、经济和社会效益。
+            answer: |
+              生态效益：净化水质，涵养水源。
+              经济效益：发展旅游观光业，带动相关产业。
+              社会效益：增加就业机会，提高环保意识，增加休闲空间。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 仅找到参考答案，未找到含得分点的官方评分细则。
+            verified: true

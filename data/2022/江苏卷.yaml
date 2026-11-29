@@ -1,0 +1,450 @@
+meta:
+  year: 2022
+  paper: 江苏卷
+  region: 江苏
+  subject: 地理
+  exam_type: 新高考
+  total_score: 100
+  source:
+    name: 江苏招生考试网 jszs.com（试卷与答案 PDF）；中国教育在线 eol.cn（试卷 PDF 与答案 DOCX）
+    url: https://www.jszs.com/uploads/file/202312/06/1701849199976769.pdf
+    accessed: 2026-11-30
+  completeness: full
+  notes: |
+    卷头原文（jszs.com 与 eol.cn 两域 PDF 一致）：“江苏省2022年普通高中学业水平选择性考试 地理”；
+    “本试卷满分100分，考试时间75分钟。”
+    “一、单项选择题：共23题，每题2分，共46分。每题只有一个选项最符合题意。”
+    “二、非选择题：共3题，共54分。”24、25、26题各18分。
+    该年选择题为23题（非简报中的“22题左右”），按卷头原始说明录入。
+    题干、题号、选项与分值在 jszs.com、eol.cn 两域逐题一致；答案以 jszs.com 与
+    eol.cn 答案文件互校，两域一致。综合题未检索到含得分点与分值的官方评分细则，
+    一律 not_found + rubric: null。
+
+verification:
+  method: dual_domain
+  status: verified
+  checked_at: 2026-11-30
+  rule: 两个不同注册域名的同名试卷，题干、题号、选项与分值逐题一致即判定试卷真实；答案另行多源比对。
+  sources:
+    - domain: jszs.com
+      title: 江苏省2022年普通高中学业水平选择性考试 地理
+      url: https://www.jszs.com/uploads/file/202312/06/1701849199976769.pdf
+      format: PDF 文字版（试卷＋答案）
+      used_for: 题干、题号、选项、分值、答案
+    - domain: eol.cn
+      title: 江苏省2022年普通高中学业水平选择性考试 地理
+      url: https://gaokao.eol.cn/shiti/dl/202207/W020220713401787236282.pdf
+      format: PDF 文字版（试卷）；另存 DOCX 答案
+      used_for: 题干、题号、选项、分值核对
+    - domain: eol.cn
+      title: 江苏省2022年普通高中学业水平选择性考试 地理参考答案
+      url: https://gaokao.eol.cn/shiti/dl/202208/W020220819569069302630.docx
+      format: DOCX 文本
+      used_for: 答案核对
+  question_text: |
+    卷头“23题，每题2分，共46分”“非选择题共3题，共54分”及第1—23题题干、A—D选项在
+    jszs.com 与 eol.cn 两域逐题一致；第24—26题材料与小问及分值（各6分×3）一致。
+    选择题答案键在 jszs.com、eol.cn 答案文件两域完全一致。
+  answer_key: 1 B、2 A、3 D、4 C、5 C、6 C、7 B、8 D、9 D、10 D、11 A、12 D、13 C、14 C、15 C、16 C、17 D、18 A、19 A、20 B、21 A、22 A、23 B
+  discrepancies: |
+    简报概括的“选择22×2左右”与该年卷头不符：2022年实际为23道单选题（46分）+3道综合题（54分）。
+    按卷头原始说明录入，未作调整。
+  rubric_note: |
+    检索 jszs.com、eol.cn、book118.com、21cnjy.com 等来源，所得均为参考答案或解析，
+    未见含得分点与分值的省级考试院评分细则原件。综合题各小问一律 not_found，rubric: null。
+
+sections:
+  - name: 选择题
+    note: 一、单项选择题：共23题，每题2分，共46分。每题只有一个选项最符合题意。
+    materials:
+      M1: 罗弗敦群岛位于挪威北部（68°N附近），捕鱼为岛上居民主要经济活动。图1为“罗弗敦群岛聚落景观图”（图见来源）。
+      M2: 国际空间站距地面约420km，每90分钟环绕地球一周。空间站反射阳光，在一定条件下，人们肉眼可以看到明亮的光点划过天空。图2为“国际空间站某时段轨迹和某时刻位置示意图”，图中阴影表示黑夜（图见来源）。
+      M3: 2022年3月25—30日，北美部分地区受到冷空气影响，出现降温。图3为“冷空气影响期间降温范围及31日地面天气形势图”（图见来源）。
+      M4: 布兰德山位于非洲纳米比亚北部，是典型的花岗岩山体。图4为“布兰德山及周边区域地质地貌遥感影像图”（图见来源）。
+      M5: 水丰水库位于鸭绿江上，发电为其主要功能。绿江村位于库尾的一个半岛上，该村形成了季节性淹没的“水没地”景观。图5为“绿江村‘水没地’照片”（图见来源）。
+      M6: 我国于2010年和2020年分别进行了第六次全国人口普查（"六普"）和第七次全国人口普查（"七普"）。图6为“我国大陆31个省、自治区、直辖市‘六普’‘七普’人口增长差异图”（图见来源）。
+      M7: 埃布罗河是西班牙第一大河，流域内修建了多座大坝，用以调节流量的季节分配。图7为“埃布罗河流域位置及其某支流上水文站月平均流量变化图”（图见来源）。
+      M8: 近四十年来，我国乡村地区经济形态、土地利用、社会结构和生态环境等方面发生着深刻变化。图8为“网商集聚的某村落社会关系网络演变示意图”（图见来源）。
+    questions:
+      - id: "1"
+        type: 单项选择题
+        score: 2
+        material_ref: M1
+        stem: 许多居民房屋底部以木柱支撑，屋顶用厚重石板铺设，这样建造主要是为了（ ）
+        options: ["A. 防御海浪，便于出行", "B. 扩展用地，抵御强风", "C. 稳固地基，承受积雪", "D. 减少潮湿，保暖防寒"]
+        answer: B
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "2"
+        type: 单项选择题
+        score: 2
+        material_ref: M1
+        stem: 岛上搭建了许多木架，其主要功能是（ ）
+        options: ["A. 风干海鱼", "B. 晾晒衣物", "C. 堆放薪柴", "D. 圈养牲畜"]
+        answer: A
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "3"
+        type: 单项选择题
+        score: 2
+        material_ref: M1
+        stem: 该岛最能吸引世界游客的景观是（ ）
+        options: ["A. 林海", "B. 冰川", "C. 雪原", "D. 极光"]
+        answer: D
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "4"
+        type: 单项选择题
+        score: 2
+        material_ref: M2
+        stem: 空间站到达北京上空约需（ ）
+        options: ["A. 15分钟", "B. 30分钟", "C. 45分钟", "D. 60分钟"]
+        answer: C
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "5"
+        type: 单项选择题
+        score: 2
+        material_ref: M2
+        stem: 空间站到达北京上空时，北京时间大致是（ ）
+        options: ["A. 9：40", "B. 10：10", "C. 10：40", "D. 11：10"]
+        answer: C
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "6"
+        type: 单项选择题
+        score: 2
+        material_ref: M2
+        stem: 空间站从图示位置飞行1小时，在这期间能看到空间站的地点是（ ）
+        options: ["A. 圣地亚哥", "B. 卡马匡", "C. 马纳卡拉", "D. 上海"]
+        answer: C
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "7"
+        type: 单项选择题
+        score: 2
+        material_ref: M3
+        stem: 影响图中降温区分布特点的因素是（ ）
+        options: ["A. 海陆位置", "B. 地形格局", "C. 植被覆盖", "D. 洋流性质"]
+        answer: B
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "8"
+        type: 单项选择题
+        score: 2
+        material_ref: M3
+        stem: 因受暖锋影响，31日最可能的降水区域是（ ）
+        options: ["A. 甲", "B. 乙", "C. 丙", "D. 丁"]
+        answer: D
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "9"
+        type: 单项选择题
+        score: 2
+        material_ref: M3
+        stem: 造成此次降温的天气系统，31日已移向（ ）
+        options: ["A. 太平洋", "B. 大西洋", "C. 北冰洋", "D. 墨西哥湾"]
+        answer: D
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "10"
+        type: 单项选择题
+        score: 2
+        material_ref: M4
+        stem: 布兰德山花岗岩岩体的成因是（ ）
+        options: ["A. 火山喷发", "B. 沉积作用", "C. 变质作用", "D. 岩浆侵入"]
+        answer: D
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "11"
+        type: 单项选择题
+        score: 2
+        material_ref: M4
+        stem: 布兰德山山体高耸的主要原因是（ ）
+        options: ["A. 差异侵蚀", "B. 化学溶蚀", "C. 河流侵蚀", "D. 风力侵蚀"]
+        answer: A
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "12"
+        type: 单项选择题
+        score: 2
+        material_ref: M4
+        stem: 与布兰德山花岗岩岩体年龄最接近的是（ ）
+        options: ["A. 花岗岩区", "B. 变质岩区", "C. 沉积岩区", "D. 接触变质岩区"]
+        answer: D
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "13"
+        type: 单项选择题
+        score: 2
+        material_ref: M5
+        stem: 照片中河流对岸裸露带形成的原因是（ ）
+        options: ["A. 岸坡崩塌", "B. 开山采石", "C. 水位涨落", "D. 崖壁贫瘠"]
+        answer: C
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "14"
+        type: 单项选择题
+        score: 2
+        material_ref: M5
+        stem: 与图中L线高程接近的地点是（ ）
+        options: ["A. 甲", "B. 乙", "C. 丙", "D. 丁"]
+        answer: C
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "15"
+        type: 单项选择题
+        score: 2
+        material_ref: M5
+        stem: 下列月份中，该村“水没地”淹没在水下面积最大的一般是（ ）
+        options: ["A. 2月", "B. 5月", "C. 7月", "D. 10月"]
+        answer: C
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "16"
+        type: 单项选择题
+        score: 2
+        material_ref: M6
+        stem: “七普”与“六普”人口增长率相等的省级行政区是（ ）
+        options: ["A. 京、沪", "B. 黑、吉", "C. 粤、鄂", "D. 渝、黔"]
+        answer: C
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "17"
+        type: 单项选择题
+        score: 2
+        material_ref: M6
+        stem: 我国四个直辖市人口增长的共同特点是（ ）
+        options:
+          - A. “六普”到“七普”期间，人口加速增长
+          - B. “六普”到“七普”期间，人口减速增长
+          - C. “六普”人口增长率高于全国平均增长率
+          - D. “七普”人口增长率高于全国平均增长率
+        answer: D
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "18"
+        type: 单项选择题
+        score: 2
+        material_ref: M6
+        stem: 随着经济社会的发展，我国人口（ ）
+        options: ["A. 向城市群集聚", "B. 向中西部迁移", "C. 沿长江带集聚", "D. 分布更加均衡"]
+        answer: A
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "19"
+        type: 单项选择题
+        score: 2
+        material_ref: M7
+        stem: 该支流大坝调节流量季节分配的主要目的是（ ）
+        options: ["A. 灌溉", "B. 航运", "C. 防洪", "D. 发电"]
+        answer: A
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "20"
+        type: 单项选择题
+        score: 2
+        material_ref: M7
+        stem: 多座大坝调节了埃布罗河下游的流量，这有利于下游地区种植（ ）
+        options: ["A. 茶叶", "B. 水稻", "C. 咖啡", "D. 甜菜"]
+        answer: B
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "21"
+        type: 单项选择题
+        score: 2
+        material_ref: M8
+        stem: 从阶段Ⅰ演变到阶段Ⅲ，该村落社会关系网络逐步（ ）
+        options: ["A. 多元化", "B. 内向化", "C. 等级化", "D. 中心化"]
+        answer: A
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "22"
+        type: 单项选择题
+        score: 2
+        material_ref: M8
+        stem: 根据发展过程推断，该村落属于（ ）
+        options: ["A. 城市近郊型", "B. 边远山区型", "C. 搬迁撤并型", "D. 特色保护型"]
+        answer: A
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "23"
+        type: 单项选择题
+        score: 2
+        material_ref: M8
+        stem: 该村落社会关系网络演变的主要驱动力是（ ）
+        options: ["A. 历史文化传承", "B. 工业与信息化", "C. 自然环境变迁", "D. 交通区位变化"]
+        answer: B
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+  - name: 非选择题
+    note: 二、非选择题：共3题，共54分。24、25、26题各18分。
+    materials:
+      M24: 材料  图9为“亚欧大陆某区域自然带及该区域局部冰川、河流分布图”（图见来源）。
+      M25: |
+        材料一  江苏地势低平，河湖密布，以平原为主，可以概括为“一山二水七分田”。广东除珠江三角洲外，
+        其余地区以山地和丘陵为主，可以概括为“七山一水二分田”。图10为“江苏地形图”。
+        材料二  2020年，广东和江苏国内生产总值（GDP）居全国第一、第二位。图11为“2020年江苏和广东
+        各地级市GDP统计图”。
+      M26: |
+        材料一  随着数字经济蓬勃发展，我国数据处理能力及应用需求大幅提升。目前我国数据中心用电量已
+        约占全社会总用电量的2%。2022年我国启动“东数西算”工程，规划建设8个算力国家枢纽，形成全国
+        一体化算力网络，将东部的数据存储、数据离线分析等非实时性算力需求有序引导到西部，实现“数”“算”分离。
+        材料二  在长三角枢纽规划建设2个数据中心集群，其中之一布局在“长三角生态绿色一体化发展示范区”。
+        材料三  图12为“全国算力国家枢纽及长三角生态绿色一体化发展示范区分布图”（图见来源）。
+    questions:
+      - id: "24"
+        type: 综合题
+        score: 18
+        material_ref: M24
+        stem: 阅读材料，回答下列问题。（18分）
+        sub_questions:
+          - id: "24(1)"
+            type: 简答题
+            score: 6
+            stem: 写出图中自然带Ⅱ的类型，并简析其向南凸出的原因。
+            answer: 类型：苔原带。原因：该地为南北向（乌拉尔）山脉，海拔高，气温比同纬度两侧低。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 未检索到省级考试院评分细则原件，仅有参考答案，按铁律标 not_found。
+            verified: true
+          - id: "24(2)"
+            type: 简答题
+            score: 6
+            stem: 根据右图中冰川、河流的分布，简述该局部区域的地势特征；结合地势特征，用曲线绘出虚线框内M河流域与N河流域的分水岭。
+            answer: 地势特征：中部自（东）北向（西）南地势升高，整体中部高，向西（北）、东（南）两侧地势降低。分水岭绘图略（见来源答案图）。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 含绘图小问，未检索到省级考试院评分细则原件，按铁律标 not_found。
+            verified: true
+          - id: "24(3)"
+            type: 简答题
+            score: 6
+            stem: 分析右图中R处附近冰川较多的原因。
+            answer: 靠近海洋，水汽在极地东风吹送下，受地形抬升，降雪多；纬度高，气温低，积雪消融少，积累多，冰川多；山谷发育，积雪易留存，冰川数量多。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 未检索到省级考试院评分细则原件，按铁律标 not_found。
+            verified: true
+      - id: "25"
+        type: 综合题
+        score: 18
+        material_ref: M25
+        stem: 阅读材料，回答下列问题。（18分）
+        sub_questions:
+          - id: "25(1)"
+            type: 简答题
+            score: 6
+            stem: 江苏地形以平原为主，从外力作用分析其形成的主要原因。
+            answer: 江苏南有长江流经，现有淮河流经，历史上黄河由此入海；多条河流挟带大量泥沙，进入江苏时流速减慢，泥沙沉积，从而形成广阔的平原。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 未检索到省级考试院评分细则原件，按铁律标 not_found。
+            verified: true
+          - id: "25(2)"
+            type: 简答题
+            score: 6
+            stem: 在与广东比较的基础上，概括江苏区域经济发展水平的整体特征。
+            answer: 江苏发展水平整体低于广东；与广东比江苏区域内部发展水平差异较小；苏南（长江以南地区）整体发展水平高于苏北；与广东比，江苏GDP最高的城市不及深圳、广州，但其他城市GDP水平高于广东。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 未检索到省级考试院评分细则原件，按铁律标 not_found。
+            verified: true
+          - id: "25(3)"
+            type: 简答题
+            score: 6
+            stem: 为进一步推进江苏区域协调发展，从产业发展的角度提出合理建议。
+            answer: 苏南加快产业的转型升级，提升其对苏北地区的辐射带动作用；苏北加强基础设施建设，积极承接苏南产业转移，实现苏南与苏北产业分工协作；可通过产业园建设、南北挂钩帮扶实现产业对接；通过人才交流机制形成产业人才互通共享。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 未检索到省级考试院评分细则原件，按铁律标 not_found。
+            verified: true
+      - id: "26"
+        type: 综合题
+        score: 18
+        material_ref: M26
+        stem: 阅读材料，回答下列问题。（18分）
+        sub_questions:
+          - id: "26(1)"
+            type: 简答题
+            score: 6
+            stem: 与传统产业相比，简述数字产业能够实现“数”“算”分离的条件。
+            answer: 技术：数据远距离传输技术突破，传输成本低、延迟小；设施：全国通信网络等基础设施逐渐完善，西部发电设施建设；政策：国家发展战略的启动；市场：存在数据存储、数据离线分析等非实时性算力需求。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 未检索到省级考试院评分细则原件，按铁律标 not_found。
+            verified: true
+          - id: "26(2)"
+            type: 简答题
+            score: 6
+            stem: 从资源、环境两个方面，分析在长三角枢纽周边地区没有布局算力国家枢纽的主要原因。
+            answer: 资源：长三角周边大部分地区电力紧缺；算力枢纽占地多，长三角土地资源紧张，建设成本高。环境：长三角地处亚热带，高温期长，不利于散热，制冷散热成本高。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 未检索到省级考试院评分细则原件，按铁律标 not_found。
+            verified: true
+          - id: "26(3)"
+            type: 简答题
+            score: 6
+            stem: 说明在长三角生态绿色一体化发展示范区建设数据中心集群的地理意义。
+            answer: 长三角建设数据中心靠近市场，有利于减少数据传输延时，时效性好；降低数字信息传输费用；也有利于发挥长三角人才、技术、资金优势，为长三角及周边地区产业数字化转型提供支撑，促进技术创新。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 未检索到省级考试院评分细则原件，按铁律标 not_found。
+            verified: true

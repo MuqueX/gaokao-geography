@@ -58,8 +58,14 @@ def is_year(value: str) -> bool:
     return value.isdigit() and len(value) == 4
 
 
+def is_void(row: dict) -> bool:
+    """已核实不存在的卷种（如 2024 全国乙卷）不计入应收分母。"""
+    return "【已核实不存在】" in (row.get("note") or "")
+
+
 def render(plan: list[dict], collected: dict[tuple[int, str], dict]) -> str:
-    rows = [r for r in plan if is_year(r["year"])]
+    rows = [r for r in plan if is_year(r["year"]) and not is_void(r)]
+    void_rows = [r for r in plan if is_void(r)]
     batch_rows = [r for r in plan if not is_year(r["year"])]
     hit = [(r, collected[(int(r["year"]), r["paper"])]) for r in rows
            if (int(r["year"]), r["paper"]) in collected]
@@ -93,6 +99,7 @@ def render(plan: list[dict], collected: dict[tuple[int, str], dict]) -> str:
         f"| 覆盖率 | {rate} |",
         f"| 已收录且双源验证通过 | {verified} |",
         f"| 历史批次（未逐卷枚举） | {len(batch_rows)} 组 |",
+        f"| 已核实不存在（不计入分母） | {len(void_rows)} |",
         "",
         "## 按优先级",
         "",
@@ -156,8 +163,13 @@ def render(plan: list[dict], collected: dict[tuple[int, str], dict]) -> str:
         "1. 覆盖率只统计 `plan/papers.csv` 中已逐卷列出的条目；1977—2014 年仍是批次行，未计入分母。",
         "2. 「已收录」不等于「已核验」：双源验证结论请看各试卷 `verification.status` 与 [VERIFICATION.md](VERIFICATION.md)。",
         "3. 新增试卷后请同时更新 `plan/papers.csv`（若为新卷别）与本表。",
+        "4. note 含「【已核实不存在】」的卷种（如 2024 全国乙卷，已并入甲卷）为除外项，不计入分母与缺口；证据见对应 papers 目录 README。",
         "",
     ]
+    if void_rows:
+        lines += ["", "## 已核实不存在的卷种（除外项）", ""]
+        for row in void_rows:
+            lines.append(f"- {row['year']} {row['paper']}（{row['region']}）：{(row.get('note') or '').strip()}")
     return "\n".join(lines)
 
 
@@ -173,7 +185,7 @@ def main() -> int:
 
     if args.missing:
         for row in plan:
-            if is_year(row["year"]) and (int(row["year"]), row["paper"]) not in collected:
+            if is_year(row["year"]) and not is_void(row) and (int(row["year"]), row["paper"]) not in collected:
                 print(f"{row['year']}\t{row['paper']}\t{row['region']}\t{row['priority']}")
         return 0
 

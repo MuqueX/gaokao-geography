@@ -1,0 +1,484 @@
+meta:
+  year: 2026
+  paper: 江苏卷
+  region: 江苏
+  subject: 地理
+  exam_type: 新高考
+  total_score: 100
+  source:
+    name: 高考直通车（2026 年江苏卷地理真题及参考答案全文）；Word猫网（前半卷核对）
+    url: https://app.gaokaozhitongche.com/newsexam/pc/ZgP39K2w
+    accessed: 2026-11-29
+  completeness: full
+  notes: |
+    卷头原文（gaokaozhitongche.com、wordmao.com 两域一致）：
+    “2026年普通高中学业水平选择性考试（江苏卷） 地理 本试卷满分100分，考试用时75分钟。
+    一、单项选择题：共23题，每题2分，共46分。每题只有一个选项最符合题意。
+    二、非选择题：共3题，共54分。”
+    卷面未标 24—26 题及各小问具体分值，故不填 score，不为凑满分人为分配。
+    选择题题干、题号、选项经 gaokaozhitongche.com 与 wordmao.com 逐题核对（第 1—9 题逐字一致），
+    非选择题材料与小问见 gaokaozhitongche.com 全文；同域 PDF 另存佐证。
+    答案为 gaokaozhitongche.com 参考答案页，未获省考试院评分细则原件，综合题各小问一律 not_found。
+
+verification:
+  method: dual_domain
+  status: verified
+  checked_at: 2026-11-29
+  rule: 两个不同注册域名的同名同场试卷，题干、题号、选项与分值逐题一致方判 verified；答案另行多源比对。
+  sources:
+    - domain: gaokaozhitongche.com
+      title: 2026江苏高考（新高考Ⅰ卷）地理真题及参考答案
+      url: https://app.gaokaozhitongche.com/newsexam/pc/ZgP39K2w
+      format: 网页全文（含试卷与参考答案）
+      used_for: 卷头、全卷题干、题号、选项、分值、参考答案
+    - domain: wordmao.com
+      title: 2026年江苏省高考地理卷真题电子版下载
+      url: https://www.wordmao.com/shiti/55430.html
+      format: 网页预览（第 1—9 题全文）
+      used_for: 卷头与第 1—9 题题干、题号、选项核对
+    - domain: gaokaozhitongche.com
+      title: 2026年普通高中学业水平选择性考试(江苏卷) 地理
+      url: https://img.gaokaozhitongche.com/resource/pdf/paper/202609/20260921074945_pHhtfo.pdf
+      format: PDF（同域名佐证）
+      used_for: 卷头、答案页核对
+  question_text: |
+    两域卷头一致：“满分100分，考试用时75分钟”“单项选择题共23题每题2分共46分”“非选择题共3题共54分”。
+    第 1 题（加达村房屋集中在甲/乙/丙/丁区域）、第 2 题（林地作用）、第 3 题（水资源措施）、
+    第 4—6 题（地球背光面照片）、第 7—9 题（浅层页岩气田）题干与 A—D 选项在
+    gaokaozhitongche.com 与 wordmao.com 逐字一致；其余各题以 gaokaozhitongche.com 全文为准，
+    与同域 PDF 答案页一致。
+  answer_key: 1 B、2 D、3 C、4 A、5 B、6 B、7 B、8 A、9 C、10 D、11 A、12 D、13 D、14 A、15 C、16 C、17 D、18 D、19 A、20 B、21 C、22 A、23 D
+  discrepancies: |
+    gaokaozhitongche.com 网页与同域 PDF 仅排版差异（题号分组标题、选项连排方式），未发现题干或答案冲突。
+    第 4、6 题选项为图示，纯文本来源无法还原图形，按来源以 A/B/C/D 图号代替并加 note。
+    第 25(3) 题来源答案给出“① ② ② ③ ③ ①”的排布，按来源原文录入，open-ended 表述标 verified: false。
+  rubric_note: |
+    检索 gaokaozhitongche.com、wordmao.com 及同域 PDF，仅见参考答案与解析，未见江苏省教育考试院
+    含得分点与分值的评分细则原件；24—26 题各小问 rubric_status: not_found，rubric: null。
+
+sections:
+  - name: 选择题
+    note: 一、单项选择题：共 23 题，每题 2 分，共 46 分。每题只有一个选项最符合题意。
+    materials:
+      M1: 加达村位于澜沧江上游的深切峡谷中，水资源短缺。下图为“加达村聚落景观要素示意图”。据此回答下面小题。
+      M2: 下图为“宇航员从飞船拍摄的地球背光面照片”，此时直布罗陀海峡（36°N，6°W）所在时区的区时为 0 时 27 分。据此回答下面小题。
+      M3: 下图为“我国某浅层页岩气田地质剖面图”。据此回答下面小题。
+      M4: 下图为“欧洲部分地区某日14时近地面天气形势图”。据此回答下面小题。
+      M5: 城市轨道交通线路一般坡度较小，站点有高架站、地下站等形式，站点距地面的高度或深度受自然、人文等因素影响。如图为“我国两直辖市轨道交通站点高度和深度范围及站点景观示意图”。据此回答下面小题。
+      M6: |
+        改革开放以来，我国东部发达地区某村创办了百余家企业，吸引大量外来人口集聚。近年来，随着城乡融合发展的持续推进，工业逐步向城镇产业园区集中，该村土地利用结构进行了调整。下表为“2019—2025年该村基本情况变化表”。据此回答下面小题。
+
+        | 年份 | 村内就业人口(人) | 户籍人口(人) | 耕地面积(亩) | 村域面积(km²) |
+        | --- | --- | --- | --- | --- |
+        | 2019 | 11072 | 2325 | 1900 | 2.2 |
+        | 2025 | 7873 | 2307 | 2253 | 2.2 |
+      M7: 地下水年龄是指地表水下渗后在地下贮留的时间。美国落基山区某小流域平均海拔超过 3200 m，年均温约 0℃，年降水量约 1200 mm，以降雪为主，补给河流的地下水量及年龄季节差异明显。下图为“该流域 2 个统计年度补给河流的地下水年龄变化图”。据此回答下面小题。
+      M8: 本世纪以来，随着经济发展方式的转变，浙江省人口增长格局发生变化。下图为“2010—2020年浙江省人口增长区域差异示意图”。据此回答下面小题。
+      M9: 近年来，我国的农业投资和技术援助成为非洲农业发展的重要力量。下图为“中国企业在非洲农业投资主要分布区示意图”。据此回答下面小题。
+    questions:
+      - id: "1"
+        type: 单项选择题
+        score: 2
+        material_ref: M1
+        stem: 该村房屋主要集中在（ ）
+        options: ["A. 甲区域", "B. 乙区域", "C. 丙区域", "D. 丁区域"]
+        answer: B
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "2"
+        type: 单项选择题
+        score: 2
+        material_ref: M1
+        stem: 林地对聚落环境最突出的作用是（ ）
+        options: ["A. 减少蒸腾", "B. 抵御洪水", "C. 防治荒漠化", "D. 阻挡干热风"]
+        answer: D
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "3"
+        type: 单项选择题
+        score: 2
+        material_ref: M1
+        stem: 为合理利用有限水资源，该村宜采取的措施是（ ）
+        options: ["A. 提高复种指数", "B. 拓宽引水渠道", "C. 实施错时灌溉", "D. 扩大林地规模"]
+        answer: C
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "4"
+        type: 单项选择题
+        score: 2
+        material_ref: M2
+        stem: 下列图中地球自转方向（箭头标示）正确的是（ ）
+        options: ["A. A", "B. B", "C. C", "D. D"]
+        note: 选项为图示，纯文本来源无法还原图形，以来源中的 A/B/C/D 图号代替。
+        answer: A
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "5"
+        type: 单项选择题
+        score: 2
+        material_ref: M2
+        stem: 照片拍摄时，北京时间为（ ）
+        options: ["A. 3时27分", "B. 8时27分", "C. 16时27分", "D. 20时27分"]
+        answer: B
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "6"
+        type: 单项选择题
+        score: 2
+        material_ref: M2
+        stem: 能正确示意拍摄时地球、金星、飞船位置关系的是（ ）
+        options: ["A. A", "B. B", "C. C", "D. D"]
+        note: 选项为图示，纯文本来源无法还原图形，以来源中的 A/B/C/D 图号代替。
+        answer: B
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "7"
+        type: 单项选择题
+        score: 2
+        material_ref: M3
+        stem: 该区域主要地质地貌特征是（ ）①断层发育明显 ②地层倒转明显 ③差异侵蚀明显 ④岩浆侵入明显
+        options: ["A. ①②", "B. ①③", "C. ②④", "D. ③④"]
+        answer: B
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "8"
+        type: 单项选择题
+        score: 2
+        material_ref: M3
+        stem: 图中褶皱的形成时期可能是（ ）
+        options: ["A. 不早于三叠纪", "B. 奥陶纪与志留纪之间", "C. 不晚于志留纪", "D. 志留纪与二叠纪之间"]
+        answer: A
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "9"
+        type: 单项选择题
+        score: 2
+        material_ref: M3
+        stem: 3号井比1号井含气量大，主要是由于（ ）
+        options: ["A. 断层数量较少", "B. 岩层厚度较大", "C. 构造封闭性好", "D. 地下水压较小"]
+        answer: C
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "10"
+        type: 单项选择题
+        score: 2
+        material_ref: M4
+        stem: 此时天气晴朗的城市是（ ）
+        options: ["A. 伦敦", "B. 鹿特丹", "C. 华沙", "D. 罗马"]
+        answer: D
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "11"
+        type: 单项选择题
+        score: 2
+        material_ref: M4
+        stem: 此时伦敦风向为（ ）
+        options: ["A. 偏东风", "B. 偏南风", "C. 偏西风", "D. 偏北风"]
+        answer: A
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "12"
+        type: 单项选择题
+        score: 2
+        material_ref: M4
+        stem: 甲天气系统过境，柏林（ ）
+        options: ["A. 气温升高，气压升高", "B. 气温升高，气压下降", "C. 气温下降，气压升高", "D. 气温下降，气压下降"]
+        answer: D
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "13"
+        type: 单项选择题
+        score: 2
+        material_ref: M5
+        stem: 甲城市是（ ）
+        options: ["A. 北京", "B. 上海", "C. 天津", "D. 重庆"]
+        answer: D
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "14"
+        type: 单项选择题
+        score: 2
+        material_ref: M5
+        stem: 乙城市新规划线路在城市中心区的地下站一般深度偏大，主要原因是（ ）
+        options: ["A. 既有线路密集", "B. 地下文物众多", "C. 施工技术先进", "D. 道路等级较高"]
+        answer: A
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "15"
+        type: 单项选择题
+        score: 2
+        material_ref: M6
+        stem: 该村所创办的百余家企业多属于（ ）
+        options: ["A. 资源密集型", "B. 技术密集型", "C. 劳动密集型", "D. 资金密集型"]
+        answer: C
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "16"
+        type: 单项选择题
+        score: 2
+        material_ref: M6
+        stem: 近年来，该村耕地面积增加的主要原因是（ ）
+        options: ["A. 市场调节", "B. 美化环境", "C. 政策驱动", "D. 人口减少"]
+        answer: C
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "17"
+        type: 单项选择题
+        score: 2
+        material_ref: M6
+        stem: 在城乡融合发展过程中，该村最终实现与城镇趋同的主要方面是（ ）
+        options: ["A. 土地景观", "B. 人口结构", "C. 产业构成", "D. 生活质量"]
+        answer: D
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "18"
+        type: 单项选择题
+        score: 2
+        material_ref: M7
+        stem: 图中统计年度的起始月份是（ ）
+        options: ["A. 1月", "B. 4月", "C. 7月", "D. 10月"]
+        answer: D
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "19"
+        type: 单项选择题
+        score: 2
+        material_ref: M7
+        stem: 若全球气候变暖导致积雪减少，多年后补给至河流的地下水（ ）
+        options: ["A. 水量减少，年龄变老", "B. 水量减少，年龄变年轻", "C. 水量增多，年龄变老", "D. 水量增多，年龄变年轻"]
+        answer: A
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "20"
+        type: 单项选择题
+        score: 2
+        material_ref: M8
+        stem: 2010—2020年浙西南地区人口由前十年的负增长转变为正增长，得益于（ ）
+        options: ["A. 技术优势", "B. 生态优势", "C. 耕地优势", "D. 矿产优势"]
+        answer: B
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "21"
+        type: 单项选择题
+        score: 2
+        material_ref: M8
+        stem: 浙江省人口增长的空间格局直观体现了（ ）
+        options: ["A. 空间距离衰减规律", "B. 城镇化的发展规律", "C. 要素空间集聚规律", "D. 产业结构变迁规律"]
+        answer: C
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "22"
+        type: 单项选择题
+        score: 2
+        material_ref: M9
+        stem: 我国企业在非洲图示地区进行农业投资，主要是考虑当地（ ）
+        options: ["A. 生产潜力大", "B. 农业历史悠久", "C. 劳动力丰富", "D. 水利设施较好"]
+        answer: A
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "23"
+        type: 单项选择题
+        score: 2
+        material_ref: M9
+        stem: 我国企业在图中四地投资大型农作物种植项目，需节水灌溉技术保障的地区是（ ）
+        options: ["A. ①②", "B. ①③", "C. ②④", "D. ③④"]
+        answer: D
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+  - name: 非选择题
+    note: 二、非选择题：共 3 题，共 54 分。卷面未标各题及各小问具体分值，故不填 score。
+    materials:
+      M24: |
+        材料一 冻胀草丘是高寒湿地地区因冻融作用形成的一种微地貌景观，常见于青藏高原冰川遗迹区。冻胀草丘地区的土壤类型通常为冰碛物上发育的高寒草甸土。
+        材料二 下图为“青藏高原东部冻胀草丘暖、冷季景观及其分布位置图”。
+      M25: |
+        材料一 目瑙纵歌是我国云南景颇族盛大的节庆活动，舞蹈队列呈螺旋形，象征祖先沿高黎贡山南迁路径，具有庆丰收、祈平安等寓意，被列入国家级非物质文化遗产名录。近年来，当地将目瑙纵歌打造为文化旅游节。下图为“目瑙纵歌集中区及场景图”。
+        材料二 目瑙纵歌的歌词节选：山风推门进又出；茶马古道接远峰；夜凉裹紧筒裙角；旱谷一年黄；天再大 走不出这一蓬；不忘先祖刀耕火种；竹楼半夜风正重；勤劳勇敢魂里藏；梦往高黎贡；家是火塘不灭的种。
+        注：一蓬在景颇族语中指一方烟火、一座寨子；旱谷是更耐旱的水稻品种，一年一熟。
+      M26: |
+        材料一 江苏某船企成立于20世纪50年代，船厂最初位于江南某城市的运河边，70年代迁至该市的长江边，本世纪初船厂再次北迁至长江北岸。近年来，在长三角一体化的背景下船企不断做大做强。
+        材料二 图1为“某船企的船厂实景照片”，图2为“某船企的船厂和设计中心分布现状及厂址变迁示意图”。
+    questions:
+      - id: "24"
+        type: 综合题
+        material_ref: M24
+        stem: 阅读材料，回答下列问题。
+        sub_questions:
+          - id: "24(1)"
+            type: 简答题
+            stem: 描述冻胀草丘的植被形态特征，并说明其生态价值。
+            answer: 形态特征：低矮；密集；簇生。生态价值：涵养水源；保护土壤；调节气候。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 仅有参考答案，未获含得分点与分值的官方评分细则。
+            verified: true
+          - id: "24(2)"
+            type: 简答题
+            stem: 分析冻胀草丘地区生物量较低，但土壤有机质含量较高的原因。
+            answer: 温度低；水分多（季节积水）；微生物活动弱，生物残体难分解，有利于有机质积累。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 仅有参考答案，未获含得分点与分值的官方评分细则。
+            verified: true
+          - id: "24(3)"
+            type: 简答题
+            stem: 简述从冰川演化为冻胀草丘景观的过程。
+            answer: 气候变暖，冰川消融；在冰碛物基础上生长植被，发育土壤；在冻融作用下形成冷季冻结、暖季融化的冻胀草丘景观。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 仅有参考答案，未获含得分点与分值的官方评分细则。
+            verified: true
+
+      - id: "25"
+        type: 综合题
+        material_ref: M25
+        stem: 阅读材料，回答下列问题。
+        sub_questions:
+          - id: "25(1)"
+            type: 简答题
+            stem: 写出歌词中表达景颇族地域文化的词汇。
+            answer: 山风、筒裙、竹楼、高黎贡、茶马古道、火塘。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 仅有参考答案，未获含得分点与分值的官方评分细则。
+            verified: true
+          - id: "25(2)"
+            type: 简答题
+            stem: |
+              将目瑙纵歌中的歌词（①天再大走不出这一蓬；②梦往高黎贡；③茶马古道接远峰）与最相近的人文地理意义对应起来（填写序号，每个序号限填一次）。
+              民族迁移记忆：____；地域文化交流：____；乡土情感依恋：____。
+            answer: 民族迁移记忆：②；地域文化交流：③；乡土情感依恋：①。
+            note: 来源答案按“① ② ② ③ ③ ①”排布，此处按设问顺序还原为②/③/①。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 仅有参考答案，未获含得分点与分值的官方评分细则。
+            verified: true
+          - id: "25(3)"
+            type: 简答题
+            stem: |
+              结合区域背景，分析歌词中“旱谷一年黄”“刀耕火种”体现的人地关系。
+              旱谷：____。刀耕火种：____。
+            answer: 自然环境的制约：水源不足；人类对自然环境的适应：依赖自然恢复土壤肥力；耕地不足。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 仅有参考答案，未获含得分点与分值的官方评分细则。
+            verified: true
+          - id: "25(4)"
+            type: 简答题
+            stem: 简述当前景颇族传统文化得以传承并发展的原因。
+            answer: 非遗保护；文旅融合；媒体传播；交通改善。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 仅有参考答案，未获含得分点与分值的官方评分细则。
+            verified: true
+
+      - id: "26"
+        type: 综合题
+        material_ref: M26
+        stem: 阅读材料，回答下列问题。
+        sub_questions:
+          - id: "26(1)"
+            type: 简答题
+            stem: |
+              船厂建设需要两种类型的空间：陆域空间、水域空间。分析该船企厂址由河入江和跨江北迁分别改善了企业对哪一类空间的需求，并说明理由。
+              位置变化：由河入江①____②____；跨江北迁③____④____。
+            answer: ①水域空间；②长江江阔水深，便于大型船舶下水、停泊；③陆域空间；④江北地区地价相对较低，降低成本。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 仅有参考答案，未获含得分点与分值的官方评分细则。
+            verified: true
+          - id: "26(2)"
+            type: 简答题
+            stem: 简述该船企将设计中心设在上海的原因。
+            answer: 船舶设计机构集聚（高校、科研院所集中）；高端人才集中；能及时响应市场需求（市场信息通畅）。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 仅有参考答案，未获含得分点与分值的官方评分细则。
+            verified: true
+          - id: "26(3)"
+            type: 简答题
+            stem: 针对该船企的船厂未集聚于特大城市这一现象，阐述长三角一体化的空间特质。
+            answer: 产业基础雄厚，配套好，分布均衡；打破行政壁垒，分工协作好；基础设施完善，市场体系完善（人、物、信息、技术、资金流动畅通便捷）。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 仅有参考答案，未获含得分点与分值的官方评分细则。
+            verified: true

@@ -1,0 +1,442 @@
+meta:
+  year: 2021
+  paper: 全国甲卷
+  region: 全国
+  province: [四川, 云南, 贵州, 广西, 西藏]
+  subject: 地理
+  exam_type: 普通高考
+  source:
+    name: 高考直通车（原卷扫描件，含参考答案）
+    url: https://img.gaokaozhitongche.com/resource/pdf/paper/202203/20220330202023_648JiF.pdf
+    accessed: 2026-11-30
+  completeness: full
+  notes: |
+    仅收录 2021 年全国甲卷文科综合中的地理部分（第 1～11 题、36～37 题、43～44 题）。
+    选择题 44 分 + 必考题 46 分（36 题 22 分、37 题 24 分）+ 选考题 10 分（43/44 二选一），地理部分满分 100 分。
+    适用省份为四川、云南、贵州、广西、西藏（据中国教育在线 gaokao.eol.cn 2021 年试卷适用地区公告）。
+    网络解析版常把地理综合题重排为 12～15，本库按原卷扫描件恢复为 36、37、43、44。
+    题干、题号、分值、图与参考答案以原卷扫描件为第一依据，并以 cooco、网易、微信公众号文字版交叉核对；
+    原始 PDF、网页文本与含图页面见 papers/2021/全国甲卷/。
+    参考答案为原卷配套参考答案（网络整理版），非考试院正式发布的评分细则；详见 verification.answer_key。
+
+verification:
+  method: dual_domain
+  status: verified
+  checked_at: 2026-11-30
+  rule: 两个及以上不同注册域名来源的同名试卷，题干、题号、选项与分值逐题一致，即判定试卷真实；答案另行多源比对。
+  sources:
+    - domain: gaokaozhitongche.com
+      title: 2021年普通高等学校招生全国统一考试（全国甲卷）文科综合
+      url: https://img.gaokaozhitongche.com/resource/pdf/paper/202203/20220330202023_648JiF.pdf
+      format: 扫描版 PDF（21 页，第 16 页为参考答案·地理）
+      used_for: 原卷题号、题干、分值、图、参考答案
+    - domain: cooco.net.cn
+      title: 2021年高考全国甲卷文综地理真题含答案解析
+      url: http://gzdl.cooco.net.cn/paper/1628495997
+      format: 网页文字版
+      used_for: 题干、选项、答案、解析
+    - domain: mp.weixin.qq.com
+      title: 2021年全国甲卷地理真题与解析
+      url: http://mp.weixin.qq.com/s?__biz=Mzg5MTYzOTk3NQ==&mid=2247484875&idx=1&sn=9c1ce312ed77a887763103a9649e2280
+      format: 微信公众号文字版
+      used_for: 题干、选项、答案、解析
+    - domain: blog.sina.com.cn
+      title: 2021年全国高考甲卷地理试题
+      url: https://blog.sina.com.cn/s/blog_a335cf160102yz8s.html
+      format: 博客文字版（含分值）
+      used_for: 原卷题号与分值、37(2) 异文记录
+    - domain: 163.com
+      title: 2021年高考全国甲卷文综地理部分参考答案
+      url: https://www.163.com/dy/article/JDPBA4H60516DHVE.html
+      format: 网页文字版
+      used_for: 参考答案、题号、分值
+    - domain: eol.cn
+      title: 2021年高考真题（全国甲卷适用地区）
+      url: https://gaokao.eol.cn/e_html/gk/gkst/2021st.shtml
+      format: 网页文字版
+      used_for: 适用省份核验
+  question_text: |
+    逐题一致：原卷扫描件与 cooco、微信公众号、网易转载的选择题 1～11 题干、选项完全相同，
+    综合题 36、37、43、44 的材料与各小问一致；新浪博客除 37(2) 增字外亦一致。
+    题号以原卷扫描件为准（36 题 22 分、37 题 24 分、43/44 各 10 分），网络版重排的 12～15 未采用。
+  answer_key: 1 B、2 D、3 B、4 B、5 C、6 D、7 A、8 D、9 C、10 A、11 C
+  discrepancies: |
+    题号重排：网络解析版把地理综合题标为 12～15，原卷为 36、37、43、44，本库一律还原。
+    第 37(2) 问异文：新浪博客作「分析分布在山坡表面的沙和粉沙的物质来源及其空间迁移过程」，
+    原卷扫描件、163.com、cooco、微信公众号均作「分析分布在山坡表面的沙和粉沙的空间迁移过程」，
+    本库以原卷扫描件为准，未采用博客增字版本。
+    第 43 题材料：个别网络版漏「将」字或误作「军馆」，本库以原卷扫描件「将军馆」为准。
+    第 37(2) 参考答案：163.com 转载 OCR 误作「技沙能力」，原卷扫描件为「挟沙能力」，本库据原卷订正。
+    答案串在扫描件参考答案页、163.com、cooco、微信公众号之间完全一致，无实质冲突。
+  rubric_note: |
+    已检索原卷扫描件、cooco、网易转载、微信公众号、新浪博客等来源，未找到 2021 全国甲卷地理的
+    官方评分细则原文（含得分点与每点分值）。现有材料均只是参考答案或解析，
+    故 36、37 各小问及 43、44 题一律标记 rubric_status: not_found，不以解析冒充评分细则。
+
+sections:
+  - name: 选择题
+    note: 本题共 11 小题，每小题 4 分，共 44 分。在每小题给出的四个选项中，只有一项是符合题目要求的。
+    materials:
+      M1: |
+        医用注射剂瓶和用于加工它的玻璃管的生产过程对水、空气等环境条件要求严苛。世界最大的高端玻璃管生产企业德国某公司，通过对浙江丽水、四川成都、江苏无锡等地比较，最终选定在具有相关产业和生态环境优良的丽水某山间小镇建生产厂；2017年，从德国进口高端玻璃管制成医用注射剂瓶的生产厂投产；2020年，高端玻璃管生产厂投产。据此完成1～3题。
+      M2: |
+        2011年日本福岛核泄漏事件之后，德国宣布逐步放弃核电而重点发展光伏发电。图1示意2014年某日德国电力总需求和电力净需求的变化（电力净需求量=电力总需求量－光伏发电量）。据此完成4～6题。
+      M3: |
+        增加屋顶的太阳辐射反射率可以减小建筑物增温幅度，降低城市气温，从而在一定程度上缓解城市热岛效应。据此完成7～8题。
+      M4: |
+        珊瑚礁是由造礁珊瑚和其他生物骨骼共同形成的生物质石灰岩，主要分布在热带浅水海域。造礁珊瑚一般生活在距海面25米以内海域。图2示意珊瑚礁发育的一种模式的不同阶段。据此完成9～11题。
+    questions:
+      - id: "1"
+        type: 单项选择题
+        score: 4
+        material_ref: M1
+        stem: 该公司选择在中国建生产厂，主要是因为中国（ ）
+        options:
+          - "A. 原材料充足"
+          - "B. 市场广阔"
+          - "C. 技术先进"
+          - "D. 劳动力价格低"
+        answer: B
+        analysis: |
+          原材料不是主要因素；德国某公司技术更先进；劳动力价格低也不是主要因素。中国人口多、市场需求量大，是建厂主因。故选 B。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "2"
+        type: 单项选择题
+        score: 4
+        material_ref: M1
+        stem: 该公司最终选定在丽水建生产厂，看中的主要人文地理条件是（ ）
+        options:
+          - "A. 基础设施"
+          - "B. 商业氛围"
+          - "C. 科研实力"
+          - "D. 配套产业"
+        answer: D
+        analysis: |
+          材料指出丽水「具有相关产业和生态环境优良」，相关配套产业是主要人文地理条件；丽水地处山间小镇，基础设施、商业氛围、科研实力均不占优。故选 D。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "3"
+        type: 单项选择题
+        score: 4
+        material_ref: M1
+        stem: 丽水山间小镇的生态环境也是吸引该公司投资的重要条件。这说明与大城市相比，该公司在山间小镇建生产厂，可以（ ）
+        options:
+          - "A. 提高产品质量"
+          - "B. 降低车间环境净化成本"
+          - "C. 增加产品产量"
+          - "D. 降低废弃物处理成本"
+        answer: B
+        analysis: |
+          生产过程对水、空气等环境条件要求严苛，需保持车间洁净、净化成本高；山间小镇生态环境优良可降低车间环境净化成本。产品质量取决于技术，产量取决于规模，废弃物处理成本取决于技术。故选 B。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "4"
+        type: 单项选择题
+        score: 4
+        material_ref: M2
+        stem: 图1所示这一天所在的月份是（ ）
+        options:
+          - "A. 3月"
+          - "B. 6月"
+          - "C. 9月"
+          - "D. 12月"
+        answer: B
+        analysis: |
+          电力净需求量=电力总需求量－光伏发电量；两曲线重合时段即光伏发电量为 0 的黑夜。图中重合时段约为格林尼治时间 19 时至次日 3 时多，远不足 12 小时，说明昼长夜短，北半球为夏季。故选 B。
+        figures:
+          - id: "图1"
+            image: papers/2021/全国甲卷/pages/page-02.png
+            note: 2014年某日德国电力总需求与电力净需求变化曲线，见该页
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "5"
+        type: 单项选择题
+        score: 4
+        material_ref: M2
+        stem: 随着光伏发电量的增加，电力净需求量（ ）
+        options:
+          - "A. 全天性减少"
+          - "B. 时段性增加"
+          - "C. 时段性减少"
+          - "D. 不发生变化"
+        answer: C
+        analysis: |
+          对比「光伏发电量增加200%时电力净需求量预测曲线」与原曲线，净需求量只在约 3 时多至 18 时减少，其余时段不变，属时段性减少。故选 C。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "6"
+        type: 单项选择题
+        score: 4
+        material_ref: M2
+        stem: 降低夜间的电力净需求量，关键是发展（ ）
+        options:
+          - "A. 火力发电技术"
+          - "B. 光伏发电技术"
+          - "C. 特高压输电技术"
+          - "D. 电能储存技术"
+        answer: D
+        analysis: |
+          夜间无光伏发电，要降低夜间净需求量需把白天光伏电量储存到夜间使用，关键是提高电能储存技术。故选 D。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "7"
+        type: 单项选择题
+        score: 4
+        material_ref: M3
+        stem: 下列功能区中，安装高反射率屋顶对城市热环境影响最大的是（ ）
+        options:
+          - "A. 高密度居住区"
+          - "B. 文教区"
+          - "C. 低密度居住区"
+          - "D. 工业区"
+        answer: A
+        analysis: |
+          屋顶面积越大、反射率越高，降温效果越明显。高密度居住区住房多、屋顶面积大，对缓解热岛效应作用最大。故选 A。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "8"
+        type: 单项选择题
+        score: 4
+        material_ref: M3
+        stem: 安装高反射率屋顶对降低城市气温最明显的是夏季（ ）
+        options:
+          - "A. 冷锋过境日"
+          - "B. 低压控制期"
+          - "C. 暖锋过境日"
+          - "D. 高压控制期"
+        answer: D
+        analysis: |
+          降温效果在气温最高、反射率最强时最明显。高压控制期天气晴朗、气温高、太阳辐射强；冷锋、暖锋、低压过境多阴雨，气温较低。故选 D。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "9"
+        type: 单项选择题
+        score: 4
+        material_ref: M4
+        stem: 判断图示珊瑚礁的发育阶段依次是（ ）
+        options:
+          - "A. ②①④③"
+          - "B. ③①④②"
+          - "C. ②④①③"
+          - "D. ③④①②"
+        answer: C
+        analysis: |
+          珊瑚礁演化：海底火山喷发出露海面形成火山岛（②）→在浅海岸边沉积形成岸礁（④）→海平面下降形成堡礁（①）→珊瑚礁继续增厚（③）。故选 C。
+        figures:
+          - id: "图2"
+            image: papers/2021/全国甲卷/pages/page-03.png
+            note: 珊瑚礁发育的一种模式的不同阶段，见该页
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "10"
+        type: 单项选择题
+        score: 4
+        material_ref: M4
+        stem: 图2所示④阶段珊瑚礁的形成过程中，海平面可能（ ）
+        options:
+          - "A. 先升后降"
+          - "B. 先降后升"
+          - "C. 持续上升"
+          - "D. 持续下降"
+        answer: A
+        analysis: |
+          造礁珊瑚生长于距海面 25 米以内。④阶段先因海平面上升（岛屿相对下降）使珊瑚在浅海沉积，后因海平面下降使珊瑚礁出露海面，故为先升后降。故选 A。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "11"
+        type: 单项选择题
+        score: 4
+        material_ref: M4
+        stem: 西太平洋35°N附近海域也分布有珊瑚礁，主要原因是这里（ ）
+        options:
+          - "A. 岛屿众多"
+          - "B. 受副热带高压控制"
+          - "C. 受暖流影响"
+          - "D. 受东亚季风影响"
+        answer: C
+        analysis: |
+          珊瑚主要分布在热带海域；西太平洋 35°N 属中纬度，沿岸暖流提高了海水温度，满足珊瑚生长条件。故选 C。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+  - name: 非选择题（必考题）
+    note: 第 36～37 题为必考题，每个试题考生都必须作答，共 46 分。
+    questions:
+      - id: "36"
+        type: 综合题
+        score: 22
+        material: |
+          图3中阴影示意的M地区曾经是湿地(沼泽)，年降水量是年蒸发量的1.2～1.5倍，远低于英国西部和北部。在罗马时代，人们对M地区湿地进行了排水尝试，湿地仅得到零星开垦。17世纪，该地引入荷兰风车与水利工程技术，湿地得到成片开垦。经过几百年的开发，M地区已经成为英国重要的农产品生产基地，但也存在诸多问题。
+        stem: 阅读图文材料，完成下列要求。
+        figures:
+          - id: "图3"
+            image: papers/2021/全国甲卷/pages/page-09.png
+            note: M地区（英国）位置示意图，见该页
+        sub_questions:
+          - id: "36(1)"
+            type: 简答题
+            score: 8
+            stem: 分析M地区排水后能够发展农业的自然条件。
+            answer: |
+              与英国大部分地区相比，该地区降水量较少，光照条件较好。地势低平，利于耕作。大部分为沼泽，土层深厚肥沃，适合多种农作物生长。
+            analysis: |
+              从气候（降水较少、光照较好）、地形（地势低平）、土壤（沼泽土层深厚肥沃）三方面作答。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索原卷、cooco、网易、微信公众号等来源，未见官方评分细则。
+            verified: true
+          - id: "36(2)"
+            type: 简答题
+            score: 8
+            stem: 分析罗马时代和17世纪对M地区湿地开垦结果存在差异的原因。
+            answer: |
+              M地区湿地面积广，地势低，抽（排）水工程量大，对动力要求高。罗马时代以人力、畜力为主，排水能力有限，湿地仅得到零星开垦。17世纪，采用风力排水，排水能力大幅度提高，加之水利工程技术进步，湿地得到成片开垦。
+            analysis: |
+              湿地地势低、排水工程量大且对动力要求高；罗马时代人力畜力排水能力有限，17世纪风力排水与水利工程技术进步使成片开垦成为可能。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索原卷、cooco、网易、微信公众号等来源，未见官方评分细则。
+            verified: true
+          - id: "36(3)"
+            type: 简答题
+            score: 6
+            stem: 推测M地区当前农业发展中存在的主要环境问题。
+            answer: |
+              由于长期种植，土地肥力渐趋下降，作物病虫害增多。经常的排水和耕作，使表土流失并淤塞排水沟。化肥、农药的使用，污染水、土环境。
+            analysis: |
+              长期种植导致肥力下降与病虫害增多；排水耕作导致表土流失并淤塞排水沟；化肥农药污染水土环境。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索原卷、cooco、网易、微信公众号等来源，未见官方评分细则。
+            verified: true
+
+      - id: "37"
+        type: 综合题
+        score: 24
+        material: |
+          图4所示的我国祁连山西段某山间盆地边缘，山坡、冲积扇和冲积平原的植被均为草原，其中冲积平原草原茂盛。山坡表面多覆盖有沙和粉沙物质。附近气象站(海拔3367米)监测的年平均气温为-2.6℃，年降水量约291毫米，集中在夏季，冬春季多风。
+        stem: 阅读图文材料，完成下列要求。
+        figures:
+          - id: "图4"
+            image: papers/2021/全国甲卷/pages/page-10.png
+            note: 祁连山西段山间盆地边缘地貌剖面，见该页
+        sub_questions:
+          - id: "37(1)"
+            type: 简答题
+            score: 8
+            stem: 说明冲积扇和山坡堆积物中砾石的差异及其原因。
+            answer: |
+              冲积扇：以沙砾为主，砾石分选较好，有一定的磨圆度；由流水搬运、沉积而成。山坡：以角砾为主，砾石分选较差（大小混杂），磨圆度较差（棱角分明）；主要由重力作用形成（海拔较高处可能有冰川作用）。
+            analysis: |
+              流水沉积具分选性且搬运中磨蚀砾石，故冲积扇砾石分选好、有磨圆度；山坡砾石主要由重力堆积，未经流水磨蚀，故大小混杂、棱角分明。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索原卷、cooco、网易、微信公众号等来源，未见官方评分细则。
+            verified: true
+          - id: "37(2)"
+            type: 简答题
+            score: 8
+            note: 题干据原卷扫描件；新浪博客多出「物质来源及其」六字，未采用，详见 verification.discrepancies。
+            stem: 分析分布在山坡表面的沙和粉沙的空间迁移过程。
+            answer: |
+              沙和粉沙物质主要来源于冲积扇。春季，风力强劲。冲积扇地表干燥，地表沙粒易启动。风沙流沿着山坡爬升，到达一定位置后挟沙能力减弱，沙和粉沙沉积在山坡上。
+            analysis: |
+              沙和粉沙粒径小，主要来自冲积扇；春季多大风、地表干燥使沙粒启动，风沙流沿山坡爬升，风速减弱后沉积于山坡。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索原卷、cooco、网易、微信公众号等来源，未见官方评分细则。
+            verified: true
+          - id: "37(3)"
+            type: 简答题
+            score: 8
+            stem: 说明冲积平原水分条件比山坡和冲积扇好的原因。
+            answer: |
+              地势较低，山坡和冲积扇流水在此汇集，（冲积扇前沿）地下水出露；地表物质颗粒较细，利于保水；深层土壤冰冻时间较长，利于蓄水。
+            analysis: |
+              冲积平原地势低，地表与地下径流汇集、地下水出露；地表颗粒细利于保水；冬季寒冷使深层土壤冰冻期长，水分不易蒸发。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索原卷、cooco、网易、微信公众号等来源，未见官方评分细则。
+            verified: true
+
+  - name: 非选择题（选考题）
+    note: 共 10 分。请考生从 43、44 两题中任选一题作答。如果多做，则按所做的第一题计分。
+    questions:
+      - id: "43"
+        type: 选考题（旅游地理）
+        score: 10
+        material: |
+          地处江西赣州市北部的兴国县，是我国著名的苏区模范县和将军县，拥有苏园、将军馆、革命烈士纪念馆等众多红色旅游资源。1996年9月，在兴国“绕了个弯”的京九铁路正式通车，兴国终于有了第一条直通北京、迈向大江南北的大通道，经济发展实现第一次提速。2019年底，又有一条“绕弯”兴国的铁路——昌赣高铁正式通车，“兴国弯”再次成为热点，兴国由此迈入高铁时代(图6)。2020年兴国县红色旅游接待人数超过300万人次，同比增长20%左右。
+        stem: 分析铁路开通对兴国县发挥红色旅游资源优势、促进经济发展的作用。（10 分）
+        figures:
+          - id: "图6"
+            image: papers/2021/全国甲卷/pages/page-13.png
+            note: 兴国县铁路与红色旅游资源分布示意图，见该页
+        answer: |
+          两条铁路的开通，改善了旅游投资与营商环境，吸引更多投资者来兴国县开发红色旅游资源。改善了旅游交通条件，便于游客进出，扩大红色旅游客源市场，吸引更多游客前来观光、休闲和度假。增加就业岗位，提高财政收入，促进旅游业及其相关产业的发展，从而有力促进经济发展。
+        analysis: |
+          从交通对红色旅游资源开发（投资环境、客源市场）和经济发展（就业、财政收入、相关产业）两方面作答。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_found
+        rubric_note: 已检索原卷、cooco、网易、微信公众号等来源，未见官方评分细则。
+        verified: true
+
+      - id: "44"
+        type: 选考题（环境保护）
+        score: 10
+        material: |
+          2008年，新疆吉木乃县对拉斯特河谷近900公顷草原进行封育保护，如今这里林草茂盛。2020年春季，当地政府为防止封育区林草自燃，选择在青草萌发之前的1个月，投放1600头牛去吃掉积累的枯草和落叶，进行生物防火(图7)。
+        stem: 说明采用放牛方式进行生物防火对拉斯特河谷封育区生态环境的有利影响。（10 分）
+        figures:
+          - id: "图7"
+            image: papers/2021/全国甲卷/pages/page-14.png
+            note: 吉木乃县拉斯特河谷放牛生物防火照片，见该页
+        answer: |
+          牛吃掉易燃的枯草和落叶，有效避免火灾对生态系统的破坏；有利于青草萌发和生长；牛粪直接归还自然，有利于提高土壤肥力。
+        analysis: |
+          放牛清除易燃物可避免火灾破坏生态；减少覆盖物利于青草萌发；牛粪还田提高土壤肥力。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_found
+        rubric_note: 已检索原卷、cooco、网易、微信公众号等来源，未见官方评分细则。
+        verified: true

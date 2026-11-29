@@ -1,0 +1,569 @@
+meta:
+  year: 2026
+  paper: 浙江卷（6月）
+  region: 浙江
+  subject: 地理
+  exam_type: 新高考
+  total_score: 100
+  source:
+    name: 2026年普通高校招生选考科目考试（浙江6月卷）地理（高考直通车转载）；人人文库教师版；四季读书网逐题解析
+    url: https://app.gaokaozhitongche.com/newsexam/pc/VMpeXRlw
+    accessed: 2026-11-29
+  completeness: full
+  notes: |
+    卷头原文：2026年普通高校招生选考科目考试（浙江6月卷）地理（zy.21cnjy.com 版作"2026年6月浙江省普通高校招生选考科目考试 地理"）；
+    本试卷满分100分，考试用时90分钟。选择题25小题×2分＝50分；非选择题3小题（26/27/28）共50分。
+    高考直通车页面标题误标为"新高考Ⅰ卷"，按正文卷头更正为浙江6月卷（浙江地理自主命题）。
+    题干以 app.gaokaozhitongche.com 转录文本为准，与 www.renrendoc.com（教师版）、zy.21cnjy.com 逐题核对；
+    选择题答案键经 app.gaokaozhitongche.com、www.renrendoc.com、sjds.net（逐题解析，逻辑自洽）三源一致确认，
+    zy.21cnjy.com 答案表第8—15、21题与之冲突，判为错版、未采用，详见 verification.discrepancies。
+    zy.21cnjy.com 所附非选择题参考答案逐点带分值，按二手评分细则 found 收录（rubric_source 已注明）。
+    两转录源在个别选项/数据上有OCR差异（如洛川塬降水量622/605毫米、第18—20题选项文字、第23题题干），
+    按可自洽版本（高考直通车＋四季读书网解析）采用并在 discrepancies 记录。图片未逐张归档。
+
+verification:
+  method: dual_domain
+  status: verified
+  checked_at: 2026-11-29
+  rule: 四个不同注册域名来源指向同一场考试（卷头确认为6月选考），逐题核对题号、题干、选项与分值；答案键三源一致方采用。
+  sources:
+    - domain: gaokaozhitongche.com
+      title: 2026浙江高考(新高考Ⅰ卷)地理试题及参考答案
+      url: https://app.gaokaozhitongche.com/newsexam/pc/VMpeXRlw
+      format: 网页转录文本（含题干、答案与解析）
+      used_for: 卷头、题号、题干、选项、分值、答案键
+    - domain: renrendoc.com
+      title: 2026浙江高考真题地理(6月)(教师版)
+      url: https://www.renrendoc.com/paper/541235809.html
+      format: PDF文字版转录（含答案与采分点）
+      used_for: 题干核对、答案键核对、采分点
+    - domain: sjds.net
+      title: 2026年高考地理真题之浙江6月卷 答案
+      url: https://sjds.net/780898.html
+      format: 网页逐题答案与解析
+      used_for: 答案键裁决、解析
+    - domain: 21cnjy.com
+      title: 2026年浙江6月地理选考卷高考卷（含答案）
+      url: https://zy.21cnjy.com/26065894
+      format: 网页转录文本（含题干、参考答案与采分点）
+      used_for: 题干核对、非选择题采分点
+  question_text: |
+    四源逐题核对：卷头、满分100分/90分钟、"选择题25小题每小题2分共50分"、"非选择题共3小题共50分"一致。
+    抽查第1—4题（草地转林地、石漠化风险）、第5—7题（洛川塬）、第13—15题（马来半岛）、
+    第21—22题（北极星天体观测）、第26—28题题干与小问，题号、题干、分值一致。
+    个别转录差异：洛川塬多年平均降水量622毫米（高考直通车）与605毫米（21cnjy）；第18题选项A"减轻下伏物质风蚀"（高考直通车/sjds解析）与
+    "减轻下伏物质风化"（21cnjy）；第23题题干"栽种柑橘最佳的坡段"（高考直通车/sjds）与"粗颗粒层最佳波段"（21cnjy OCR错）。
+    按可自洽版本采用前者，后者系OCR讹误，已记录不臆改卷面分值。
+  answer_key: 1 B、2 C、3 C、4 D、5 C、6 D、7 A、8 B、9 C、10 B、11 A、12 B、13 D、14 B、15 B、16 C、17 A、18 A、19 D、20 C、21 A、22 D、23 B、24 D、25 A
+  discrepancies: |
+    选择题答案键冲突：app.gaokaozhitongche.com 与 www.renrendoc.com 连写键均为 BCCDCDABCBABDBBCAADCADBDA，
+    sjds.net 逐题解析逐题印证该键（如第8题B、第9题C、第10题B、第11题A、第12题B、第13题D、第21题A）；
+    zy.21cnjy.com 表格键在第8—15、21题与之不同（第8题C、第9题B、第10题A、第11题B、第12题D、第13题B、第15题C、第21题B），
+    且与其自身题干选项不匹配，判为转录错版，未采用。故采用三源一致键，相关题目 verified: true。
+  rubric_note: |
+    检索范围：app.gaokaozhitongche.com、www.renrendoc.com、sjds.net、zy.21cnjy.com 及"评分细则/阅卷给分点"关键词。
+    结果：zy.21cnjy.com 页面所附参考答案对26—28题各小问逐点给出分值（如"（2分）""任答两点得4分"），
+    属二手评分细则，按 found 收录并在 rubric_source 标注；非浙江省教育考试院原件。
+
+sections:
+  - name: 选择题
+    note: 本大题共25小题，每小题2分，共50分。每小题列出的四个备选项中只有一个是符合题目要求的，不选、多选、错选均不得分。
+    materials:
+      M1: |
+        下图为某实验结果模式图，示意华北某流域草地转林地后主要水文指标变化（单位：毫米）。蒸散量是指地表和水体的蒸发量以及植物蒸腾量的总和。完成第1、2题。
+      M2: |
+        科研人员在我国西南喀斯特地区开展石漠化风险调研。图1为利用地理信息技术获取的该区域三个地理要素（土地利用强度、植被覆盖度、坡度）等级分布图（数值越大表示程度越高），图2为图层叠加得到的石漠化风险评估结果。完成第3、4题。
+      M3: |
+        某中学组织学生对黄土高原南部的洛川塬—沟壑区进行地理考察，该区域多年平均降水量622毫米，降水集中在6—9月。下图为考察区地形图。完成第5—7题。
+      M4: |
+        湖南水稻种植历史悠久，是我国水稻主产省。黑龙江面积是湖南的2.2倍，人口是湖南的1/2左右，近年来水稻生产快速发展，也成为我国水稻主产省。下表为2004—2022年湖南和黑龙江的水稻播种面积、水稻产量、粮食调出率数据。完成第8—10题。
+      M5: |
+        下图为2010—2020年江苏省各地市的县（市、区）常住人口变化幅度分布图。完成第11、12题。
+      M6: |
+        下图为马来半岛及周边地区简图，图中航线为唐宋时期我国"海上丝绸之路"的一部分。目前该半岛热带雨林广布，但在乙地发现大量第四纪热带食草动物化石。完成第13—15题。
+      M7: |
+        20世纪90年代，某城市在建成区边缘建设开发区，发展劳动密集型和资源密集型工业。随着经济发展，城市拓展将开发区包围。近年来该开发区开始更新改造，功能向居住和商业服务业转变。下图为该城市三个阶段发展示意图。完成第16、17题。
+      M8: |
+        一些荒漠区地表由粗砾和中砾组成的粗颗粒层，对维持荒漠区生态结构稳定有重要作用。其形成机制模型为：基岩风化形成粗砾、中砾；粗砾、中砾截留大气中的细颗粒；细颗粒发生沉降，向下渗滤并穿过砾石空隙。完成第18—20题。
+      M9: |
+        北极星周围的天体环绕北极星旋转是地球自转、公转运动的直接反映。我国某中学小丁同学选择北极星周边P、Q两个明亮天体进行跟踪观测。图为这两个天体绕北极星运动轨迹图，示意P、Q在K日20时的位置。完成第21、22题。
+      M10: |
+        下图为我国中亚热带某山地南、北坡年内出现日最低气温≤0℃天数随海拔变化关系图。完成第23—25题。
+    questions:
+      - id: "1"
+        type: 单项选择题
+        score: 2
+        material_ref: M1
+        stem: 实验中草地转为林地后，流域实际蒸散量增加，主要因为（ ）
+        options: ["A. 区域降水增加", "B. 植被蒸腾增加", "C. 地表径流减少", "D. 土壤水分增加"]
+        answer: B
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "2"
+        type: 单项选择题
+        score: 2
+        material_ref: M1
+        stem: 据图中实验结果，在水资源受到限制地区，实现生态可持续发展的措施应是（ ）
+        options: ["A. 扩大乔木面积", "B. 提高灌木比例", "C. 适度恢复草地", "D. 增加林木密度"]
+        answer: C
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "3"
+        type: 单项选择题
+        score: 2
+        material_ref: M2
+        stem: 图2中石漠化风险最高的是（ ）
+        options: ["A. 甲", "B. 乙", "C. 丙", "D. 丁"]
+        answer: C
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "4"
+        type: 单项选择题
+        score: 2
+        material_ref: M2
+        stem: 我国西南喀斯特地区不适宜建设大型水库，是因为（ ）
+        options: ["A. 落差小", "B. 多火山", "C. 降水量少", "D. 岩溶渗漏"]
+        answer: D
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "5"
+        type: 单项选择题
+        score: 2
+        material_ref: M3
+        stem: 该考察区（ ）
+        options: ["A. 甲河总体自东南向西北流", "B. 土地沙化严重", "C. 地带性植被为落叶阔叶林", "D. 易受涝灾影响"]
+        answer: C
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "6"
+        type: 单项选择题
+        score: 2
+        material_ref: M3
+        stem: 乙地冬季土壤水分含量总体大于春季，主要是因为冬季（ ）①气温较低，蒸发弱 ②降水量大，下渗多 ③土质疏松，易储水 ④果树休眠，耗水少
+        options: ["A. ①②", "B. ②③", "C. ③④", "D. ①④"]
+        answer: D
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "7"
+        type: 单项选择题
+        score: 2
+        material_ref: M3
+        stem: 该区域坡地上不栽种苹果，主要因（ ）
+        options: ["A. 地形坡度较大", "B. 日照时间不足", "C. 灌溉水源缺乏", "D. 昼夜温差较小"]
+        answer: A
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "8"
+        type: 单项选择题
+        score: 2
+        material_ref: M4
+        stem: 与湖南相比，2004—2022年黑龙江水稻产量增长更快，主要因黑龙江（ ）
+        options: ["A. 自然条件更适宜水稻生长", "B. 水稻播种面积大幅增长", "C. 交通运输条件大幅度改善", "D. 逆城市化过程非常显著"]
+        answer: B
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "9"
+        type: 单项选择题
+        score: 2
+        material_ref: M4
+        stem: 黑龙江粮食调出率高于湖南，究其原因在于（ ）①湖南粮食外运不便利 ②两省的人口数量不同 ③黑龙江距消费市场近 ④两省的饮食习惯差异
+        options: ["A. ①②", "B. ①③", "C. ②④", "D. ③④"]
+        answer: C
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "10"
+        type: 单项选择题
+        score: 2
+        material_ref: M4
+        stem: 从粮食安全角度考虑（ ）①湖南需要重视粮食供给 ②黑龙江可提高耕地复种指数 ③黑龙江需重视粮食调运 ④湖南大力开发后备耕地资源
+        options: ["A. ①②", "B. ①③", "C. ②④", "D. ③④"]
+        answer: B
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "11"
+        type: 单项选择题
+        score: 2
+        material_ref: M5
+        stem: 2010—2020年江苏省（ ）
+        options: ["A. 人口集聚特征加强", "B. 沿海人口增长明显", "C. 人口分布趋于平衡", "D. 北部人口减少最多"]
+        answer: A
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "12"
+        type: 单项选择题
+        score: 2
+        material_ref: M5
+        stem: 南京、苏州中心城区存在常住人口减少现象，最可能的原因是当地（ ）
+        options: ["A. 交通通达度低", "B. 产业结构转型", "C. 人口返乡创业多", "D. 生活配套不完善"]
+        answer: B
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "13"
+        type: 单项选择题
+        score: 2
+        material_ref: M6
+        stem: 唐宋时期，我国商船利用季风规律出航西亚，途经甲段航线时的最佳时间为（ ）
+        options: ["A. 春季", "B. 夏季", "C. 秋季", "D. 冬季"]
+        answer: D
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "14"
+        type: 单项选择题
+        score: 2
+        material_ref: M6
+        stem: 影响该半岛东部5月至9月降水量较少的主要大气环流为（ ）
+        options: ["A. 赤道低气压带", "B. 西南季风", "C. 副热带高气压带", "D. 东北信风"]
+        answer: B
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "15"
+        type: 单项选择题
+        score: 2
+        material_ref: M6
+        stem: 乙地附近发现第四纪热带食草动物化石，可推断当时该地最可能的气候特征是（ ）
+        options: ["A. 夏季炎热干燥，冬季温和多雨", "B. 全年高温，干湿季分明", "C. 夏季高温多雨，冬季寒冷干燥", "D. 终年温和，降水较均匀"]
+        answer: B
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "16"
+        type: 单项选择题
+        score: 2
+        material_ref: M7
+        stem: 图中Ⅰ→Ⅱ阶段，该开发区（ ）
+        options: ["A. 污染威胁下降", "B. 阻碍城市拓展", "C. 土地价格上升", "D. 距离乡村更近"]
+        answer: C
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "17"
+        type: 单项选择题
+        score: 2
+        material_ref: M7
+        stem: 图中Ⅱ→Ⅲ阶段，开发区更新改造会带来（ ）①城市功能区协调性提高 ②开发区土地利用效率提升 ③城市的建成区面积扩大 ④开发区工业生产功能增强
+        options: ["A. ①②", "B. ②③", "C. ③④", "D. ①④"]
+        answer: A
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "18"
+        type: 单项选择题
+        score: 2
+        material_ref: M8
+        stem: 荒漠区粗颗粒层的主要作用是（ ）
+        options: ["A. 减轻下伏物质风蚀", "B. 增强当地水分蒸发", "C. 阻碍生态自然修复", "D. 增加当地降水频率"]
+        answer: A
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "19"
+        type: 单项选择题
+        score: 2
+        material_ref: M8
+        stem: 除风力外，对图中细颗粒穿过砾石空隙起主要作用的因素是（ ）
+        options: ["A. 生物", "B. 海拔", "C. 气温", "D. 降水"]
+        answer: D
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "20"
+        type: 单项选择题
+        score: 2
+        material_ref: M8
+        stem: 图中粗颗粒层形成模型中（ ）
+        options: ["A. 砾石来源差异明显", "B. 下伏细颗粒分选差", "C. 砾石形成时间相近", "D. 基岩风化速率不变"]
+        answer: C
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "21"
+        type: 单项选择题
+        score: 2
+        material_ref: M9
+        stem: 小丁发现K日20时，从北极星到Q天体的连线方向指向地面的（ ）
+        options: ["A. 偏东方", "B. 偏南方", "C. 偏西方", "D. 偏北方"]
+        answer: A
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "22"
+        type: 单项选择题
+        score: 2
+        material_ref: M9
+        stem: K日20时小丁对P天体连续观测了两小时，而对Q天体每天20时观测一次，自K日起连续观测了两个月。正确的观测记录是（ ）
+        options: ["A. ①", "B. ②", "C. ③", "D. ④"]
+        answer: D
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "23"
+        type: 单项选择题
+        score: 2
+        material_ref: M10
+        stem: 该山地栽种柑橘最佳的坡段是（ ）
+        options: ["A. ①", "B. ②", "C. ③", "D. ④"]
+        answer: B
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "24"
+        type: 单项选择题
+        score: 2
+        material_ref: M10
+        stem: 当山脚日最低气温出现≤0℃的时候，山脚处近地面大气物理状态出现概率最大的是（ ）
+        options: ["A. ①", "B. ②", "C. ③", "D. ④"]
+        answer: D
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "25"
+        type: 单项选择题
+        score: 2
+        material_ref: M10
+        stem: 若山坡P、Q两地气温比山脚低，这种现象在下列四个时间中最有可能发生的是（ ）
+        options: ["A. 盛夏晴朗的中午后", "B. 山脚有浓雾的夜晚", "C. 晴天无风的日出前", "D. 冷锋过后的日落后"]
+        answer: A
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+  - name: 非选择题
+    note: 本大题共3小题，共50分。26题15分、27题15分、28题20分。
+    materials:
+      M26: |
+        材料：澳大利亚为经济发达国家，2024年总人口2720万人，新增人口主要来自移民。该国农矿业和服务业发达，
+        制造业占GDP的比重从2000年的11.4%下降到2024年的5.4%。2017年国内汽车整车生产停止，
+        有观点认为该国汽车工业发展受限于国内人口规模，不过有学者认为这种观点是片面的。
+        图1为澳大利亚略图，图2为2000—2024年澳大利亚城镇化水平和农村人口数量统计图。
+      M27: |
+        材料一：钱塘江径流丰富，水清沙少，在杭州湾注入东海。杭州湾毗邻长江口，水体含沙量高，涨潮与落潮潮流流速快、潮差大，
+        形成著名的"钱塘潮"。图1为杭州湾区域略图，图中①②之间有沙坎，沙坎表面潮流侵蚀、堆积形成冲刷槽和沙脊，
+        两者相间分布，空间上变化频繁、幅度大。图2为①②间沙坎纵剖面图。
+        材料二：图1中浙东运河西起钱塘江，东到甬江入海口，横贯萧山—绍兴—宁波平原，贯通钱塘江、甬江等众多河流，
+        由人工运河和天然河道构成。
+      M28: |
+        材料：肯尼亚人口超5000万，年轻劳动力比例高，薪资低。该国棉花种植有潜力但不稳定，农民更倾向于种植粮食作物
+        （如玉米、高粱）或其他经济作物（如茶叶、咖啡、花卉）。为了打造纺织服装业全产业链，肯尼亚试图通过"地热+纺织"模式
+        应对纺织业产业链（如纺纱、印染和烘干等）中的高耗能问题。肯尼亚凭借其独特的"政策+能源+市场"组合优势，
+        成为纺织服装企业布局非洲、辐射全球的理想之地。下图为肯尼亚略图。
+    questions:
+      - id: "26"
+        type: 综合题
+        score: 15
+        material_ref: M26
+        stem: 阅读材料，完成下列问题。
+        sub_questions:
+          - id: "26(1)"
+            type: 简答题
+            score: 2
+            stem: 制约甲地发展钢铁工业的自然资源有____和____等。
+            answer: 水资源、煤炭（能源）
+            rubric: |
+              水资源（1分）；煤炭（能源）（1分）
+            rubric_source: 二手：zy.21cnjy.com（二一教育）所附参考答案（含采分点分值）
+            rubric_status: found
+            rubric_note: 二手评分细则，逐点带分值，照录原文。
+            verified: false
+          - id: "26(2)"
+            type: 简答题
+            score: 7
+            stem: 分析该国城镇化水平上升的原因。
+            answer: |
+              城市教育、医疗、交通等公共服务发达，吸引人口向城镇集中；新增人口以移民为主，移民多选择在就业机会多、配套完善的城市定居，
+              推动城镇人口增长；产业结构调整，制造业占比下降，服务业快速发展，且服务业多集中在城市，吸引大量劳动力向城镇转移；
+              农业机械化水平提升，所需劳动力减少，农村剩余劳动力向城镇迁移。
+            rubric: |
+              城市教育、医疗、交通等公共服务发达，吸引人口向城镇集中。（2分）
+              新增人口以移民为主，移民多选择在就业机会多、配套完善的城市定居，推动城镇人口增长。（2分）
+              产业结构调整，制造业占比下降，服务业快速发展，且服务业多集中分布在城市，吸引大量劳动力向城镇转移。（2分）
+              农业机械化水平提升，所需劳动力减少，农村剩余劳动力向城镇迁移。（1分）
+            rubric_source: 二手：zy.21cnjy.com（二一教育）所附参考答案（含采分点分值）
+            rubric_status: found
+            rubric_note: 二手评分细则，逐点带分值，照录原文。
+            verified: false
+          - id: "26(3)"
+            type: 简答题
+            score: 6
+            stem: 说明"该国汽车工业发展受限于国内人口规模"这一观点的依据，并从市场需求的角度简述这种观点的片面之处。
+            answer: |
+              依据：澳大利亚国内人口规模小，汽车消费市场有限，国内汽车需求量小，规模效应不足，生产成本高。
+              片面之处：澳大利亚可聚焦高附加值的汽车零部件生产，可面向全球市场，并非仅依赖国内市场；
+              除了民用乘用车，澳大利亚的矿业、农业、工程建设等领域对商用车、特种车辆的多元化需求稳定。
+            rubric: |
+              观点依据：澳大利亚国内人口规模小，汽车消费市场有限，国内汽车需求量小，规模效应不足，生产成本高。（2分）
+              观点的片面之处：澳大利亚可聚焦高附加值的汽车零部件生产，可面向全球市场，并非仅依赖国内市场。（2分）
+              除了民用乘用车，澳大利亚的矿业、农业、工程建设等领域对商用车、特种车辆的多元化需求稳定。（2分）
+            rubric_source: 二手：zy.21cnjy.com（二一教育）所附参考答案（含采分点分值）
+            rubric_status: found
+            rubric_note: 二手评分细则，逐点带分值，照录原文。
+            verified: false
+      - id: "27"
+        type: 综合题
+        score: 15
+        material_ref: M27
+        stem: 阅读材料，完成下列问题。
+        sub_questions:
+          - id: "27(1)"
+            type: 简答题
+            score: 6
+            stem: 海塘是抵御海洋危害、开发海洋资源的堤岸工程。图1中甲、乙两地都建设海塘但目的不同，分别指出两地建设海塘的目的，并分析原因。
+            answer: |
+              目的：甲地，抵御海洋危害（保护海岸）；乙地，开发海洋资源（围滩造地）。
+              原因：甲地地处海湾凹岸，喇叭口形海湾抬升涌潮，潮水强力掏蚀岸堤，造成岸坡坍塌，淹没村镇农田，冲毁生产生活设施，
+              造成土地盐碱化等，需修建海塘抵御海潮侵袭；乙地泥沙持续淤积形成广阔滩涂，浙江省人多地少，筑塘围滩可拓展耕地和其他产业用地，
+              临海易受台风、风暴潮侵袭，修筑海塘可阻隔海水，保障滩涂开发与农田安全。
+            rubric: |
+              目的：甲地，抵御海洋危害（保护海岸）；乙地，开发海洋资源（围滩造地）。（2分）
+              原因：甲地地处海湾凹岸，喇叭口形海湾抬升涌潮，潮水强力掏蚀岸堤，造成岸坡坍塌，淹没村镇农田，冲毁生产生活设施，
+              造成土地盐碱化等，需修建海塘抵御海潮侵袭。（2分）
+              乙地泥沙持续淤积形成广阔滩涂，浙江省人多地少，筑塘围滩可拓展耕地和其他产业用地，临海易受台风、风暴潮侵袭，
+              修筑海塘可阻隔海水，保障滩涂开发与农田安全。（2分）
+            rubric_source: 二手：zy.21cnjy.com（二一教育）所附参考答案（含采分点分值）
+            rubric_status: found
+            rubric_note: 二手评分细则，逐点带分值，照录原文。
+            verified: false
+          - id: "27(2)"
+            type: 简答题
+            score: 6
+            stem: 图1中①②间沙坎的泥沙主要来自____江。简述①②间沙坎对钱塘江出入东海发展航运的不利条件。
+            answer: |
+              长江。不利条件：影响航道水深，航运载重量不足；航道稳定性差，船舶易搁浅；通航受潮水涨落影响，通航时间受限，降低通航效率；
+              增加疏浚航道成本；影响通航安全。
+            rubric: |
+              长（2分）
+              影响航道水深，航运载重量不足；航道稳定性差，船舶易搁浅；通航受潮水张落影响，通航时间受限，降低通航效率；
+              增加疏浚航道成本；影响通航安全。（任答两点得4分）
+            rubric_source: 二手：zy.21cnjy.com（二一教育）所附参考答案（含采分点分值）
+            rubric_status: found
+            rubric_note: 二手评分细则，逐点带分值，照录原文（"张落"为原文讹字，应为"涨落"）。
+            verified: false
+          - id: "27(3)"
+            type: 简答题
+            score: 3
+            stem: 从水运的角度，说明历史上浙东运河对杭州的作用。
+            answer: |
+              连通钱塘江与浙东沿海水系，完善水运网络，奠定杭州南北航运枢纽地位；依托通航能力，输送沿海物产、内地物资，扩大杭州经济腹地；
+              依靠稳定的漕运、商贸航运物资流通，持续支撑杭州城市长期经济繁荣；凭借贯通浙东的水运通道，串联沿线城镇的优势，
+              稳固杭州在浙东沿海区域核心城市地位。
+            rubric: |
+              连通钱塘江与浙东沿海水系，完善水运网络，奠定杭州南北航运枢纽地位；依托通航能力，输送沿海物产、内地物资，扩大杭州经济腹地；
+              依靠稳定的漕运、商贸航运物资流通，持续支撑杭州城市长期经济繁荣；凭借贯通浙东的水运通道，串联沿线城镇的优势，
+              稳固杭州在浙东沿海区域核心城市地位。（3分）
+            rubric_source: 二手：zy.21cnjy.com（二一教育）所附参考答案（含采分点分值）
+            rubric_status: found
+            rubric_note: 二手评分细则，给出本小问分值3分，照录原文。
+            verified: false
+      - id: "28"
+        type: 综合题
+        score: 20
+        material_ref: M28
+        stem: 阅读材料，完成下列问题。
+        sub_questions:
+          - id: "28(1)"
+            type: 简答题
+            score: 4
+            stem: 从气候和土地利用角度，简析肯尼亚棉花种植少的原因。
+            answer: |
+              气候角度：肯尼亚以热带草原气候为主，降水季节变化大，旱涝灾害频发，水热条件不稳定，影响棉花产量。
+              土地利用角度：相较于粮食作物（如玉米、高粱）或茶叶、咖啡、花卉等经济作物，棉花种植的经济收益较低，且生产投入、技术要求相对较高，
+              农民种植意愿低，种植规模受限。
+            rubric: |
+              气候角度：肯尼亚以热带草原气候为主，降水季节变化大，旱涝灾害频发，水热条件不稳定，影响棉花产量。（2分）
+              土地利用角度，相较于粮食作物（如玉米、高粱）或茶叶、咖啡、花卉等经济作物，棉花种植的经济收益较低，且生产投入、技术要求相对较高；
+              农民种植意愿低，种植规模受限。（2分）
+            rubric_source: 二手：zy.21cnjy.com（二一教育）所附参考答案（含采分点分值）
+            rubric_status: found
+            rubric_note: 二手评分细则，逐点带分值，照录原文。
+            verified: false
+          - id: "28(2)"
+            type: 简答题
+            score: 6
+            stem: 分析肯尼亚地热资源丰富且易开发的地质条件。
+            answer: |
+              地处东非大裂谷（板块边界）附近，裂隙发育，地下岩浆活动频繁，地下热能极易沿断裂带上涌，地热资源丰富；
+              断裂带岩石破碎，大气降水和地表水沿裂隙渗入地下，受热形成大量温泉、热蒸汽，地热资源丰富；
+              断裂带岩层断裂，温泉直接出露地表，钻井与抽水工程施工难度低，易开发。
+            rubric: |
+              地处东非大裂谷（板块边界）附近，裂隙发育，地下岩浆活动频繁，地下热能极易沿断裂带上涌，地热资源丰富。（2分）
+              断裂带岩石破碎，大气降水和地表水沿裂隙渗入地下，受热形成大量温泉、热蒸汽，地热资源丰富。（2分）
+              断裂带岩层断裂，温泉直接出露地表，钻井与抽水工程施工难度低，易开发。（2分）
+            rubric_source: 二手：zy.21cnjy.com（二一教育）所附参考答案（含采分点分值）
+            rubric_status: found
+            rubric_note: 二手评分细则，逐点带分值，照录原文。
+            verified: false
+          - id: "28(3)"
+            type: 简答题
+            score: 4
+            stem: 说明肯尼亚依托地热资源，采取"电力+蒸汽"模式为纺织企业提供能源的优点。
+            answer: |
+              地热发电可为工业生产提供大量廉价的能源，降低综合能耗成本；利用地热蒸汽，可满足烘干、定型等工艺，满足对高温蒸汽的需求，
+              大幅降低高能耗环节的能源成本；地热资源为可再生能源，受季节、天气影响小，能源供应稳定；
+              地热能属于清洁能源，污染排放少，利于企业实现环保生产，也能提升产品的绿色竞争力。
+            rubric: |
+              地热发电可为工业生产提供大量廉价的能源，降低综合能耗成本。（1分）
+              利用地热蒸汽，可满足烘干、定型等工艺，满足对高温蒸汽的需求，大幅降低高能耗环节的能源成本。（1分）
+              地热资源为可再生能源，受季节、天气影响小，能源供应稳定。（1分）
+              地热能属于清洁能源，污染排放少，利于企业实现环保生产，也能提升产品的绿色竞争力。（1分）
+            rubric_source: 二手：zy.21cnjy.com（二一教育）所附参考答案（含采分点分值）
+            rubric_status: found
+            rubric_note: 二手评分细则，逐点带分值，照录原文。
+            verified: false
+          - id: "28(4)"
+            type: 简答题
+            score: 6
+            stem: 从地理位置、交通条件和劳动力三个方面，说明肯尼亚是纺织服装企业布局非洲、辐射全球理想之地的原因。
+            answer: |
+              地理位置：肯尼亚地处非洲东部，西部内陆与多个国家接壤，可依托本土工厂覆盖非洲各国服装消费市场；
+              东南部濒临印度洋，靠近亚洲通往欧美的国际远洋主航道，方便成衣销往全球，区位辐射能力强。
+              交通条件：蒙巴萨拥有优良海港，海运便利，便于纺织原料进口、成衣出口；国内铁路连通内陆腹地，海陆联运便利，货物集散效率高。
+              劳动力：人口基数大，人口结构年轻，适龄劳动力充足；薪资水平低，纺织服装业属于劳动密集型产业，可显著降低企业用工成本。
+            rubric: |
+              地理位置：肯尼亚地处非洲东部，西部内陆与多个国家接壤，可依托本土工厂覆盖非洲各国服装消费市场；
+              东南部濒临印度洋，靠近亚洲通往欧美的国际远洋主航道，方便成衣销往全球，区位辐射能力强。（2分）
+              交通条件：蒙巴萨拥有优良海港，海运便利，便于纺织原料进口、成衣出口；国内铁路连通内陆腹地，海陆联运便利，
+              货物集散效率高，便于产业链原料与成品运输。（2分）
+              劳动力：人口基数大，人口结构年轻，适龄劳动力充足，薪资水平低，纺织服装业属于劳动密集型产业，
+              可显著降低企业用工成本，产品国际价格竞争力强。（2分）
+            rubric_source: 二手：zy.21cnjy.com（二一教育）所附参考答案（含采分点分值）
+            rubric_status: found
+            rubric_note: 二手评分细则，逐点带分值，照录原文。
+            verified: false

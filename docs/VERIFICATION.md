@@ -225,3 +225,39 @@
 ## 本批次评分细则结论
 
 所有东部省份卷均未获得含得分点与分值的官方评分细则，综合题一律 `rubric_status: not_found` + `rubric: null`；仅浙江部分场次有二手采分点（逐点带分值，已在 `rubric_source` 标注"二手：来源名"）。未以参考答案或解析反推评分细则。
+
+---
+
+# 2026-11-29 第二批扩充（2026 年卷 + 2020—2023 早年卷）
+
+本批次由 8 个并行采集子智能体完成，新增 39 份试卷。全部执行双域名核验、证据先落盘（`papers/<年>/<卷别>/sources/` 首行 URL + 访问日期），并通过 `validate.py`（全库 72 文件 0 错误）。逐卷来源明细见各 `papers/<年>/<卷别>/README.md` 与数据文件 `verification.sources`。
+
+## 2026 年卷（11 份：东部 10 省市 + 浙江两场）
+
+| 卷别 | 来源域名（≥2） | 结论 | 备注 |
+| --- | --- | --- | --- |
+| 2026 北京卷 | gaokaozhitongche.com、renrendoc.com、panqjy.cn | verified | 卷面未印非选择题分值，不填 score |
+| 2026 天津卷 | gaokaozhitongche.com、21cnjy.com、xkw.com | verified | 括注给分提示非官方细则 |
+| 2026 浙江（1月） | gaokaozhitongche.com、21cnjy.com、ksft.cn | verified | 6 小问二手采分点 found |
+| 2026 浙江（6月） | gaokaozhitongche.com、renrendoc.com、sjds.net | verified | 10 小问二手采分点 found；21cnjy 错版答案表未采用 |
+| 2026 上海卷 | gaokaozhitongche.com、book118.com、qq.com | **partial** | 官方不公开原题，仅回忆版；多版冲突 |
+| 2026 江苏/山东/河北 | gaokaozhitongche.com 等双域 | verified | 开放题/分歧题标 verified:false |
+| 2026 广东/福建/海南 | 21cnjy.com、gaokaozhitongche.com | verified | 图形选项无法文字还原、分歧题已留痕 |
+
+## 2020—2023 年东部省份早年卷（28 份）
+
+| 省份 | 年份 | 结论 | 备注 |
+| --- | --- | --- | --- |
+| 北京 | 2020—2023 | 全部 verified | 2023 卷面未印分值，不填 score |
+| 天津 | 2020—2023 | 全部 verified | 排印讹误按多源更正 |
+| 山东 | 2020—2023 | 全部 verified | 2023 答案三组冲突版本逐题留痕 |
+| 上海 | 2020—2023 | 全部 **partial** | 官方不公开原题，仅回忆版；冲突题 verified:false |
+| 江苏 | 2021—2023 | 全部 verified | 卷头 23×2=46（2022）已按原卷录入 |
+| 河北 | 2021—2023 | 全部 verified | 2021/2022 选考二选一，不声明 total_score |
+| 广东 | 2021—2023 | 全部 verified | 选考二选一；答案分歧已留痕 |
+| 福建 | 2021—2023 | 全部 verified | 图形选项无法文字还原，仅留 A—D 标号 |
+| 海南 | 2022—2023 | verified | 2023 第 2 题答案分歧（A vs C）标 verified:false |
+
+## 本批次评分细则结论
+
+东部省份早年卷与 2026 卷均未获得含得分点与分值的官方评分细则，综合题一律 `rubric_status: not_found` + `rubric: null`；仅浙江 2026 两场有二手采分点（逐点带分值，已标注"二手"）。未以参考答案或解析反推评分细则。

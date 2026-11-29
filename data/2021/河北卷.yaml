@@ -1,0 +1,403 @@
+meta:
+  year: 2021
+  paper: 河北卷
+  region: 河北
+  subject: 地理
+  exam_type: 新高考
+  source:
+    name: 学地理吧微信公众号（WebFetch 摘录全文）；人人文库（试卷全文）；中国教育在线 eol.cn（原卷与答案键）
+    url: http://mp.weixin.qq.com/s?__biz=MzAxNDQzMDQ4MQ==&mid=2247498479&idx=1&sn=10dbe3898b2e50f4ffe979e94fdb5b55
+    accessed: 2026-11-30
+  completeness: full
+  notes: |
+    卷头原文（qq.com 学地理吧全文、renrendoc.com 全文一致）：
+    “机密★启用前 2021年河北省普通高中学业水平选择性考试 地理”
+    “一、选择题：本题共15小题，每小题3分，共45分。”
+    “二、非选择题：共55分。第16~18题为必考题（共47分），第19~20题为选考题（共8分）。”
+    该年选择题为15题（非简报概括的“16×3”），按卷头原始说明录入。
+    满分构成为选择题45分＋必考题47分＋选考题8分（第19、20题二选一）。本文件同时收录两道
+    选考题，各题分值合计为108分（含未被选答的另一题），故 meta 不声明 total_score，
+    以免与二选一计分规则冲突；实际计分满分仍为100分。
+    题干、题号、A—D选项与分值在 qq.com、renrendoc.com 两域逐题一致；答案键以 eol.cn
+    原始 .doc 文字层与 renrendoc.com 两源一致为准，qq.com 转载在第12、13题与之不同，
+    已按两源一致采用并在 verification.discrepancies 与题目 answer_note 留痕。
+    未检索到河北省教育考试院评分细则原件，综合题（含选考题）一律 not_found + rubric: null。
+
+verification:
+  method: dual_domain
+  status: verified
+  checked_at: 2026-11-30
+  rule: 两个不同注册域名的同名试卷，题干、题号、选项与分值逐题一致即判定试卷真实；答案另行多源比对。
+  sources:
+    - domain: qq.com
+      title: 【高考真题】2021年河北省普通高中学业水平选择性考试地理试题
+      url: http://mp.weixin.qq.com/s?__biz=MzAxNDQzMDQ4MQ==&mid=2247498479&idx=1&sn=10dbe3898b2e50f4ffe979e94fdb5b55
+      format: 网页全文（微信反爬，经 WebFetch 摘录）
+      used_for: 题干、题号、选项、分值、参考答案
+    - domain: renrendoc.com
+      title: 2021年新高考河北地理高考真题文档版(含答案)
+      url: https://www.renrendoc.com/paper/298717996.html
+      format: 网页全文（PDF OCR 文本）
+      used_for: 题干、题号、选项、分值、答案键核对
+    - domain: eol.cn
+      title: 2021年河北省普通高中学业水平选择性考试 地理
+      url: https://gaokao.eol.cn/shiti/zhenti/202107/W020220531392391952409.doc
+      format: Word 97 二进制（.doc），仅答案键文字层可抽取
+      used_for: 答案键核对
+  question_text: |
+    卷头分值说明与第1—15题题干、四个选项在 qq.com 与 renrendoc.com 两域逐题一致；
+    第16—20题材料、小问及括号分值（4/8、4/8/4、6/9/4、8、8）一致。
+    选择题答案键在 eol.cn 原始 .doc 与 renrendoc.com 两源一致。
+  answer_key: 1 A、2 B、3 D、4 A、5 C、6 B、7 D、8 D、9 B、10 C、11 C、12 A、13 C、14 A、15 D
+  discrepancies: |
+    第12题：eol.cn 与 renrendoc.com 答案键为 A（I-II-III），qq.com 转载为 C（II-IV-V）；按两源一致采用 A，
+    该题 verified: false。
+    第13题：eol.cn 与 renrendoc.com 答案键为 C（②③），qq.com 转载为 B（①④）；按两源一致采用 C，
+    该题 verified: false。
+    第19题参考答案两表述略有差异：“旅游景观多样，组合性好，观赏性强”（eol.cn）与“非凡性强”
+    （qq.com）；按 eol.cn 原文录入。
+  rubric_note: |
+    检索 qq.com、renrendoc.com、eol.cn、wenku.baidu.com 等来源，仅获得参考答案与解析，
+    未见河北省教育考试院评分细则原件。综合题各小问及选考题一律 not_found，rubric: null。
+
+sections:
+  - name: 选择题
+    note: 一、选择题：本题共15小题，每小题3分，共45分。在每小题给出的四个选项中，只有一项是符合题目要求的。
+    materials:
+      M1: 察隅县位于西藏自治区东南部，当地农牧民曾引种猕猴桃，2011年开始规模种植（图1）。种植区地处亚热带湿润山区河谷台地，土壤肥沃，水质优良，2017年“察隅猕猴桃”获批农产品地理标志。察隅猕猴桃挂果期长，可错峰上市。猕猴桃种植带动了当地农牧民脱贫。据此完成1～2题。
+      M2: 我国东部某山区有一AAAA级景区，2011～2017年游客数量持续增加，景区周边农家乐数量逐年增多，分布范围不断扩大。图2示意2011年、2014年和2017年景区周边农家乐的空间分布。据此完成3～4题。
+      M3: 加强中国与欧洲的经贸联系是“一带一路”建设的重要组成部分，海运是中欧贸易的主要运输方式。根据1995年、2005年和2015年中欧港口的节点度及联系强度，确定各年份分级标准，绘制中欧航运网络核心组织结构图（图3）。在中欧海运贸易量总体增长的背景下，中国港口的相对地位明显提高，枢纽节点从无到有，形成了以南方港口为枢纽的网络组织结构。据此完成5～6题。
+      M4: 家住某城（36.5°N，116°E）的小明，秋分时节搬进了新楼房，站在书房2.6米高的落地窗前，远处公园美景尽收眼底。图4示意书房平面布局。据此完成7～8题。
+      M5: 图5表示两山区冰川：天山T1朝N物质平衡-423、T2朝NE为-116、T3朝W为261；阿尔卑斯山H1朝N为-455、H2朝NE为-381、H3朝NW为56、H4朝SE为27（单位：毫米/年）。据此完成9～11题。
+      M6: 湿润地区植被分布的垂直地带性与纬度地带性在植被带及其排列顺序方面具有较大相似性；但受局地因子支配，山地植被带也会存在与纬度地带性不一致情况。图6示意我国东部热带某山地植被垂直带谱。据此完成12～13题。
+      M7: 图7为我国某盆地油藏地质剖面示意图。其中F1～F4为断层。在多次区域性水平挤压力作用下，大型背斜油藏受到构造甲、乙、丙的破坏，使石油组分大量散失。据此完成14～15题。
+    questions:
+      - id: "1"
+        type: 单项选择题
+        score: 3
+        material_ref: M1
+        stem: 察隅猕猴桃获批农产品地理标志，关键在于（ ）
+        options: ["A. 独特的自然环境", "B. 传统的生产方式", "C. 先进的农业科技", "D. 丰富的种植经验"]
+        answer: A
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "2"
+        type: 单项选择题
+        score: 3
+        material_ref: M1
+        stem: 察隅猕猴桃挂果期长，有利于（ ）
+        options: ["A. 降低产品运输费用", "B. 提高市场竞争力", "C. 降低果园管理成本", "D. 提高土地利用率"]
+        answer: B
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "3"
+        type: 单项选择题
+        score: 3
+        material_ref: M2
+        stem: 2011～2017年农家乐空间分布的变化表现为（ ）
+        options: ["A. 由点状到线状", "B. 分散程度加强", "C. 由线状到面状", "D. 集聚程度加强"]
+        answer: D
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "4"
+        type: 单项选择题
+        score: 3
+        material_ref: M2
+        stem: 与2017年农家乐空间分布关联最紧密的因素是（ ）
+        options: ["A. ①③", "B. ①④", "C. ②③", "D. ②④"]
+        note: ①景区位置 ②村庄位置 ③交通线路 ④村庄规模。
+        answer: A
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "5"
+        type: 单项选择题
+        score: 3
+        material_ref: M3
+        stem: 1995～2015年中欧航运网络系统中（ ）
+        options:
+          - A. 欧洲枢纽节点货物吞吐量减少
+          - B. 欧洲枢纽节点间联系强度减弱
+          - C. 中国枢纽节点网络辐射力增强
+          - D. 中国枢纽节点的数量持续增长
+        answer: C
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "6"
+        type: 单项选择题
+        score: 3
+        material_ref: M3
+        stem: 2015年中国一端的一级—二级枢纽节点的组合是（ ）
+        options:
+          - A. 上海港—宁波港、深圳港
+          - B. 上海港—天津港、宁波港
+          - C. 香港港—深圳港、广州港
+          - D. 香港港—广州港、厦门港
+        answer: B
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "7"
+        type: 单项选择题
+        score: 3
+        material_ref: M4
+        stem: 从入住到次年春分，书房的日采光时间变化趋势是（ ）
+        options: ["A. 一直增加", "B. 先增后减", "C. 一直减少", "D. 先减后增"]
+        answer: D
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "8"
+        type: 单项选择题
+        score: 3
+        material_ref: M4
+        stem: 冬至日天气晴朗，小明在书房于北京时间（ ）
+        options:
+          - A. 6：30看到当日第一缕阳光
+          - B. 9：30沐浴着阳光伏案读书
+          - C. 12：30估算阳光进深2.6米
+          - D. 15：30看到阳光照到书柜上
+        answer: D
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "9"
+        type: 单项选择题
+        score: 3
+        material_ref: M5
+        stem: 导致两山区不同坡向冰川物质平衡差异的主要因素为（ ）
+        options: ["A. 到海距离", "B. 主导风向", "C. 冰川覆盖", "D. 山地坡度"]
+        answer: B
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "10"
+        type: 单项选择题
+        score: 3
+        material_ref: M5
+        stem: 1990年以后，两山区冰川的变化指示出（ ）
+        options:
+          - A. 天山冰川消融量较大
+          - B. 天山冰川扩张更明显
+          - C. 二者的平均雪线高度都在上升
+          - D. 阿尔卑斯山冰川积累速度较快
+        answer: C
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "11"
+        type: 单项选择题
+        score: 3
+        material_ref: M5
+        stem: 影响两山区冰川物质平衡变化的关键是（ ）
+        options: ["A. 所处山体隆起", "B. 臭氧空洞扩大", "C. 全球气候变暖", "D. 山地林线上升"]
+        answer: C
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "12"
+        type: 单项选择题
+        score: 3
+        material_ref: M6
+        stem: 与纬度地带性不一致的该山地垂直带谱是（ ）
+        options: ["A. I-II-III", "B. I-II-IV", "C. II-IV-V", "D. IV-V-VI"]
+        answer: A
+        answer_note: eol.cn 与 renrendoc.com 答案键为 A，qq.com 转载为 C，按两源一致采用 A。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: false
+      - id: "13"
+        type: 单项选择题
+        score: 3
+        material_ref: M6
+        stem: 与纬度地带性不一致的该山地垂直带的形成主要由于（ ）
+        options: ["A. ①③", "B. ①④", "C. ②③", "D. ②④"]
+        note: ①风速大 ②坡度大 ③土层薄 ④蒸发强。
+        answer: C
+        answer_note: eol.cn 与 renrendoc.com 答案键为 C，qq.com 转载为 B，按两源一致采用 C。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: false
+      - id: "14"
+        type: 单项选择题
+        score: 3
+        material_ref: M7
+        stem: 形成构造甲、乙、丙的局部地质作用是（ ）
+        options: ["A. 水平挤压", "B. 水平拉张", "C. 垂向挤压", "D. 垂向拉张"]
+        answer: A
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "15"
+        type: 单项选择题
+        score: 3
+        material_ref: M7
+        stem: 构造甲、乙、丙会导致石油组分大量散失的根本原因是（ ）
+        options:
+          - A. F1～F4疏导性能好
+          - B. F1～F4延伸到地表
+          - C. 石油埋藏层位较浅
+          - D. F1～F4断至含油层
+        answer: D
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+  - name: 非选择题
+    note: 二、非选择题：共55分。第16～18题为必考题（共47分），第19～20题为选考题（共8分）。
+    materials:
+      M16: 旧石器时代的古人类以采集和狩猎（围猎）为主要谋生方式。20世纪70年代初，在我国北方某地发现一处旧石器中期古人类遗址（图8）。该遗址地处山前冲积—洪积平原区，遗址北面为岩石裸露的山地（北山）。研究表明，古人类在该遗址区生存阶段正值冰期。（图见来源）
+      M17: 汉堡（州）是德国的金融中心、世界级城市，为进一步提升全球地位，在老港外迁后，启动汉堡新城建设项目（图9）。汉堡新城将半荒废的老港工业区设计成10大特色板块，在突出板块主要功能的基础上，融入居住、办公、零售、餐饮、休闲、教育等功能，保留较大面积的广场、步道、绿地，将红砖结构工业遗产重新改造利用。（图见来源）
+      M18: 陕北延安至榆林间的森林草原区（图10）黄土丘陵沟壑地貌发育，图11为该区自沟壑底部到丘陵顶部自然植被分布的典型剖面示意图。长期的坡面耕作打破了生态平衡。1999年以来，该区域实施了大规模退耕还林还草工程，大范围坡耕地转为林草地，在植被覆盖率提高、水土流失减弱的同时，坡面林地土壤也出现了明显干燥化趋势，给林木正常生长带来潜在威胁。
+      M19: 是谁鞠一捧圣水浇灌出绿洲／是谁将一面铜镜遗落在戈壁大漠／让一池碧水盛满了蓝天白云……酷爱旅游的某学校地理兴趣小组被大漠边缘清澈的湖水吸引。该湖泊位于阿拉善沙漠世界地质公园，像一颗璀璨的明珠镶嵌在沙漠与花岗岩山体之间，被称为“大漠天池”（图12）。该小组计划于暑期一探究竟。
+      M20: 青藏高原一直是地理学研究的热点区域之一，某学校地理兴趣小组通过对该区域相关研究成果的“关键词”（表2）分析发现：随着国家发展战略需求的变化，不同阶段研究主题也相应调整。1951～1992年以基础调查为主，关键词为植被类型、冰川冻土、降水量、海拔、大气环流、高原隆起、东亚季风；1993～2020年关键词为气候变化、人类活动、青藏铁路、三江源、物种多样性、珍稀动物保护。
+    questions:
+      - id: "16"
+        type: 综合题
+        score: 12
+        material_ref: M16
+        stem: 阅读图文材料，完成下列要求。（12分）
+        sub_questions:
+          - id: "16(1)"
+            type: 简答题
+            score: 4
+            stem: 指出冰期气候对旧石器时代古人类生存的主要威胁。
+            answer: 冰期气候寒冷，人类生存面临低温的威胁；气候寒冷，动植物种类少，食物来源缺乏。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 未检索到省考试院评分细则原件，按铁律标 not_found。
+            verified: true
+          - id: "16(2)"
+            type: 简答题
+            score: 8
+            stem: 简析冰期气候下古人类选择该遗址区生存的原因。
+            answer: 位于北山南麓，海拔较低，且处于山地阳坡地带，北山岩石裸露，升温相对较快，北山对冷空气的阻挡较强，热量条件较好；地处山前冲积—洪积平原区，水源相对充足，土壤相对肥沃，动植物资源相对较多，便于人类采集和狩猎活动的开展。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 未检索到省考试院评分细则原件，按铁律标 not_found。
+            verified: true
+      - id: "17"
+        type: 综合题
+        score: 16
+        material_ref: M17
+        stem: 阅读图文材料，完成下列要求。（16分）
+        sub_questions:
+          - id: "17(1)"
+            type: 简答题
+            score: 4
+            stem: 推测老港外迁的主要原因。
+            answer: 港口的运输需求大，老港基础设施陈旧，货物吞吐量有限，难以满足货物运输需求；政策的引导作用；老港工业区土地利用率低，经济效益低。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 未检索到省考试院评分细则原件，按铁律标 not_found。
+            verified: true
+          - id: "17(2)"
+            type: 简答题
+            score: 8
+            stem: 简述利于汉堡新城建设的区位条件。
+            answer: 政策支持；老港区有一定的基础设施，有利于新城的建设；老港工业区地租低；新城紧邻易北河，水运条件好，有利于物资的输入与城市的建设。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 未检索到省考试院评分细则原件，按铁律标 not_found。
+            verified: true
+          - id: "17(3)"
+            type: 简答题
+            score: 4
+            stem: 说明特色板块空间利用方式对汉堡新城发展的作用。
+            answer: 提高土地资源的利用率，经济效益提高；市民休憩空间充足，提高人居环境；合理利用工业遗产，有利于发展工业旅游。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 未检索到省考试院评分细则原件，按铁律标 not_found。
+            verified: true
+      - id: "18"
+        type: 综合题
+        score: 19
+        material_ref: M18
+        stem: 阅读图文材料，完成下列要求。（19分）
+        sub_questions:
+          - id: "18(1)"
+            type: 简答题
+            score: 6
+            stem: 据图11分析该区自然植被空间分异的原因。
+            answer: 该地位于黄土高原地区，沟壑纵横，地势起伏大，水热变化大；谷地蒸发量小，土壤含水率高，土壤肥沃，以落叶阔叶林为主；坡面坡度大，水土流失严重，蒸发量大，植被以疏林草原为主；坡顶海拔高，水热条件差，植被以低矮的灌木丛和草本植被为主。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 未检索到省考试院评分细则原件，按铁律标 not_found。
+            verified: true
+          - id: "18(2)"
+            type: 简答题
+            score: 9
+            stem: 说明该区坡面林地土壤干燥化过程。
+            answer: 退耕还林还草导致该地植被覆盖率增加，森林大量吸取地下水，导致地下水资源短缺；坡面含水量下降，林地稀疏，地面接收太阳辐射增多，使蒸发加剧，土壤变干，森林退化，含蓄水源能力降低，加剧土壤的干燥化。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 未检索到省考试院评分细则原件，按铁律标 not_found。
+            verified: true
+          - id: "18(3)"
+            type: 简答题
+            score: 4
+            stem: 提出该区植被合理配置的原则与途径。
+            answer: 植被合理配置应符合因地制宜的原则；根据水土资源分布的差异，谷底水土资源丰富以林地为主；山坡蒸发量大，水土流失严重，应以耐旱的草本植物为主；山顶水热较为缺乏，应发展耐寒、耐旱的草本和灌木。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 未检索到省考试院评分细则原件，按铁律标 not_found。
+            verified: true
+      - id: "19"
+        type: 综合题
+        score: 8
+        material_ref: M19
+        stem: ［选修3：旅游地理］（8分）酷爱旅游的某学校地理兴趣小组计划暑期探究“大漠天池”。
+        sub_questions:
+          - id: "19(1)"
+            type: 简答题
+            score: 8
+            stem: 概括大漠天池旅游景观特点，并围绕天池成因设计研学旅游活动内容。
+            answer: 沙漠、湖泊、蓝天白云、花岗岩体相得映彰，旅游景观多样，组合性好，观赏性强；花岗岩风化的观测、沙土透水性实验，天池水主要补给类型等。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 选考题，未检索到省考试院评分细则原件，按铁律标 not_found。
+            verified: true
+      - id: "20"
+        type: 综合题
+        score: 8
+        material_ref: M20
+        stem: ［选修6：环境保护］（8分）围绕青藏高原研究成果关键词表作答。
+        sub_questions:
+          - id: "20(1)"
+            type: 简答题
+            score: 8
+            stem: 归纳出1993～2020年青藏高原研究的两类主题，并分别指出其环境意义。
+            answer: 研究主题：人类活动对青藏高原环境的影响、青藏高原的生物多样性保护。研究人类活动对青藏高原环境的影响，减少对青藏高原生态环境的破坏，有利于区域生态环境的保护，合理开发环境资源。研究青藏高原生物多样性的保护，有利于加强对三江源湿地的保护，保护区域生物多样性。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 选考题，未检索到省考试院评分细则原件，按铁律标 not_found。
+            verified: true
