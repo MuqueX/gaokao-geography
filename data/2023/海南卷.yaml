@@ -16,8 +16,10 @@ meta:
     题干、题号、选项与分值以 cdn.gaokzx.com 文字版 PDF 为准，并与 renrendoc.com 解析版文本逐题核对；
     两源第 1—15 题题干与选项一致。第 2 题答案存在来源分歧（gaokzx.com 为 A，renrendoc.com 为 C），
     已按 DATA_SPEC 记录并在该题标 verified: false，未擅自判定。
-    卷面未标注非选择题各小题分值，故不填非选择题 score；不为凑满分人为分配，
-    因此 validate 会对“声明满分 100、已录分值合计 45”给出 1 条告警。
+    卷面未标注非选择题各小题分值；分值据 21cnjy.com 同卷真题文本
+    （mip.21cnjy.com/P/16333981.html）题号后的括号分值补齐：16 题 10 分、17 题 10 分、
+    18 题（1）7 分（2）8 分、19 题（1）8 分（2）6 分（3）6 分，合计 55 分；
+    父题 score 取所含小问分值之和（与浙江卷同例），不为凑满分人为分配。
     未找到含得分点与分值的官方评分细则，综合题各小问一律 not_found + rubric: null。
 
 verification:
@@ -247,7 +249,7 @@ sections:
         verified: true
 
   - name: 非选择题
-    note: 本大题共 4 小题，共 55 分。卷面未标注各小题分值，故本文件不填非选择题 score。
+    note: 本大题共 4 小题，共 55 分。卷面未标注各小题分值，小问分值据 21cnjy.com 同卷文本补齐（见 meta.notes），父题 score 为各小问之和。
     materials:
       M16: |
         雅鲁藏布江流域河谷深切，相对高差约 6000 米，有些山谷出口形成了较大规模的冲（洪）积扇。
@@ -270,11 +272,13 @@ sections:
     questions:
       - id: "16"
         type: 综合题
+        score: 10
         material_ref: M16
         stem: 阅读图文材料，完成下列要求。
         sub_questions:
           - id: "16(1)"
             type: 简答题
+            score: 10
             stem: 利用所学地理知识，分析居民在该地定居生活的原因。
             answer: |
               河谷海拔较低，气温较高；冲积扇地形平坦；有泥沙堆积，土壤肥沃；有河流流经，水源充足。
@@ -285,11 +289,13 @@ sections:
             verified: false
       - id: "17"
         type: 综合题
+        score: 10
         material_ref: M17
         stem: 阅读材料，完成下列要求。
         sub_questions:
           - id: "17(1)"
             type: 简答题
+            score: 10
             stem: 结合我国水资源的数量和分布特征，从资源与国家安全的角度分析上述论断的合理之处。
             answer: |
               我国人均水资源拥有量少；我国水资源的季节分配不均匀，夏季水资源较多，冬季水资源较少；
@@ -301,11 +307,13 @@ sections:
             verified: false
       - id: "18"
         type: 综合题
+        score: 15
         material_ref: M18
         stem: 阅读图文材料，完成下列要求。
         sub_questions:
           - id: "18(1)"
             type: 简答题
+            score: 7
             stem: 说明左图所示环流的形成原因。
             answer: |
               表层海水盐度升高，密度增大，受重力作用水体下沉；底层海水盐度更低，密度较小，被下沉的高盐度海水顶托抬升，从而形成图示环流。
@@ -316,6 +324,7 @@ sections:
             verified: false
           - id: "18(2)"
             type: 简答题
+            score: 8
             stem: 分析右图中盛行风减弱对该海区生物资源的影响。
             answer: 盛行风减弱，导致上升流减弱，海底上泛的营养盐类减少，不利于浮游生物的生长，饵料减少，该海区生物资源减产。
             rubric: null
@@ -325,11 +334,13 @@ sections:
             verified: false
       - id: "19"
         type: 综合题
+        score: 20
         material_ref: M19
         stem: 阅读图文材料，完成下列要求。
         sub_questions:
           - id: "19(1)"
             type: 简答题
+            score: 8
             stem: 据材料 1 分析该次风暴潮危害严重的原因。
             answer: |
               强风且适逢涨潮，风暴潮强度大；出现在夜间，大部分居民已入睡；荷兰经济发达，人口稠密，风暴潮带来的经济损失大。
@@ -340,6 +351,7 @@ sections:
             verified: false
           - id: "19(2)"
             type: 简答题
+            score: 6
             stem: 从地理位置角度分别说明荷兰常受风暴潮影响、菲律宾常受台风影响的原因。
             answer: |
               荷兰位于欧洲西部，处于盛行西风控制区，属于向岸风，风力强劲，故常受风暴潮影响；
@@ -351,6 +363,7 @@ sections:
             verified: false
           - id: "19(3)"
             type: 简答题
+            score: 6
             stem: 据材料 2 说明不合理的人类活动、气象灾害、地质灾害三者之间的关联性。
             answer: |
               不合理的人类活动破坏植被，使植被涵养水源、保持水土的能力下降，对气候的调节作用减弱；

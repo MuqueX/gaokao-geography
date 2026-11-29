@@ -16,8 +16,11 @@ meta:
     选择题题干、题号、选项、分值与卷头以 cdn.gaokzx.com 文字版 PDF 为准，并与
     imgs.app.gaokaozhitongche.com 同卷扫描版第 1—6 题逐题核对一致（扫描页见
     papers/2024/海南卷/pages/zhitongche-01.jpg、-02.jpg、-05.jpg）。
-    卷面（两源）均未标注非选择题各小题分值，故不填非选择题 score；不为凑满分人为分配，
-    因此 validate 会对“声明满分 100、已录分值合计 45”给出 1 条告警。
+    卷面（两源）未标注非选择题各小题分值；分值据微信公众号同卷真题文本
+    （mp.weixin.qq.com，“讲地又讲理”2024 海南卷）题号后的括号分值补齐，
+    并以另一微信公众号同卷文本互证：16 题 10 分、17 题 10 分、18 题（1）9 分（2）6 分、
+    19 题（1）6 分（2）6 分（3）8 分，合计 55 分；父题 score 取所含小问分值之和（与浙江卷同例），
+    不为凑满分人为分配。
     参考答案仅 cdn.gaokzx.com 一份有完整答案页；微信解析页请求未返回正文，故答案未做多源确认。
     检索 cdn.gaokzx.com、gaokaozhitongche.com、book118.com、21cnjy.com 等，未获得含得分点与
     分值的官方评分细则，综合题各小问一律 not_found + rubric: null。
@@ -250,7 +253,7 @@ sections:
         verified: true
 
   - name: 非选择题
-    note: 本大题共 4 小题，共 55 分。卷面未标注各小题分值，故本文件不填非选择题 score。
+    note: 本大题共 4 小题，共 55 分。卷面未标注各小题分值，小问分值据微信公众号同卷真题文本补齐（见 meta.notes），父题 score 为各小问之和。
     materials:
       M16: |
         西藏自治区昌都市位于青藏高原向藏东南高山峡谷过渡区和三江（金沙江、澜沧江、怒江）流域，
@@ -278,11 +281,13 @@ sections:
     questions:
       - id: "16"
         type: 综合题
+        score: 10
         material_ref: M16
         stem: 阅读材料，完成下列要求。
         sub_questions:
           - id: "16(1)"
             type: 简答题
+            score: 10
             stem: 从自然环境整体性角度，分析气温升高对该区域植被、水分和土壤的影响。
             answer: |
               植被：气温升高，植被覆盖增加；
@@ -295,11 +300,13 @@ sections:
             verified: false
       - id: "17"
         type: 综合题
+        score: 10
         material_ref: M17
         stem: 阅读图文材料，完成下列要求。
         sub_questions:
           - id: "17(1)"
             type: 简答题
+            score: 10
             stem: 根据图文材料，分析石羊河流域生态环境的变化及原因。
             answer: |
               变化：荒漠面积减小，该流域生态环境趋好。
@@ -312,11 +319,13 @@ sections:
             verified: false
       - id: "18"
         type: 综合题
+        score: 15
         material_ref: M18
         stem: 阅读图文材料，完成下列要求。
         sub_questions:
           - id: "18(1)"
             type: 简答题
+            score: 9
             stem: 简述 2005—2021 年我国主要谷物总产量及构成的变化特点。
             answer: |
               总产量：2005—2015 年增长较快，2015 年以后比较稳定，略有增长。
@@ -328,6 +337,7 @@ sections:
             verified: false
           - id: "18(2)"
             type: 简答题
+            score: 6
             stem: 根据材料提出减少粮食消耗的合理建议。
             answer: |
               大力发展饲料消耗量低的禽类养殖；鼓励调整饮食结构，减少对饲料消耗量高的肉类消费；节约粮食，杜绝浪费。
@@ -338,11 +348,13 @@ sections:
             verified: false
       - id: "19"
         type: 综合题
+        score: 20
         material_ref: M19
         stem: 阅读图文材料，完成下列要求。
         sub_questions:
           - id: "19(1)"
             type: 简答题
+            score: 6
             stem: 描述攀枝花市城市布局的形态，并分析其原因。
             answer: |
               城市布局形态：沿江（河谷）呈条带状分布；城区不连片（组团状）。
@@ -354,6 +366,7 @@ sections:
             verified: false
           - id: "19(2)"
             type: 简答题
+            score: 6
             stem: 分别列举攀枝花市三个发展阶段开发利用的主要资源类型。
             answer: |
               第 1 阶段：矿产资源；第 2 阶段：矿产、农业自然资源、水能；第 3 阶段：矿产、水能、太阳能、旅游资源、气候资源等。
@@ -364,6 +377,7 @@ sections:
             verified: false
           - id: "19(3)"
             type: 简答题
+            score: 8
             stem: 简述攀枝花市在城市转型发展方面所采取的主要措施。
             answer: |
               挖掘原有工业的潜力，发展高新技术，对矿产资源进行深加工，延长产业链，提高产品附加值；
