@@ -1,0 +1,504 @@
+meta:
+  year: 2024
+  paper: 河北卷
+  region: 河北
+  subject: 地理
+  exam_type: 新高考
+  total_score: 100
+  source:
+    name: 好师来（转载 2024 年河北普通高中学业水平选择性考试地理真题及答案）
+    url: http://www.100hsl.com/xueke/shijuanxx_247.html
+    accessed: 2026-11-29
+  completeness: full
+  notes: |
+    卷头（qq.com 转载官方解读版、gaokaozhitongche.com 影像 PDF 一致）：机密★启用前，2024 年河北省普通高中学业
+    水平选择性考试 地理。选择题 16 小题×3 分＝48 分，非选择题 17（16 分）、18（18 分）、19（18 分）共 52 分。
+    任务简报中“选择 15＋综合 3”的概括与卷头不符，本卷按卷头录为 16 道选择题。
+    题干以 100hsl.com 与 renrendoc.com 两域文字版互校，并与 gaokaozhitongche.com 影像版核对；答案采用
+    qq.com 转载的官方解读文件（含逐题解析），与网络答案页冲突处见 verification.discrepancies。
+    未检索到河北省教育考试院评分细则原件，综合题全部标 not_found。
+
+verification:
+  method: dual_domain
+  status: verified
+  checked_at: 2026-11-29
+  rule: 两个不同注册域名的同卷，逐题核对题干、题号、选项与分值一致；答案另行多源比对。
+  sources:
+    - domain: 100hsl.com
+      title: 2024年河北普通高中学业水平选择性考试地理真题及答案
+      url: http://www.100hsl.com/xueke/shijuanxx_247.html
+      format: 网页文本
+      used_for: 题干、题号、分值、材料
+    - domain: renrendoc.com
+      title: 2024年河北省高考地理试卷（含答案与解析）
+      url: https://renrendoc.com/paper/407869300.html
+      format: 网页文本预览
+      used_for: 题干、题号、分值核对
+    - domain: gaokaozhitongche.com
+      title: 河北省 2024 年普通高中学业水平选择性考试 地理
+      url: http://imgs.app.gaokaozhitongche.com/resource/pdf/paper/202408/20240801061907_8PxLfO.pdf
+      format: 扫描版 PDF（5 页，无文字层）
+      used_for: 卷头、题干影像核对
+    - domain: qq.com
+      title: 【高清真题】2024年河北省普通高中学业水平选择性考试地理
+      url: http://mp.weixin.qq.com/s?__biz=MzI1NzY5NDc1Ng==&mid=2247486610&idx=1&sn=b58608560e87d52e3e9aadb700a51f06&chksm=eb8ff78507fe289a83959a41d813a35d39518f5e032d9cb6b93192beb651c28c59aeaf5e4a71#rd
+      format: 网页文本（微信反爬，经 WebFetch 摘录）
+      used_for: 官方答案键、非选择题小问分值与参考答案
+  question_text: |
+    卷头“一、选择题：本题共 16 小题，每小题 3 分，共 48 分”“二、非选择题：本题共 3 题，共 52 分”
+    在 100hsl.com、renrendoc.com 与 qq.com 三域一致。第 1—5 题（雅安鲟鱼、西安物流）、第 8—10 题（北大西洋飓风）、
+    第 14—16 题（㘰—圩田）的题干、题号与 A—D 选项在 100hsl 与 renrendoc 两域逐字一致；与
+    gaokaozhitongche.com 影像版卷头核对一致。
+  answer_key: 1 D、2 B、3 C、4 A、5 C、6 A、7 C、8 B、9 D、10 B、11 C、12 A、13 D、14 A、15 B、16 D
+  discrepancies: |
+    1. 100hsl.com 答案页第 1 题标 A、第 13 题标 A，而 qq.com 转载的官方解读分别为 D、D（官方解析第 1 题
+       “降本增效使产业实力增强，故 D 正确”；第 13 题“碳酸盐岩广布，溶蚀空隙和断裂发育……地表垂直渗流污染，故 D 正确”）；
+       采用官方解读版并记录冲突。网络上另有答案页将第 12 题标 A、第 13 题标 A，与官方解读不一致。
+    2. 100hsl.com 第 19（3）题作“在图（b）地层中”，官方解读作“在图 8（d）地层中”，按官方解读录。
+    3. gaokaozhitongche.com PDF 为扫描版，无文字层；搜索引擎 OCR 片段显示部分题目缺图，未用于文字录入，
+       仅用于卷头影像核对。
+  rubric_note: |
+    检索 100hsl.com、renrendoc.com、gaokaozhitongche.com、qq.com、zxxk.com 等来源，仅找到含分值的官方解析
+    转载与参考答案，按 VERIFICATION.md 属“解析”而非评分细则原件；未获得河北省教育考试院评分细则，
+    故综合题全部 not_found。
+
+sections:
+  - name: 选择题
+    note: 本题共 16 小题，每小题 3 分，共 48 分。在每小题给出的四个选项中，只有一项是符合题目要求的。
+    materials:
+      M1: |
+        近年来，四川雅安依托自然资源优势，结合现代科技，发展鲟鱼智慧养殖（图 1），利用数字化平台实时监控、
+        自动投饵、种鱼跟踪，对鲟鱼生长过程进行全方位管理。在鲟鱼养殖基础上，当地开发了特色餐饮、乡村度假、
+        科普研学等项目，渔旅融合进一步助推乡村振兴，发展红利惠及当地群众。据此完成 1～2 题。（图见来源 PDF）
+      M2: |
+        西安（34°17′N，108°55′E）是连通我国东、西部的重要物流节点。2024 年 3 月 26 日，我国首趟快递电商多联快车
+        （干线铁路运输＋两端集装箱配送）班列从西安出发，38 小时后抵达乌鲁木齐（43°47′N，87°37′E），较传统
+        公路运输方式用时缩短约 5 个小时。据此完成 3～5 题。
+      M3: |
+        L 庄地处冀西北，属半干旱气候，资源环境承载力低，为缓解人地矛盾，逐步形成了以水定畜的农业生产传统。
+        近年来，L 庄招商引资，组建种植合作社，绿化荒山，助力京津冀绿色屏障建设。图 2 示意 L 庄的人地关系，
+        既包括 L 庄内部人地关系（Ⅰ），也包括 L 庄与外界的人地关系（Ⅱ和Ⅲ）。据此完成 6～7 题。（图见来源 PDF）
+      M4: |
+        飓风是生成于热带或副热带暖水海域的强低压中心。北大西洋热带海域西部飓风生成较多而东部较少。图 3 示意某年
+        9 月北大西洋热带海域沿 18°N 的水温分布。据此完成 8～10 题。（图见来源 PDF）
+      M5: |
+        地处鲁南低山丘陵区的羊庄镇及周边区域，碳酸盐岩广布，溶蚀空隙和断裂发育，水循环条件和地下水储集条件良好，
+        被划为地下饮用水水源保护区。近年来，受自然环境和人类活动双重因素影响，区域地下水位大幅下降，部分河流
+        出现季节性断流。图 4 示意羊庄镇及周边区域某年地下水等水位线分布。据此完成 11～13 题。（图见来源 PDF）
+      M6: |
+        太湖流域西苕溪冲积平原降水丰沛，从上游到下游海拔逐渐降低，坡度逐渐平缓，水网密度增大，农田越来越破碎。
+        在与自然长期共处中，当地先民打造了与环境相适应的集防灾、居住与生产功能于一体的㘰—圩田人居系统。
+        圩田指滨湖平原筑堤围出的田地，㘰田是上、中游平原的高堤圩田。图 5 为上游河谷㘰田、中游平原㘰田和下游
+        滨湖圩田人居系统样方（2 km×2 km）。据此完成 14～16 题。（图见来源 PDF）
+    questions:
+      - id: "1"
+        type: 单项选择题
+        score: 3
+        material_ref: M1
+        stem: 雅安应用智慧养鱼技术，主要是为了（ ）
+        options:
+          - A. 改善区域生态
+          - B. 扩大市场范围
+          - C. 增加当地就业
+          - D. 增强产业实力
+        answer: D
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "2"
+        type: 单项选择题
+        score: 3
+        material_ref: M1
+        stem: 从“智慧养鱼”到“渔旅融合”，雅安乡村振兴之路更加注重产业的（ ）
+        options:
+          - A. 空间集聚
+          - B. 拓展升级
+          - C. 品牌建设
+          - D. 规模扩张
+        answer: B
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "3"
+        type: 单项选择题
+        score: 3
+        material_ref: M2
+        stem: 西安成为我国东、西部之间重要物流节点，主要缘于（ ）
+        options:
+          - A. 先进的科学技术
+          - B. 雄厚的经济基础
+          - C. 优越的地理位置
+          - D. 庞大的人口数量
+        answer: C
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "4"
+        type: 单项选择题
+        score: 3
+        material_ref: M2
+        stem: 西安至乌鲁木齐快递电商多联快车班列的突出优势是（ ）
+        options:
+          - A. 降本增效
+          - B. 转运方便
+          - C. 机动灵活
+          - D. 服务优质
+        answer: A
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "5"
+        type: 单项选择题
+        score: 3
+        material_ref: M2
+        stem: 该趟班列首发当日，乌鲁木齐比西安（ ）
+        options:
+          - A. 日出时刻早
+          - B. 正午太阳高度大
+          - C. 白昼时间长
+          - D. 日落方位略偏南
+        answer: C
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "6"
+        type: 单项选择题
+        score: 3
+        material_ref: M3
+        stem: 制约 L 庄资源环境承载力的首要条件是（ ）
+        options:
+          - A. 水资源量
+          - B. 空气质量
+          - C. 土地面积
+          - D. 矿产储量
+        answer: A
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "7"
+        type: 单项选择题
+        score: 3
+        material_ref: M3
+        stem: 近年来，L 庄招商引资和助力京津冀绿色屏障建设，体现了（ ）
+        options:
+          - A. Ⅰ
+          - B. Ⅰ、Ⅱ
+          - C. Ⅱ、Ⅲ
+          - D. Ⅰ、Ⅱ、Ⅲ
+        answer: C
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "8"
+        type: 单项选择题
+        score: 3
+        material_ref: M4
+        stem: 北大西洋热带海域东部较少生成飓风，主要是受（ ）
+        options:
+          - A. 海区形状影响
+          - B. 海水温度限制
+          - C. 入海径流干扰
+          - D. 海水密度制约
+        answer: B
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "9"
+        type: 单项选择题
+        score: 3
+        material_ref: M4
+        stem: 图中海水温度的空间分布特征为（ ）
+        options:
+          - A. 东部表层较低，垂向变化较小
+          - B. 东部表层较高，垂向变化较大
+          - C. 西部表层较低，垂向变化较大
+          - D. 西部表层较高，垂向变化较小
+        answer: D
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "10"
+        type: 单项选择题
+        score: 3
+        material_ref: M4
+        stem: 直接导致图示海域东、西部垂向水温变化差异大的因素是（ ）
+        options:
+          - A. 太阳辐射
+          - B. 海水运动
+          - C. 海底地形
+          - D. 盛行风向
+        answer: B
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "11"
+        type: 单项选择题
+        score: 3
+        material_ref: M5
+        stem: 图中庄里村的地下水流向是（ ）
+        options:
+          - A. 自西北向东南
+          - B. 自东向西
+          - C. 自东北向西南
+          - D. 自北向南
+        answer: C
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "12"
+        type: 单项选择题
+        score: 3
+        material_ref: M5
+        stem: 推测东石楼村附近地下水等水位线出现低值闭合现象的原因是当地（ ）
+        options:
+          - A. 过度开采地下水
+          - B. 地表蒸发加剧
+          - C. 推广节水型农业
+          - D. 大气降水减少
+        answer: A
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "13"
+        type: 单项选择题
+        score: 3
+        material_ref: M5
+        stem: 考虑区域地质条件，枯水季节地下饮用水水源保护区应重点管控（ ）
+        options:
+          - A. 水库的渗漏污染
+          - B. 地下水平径流污染
+          - C. 河流的渗漏污染
+          - D. 地表垂直渗流污染
+        answer: D
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "14"
+        type: 单项选择题
+        score: 3
+        material_ref: M6
+        stem: 上游河谷㘰田高筑围堤、建库引水，主要是为了（ ）
+        options:
+          - A. 防洪抗旱
+          - B. 防洪排涝
+          - C. 排涝排渍
+          - D. 抗旱排渍
+        answer: A
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "15"
+        type: 单项选择题
+        score: 3
+        material_ref: M6
+        stem: 从上游到下游，聚落（ ）
+        options:
+          - A. 规模先增后减
+          - B. 密度先升后降
+          - C. 形态均呈带状
+          - D. 选址近田远水
+        answer: B
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "16"
+        type: 单项选择题
+        score: 3
+        material_ref: M6
+        stem: 在㘰—圩田人居系统中，上、中、下游的特色农业生产模式依次为（ ）
+        options:
+          - A. 水稻桑鱼—桑基鱼塘—稻麦油茶
+          - B. 水稻桑鱼—稻麦油茶—桑基鱼塘
+          - C. 稻麦油茶—桑基鱼塘—水稻桑鱼
+          - D. 稻麦油茶—水稻桑鱼—桑基鱼塘
+        answer: D
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+  - name: 非选择题
+    note: 本题共 3 题，共 52 分（17 题 16 分、18 题 18 分、19 题 18 分）。
+    materials:
+      M17: |
+        德国莱茵—鲁尔城市群（图 6）是区域协调发展的典型代表。20 世纪 70 年代以来，在市场与政府共同推动下，
+        该区域对煤炭、钢铁、化学等重工业进行改造，积极培育新兴产业，实现了产业转型（表 1）。凭借发达的轨道交通，
+        各城市协同发展，形成了区域一体化格局。
+        表 1 主中心城市 2019 年主要产业部门：a．杜伊斯堡 钢铁、物流、精密仪器制造；b．埃森 管理咨询、法律、会计；
+        c．多特蒙德 保险、物流、电子商务；d．杜塞尔多夫 广告、服装、会展、物流；e．科隆 化学、汽车、传媒。
+        （图见来源 PDF）
+      M18: |
+        黑土和黑钙土是嫩江流域的典型土壤，多分布在广阔平坦的阶地面上（图 7）。分布在二级阶地（T₂）上的黑土，
+        形成时期气候暖湿；分布在一级阶地（T₁）上的黑钙土，形成时期气候暖干，淋溶作用强度发生了变化，土壤剖面
+        出现钙积层，钙积层过浅不利于作物稳产高产。近百年来，因过度开垦，土壤有机质含量减少，水土流失严重，
+        制约农业可持续发展，影响国家粮食安全。（图见来源 PDF）
+      M19: |
+        滨里海盆地南邻里海，东邻乌拉尔山，油气资源丰富。盆地东部发育一套巨厚盐层，在乌拉尔造山运动产生的区域
+        挤压力和上覆地层差异压力等共同作用下，盐发生塑性流动，导致盐底辟构造形成（图 8）。盐层不仅为其下伏
+        泥灰岩（可生油气且可储油气）中的油气藏提供了优质封盖层，也为其上覆砂岩（不生油气但可储油气）中的油气
+        成藏提供了封堵条件。（图见来源 PDF）
+    questions:
+      - id: "17"
+        type: 综合题
+        score: 16
+        material_ref: M17
+        stem: 阅读图文材料，完成下列要求。（16 分）
+        sub_questions:
+          - id: "17(1)"
+            type: 简答题
+            score: 4
+            stem: 据图凝练体现该城市群空间结构特点的关键词。（4 分）
+            answer: 多核心（多中心、多节点）、多层次（等级化、多层级）、网络化（互联互通）。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 仅见官方解读转载的含分值参考答案，未取得省考试院评分细则原件。
+            verified: false
+
+          - id: "17(2)"
+            type: 简答题
+            score: 6
+            stem: 概述该城市群主中心城市产业转型发展的特征。（6 分）
+            answer: |
+              实现了向服务业、高端制造业的转型升级；形成自身优势产业部门；产业优势互补（错位发展），分工协作。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 仅见官方解读转载的含分值参考答案，未取得省考试院评分细则原件。
+            verified: false
+
+          - id: "17(3)"
+            type: 简答题
+            score: 6
+            stem: 说明轨道交通对该城市群一体化发展的作用。（6 分）
+            answer: |
+              提高了城市间可达性；促进了城市间要素流动；轨道交通网络强化了（主）中心城市的辐射带动作用，提升了
+              城市群整体（创新）功能。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 仅见官方解读转载的含分值参考答案，未取得省考试院评分细则原件。
+            verified: false
+
+      - id: "18"
+        type: 综合题
+        score: 18
+        material_ref: M18
+        stem: 阅读图文材料，完成下列要求。（18 分）
+        sub_questions:
+          - id: "18(1)"
+            type: 简答题
+            score: 6
+            stem: 简述嫩江及其阶地对沿岸土壤形成的促进作用。（6 分）
+            answer: |
+              嫩江（河流）搬运堆积，为成土提供物质基础；河流阶地发育稳定期时间长，利于成土；广阔平坦的阶地面上，
+              土壤侵蚀较慢，利于保持。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 仅见官方解读转载的含分值参考答案，未取得省考试院评分细则原件。
+            verified: false
+
+          - id: "18(2)"
+            type: 简答题
+            score: 6
+            stem: 指出嫩江沿岸黑土和黑钙土形成的先后顺序，说明气候对二者土壤剖面差异的影响。（6 分）
+            answer: |
+              黑土形成早，黑钙土形成晚。影响：黑土形成时期气候暖湿，降水多，淋溶作用强，无钙积层；黑钙土形成时期
+              气候暖干，降水少，淋溶作用弱，钙物质在土壤下部淀积，形成钙积层。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 仅见官方解读转载的含分值参考答案，未取得省考试院评分细则原件。
+            verified: false
+
+          - id: "18(3)"
+            type: 简答题
+            score: 6
+            stem: 为落实“藏粮于地”，提出黑钙土的保护与利用措施。（6 分）
+            answer: |
+              施用有机肥（秸秆还田），提升有机质含量；（因时因地）深耕，打破钙积层；通过侵蚀沟治理、等高耕作、
+              秸秆覆盖等措施，防控水土流失，保土、保水、保肥。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 仅见官方解读转载的含分值参考答案，未取得省考试院评分细则原件。
+            verified: false
+
+      - id: "19"
+        type: 综合题
+        score: 18
+        material_ref: M19
+        stem: 阅读图文材料，完成下列要求。（18 分）
+        sub_questions:
+          - id: "19(1)"
+            type: 简答题
+            score: 8
+            stem: 据图说明滨里海盆地东部盐底辟构造的形成过程。（8 分）
+            answer: |
+              (a) 盐层沉积，无变形；(b) 盐上覆地层沉积，为盐层变形提供压力；(c) 受乌拉尔造山作用影响，盆地东缘
+              挤压抬升，斜坡变陡，盐向坡下流动、沿途聚集，差异压力使盐上拱、上覆地层隆起；(d) 东缘持续挤压抬升，
+              盐继续流动、聚集，差异压力作用加强，盐上拱，刺穿上覆地层，形成盐底辟构造。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 仅见官方解读转载的含分值参考答案，未取得省考试院评分细则原件。
+            verified: false
+
+          - id: "19(2)"
+            type: 简答题
+            score: 6
+            stem: 从成因和发育过程角度，尝试定义“盐底辟构造”。（6 分）
+            answer: |
+              盐底辟构造是指在区域挤压力和上覆地层差异压力共同作用下，盐发生塑性流动，上拱或刺穿上覆地层，
+              使上覆地层隆起所形成的背斜构造。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 仅见官方解读转载的含分值参考答案，未取得省考试院评分细则原件。
+            verified: false
+
+          - id: "19(3)"
+            type: 简答题
+            score: 4
+            stem: |
+              在图 8（d）地层中，存在由盐层封堵（盖）而利于油气成藏的部位，请用“●”在盐层中的上覆地层和
+              下伏地层中各标出一个来。（4 分）
+            answer: |
+              绘图题。在上覆砂岩中选择盐层向下凹陷的位置，该处有油气存储空间且盐层封堵砂岩中的油气；在下伏
+              泥灰岩中选择盐层向上凸出的位置，该处有油气存储空间且盐层封盖泥灰岩中的油气。具体标注见来源 PDF/官方解读原文。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 绘图题，仅见官方解读文字说明，未取得省考试院评分细则原件。
+            verified: false

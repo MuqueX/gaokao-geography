@@ -1,0 +1,395 @@
+meta:
+  year: 2025
+  paper: 天津卷
+  region: 天津
+  subject: 地理
+  exam_type: 新高考
+  total_score: 100
+  source:
+    name: 2025 年天津市普通高中学业水平等级性考试地理（static-gkcx.gaokao.cn）；金锄头文库转载试卷及答案
+    url: https://static-gkcx.gaokao.cn/upload/zhenti/20260407/1775555223_3460.pdf
+    accessed: 2026-11-29
+  completeness: full
+  notes: |
+    卷头原文：2025 年天津市普通高中学业水平等级性考试 地理；本试卷分为第Ⅰ卷（选择题）和第Ⅱ卷（非选择题）两部分，考试用时 60 分钟，共 100 分。
+    第Ⅰ卷共 15 题，每题 3 分，共 45 分；第Ⅱ卷共 3 题，共 55 分。
+    核对 static-gkcx.gaokao.cn 原始试卷 PDF 第 6 页，16—18 题及各小问题面均未印分值，
+    按数据规范不填 score；jinchutou.com 转录版标注了“16题18分（6+6+6）/17题19分（6+6+7）/18题18分（6+6+6）”，属转录者补注，不据此回填。
+    参考答案来自 static-gkcx.gaokao.cn PDF，并与 jinchutou.com 转录版答案逐题比对一致。
+    未检索到天津市教育考试院原始评分细则，综合题一律 not_found。
+    原卷含多幅图（海棠街景、地质剖面、阿尔山气温降水、海雾频率、城市群人口联系、高竹新区、
+    日出方向变化、齐齐哈尔位置、赤水河流域、黑山位置与能源不可能三角形等），本文件以文字转录，图片暂未逐张归档。
+
+verification:
+  method: dual_domain
+  status: verified
+  checked_at: 2026-11-29
+  rule: 两个不同注册域名来源指向同一场考试，逐题核对卷头、题号、题干、选项与分值一致；答案另行多源比对。
+  sources:
+    - domain: gaokao.cn
+      title: 2025 年天津市普通高中学业水平等级性考试地理
+      url: https://static-gkcx.gaokao.cn/upload/zhenti/20260407/1775555223_3460.pdf
+      format: PDF 文字版（8 页，试题+参考答案）
+      used_for: 卷头、题号、题干、选项、分值、参考答案
+    - domain: jinchutou.com
+      title: 2025年天津市普通高中学业水平等级考试地理试卷及答案.pdf - 金锄头文库
+      url: https://www.jinchutou.com/shtml/728116af739e470fca7b32e6815c9ef9.html
+      format: 网页文本（文档预览）
+      used_for: 题干、题号、选项、参考答案核对
+  question_text: |
+    两来源逐题核对：卷头“2025 年天津市普通高中学业水平等级性考试 地理”“考试用时 60 分钟”“共 100 分”，
+    第Ⅰ卷“15 题，每题 3 分，共 45 分”，第Ⅱ卷“3 题，共 55 分”一致。
+    抽查第 1—6 题（海棠赏花、地质剖面、阿尔山土壤）、第 9—12 题（城市群人口流动、高竹新区）、
+    第 14—15 题（兰屿日出、正午影长）及第 16—18 题各小问，题干、选项、题号完全一致。
+    jinchutou.com 转录版把部分题干中的编号写为“回答12题”“回答2223题”（丢失连接号），
+    按 gaokao.cn 原卷恢复为“第1、2题”“第9、10题”等。
+  answer_key: 1 D、2 A、3 D、4 C、5 A、6 C、7 C、8 B、9 D、10 B、11 A、12 C、13 B、14 A、15 D
+  discrepancies: |
+    1. jinchutou.com 转录版给第Ⅱ卷补注了分值（16题18分=6+6+6，17题19分=6+6+7，18题18分=6+6+6），
+       但 gaokao.cn 原始试卷 PDF 第 6 页题面未印这些分值；按原卷不填 score，差异如实记录。
+    2. 检索中另见某“精品解析”页摘要把第 9 题标为 C，与两份已归档来源（均为 D）不符，判为转录讹误，未采用。
+  rubric_note: |
+    检索范围：static-gkcx.gaokao.cn 试题 PDF、jinchutou.com 文档预览、网络“评分细则/阅卷给分点/评分标准”关键词。
+    结果：仅得到参考答案，无任何含得分点与分值的官方评分细则，全部综合题标 not_found。
+
+sections:
+  - name: 第Ⅰ卷（选择题）
+    note: 本卷共 15 题，每题 3 分，共 45 分。在每题列出的四个选项中，只有一项是最符合题目要求的。
+    materials:
+      M1: |
+        每年春天，天津市民和游客都能欣赏到“海棠映洋楼”的独特城市美景。下图为市民拍摄的街景照片，道路一侧的海棠已盛开，而另一侧的却含苞待放。读图文材料，完成下面小题。
+      M2: |
+        下图为某地的地质剖面示意图。读图文材料，完成下面小题。
+      M3: |
+        阿尔山地区位于大兴安岭西坡，区域内海拔最高处为1712米，土壤肥沃，森林茂密，地质历史时期有多次火山喷发。图1和图2分别表示该地区多年来的年平均气温与年降水量变化。读图文材料，完成下面小题。
+      M4: |
+        海雾是发生在海洋或岛屿的天气现象，我国某沿海城市观测获得2016—2020年某类海雾生消时间的频率分布（下图）。读图文材料，完成下面小题。
+      M5: |
+        京津冀、长三角、珠三角、成渝以及长江中游五大城市群间存在着广泛的人口流动。下图显示2023年工作周（不含节假日）五大城市群间的人口联系。读图文材料，完成下面小题。
+      M6: |
+        为促进成渝双城经济圈高质量发展，两地共建了全国首个跨省新区——高竹新区。新区内布局了先进制造业、高品质住宅、生态康养和都市农业等功能区（下图）。读图文材料，完成下面小题。
+      M7: |
+        红树林是蓝碳生态系统的重要组成部分，保护红树林对促进生态文明建设具有重要意义。
+      M8: |
+        我国台湾省南部兰屿的清水湾，以适合观看海上日出而闻名。在一年中某时段，日出方向经历由①到②到③的移动过程（下图）。读图文材料，完成下面小题。
+    questions:
+      - id: "1"
+        type: 单项选择题
+        score: 3
+        material_ref: M1
+        stem: 天津打造特色赏花旅游的主要目的是（ ）
+        options:
+          - "A. 改善生态环境"
+          - "B. 保护风貌建筑"
+          - "C. 吸引人口迁入"
+          - "D. 提升经济活力"
+        answer: D
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "2"
+        type: 单项选择题
+        score: 3
+        material_ref: M1
+        stem: 拍摄下图时，拍摄者所处道路的大致走向和镜头朝向为（ ）
+        options:
+          - "A. 东西走向朝东"
+          - "B. 东西走向朝西"
+          - "C. 南北走向朝南"
+          - "D. 南北走向朝北"
+        answer: A
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "3"
+        type: 单项选择题
+        score: 3
+        material_ref: M2
+        stem: 该地最可能发现裸子植物化石的岩层是（ ）
+        options:
+          - "A. 奥陶纪页岩"
+          - "B. 二叠纪石灰岩"
+          - "C. 二叠纪玄武岩"
+          - "D. 三叠纪粉砂岩"
+        answer: D
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "4"
+        type: 单项选择题
+        score: 3
+        material_ref: M2
+        stem: 与甲、丙两地相比，乙地曾遭受更强烈侵蚀的主要原因是（ ）
+        options: ["A. 岩性差异", "B. 气候差异", "C. 地质构造差异", "D. 地形条件差异"]
+        answer: C
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "5"
+        type: 单项选择题
+        score: 3
+        material_ref: M3
+        stem: 该地区土壤肥沃的原因是（ ）①火山岩风化，母质养分含量高②植被茂密，有机质来源较丰富③气温较低，利于有机质的积累④耕作历史悠久，土壤得到改良
+        options: ["A. ①②③", "B. ①②④", "C. ①③④", "D. ②③④"]
+        answer: A
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "6"
+        type: 单项选择题
+        score: 3
+        material_ref: M3
+        stem: 该地区气温和降水总体变化产生的影响，最可能是（ ）
+        options:
+          - "A. 针叶林带分布下限降低"
+          - "B. 植被覆盖度显著降低"
+          - "C. 植物群落结构更为复杂"
+          - "D. 生态系统稳定性减弱"
+        answer: C
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "7"
+        type: 单项选择题
+        score: 3
+        material_ref: M4
+        stem: 根据雾的生消时间，推测此类雾的成因是（ ）
+        options:
+          - "A. 冷空气流经暖水面时，水面蒸发的水汽遇冷凝结"
+          - "B. 暖湿空气流经冷下垫面时，空气中水汽冷却凝结"
+          - "C. 下垫面和大气辐射冷却，导致空气中的水汽凝结"
+          - "D. 暖锋边缘蒸发出的水汽，遇到近地面冷空气凝结"
+        answer: C
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "8"
+        type: 单项选择题
+        score: 3
+        material_ref: M4
+        stem: 判断此类雾不同季节频率高低及原因对应正确的是（ ）
+        options:
+          - "A. 春季低 水汽含量较低"
+          - "B. 夏季低 夜间气温较高"
+          - "C. 秋季高 大气结构稳定"
+          - "D. 冬季高 寒潮活动频繁"
+        answer: B
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "9"
+        type: 单项选择题
+        score: 3
+        material_ref: M5
+        stem: 图反映出（ ）
+        options:
+          - "A. 各城市群间人口联系重心偏向成渝"
+          - "B. 京津冀与其他城市群联系相对均衡"
+          - "C. 城市群间人口联系与距离成负相关"
+          - "D. 沿海城市群间人口流动规模差异大"
+        answer: D
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "10"
+        type: 单项选择题
+        score: 3
+        material_ref: M5
+        stem: 城市群间人口流动存在差异，最主要的影响因素是（ ）
+        options: ["A. 气候条件", "B. 经济联系", "C. 地域文化", "D. 交通网络"]
+        answer: B
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "11"
+        type: 单项选择题
+        score: 3
+        material_ref: M6
+        stem: 影响高竹新区选址的主要因素是（ ）
+        options: ["A. 国家政策", "B. 人口数量", "C. 生活成本", "D. 基础设施"]
+        answer: A
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "12"
+        type: 单项选择题
+        score: 3
+        material_ref: M6
+        stem: 关于新区内部各功能区布局及原因的描述，正确的是（ ）
+        options:
+          - "A. ①都市农业区——靠近公路，便于产品运输"
+          - "B. ②生态康养区——依山傍水，生态环境良好"
+          - "C. ③先进制造业区——土地集中连片，利于产业集聚"
+          - "D. ④高品质住宅区——地形平坦开阔，开发成本较低"
+        answer: C
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "13"
+        type: 单项选择题
+        score: 3
+        material_ref: M7
+        stem: 红树林在蓝碳生态系统中发挥的作用是（ ）
+        options: ["A. 维持海岸稳定", "B. 增加海洋碳汇", "C. 培育渔业资源", "D. 提供旅游景观"]
+        answer: B
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "14"
+        type: 单项选择题
+        score: 3
+        material_ref: M8
+        stem: 该时段处于（ ）
+        options:
+          - "A. 春分到夏至之间"
+          - "B. 夏至到秋分之间"
+          - "C. 秋分到冬至之间"
+          - "D. 冬至到春分之间"
+        answer: A
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "15"
+        type: 单项选择题
+        score: 3
+        material_ref: M8
+        stem: 从冬至日到夏至日，该地正午时物体影长及方向的变化是（ ）
+        options:
+          - "A. 逐渐变长，始终朝南"
+          - "B. 先变长再变短，先朝南再朝北"
+          - "C. 逐渐变短，始终朝北"
+          - "D. 先变短再变长，先朝北再朝南"
+        answer: D
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+  - name: 第Ⅱ卷（非选择题）
+    note: 本卷共 3 题，共 55 分。原卷题面未印各题及各小问分值，故不填 score。
+    questions:
+      - id: "16"
+        type: 综合题
+        material: |
+          1954年，中国一重集团有限公司的前身——第一重型机器厂在富拉尔基建厂。“吃配”型工业是通过为大企业提供配套服务，发展地方企业，形成产业集群。富拉尔基依托驻区大型企业积极发展“吃配”型工业经济，推动区域发展。城市更新是治理城市、转变城市发展方式的有效手段。（图为齐齐哈尔市及附近地区位置示意图）
+        stem: 读图文材料，回答下列问题。
+        sub_questions:
+          - id: "16(1)"
+            type: 简答题
+            stem: 分析第一重型机器厂在该地建厂的有利条件。
+            answer: |
+              靠近嫩江，水源充足；地处松嫩平原，地形平坦开阔（土地资源丰富）；有滨洲铁路穿过，交通便利；依托齐齐哈尔，工业基础好。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 两来源均仅有参考答案，无含得分点的官方评分细则。
+            verified: true
+          - id: "16(2)"
+            type: 简答题
+            stem: 说明发展“吃配”型工业经济对该区产业发展的积极影响。
+            answer: |
+              扩大产业规模（带动相关产业发展）；调整原有产业结构（完善本地产业链布局）；推动相关产业技术升级和产品创新；加强分工协作，降低生产成本。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 两来源均仅有参考答案，无含得分点的官方评分细则。
+            verified: true
+          - id: "16(3)"
+            type: 简答题
+            stem: 从可持续发展角度，为富拉尔基的城市更新提出建议。
+            answer: |
+              形成多元化产业格局；修复和整治生态环境；完善基础设施建设。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 两来源均仅有参考答案，无含得分点的官方评分细则。
+            verified: true
+      - id: "17"
+        type: 综合题
+        material: |
+          赤水河发源于云贵高原，在四川省合江县汇入长江，流域内上游地区以喀斯特地貌为主，下游地区丹霞地貌发育，分布有国家森林公园。该河是著名的“美酒河”，但流域内经济发展不均衡，还出现了河水污染、水土流失、生态退化等问题。近些年，云贵川三省采取流域生态补偿机制，让受益者支付，保护者受偿，通过共同治理，流域生态环境持续向好。（图1为赤水河流域示意图；图2为赤水河流域部分市（县）用水量与人均GDP示意图）
+        stem: 读图文材料，回答下列问题。
+        sub_questions:
+          - id: "17(1)"
+            type: 简答题
+            stem: 分析赤水河下游丹霞地貌区生物多样性丰富的自然原因。
+            answer: |
+              地处亚热带季风气候区，水热条件好；地形复杂，水热组合状况多样；高差变化显著，水热条件垂直差异明显。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 两来源均仅有参考答案，无含得分点的官方评分细则。
+            verified: true
+          - id: "17(2)"
+            type: 简答题
+            stem: 通过甲、乙两水文站的观测发现，甲站的上游地区地表侵蚀度更大。从甲站角度推测原因。
+            answer: |
+              地面坡度大；植被覆盖率较低；土壤结构松散（地表破碎）；降水强度大（坡面径流量大）。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 两来源均仅有参考答案，无含得分点的官方评分细则。
+            verified: true
+          - id: "17(3)"
+            type: 简答题
+            stem: 结合图1，判断图2中哪个市（县）是受益者，并分析其要对流域保护者进行生态补偿的原因。
+            answer: |
+              受益者：仁怀市。
+              原因：仁怀市发展白酒产业用水量大，对水质要求高，限制了上游市县产业发展；对水质有污染，会对下游产业发展造成不利影响；白酒产业产值高，受益大（有经济补偿能力）。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 两来源均仅有参考答案，无含得分点的官方评分细则。
+            verified: true
+      - id: "18"
+        type: 综合题
+        material: |
+          中黑合作建设的莫祖拉风电场位于南部山区，该站建设过程中克服了来自亚得里亚海的“盐雾”影响。中黑合作的南北铁路项目是我国“一带一路”倡议下的标志性工程。黑山国内电力供应不足，需要进口电力，自身电力生产还需要达到欧盟的环保标准，这使得脆弱的黑山经济“雪上加霜”。黑山似乎陷入了“能源不可能三角形”（图）的困局。（图12为黑山及周边国家位置示意图）
+        stem: 读图文材料，回答下列问题。
+        sub_questions:
+          - id: "18(1)"
+            type: 简答题
+            stem: 分析黑山沿岸海域海水盐度高的原因。
+            answer: |
+              该地沿岸为地中海气候区，夏季高温少雨，蒸发强；沿岸山脉阻挡河流汇入，入海径流量少；海区比较封闭，海水与外界交换少，盐度高。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 两来源均仅有参考答案，无含得分点的官方评分细则。
+            verified: true
+          - id: "18(2)"
+            type: 简答题
+            stem: 分别说明该铁路建成后对黑山、塞尔维亚和我国的意义。
+            answer: |
+              对黑山：完善交通网，沟通南北，带动区域经济发展。
+              对塞尔维亚：打通出海通道，方便与地中海沿岸国家的交往和贸易。
+              对我国：促进我国与欧洲国家的联系和合作，提高我国的国际影响力（促进我国“一带一路”倡议在欧洲的发展和落实）。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 两来源均仅有参考答案，无含得分点的官方评分细则。
+            verified: true
+          - id: "18(3)"
+            type: 简答题
+            stem: 黑山要破解能源困局，应采取哪些措施？
+            answer: |
+              能源组合多元化，提供稳定的电能；在能源生产时要注意减少对生态环境的破坏；提高技术水平，提升发电效率。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 两来源均仅有参考答案，无含得分点的官方评分细则。
+            verified: true

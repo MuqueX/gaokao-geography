@@ -1,0 +1,689 @@
+meta:
+  year: 2022
+  paper: 浙江卷（1月）
+  region: 浙江
+  subject: 地理
+  exam_type: 新高考
+  total_score: 100
+  source:
+    name: 金课件（kimooc.com）；微信公众号「林言零语」（qq.com）；汇享文档解析版（huixiang.com）
+    url: https://kimooc.com/moni-show-8336.html
+    accessed: 2026-11-29
+  completeness: full
+  notes: |
+    卷头原文：2022 年 1 月浙江省普通高校招生选考科目考试 地理。选择题部分：选择题Ⅰ 20×2＝40 分，
+    选择题Ⅱ 5×3＝15 分；非选择题部分：26（10）、27（10）、28（12）、29（13）共 45 分，满分 100 分。
+    题干以 kimooc.com 与 qq.com 两源逐题核对，huixiang.com 解析版作旁证；三源题干、题号、选项、分值一致。
+    选择题答案键三源逐题一致；非选择题参考答案三源一致。
+    网络文本存在讹字，已按三源互校更正明显者：第 9 题 A「功服」应为「功能」；第 26(3) 题「垒一」为填空符 ▲；
+    第 29(3) 题「市杨」应为「市场」。其余保持原样。
+    三源均只有参考答案与解析，未给出逐点分值的评分细则，故 26—29 各小问全部标 not_found、rubric 为 null。
+    原卷图件未在来源中单独归档，本文件不引用不存在的图片路径，图像信息以来源网页预览为准。
+
+verification:
+  method: dual_domain
+  status: verified
+  checked_at: 2026-11-29
+  rule: 三个不同注册域名的同一场考试文本，题干、题号、选项与分值逐题一致，即判定试卷真实；答案另行多源比对。
+  sources:
+    - domain: kimooc.com
+      title: 2022年1月高考真题 地理 (浙江卷)
+      url: https://kimooc.com/moni-show-8336.html
+      format: 网页文本（在线题库，含逐题答案解析）
+      used_for: 题干、题号、分值、选择题答案键、非选择题参考答案
+    - domain: qq.com
+      title: 2022年1月浙江选考地理试题及答案（word版）
+      url: http://mp.weixin.qq.com/s?__biz=Mzg5MDY5ODY1NQ==&mid=2247484039&idx=1&sn=bbeb9c439c062b006dbaef4da45c94ac
+      format: 网页文本（微信公众号文章）
+      used_for: 题干、选项、答案键、非选择题参考答案
+    - domain: huixiang.com
+      title: 精品解析：浙江省2022年1月普通高中学业水平选择性考试地理试题（解析版）
+      url: http://www.huixiang.com/edu/gaokao/22/22508.html
+      format: 网页文本（解析版预览）
+      used_for: 题干核对、答案旁证
+  question_text: |
+    三源卷头、大题说明、第 1—25 题题干与四个选项、第 26—29 题材料与小问及全部小问分值逐题比对一致。
+    选择题答案键：1 A、2 C、3 C、4 D、5 B、6 B、7 D、8 B、9 D、10 D、11 B、12 A、13 A、14 C、
+    15 D、16 A、17 A、18 D、19 B、20 D、21 C、22 C、23 D、24 B、25 A，三源完全一致。
+  answer_key: 1 A、2 C、3 C、4 D、5 B、6 B、7 D、8 B、9 D、10 D、11 B、12 A、13 A、14 C、15 D、16 A、17 A、18 D、19 B、20 D、21 C、22 C、23 D、24 B、25 A
+  discrepancies: |
+    未发现答案冲突或题号、分值冲突。仅存在网页转载标题差异：kimooc.com 标题作「2022年1月高考真题 地理 (浙江卷)」，
+    qq.com 原文卷头作「2022年1月浙江省普通高校招生选考科目考试 地理」，huixiang.com 标题作「浙江省2022年1月普通高中学业水平选择性考试地理试题」，
+    指向同一场考试，按原卷卷头定为「浙江卷（1月）」。
+  rubric_note: |
+    检索 kimooc.com、qq.com、huixiang.com，均只给出参考答案与逐题解析，未出现带得分点与分值的评分细则原文。
+    按 DATA_SPEC，26—29 题全部小问 not_found、rubric 为 null，未由解析反推细则。
+
+sections:
+  - name: 选择题
+    note: 选择题Ⅰ 20 小题×2 分＝40 分；选择题Ⅱ 5 小题×3 分＝15 分。每小题只有一个选项符合题目要求。
+    materials:
+      M1: |
+        农业生产中地膜覆盖对土壤理化性状的主要作用是。
+      M2: |
+        下表为我国某研究机构发布的农田、湿地、森林、草原四种生态系统的单位面积生态服务价值，数值越大表示生态服务价值越高。
+        调节气候 2.7 / 0.9 / 0.9 / 17.1；涵养水源 3.2 / 0.8 / 0.6 / 15.5；
+        净化水中污染物 1.3 / 1.3 / 1.6 / 18.2；保护生物多样性 3.3 / 1.1 / 0.7 / 2.5（依次为①②③④）。
+      M3: |
+        下图为四幅地貌景观照片（①角峰刃脊、②花岗岩球状风化、③风蚀蘑菇、④岩石裂隙）。
+      M4: |
+        近年来，随着大豆种植面积迅速扩大及生物技术的运用，巴西已成为世界最大的大豆生产国和出口国。
+      M5: |
+        下图为北美洲局部地区略图。
+      M6: |
+        高铁对城市的空间结构、产业升级和居民出行影响显著。高铁新城产业发展方向与其依托城市密切相关。
+        下图为某高铁新城空间结构示意图。
+      M7: |
+        下图为北美洲局部地区陆地自然带分布图。
+      M8: |
+        下图为某区域某月等压线图。
+      M9: |
+        下图为某地近地面等压线图，图中箭头表示甲地风向及受力情况。
+      M10: |
+        下图为某区域地质构造平面图，图中主体构造为向斜，地形以山地为主，经外力长期侵蚀，地形起伏不大。
+        沉积岩颗粒物粗细与沉积环境中的水深有关，水越深，颗粒物越细。
+      M11: |
+        摄影爱好者在南半球某地朝西北固定方向拍摄太阳照片，拍摄时间为 K 日及其前、后第 8 天的同一时刻。
+        图 1 为合成后的照片，图 2 为地球公转轨道示意图。
+      M12: |
+        根据第七次全国人口普查，2020 年全国劳动年龄人口 8.8 亿，比 2010 年减少 4000 多万人；
+        每 10 万人中拥有大学文化程度的人数由 2010 年的 8930 人上升为 15467 人；长三角、珠三角等主要城市群人口迅速增长。
+      M13: |
+        下图为遥感平台及传感器信息采集示意图。
+      M14: |
+        大气散射辐射的强弱和太阳高度、大气透明度有关。下图为我国某城市大气散射辐射的日变化图。
+    questions:
+      - id: "1"
+        type: 单项选择题
+        score: 2
+        material_ref: M1
+        stem: 下列作用中，地膜覆盖对土壤理化性状的主要作用是（①保持土壤温度 ②减少水肥流失 ③增加土壤厚度 ④改善土壤质地）（ ）
+        options:
+          - "A. ①②"
+          - "B. ①④"
+          - "C. ②③"
+          - "D. ③④"
+        answer: A
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "2"
+        type: 单项选择题
+        score: 2
+        material_ref: M2
+        stem: 表中①至④依次是（ ）
+        options:
+          - "A. 农田、湿地、森林、草原"
+          - "B. 森林、农田、湿地、草原"
+          - "C. 森林、草原、农田、湿地"
+          - "D. 草原、湿地、森林、农田"
+        answer: C
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "3"
+        type: 单项选择题
+        score: 2
+        material_ref: M2
+        stem: 湿地开发利用中，生态服务价值下降最明显的是（ ）
+        options:
+          - "A. 休闲垂钓"
+          - "B. 滩涂观光"
+          - "C. 移植红树林"
+          - "D. 水稻田养蟹"
+        answer: C
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "4"
+        type: 单项选择题
+        score: 2
+        material_ref: M3
+        stem: 以下地貌景观主要由风化作用形成的是（ ）
+        options:
+          - "A. ①③"
+          - "B. ①④"
+          - "C. ②③"
+          - "D. ②④"
+        answer: D
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "5"
+        type: 单项选择题
+        score: 2
+        material_ref: M4
+        stem: 巴西成为世界最大的大豆出口国，其主要原因为（ ）
+        options:
+          - "A. 海运价格下降"
+          - "B. 国际市场需求大"
+          - "C. 土地资源丰富"
+          - "D. 劳动力数量增加"
+        answer: B
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "6"
+        type: 单项选择题
+        score: 2
+        material_ref: M4
+        stem: 巴西大豆主产区的农业生产属于（ ）
+        options:
+          - "A. 混合型农业"
+          - "B. 商品性农业"
+          - "C. 有机农业"
+          - "D. 热带种植园农业"
+        answer: B
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "7"
+        type: 单项选择题
+        score: 2
+        material_ref: M5
+        stem: 与旧金山比，洛杉矶水资源较少的主要原因是（ ）
+        options:
+          - "A. 气温较高，蒸发量大"
+          - "B. 山脉阻挡，降水量小"
+          - "C. 洋流影响，降温减湿"
+          - "D. 河流短少，径流量小"
+        answer: D
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "8"
+        type: 单项选择题
+        score: 2
+        material_ref: M5
+        stem: 从区域外调水对洛杉矶的影响有（ ）
+        options:
+          - "A. 减少城市水分蒸发"
+          - "B. 减轻城市地质灾害"
+          - "C. 提高水资源利用率"
+          - "D. 增加城市内涝风险"
+        answer: B
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "9"
+        type: 单项选择题
+        score: 2
+        material_ref: M6
+        stem: 该高铁新城空间结构，布局合理的是（ ）
+        options:
+          - "A. Ⅰ主要功能为科研、行政等"
+          - "B. Ⅱ主要功能为商贸、商务办公等"
+          - "C. Ⅱ建筑密度和建筑高度均大于Ⅰ"
+          - "D. Ⅲ主要功能为居住、文化、教育等"
+        note: qq.com 转载作「Ⅰ主要功服为科研、行政等」，据 kimooc.com 与 huixiang.com 更正为「功能」。
+        answer: D
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "10"
+        type: 单项选择题
+        score: 2
+        material_ref: M6
+        stem: 高铁新城发展方向与其依托城市相匹配的是（ ）
+        options:
+          - "A. 零售等生活型服务业——旅游城市"
+          - "B. 金融等现代服务业——传统工业城市"
+          - "C. 物流等生产型服务业——转型升级城市"
+          - "D. 高新技术创新型服务业——都市圈核心城市"
+        answer: D
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "11"
+        type: 单项选择题
+        score: 2
+        material_ref: M7
+        stem: 图中①②自然带分别是（ ）
+        options:
+          - "A. 温带荒漠带、亚寒带针叶林带"
+          - "B. 温带草原带、温带落叶阔叶林带"
+          - "C. 亚寒带针叶林带、温带落叶阔叶林带"
+          - "D. 温带草原带、亚热带常绿阔叶林带"
+        answer: B
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "12"
+        type: 单项选择题
+        score: 2
+        material_ref: M7
+        stem: 图中②③④自然带分布体现了（ ）
+        options:
+          - "A. 纬度地带分异规律"
+          - "B. 垂直分异规律"
+          - "C. 干湿度地带分异规律"
+          - "D. 地方性分异规律"
+        answer: A
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "13"
+        type: 单项选择题
+        score: 2
+        material_ref: M8
+        stem: 图中①②海区该月洋流流向分别为（ ）
+        options:
+          - "A. 西北向东南、西北向东南"
+          - "B. 东南向西北、东南向西北"
+          - "C. 西北向东南、东南向西北"
+          - "D. 东南向西北、西北向东南"
+        answer: A
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "14"
+        type: 单项选择题
+        score: 2
+        material_ref: M8
+        stem: 图示季节（ ）
+        options:
+          - "A. 田纳西河正处于主汛期"
+          - "B. 南非大草原上郁郁葱葱"
+          - "C. 天山积雪下限海拔较高"
+          - "D. 华北平原播种小麦正忙"
+        answer: C
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "15"
+        type: 单项选择题
+        score: 2
+        material_ref: M9
+        stem: 表示摩擦力的箭头是（ ）
+        options:
+          - "A. a"
+          - "B. b"
+          - "C. c"
+          - "D. d"
+        answer: D
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "16"
+        type: 单项选择题
+        score: 2
+        material_ref: M9
+        stem: 乙天气系统的气流运动方向是（①顺时针 ②逆时针 ③上升 ④下沉）（ ）
+        options:
+          - "A. ①③"
+          - "B. ①④"
+          - "C. ②③"
+          - "D. ②④"
+        answer: A
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "17"
+        type: 单项选择题
+        score: 2
+        material_ref: M10
+        stem: 若甲地附近发育有小河，其最可能流向（ ）
+        options:
+          - "A. 东北"
+          - "B. 西南"
+          - "C. 西北"
+          - "D. 东南"
+        answer: A
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "18"
+        type: 单项选择题
+        score: 2
+        material_ref: M10
+        stem: 关于地层新老与沉积环境的叙述，正确的是（①b 比 c 老 ②bc 期间，海岸线向海洋后退 ③b 比 c 新 ④bc 期间，海岸线向陆地前进）（ ）
+        options:
+          - "A. ①②"
+          - "B. ①④"
+          - "C. ②③"
+          - "D. ③④"
+        answer: D
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "19"
+        type: 单项选择题
+        score: 2
+        material_ref: M11
+        stem: K 日地球位置位于图 2 中的（ ）
+        options:
+          - "A. ①"
+          - "B. ②"
+          - "C. ③"
+          - "D. ④"
+        answer: B
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "20"
+        type: 单项选择题
+        score: 2
+        material_ref: M11
+        stem: 拍摄时间为北京时间 5 点，全球处于不同日期的范围之比约为（ ）
+        options:
+          - "A. 1:1"
+          - "B. 1:5"
+          - "C. 2:5"
+          - "D. 3:5"
+        answer: D
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "21"
+        type: 单项选择题
+        score: 3
+        material_ref: M12
+        stem: 劳动年龄人口和拥有大学文化程度人数的变化，其影响是（ ）
+        options:
+          - "A. 劳动力的优势削弱"
+          - "B. 机器换人速度趋于减缓"
+          - "C. 产业升级需要加快"
+          - "D. 出口商品成本优势上升"
+        answer: C
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "22"
+        type: 单项选择题
+        score: 3
+        material_ref: M12
+        stem: 关于城市群人口迅速增长的叙述，正确的是（ ）
+        options:
+          - "A. 提高城市群人口老龄化水平"
+          - "B. 缩小地区之间发展差距"
+          - "C. 高新技术产业向城市群集聚"
+          - "D. 迁出地城市化水平下降"
+        answer: C
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "23"
+        type: 单项选择题
+        score: 3
+        material_ref: M13
+        stem: 下图为遥感平台及传感器信息采集示意图，说法正确的是（①甲和乙都属航空遥感 ②甲为被动式遥感，可全天候监测地表 ③甲和乙都可重复监测 ④乙为主动式遥感，可全天时监测地表）（ ）
+        options:
+          - "A. ①②"
+          - "B. ①③"
+          - "C. ②④"
+          - "D. ③④"
+        answer: D
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "24"
+        type: 单项选择题
+        score: 3
+        material_ref: M14
+        stem: 有关该城市大气散射辐射强弱的叙述，正确的是（①夏季大于冬季 ②郊区大于城区 ③冬季大于夏季 ④城区大于郊区）（ ）
+        options:
+          - "A. ①②"
+          - "B. ①④"
+          - "C. ②③"
+          - "D. ③④"
+        answer: B
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "25"
+        type: 单项选择题
+        score: 3
+        material_ref: M14
+        stem: 下列现象与大气散射作用密切相关的是（①晴天天空多呈蔚蓝色 ②朝霞和晚霞往往呈红色 ③深秋晴天夜里多霜冻 ④雪后天晴阳光特别耀眼）（ ）
+        options:
+          - "A. ①②"
+          - "B. ①④"
+          - "C. ②③"
+          - "D. ③④"
+        answer: A
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+  - name: 非选择题
+    note: 本大题共 4 小题，共 45 分。
+    materials:
+      M26: |
+        材料一  下图为我国跨流域调水某水源区示意图。该区域水源涵养能力突出，水质优良，承担着向京津冀（南水北调中线工程）
+        和陕西渭河平原（引汉济渭工程）的调水任务。
+        材料二  丹江口水库大坝加高后产生大量移民，部分移民后靠安置（安置到附近海拔更高区域）。
+      M27: |
+        材料一  下图为我国局部地区略图。
+        材料二  图中甲地位于我国农牧交错带，其畜牧业以圈舍饲养方式为主，冬春季节雪灾频发。
+      M28: |
+        材料一  为应对全球变暖，一些国家和地区将对进口工业品征收碳关税（对生产过程中的碳排放征收相应的关税）。
+        2019 年，韩国非化石能源生产量占比为 31.1%，能源发展重点为风能、太阳能等。下图为朝鲜半岛部分地区略图。
+        材料二  韩国为出口导向型国家，工业在国民经济中占重要地位，主要工业部门为电子、汽车、钢铁、石化、造船等。
+        蔚山主要工业部门为石化、冶金、造船等，大邱主要工业部门为化纤纺织、汽车等。
+      M29: |
+        材料一  下图为中俄天然气管道东线局部示意图，线路途经东北地区，并配套建设地下储气库。该管道工程管径大，
+        试压残留水难以彻底清除，天然气在低温、高压条件下遇水易生成水合物。投产后东北地区整体供气格局将呈现
+        “北气南下、就近供应、海气登陆”的特点。
+        材料二  大庆油田拥有世界上为数不多的特大型砂岩油气藏（地下富含油气资源的密闭空间），培养并储备了大量油气工业
+        建设和管理人员。随着油气资源衰竭，相关设施未得到充分利用。
+    questions:
+      - id: "26"
+        type: 综合题
+        score: 10
+        material_ref: M26
+        stem: 阅读材料，完成下列问题。（10 分）
+        sub_questions:
+          - id: "26(1)"
+            type: 简答题
+            score: 3
+            stem: 该水源区水质优良的主要原因有________、________、________。（3 分）
+            answer: |
+              植被覆盖率高、开发强度较低、环境保护要求高。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 三源仅参考答案与解析，无含分值的评分细则。
+            verified: false
+
+          - id: "26(2)"
+            type: 简答题
+            score: 3
+            stem: 春季甲地区农业灌溉用水与引汉济渭调水的矛盾突出，简析其原因。（3 分）
+            answer: |
+              农业灌溉用水需求量大；春季降水量少，上游集水面积小，水源供给相对较少。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 同上。
+            verified: false
+
+          - id: "26(3)"
+            type: 简答题
+            score: 4
+            stem: 影响后靠安置移民村规模的主要因素是________，并指出移民村可扶持发展的产业。（4 分）
+            note: qq.com 转载填空符 OCR 作「垒一」，据 kimooc.com、huixiang.com 还原为填空横线。
+            answer: |
+              环境承载力（人口容量）。生态农业、农产品加工、生态旅游等。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 同上。
+            verified: false
+
+      - id: "27"
+        type: 综合题
+        score: 10
+        material_ref: M27
+        stem: 阅读材料，完成下列问题。（10 分）
+        sub_questions:
+          - id: "27(1)"
+            type: 简答题
+            score: 2
+            stem: 甲地冬季主导风向为________风，乙、丙两地降雪日数较多的地区是________地。（2 分）
+            answer: |
+              西北风；丙。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 同上。
+            verified: false
+
+          - id: "27(2)"
+            type: 简答题
+            score: 4
+            stem: 分析甲地雪灾频发的主要自然原因。（4 分）
+            answer: |
+              冬季风迎风坡，降雪量大，降雪日数多；纬度高，气温低，积雪时间长。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 同上。
+            verified: false
+
+          - id: "27(3)"
+            type: 简答题
+            score: 4
+            stem: 评价冬春季节暴雪对当地畜牧业生产的影响。（4 分）
+            answer: |
+              牲畜冻伤、冻死，牲畜圈（棚）舍受损或倒塌；饲草供给困难；积雪融水增加土壤含水量，提高牧草产量。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 同上。
+            verified: false
+
+      - id: "28"
+        type: 综合题
+        score: 12
+        material_ref: M28
+        stem: 阅读材料，完成下列问题。（12 分）
+        sub_questions:
+          - id: "28(1)"
+            type: 简答题
+            score: 3
+            stem: 简述韩国没有建设大型水电站的自然原因。（3 分）
+            answer: |
+              河流较短；流域面积较小；土地资源短缺（淹没面积大）。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 同上。
+            verified: false
+
+          - id: "28(2)"
+            type: 简答题
+            score: 4
+            stem: 韩国企业界预计，征收碳关税将对工业品出口产生较大影响，分析其原因。（4 分）
+            answer: |
+              以化石能源为主；高耗能工业占比大，碳排放量大；国内市场狭小，工业品出口量较大。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 同上。
+            verified: false
+
+          - id: "28(3)"
+            type: 简答题
+            score: 5
+            stem: 从产业链的角度，分析蔚山与大邱的工业布局优势。（5 分）
+            answer: |
+              蔚山依托港口进口原料，利用原料发展石化、冶金等工业，并发展造船工业；
+              大邱毗邻蔚山，利用原材料发展化纤纺织、汽车等工业；两城市依托港口，出口工业品。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 同上。
+            verified: false
+
+      - id: "29"
+        type: 综合题
+        score: 13
+        material_ref: M29
+        stem: 阅读材料，完成下列问题。（13 分）
+        sub_questions:
+          - id: "29(1)"
+            type: 简答题
+            score: 5
+            stem: 甲地的气温特点是________、________，并指出其对天然气管道安全运行的负面影响。（5 分）
+            answer: |
+              冬季严寒、气温年较差大。冬季天然气需求量大，管道冰堵，影响天然气输送；冻融变化导致管道变形损坏。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 同上。
+            verified: false
+
+          - id: "29(2)"
+            type: 简答题
+            score: 4
+            stem: 分析大庆利用闲置油气藏建设地下储气库的可行性。（4 分）
+            answer: |
+              中俄东线天然气管道重要节点；油气藏资源丰富，密闭性好，安全性高；
+              充分利用已有设施，节约生产成本；人才储备丰富。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 同上。
+            verified: false
+
+          - id: "29(3)"
+            type: 简答题
+            score: 4
+            stem: 说出中俄东线投产对东北地区天然气市场的影响。（4 分）
+            note: qq.com 转载作「天然气市杨」，据 kimooc.com、huixiang.com 更正为「天然气市场」。
+            answer: |
+              增加供给，缓解天然气短缺；推动天然气替代煤炭，优化能源供应结构；改变供气格局。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 同上。
+            verified: false

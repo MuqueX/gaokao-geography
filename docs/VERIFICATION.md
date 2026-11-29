@@ -150,3 +150,40 @@
 - 第二源尝试：21 世纪教育网返回数据库错误（500）、学科网组卷页无静态文本、tthaoke/7cxk 需登录或 403。
 - 仅做卷内一致性核对：题号 1—25 连续、选择题分值合计 55、非选择题四题合计 45，总分 100。
 - 答案键：1 B、2 C、3 A、4 A、5 D、6 D、7 B、8 C、9 D、10 A、11 D、12 C、13 D、14 B、15 A、16 C、17 C、18 B、19 A、20 B、21 B、22 A、23 C、24 D、25 C。
+
+---
+
+# 2026-11-29 批量扩充批次（东部地区）
+
+本批次由 6 个并行采集子智能体完成，覆盖浙江缺口场次与东部地区 9 省市。所有试卷均执行双域名核验、证据先落盘（`papers/<年>/<卷别>/sources/` 含首行 URL + 访问日期），并通过 `validate.py`（全库 0 错误）。逐卷来源明细见各 `papers/<年>/<卷别>/README.md` 与数据文件 `verification.sources`。
+
+## 浙江缺口场次（P0 收尾）
+
+| 卷别 | 来源域名（≥2） | 结论 | 备注 |
+| --- | --- | --- | --- |
+| 2023 浙江（6月） | jiaoyuwu.com、21cnjy.com、gaokaozhitongche.com、gk100.com | verified | 卷头确认自主命题；第 4 题答案排印讹误已记 discrepancies |
+| 2023 浙江（1月） | 21cnjy.com、985ks.com、zizzs.com | verified | 10 小问采分点按二手 found 收录 |
+| 2025 浙江（1月） | 21cnjy.com、qq.com、cgzdl.com | verified | 10 小问采分点二手 found |
+| 2024 浙江（1月） | 985ks.com、qq.com、21cnjy.com | verified | 7 小问 found，3 小问仅给总分按 not_found |
+| 2022 浙江（1月） | kimooc.com、qq.com、huixiang.com | verified | 三源一致 |
+| 2021 浙江（1月） | newdu.com、51jiaoxi.com、qq.com | verified | 第 5/25 题答案分歧，采用两源一致版本 |
+| 2020 浙江（1月） | 51jiaoxi.com、zjexam.cn、zizzs.com | verified | 扫描版人工看图核对 |
+| 2020 浙江（6月） | eol.cn、ttzyw.com、yeyulingfeng.com | verified | 卷头为 7 月（疫情延期），命名沿用 6 月 |
+
+## 东部地区省份（北京/天津/上海/江苏/山东/河北/广东/福建/海南）
+
+| 卷别 | 来源域名（≥2） | 结论 | 备注 |
+| --- | --- | --- | --- |
+| 2024、2025 北京卷 | gaokaozhitongche.com / gaokzx.com、jhgk.cn 等 | verified | 部分卷面未印非选择题分值，按规范不填 score |
+| 2024、2025 天津卷 | gaokzx.com、renrendoc.com 等 | verified | 转录版补注分值与原卷不符，已记录 |
+| 2024、2025 上海卷 | gaokaozhitongche.com、woaigaokao.com 等 | **partial** | 上海官方不公开原题，仅有回忆版；多版分值/答案冲突 |
+| 2024、2025 江苏卷 | 51jiaoxi.com、985ks.com、gaokao.cn 等 | verified | 个别题答案分歧按两源一致采用并标 verified:false |
+| 2024、2025 山东卷 | gaokao.cn、gaokzx.com 等 | verified | 卷头为 15×3+综合 55，已纠正简报假设 |
+| 2024、2025 河北卷 | 100hsl.com、gaokzx.com 等 | verified | 卷头为 16×3+综合 52 |
+| 2024、2025 广东卷 | gaokao.cn、gaokaozhitongche.com 等 | verified | 开放题 19(3) 两源思路不同，标 verified:false |
+| 2024、2025 福建卷 | book118.com、985ks.com 等 | verified | 第 11/12 题答案冲突已留痕 |
+| 2022—2025 海南卷 | gaokzx.com、gaokaozhitongche.com、renrendoc.com 等 | verified | 2023 第 2 题答案分歧（A vs C），标 verified:false |
+
+## 本批次评分细则结论
+
+所有东部省份卷均未获得含得分点与分值的官方评分细则，综合题一律 `rubric_status: not_found` + `rubric: null`；仅浙江部分场次有二手采分点（逐点带分值，已在 `rubric_source` 标注"二手：来源名"）。未以参考答案或解析反推评分细则。

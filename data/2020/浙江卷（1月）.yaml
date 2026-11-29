@@ -1,0 +1,611 @@
+meta:
+  year: 2020
+  paper: 浙江卷（1月）
+  region: 浙江
+  subject: 地理
+  exam_type: 新高考
+  total_score: 100
+  source:
+    name: 零点地理（浙江新高考网）重绘版；教习网；自主选拔在线（扫描版）
+    url: https://www.zjexam.cn/?p=1161
+    accessed: 2026-11-29
+  completeness: full
+  notes: |
+    试卷为 2020 年 1 月浙江省普通高校招生选考科目考试（1 月首考）地理卷。
+    大题说明：选择题Ⅰ 20 小题×2 分＝40 分；选择题Ⅱ 5 小题×3 分＝15 分；
+    非选择题 26（10 分）、27（10 分）、28（12 分）、29（13 分）共 45 分，合计满分 100 分。
+    题干以零点地理重绘版与教习网网页文本互校，扫描版（zizzs.com）首页卷头与第 1—4 题、
+    第 8 页答案键已人工看图核对；三源题号、题干、选项、分值与答案一致。
+    教习网另一页面（51jiaoxi-2）第 1 题误作“选择宾馆”，据零点地理、教习网主页面与扫描版
+    更正为“选择餐馆”；零点地理重绘版存在“鄱阳潮”“海难植物”“紫殖”等 OCR 讹字，
+    均按教习网与扫描版更正。原卷图件取自扫描版逐页影印，见 papers/2020/浙江卷（1月）/pages/。
+    三源均只有参考答案与解析，未给出逐点分值的评分细则，故 26—29 各小问一律
+    rubric_status: not_found、rubric: null，不以解析反推细则。
+
+verification:
+  method: dual_domain
+  status: verified
+  checked_at: 2026-11-29
+  rule: 三个不同注册域名的同名同场次试卷，题干、题号、选项与分值逐题一致，即判定试卷真实；答案另行多源比对。
+  sources:
+    - domain: 51jiaoxi.com
+      title: 2020年高考地理浙江卷（1月选考）含答案
+      url: https://m.51jiaoxi.com/doc-13039149.html
+      format: 网页文本（含逐题解析）
+      used_for: 题干、题号、分值、答案键、非选择题参考答案与解析
+    - domain: zjexam.cn
+      title: 全网首发｜浙江省2020年1月地理选考真题(word重绘版)
+      url: https://www.zjexam.cn/?p=1161
+      format: 网页文本（Word 重绘版，含参考答案）
+      used_for: 题干、题号、分值、答案键
+    - domain: zizzs.com
+      title: 浙江省2020年1月选考地理试题及答案
+      url: https://cdn.zizzs.com/zixunzhan/202310/8898a532-3301-49c3-b6ff-1bacbdc49468.pdf
+      format: 扫描版 PDF（8 页，已渲染为 pages/page-1.jpg 至 page-8.jpg）
+      used_for: 卷头、第 1—4 题题干与选项、图示、第 8 页答案键人工看图核对
+  question_text: |
+    三源卷头与大题说明一致：选择题Ⅰ 20×2＝40 分，选择题Ⅱ 5×3＝15 分，非选择题 4 题共 45 分。
+    第 1—4 题（手机点餐、地铁、土壤成土因素、缓坡肥力）题干与四个选项在扫描版首页、
+    教习网与零点地理文本中逐字一致；第 22—25 题、第 26—29 题材料与小问分值亦一致。
+    扫描版第 7—8 页第 28、29 题材料与设问和两网页文本一致。
+  answer_key: 1 D、2 C、3 B、4 B、5 A、6 B、7 D、8 A、9 D、10 C、11 B、12 D、13 A、14 B、15 D、16 B、17 A、18 C、19 C、20 D、21 C、22 B、23 A、24 A、25 C
+  discrepancies: |
+    未发现实质性题干或答案冲突。文字版讹字已按多源互校更正：
+    “选择宾馆”→“选择餐馆”（51jiaoxi-2 页面）；“鄱阳潮”→“鄱阳湖”、“海难植物”→“海滩植物”、
+    “紫殖”→“繁殖”、“观刚到”→“观测到”（zjexam.cn OCR）。
+    零点地理答案页把选择题Ⅰ说明误写为“共 5 小题，每小题 3 分，共 40 分”，与同页列出的
+    1—20 题答案及卷头“20 小题、每小题 2 分”矛盾，按卷头与另两源更正。
+  rubric_note: |
+    检索 51jiaoxi.com、zjexam.cn、zizzs.com 及 ksft.cn，所得均为参考答案与逐题解析，
+    未发现标注得分点的评分细则原文。按 DATA_SPEC，26—29 题全部小问 not_found、rubric 为 null。
+
+sections:
+  - name: 选择题
+    note: 选择题Ⅰ 20 小题×2 分＝40 分；选择题Ⅱ 5 小题×3 分＝15 分。每小题列出的四个备选项中只有一个符合题目要求，不选、多选、错选均不得分。
+    materials:
+      M1: |
+        手机点餐类 APP 为用户选择餐馆、点餐提供了便利。通过 APP 查询送餐员即时位置的技术是
+      M2: |
+        近年来，我国城市地铁交通发展迅速，与常规公交方式相比，地铁的特点有
+        ①投资少，见效快 ②废气多，噪声大 ③用地省，客运量大 ④速度快，准点率高
+      M3: |
+        右图为土壤与其他自然地理要素的关系图。完成 3、4 题。
+      M4: |
+        近年来，河北、河南、山东、甘肃等北方省份生产的蔬菜大量销往江苏、浙江和上海等南方沿海省市，形成了“北菜南运”格局。完成 5、6 题。
+        第 6 题列项：①粗放经营 ②规模化经营 ③集约化生产 ④“小而全”生产。
+      M5: |
+        下图为我国两大资源跨区域调配工程的局部示意图。完成 7、8 题。
+      M6: |
+        下图为雅鲁藏布江流域示意图。完成 9、10 题。
+      M7: |
+        近年来，长江三角洲地区吸引了很多 IC 设计与制造、通信设备制造以及物联网、大数据、云计算、互联网金融等信息产业的集聚，形成了以知识和技术为基础的新兴产业集群。完成 11、12 题。
+      M8: |
+        下图为 2019 年 12 月某时刻等压线分布图。完成 13、14 题。
+      M9: |
+        下图为长白山北坡自然带分布示意图。完成 15、16 题。
+      M10: |
+        互花米草是一种原产于北美的海滩植物，种子可随海浪传播，其茎干密集粗壮，地下根茎发达，耐盐耐淹、抗风浪，能够促进泥沙沉降和淤积，减弱海水交换能力。1979 年，我国从美国引进互花米草并种植于河口海岸。完成 17、18 题。
+      M11: |
+        月球与八大行星一样作自西向东公转，在地球上的观测者可以观测到月球、地内行星经过太阳表面的天象，且前者比后者经过日面的时间短。下图为甲地观测到的正午、子夜太阳高度年内变化示意图。完成 19、20 题。
+      M12: |
+        茶树是一种喜温好湿、耐阴性较强、多年生的经济作物。浙江盛夏高温少雨时，有茶农给茶树撑起了黑色的遮阳棚，其目的是
+      M13: |
+        我国某沿河城市，在古代是区域中心城市，各城区相对独立发展；近现代以来，该城市快速发展，城市内部联系加强；目前，该城市吸引投资和人才，扩大城市规模。下图是该城市与河流关系示意图。完成 22、23 题。
+      M14: |
+        海陆间常常存在气温差异。T1、T2 分别为亚欧大陆东、西海岸海陆间平均气温差（T1、T2 取绝对值）。下图分别为 1 月和 7 月 ΔT 沿经向分布折线图（图中 ΔT 为 T1 与 T2 差的绝对值）。完成 24、25 题。
+    questions:
+      - id: "1"
+        type: 单项选择题
+        score: 2
+        material_ref: M1
+        stem: 通过 APP 查询送餐员即时位置的技术是（ ）
+        options: ["A. 数字地球和遥感", "B. 数字地球和虚拟现实", "C. 遥感和地理信息系统", "D. 地理信息系统和卫星定位系统"]
+        answer: D
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "2"
+        type: 单项选择题
+        score: 2
+        material_ref: M2
+        stem: 与常规公交方式相比，地铁的特点有（ ）
+        options: ["A. ①②", "B. ②③", "C. ③④", "D. ①④"]
+        answer: C
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "3"
+        type: 单项选择题
+        score: 2
+        material_ref: M3
+        stem: 下列成土因素，比较活跃的是（ ）
+        options: ["A. 气候和地形", "B. 气候和生物", "C. 母质和生物", "D. 地形和母质"]
+        answer: B
+        figures:
+          - id: 图1
+            image: papers/2020/浙江卷（1月）/pages/page-2.jpg
+            note: 土壤与其他自然地理要素关系图，整页影印
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "4"
+        type: 单项选择题
+        score: 2
+        material_ref: M3
+        stem: 与陡坡相比，缓坡土壤肥力一般较高是因为（ ）
+        options: ["A. 自然植被茂密", "B. 有机质积累多", "C. 生物残体分解快", "D. 矿物养分流失快"]
+        answer: B
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "5"
+        type: 单项选择题
+        score: 2
+        material_ref: M4
+        stem: “北菜南运”的主要原因是（ ）
+        options: ["A. 南方市场需求大", "B. 北方耕地面积增大", "C. 北方蔬菜品种多", "D. 南方蔬菜种植减少"]
+        answer: A
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "6"
+        type: 单项选择题
+        score: 2
+        material_ref: M4
+        stem: “北菜南运”有利于北方地区农业（ ）
+        options: ["A. ①②", "B. ②③", "C. ③④", "D. ①④"]
+        note: 列项为①粗放经营 ②规模化经营 ③集约化生产 ④“小而全”生产，见 material M4。
+        answer: B
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "7"
+        type: 单项选择题
+        score: 2
+        material_ref: M5
+        stem: 工程Ⅰ、Ⅱ分别是（ ）
+        options: ["A. 南水北调、西气东输", "B. 南水北调、西电东送", "C. 西气东输、南水北调", "D. 西气东输、西电东送"]
+        answer: D
+        figures:
+          - id: 图2
+            image: papers/2020/浙江卷（1月）/pages/page-2.jpg
+            note: 我国两大资源跨区域调配工程局部示意图，整页影印
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "8"
+        type: 单项选择题
+        score: 2
+        material_ref: M5
+        stem: 工程Ⅰ、Ⅱ对图示地区的有利影响是（ ）
+        options: ["A. ①②", "B. ②③", "C. ③④", "D. ①④"]
+        note: 列项为①减轻大气污染 ②缓解能源短缺 ③减轻水土流失 ④缓解洪涝灾情。
+        answer: A
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "9"
+        type: 单项选择题
+        score: 2
+        material_ref: M6
+        stem: 雅鲁藏布江上游的“V”字形河谷形成的主要内、外力作用是（ ）
+        options: ["A. ①③", "B. ①④", "C. ②③", "D. ②④"]
+        note: 列项为①板块张裂 ②板块挤压 ③风力侵蚀 ④流水侵蚀。
+        answer: D
+        figures:
+          - id: 图3
+            image: papers/2020/浙江卷（1月）/pages/page-3.jpg
+            note: 雅鲁藏布江流域示意图，整页影印
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "10"
+        type: 单项选择题
+        score: 2
+        material_ref: M6
+        stem: 甲山地位于亚热带地区，但其南坡 1100 米以下分布着热带季雨林，原因是（ ）
+        options: ["A. 夏季受印度低压控制", "B. 常年受盛行西风影响", "C. 夏季受西南季风影响", "D. 常年受副热带高压控制"]
+        answer: C
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "11"
+        type: 单项选择题
+        score: 2
+        material_ref: M7
+        stem: 信息产业在长江三角洲地区集聚的主要有利条件有（ ）
+        options: ["A. ①②", "B. ②③", "C. ③④", "D. ①④"]
+        note: 列项为①水源条件优越 ②产业基础较好 ③科技条件良好 ④地价相对较高。
+        answer: B
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "12"
+        type: 单项选择题
+        score: 2
+        material_ref: M7
+        stem: 信息产业在长江三角洲地区集聚，其主要目的是（ ）
+        options: ["A. 节约劳动力成本", "B. 承接产业转移", "C. 集中处理废弃物", "D. 促进科技创新"]
+        answer: D
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "13"
+        type: 单项选择题
+        score: 2
+        material_ref: M8
+        stem: 此时刻甲、乙、丙、丁四地中风力最大的是（ ）
+        options: ["A. 甲地", "B. 乙地", "C. 丙地", "D. 丁地"]
+        answer: A
+        figures:
+          - id: 图4
+            image: papers/2020/浙江卷（1月）/pages/page-3.jpg
+            note: 2019 年 12 月某时刻等压线分布图，整页影印
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "14"
+        type: 单项选择题
+        score: 2
+        material_ref: M8
+        stem: 此时刻可能出现雨雪天气的是（ ）
+        options: ["A. 甲地", "B. 乙地", "C. 丙地", "D. 丁地"]
+        answer: B
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "15"
+        type: 单项选择题
+        score: 2
+        material_ref: M9
+        stem: 甲自然带是（ ）
+        options: ["A. 高山草甸带", "B. 常绿硬叶林带", "C. 山地常绿阔叶林带", "D. 山地针阔叶混交林带"]
+        answer: D
+        figures:
+          - id: 图5
+            image: papers/2020/浙江卷（1月）/pages/page-4.jpg
+            note: 长白山北坡自然带分布示意图，整页影印
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "16"
+        type: 单项选择题
+        score: 2
+        material_ref: M9
+        stem: 高山灌丛发育在寒冷、风大的高山环境，长白山高山灌丛（ ）
+        options: ["A. ①②", "B. ①③", "C. ②④", "D. ③④"]
+        note: 列项为①根系浅而发达 ②生长快速 ③植株密度稀疏 ④植株高大。
+        answer: B
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "17"
+        type: 单项选择题
+        score: 2
+        material_ref: M10
+        stem: 我国引进互花米草的主要目的是（ ）
+        options: ["A. 保滩护岸", "B. 消除海滩污染", "C. 增加鱼饵", "D. 防止航道阻塞"]
+        answer: A
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "18"
+        type: 单项选择题
+        score: 2
+        material_ref: M10
+        stem: 互花米草在沿海迅速繁殖扩张成为入侵物种，其产生主要影响有（ ）
+        options: ["A. ①②", "B. ②③", "C. ①③", "D. ②④"]
+        note: 列项为①生物多样性减少 ②滩涂大量减少 ③海水质量下降 ④滩涂养殖条件改善。
+        answer: C
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "19"
+        type: 单项选择题
+        score: 2
+        material_ref: M11
+        stem: 若 h 为 11°，则该地夏至日正午太阳高度为（ ）
+        options: ["A. 18°", "B. 23.5°", "C. 29°", "D. 34.5°"]
+        answer: C
+        figures:
+          - id: 图6
+            image: papers/2020/浙江卷（1月）/pages/page-4.jpg
+            note: 正午、子夜太阳高度年内变化示意图，整页影印
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "20"
+        type: 单项选择题
+        score: 2
+        material_ref: M11
+        stem: 若观测者在甲地某日先后观测到月球、水星经过太阳表面的天象，则第二天正午三大天体在星空中的位置可能是（ ）
+        note: 四个选项为天体位置示意图（A、B、C、D），文本来源未逐项转录；选项图见扫描版第 4 页。三源答案一致为 D。
+        answer: D
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "21"
+        type: 单项选择题
+        score: 3
+        material_ref: M12
+        stem: 浙江盛夏高温少雨时，有茶农给茶树撑起黑色遮阳棚，其目的是（ ）
+        options: ["A. 减少阳光直接照射，根治病虫害", "B. 遮光，阻止杂草生长", "C. 避免阳光直接照射，减少茶树蒸腾", "D. 减少空气对流，防止热量散失"]
+        answer: C
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "22"
+        type: 单项选择题
+        score: 3
+        material_ref: M13
+        stem: 从古至今，河流在该城市发展中（ ）
+        options: ["A. ①③", "B. ②③", "C. ①④", "D. ②④"]
+        note: 列项为①对外交通联系地位上升 ②对外交通联系地位下降 ③对内部联系的阻碍增强 ④对内部联系的阻碍减弱。
+        answer: B
+        figures:
+          - id: 图7
+            image: papers/2020/浙江卷（1月）/pages/page-5.jpg
+            note: 该城市与河流关系示意图，整页影印
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "23"
+        type: 单项选择题
+        score: 3
+        material_ref: M13
+        stem: 目前，影响该城市扩大规模的主要因素是（ ）
+        options: ["A. 产业", "B. 土地", "C. 交通", "D. 教育"]
+        answer: A
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "24"
+        type: 单项选择题
+        score: 3
+        material_ref: M14
+        stem: T1、T2 在（ ）
+        options: ["A. ①②", "B. ①④", "C. ②③", "D. ③④"]
+        note: 列项为①7 月 70°N，都较小 ②1 月 30°N，都较小 ③7 月 40°N，都较大 ④1 月 50°N，都较大。
+        answer: A
+        figures:
+          - id: 图8
+            image: papers/2020/浙江卷（1月）/pages/page-5.jpg
+            note: 1 月和 7 月 ΔT 沿经向分布折线图，整页影印
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "25"
+        type: 单项选择题
+        score: 3
+        material_ref: M14
+        stem: 1 月亚欧大陆 45°N 以北，ΔT 较大的主要原因是（ ）
+        options: ["A. ①②", "B. ①③", "C. ②④", "D. ③④"]
+        note: 列项为①亚洲低压与大洋副热带高压形成热力差异 ②北大西洋暖流增加西部海岸温度 ③大陆中部高原的存在缩小了东西沿岸温差 ④季风影响了东部陆地与海洋间温差。
+        answer: C
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+  - name: 非选择题
+    note: 本大题共 4 小题，共 45 分。
+    materials:
+      M26: |
+        长江与鄱阳湖之间存在径流相互补给的季节变化。下图 1 为西太平洋副热带高压脊季节变化示意图，
+        图 2 为长江与鄱阳湖相互补给频率的年内分布图（频率越高一般表示径流量补给越大）。
+      M27: |
+        材料一  下图为中亚地区略图。
+        材料二  乙地为所在国棉花主产区，棉花播种面积约占该地种植总面积的 40%，所产棉花大部分出口到俄罗斯、中国，已发展成为重要棉花输出基地。
+      M28: |
+        材料一  皖江城市带在长江经济带位置示意图。
+        材料二  皖江城市带承东启西、连南接北，区域内长江水道、快速铁路、高速公路综合交通体系比较完善。它既是长三角产业发展的重要组成部分，又是长三角城镇体系的延伸和补充，也是长江经济带中发达地区进一步扩张延伸与带动发展的纽带。
+        材料三  东部地区加快产业转型与升级，特别是以上海为中心的长三角加快建设国际金融中心、国际航运中心等，大力发展现代服务业和高技术产业，对外来劳动力的需求将大大减少。皖江城市带是国家扩大内需、解决就业的重要载体。
+      M29: |
+        材料一  图 1 为世界某区域略图，图 2 是图 1 中丙地的气候资料。
+        材料二  甲地是全世界最大的露天铜矿，该矿易采易选，冶炼铜需要大量的水。甲地经百年开采，形成了长 4300 米、宽 3000 米、深 700 米的巨型深坑，横亘在沙漠中，如同地球上一块巨型伤疤。现甲地所在国重视环境保护监管，建立了有效的环境影响评价体系。
+    questions:
+      - id: "26"
+        type: 综合题
+        score: 10
+        material_ref: M26
+        stem: 阅读材料，完成下列问题。（10 分）
+        figures:
+          - id: 图9
+            image: papers/2020/浙江卷（1月）/pages/page-6.jpg
+            note: 副热带高压脊季节变化图与长江—鄱阳湖补给频率年内分布图，整页影印
+        sub_questions:
+          - id: "26(1)"
+            type: 简答题
+            score: 4
+            stem: 鄱阳湖补给长江频率较高的时期，副热带高压脊位于________（填甲或乙）位置，分析形成这种径流补给的原因。（4 分）
+            answer: |
+              乙。
+              鄱阳湖流域以雨水补给为主；鄱阳湖流域降水量较大，时间较长。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 三源仅给参考答案，无逐点分值的评分细则。
+            verified: true
+          - id: "26(2)"
+            type: 简答题
+            score: 6
+            stem: 华北春旱严重的年份，往往副热带高压脊停留在________（填甲或乙）位置的时间较长。长江中下游地区出现伏旱时，长江补给鄱阳湖频率较________（填高或低），试从减灾角度提出农业抗旱措施。（6 分）
+            answer: |
+              乙；高。
+              使用节水技术；实行跨区域调水；利用水利设施进行灌溉；种植耐旱作物等。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 三源仅给参考答案，无逐点分值的评分细则。
+            verified: true
+
+      - id: "27"
+        type: 综合题
+        score: 10
+        material_ref: M27
+        stem: 阅读材料，完成下列问题。（10 分）
+        figures:
+          - id: 图10
+            image: papers/2020/浙江卷（1月）/pages/page-6.jpg
+            note: 中亚地区略图，整页影印
+        sub_questions:
+          - id: "27(1)"
+            type: 简答题
+            score: 6
+            stem: 指出甲地径流的主要补给类型，分析城镇沿甲河分布的原因。（6 分）
+            answer: |
+              冰雪融水补给。
+              降水量小，气候较干旱；靠近河流，用水方便；灌溉农业发达；人口密度大。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 三源仅给参考答案，无逐点分值的评分细则。
+            verified: true
+          - id: "27(2)"
+            type: 简答题
+            score: 4
+            stem: 说明乙地是重要棉花输出基地的主要原因。（4 分）
+            answer: |
+              有灌溉水源；光照充足，棉花优质；棉花产量大，供过于求；棉花宜采用铁路运输，运输便利。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 三源仅给参考答案，无逐点分值的评分细则。
+            verified: true
+
+      - id: "28"
+        type: 综合题
+        score: 12
+        material_ref: M28
+        stem: 阅读材料，完成下列问题。（12 分）
+        figures:
+          - id: 图11
+            image: papers/2020/浙江卷（1月）/pages/page-7.jpg
+            note: 皖江城市带在长江经济带位置示意图，整页影印
+        sub_questions:
+          - id: "28(1)"
+            type: 简答题
+            score: 3
+            stem: 长江经济带发展战略提出的三大航运中心是________、________、________。（3 分）
+            answer: 上海、武汉、重庆。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 三源仅给参考答案，无逐点分值的评分细则。
+            verified: true
+          - id: "28(2)"
+            type: 简答题
+            score: 5
+            stem: 与环鄱阳湖城市群相比，皖江城市带发展有哪些优势？（5 分）
+            answer: 毗邻长三角；产业基础良好；交通条件优越；环境容量大。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 三源仅给参考答案，无逐点分值的评分细则。
+            verified: true
+          - id: "28(3)"
+            type: 简答题
+            score: 4
+            stem: 分析皖江城市带吸纳劳动力就业的有利条件。（4 分）
+            answer: 承接产业的能力强；地价水平相对较低，城市开发空间广；便于接纳长三角产业转型回流的劳动力。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 三源仅给参考答案，无逐点分值的评分细则。
+            verified: true
+
+      - id: "29"
+        type: 综合题
+        score: 13
+        material_ref: M29
+        stem: 阅读材料，完成下列问题。（13 分）
+        figures:
+          - id: 图12
+            image: papers/2020/浙江卷（1月）/pages/page-7.jpg
+            note: 世界某区域略图与丙地气候资料图，整页影印
+        sub_questions:
+          - id: "29(1)"
+            type: 简答题
+            score: 4
+            stem: 简析甲地铜矿开采和冶炼引发的主要环境问题。（4 分）
+            answer: |
+              用水量大，加剧了干旱区水资源短缺；排放废水，造成水环境污染；
+              排放废气，严重污染空气；矿渣不合理处理，破坏地表生态环境。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 三源仅给参考答案，无逐点分值的评分细则。
+            verified: true
+          - id: "29(2)"
+            type: 简答题
+            score: 5
+            stem: 试从内、外力作用角度，说明乙地海岸线破碎的原因。（5 分）
+            answer: |
+              内力作用：位于板块交界处，岩石破碎；
+              外力作用：纬度高，曾受较强冰川作用；西风迎风坡，风大浪急，海水侵蚀作用强；
+              多地形雨，流水侵蚀作用强。在内、外力共同作用下，致使海岸线破碎。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 三源仅给参考答案，无逐点分值的评分细则。
+            verified: true
+          - id: "29(3)"
+            type: 简答题
+            score: 4
+            stem: 丙地东临大西洋，气候却干燥少雨，说明其成因。（4 分）
+            answer: |
+              地处西风带，西侧的安第斯山脉阻挡了来自太平洋的丰富水汽；
+              部分越过安第斯山脉的气流，沿背风坡下沉，气温升高，难以形成降水。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 三源仅给参考答案，无逐点分值的评分细则。
+            verified: true

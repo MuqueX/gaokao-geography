@@ -1,0 +1,620 @@
+meta:
+  year: 2025
+  paper: 浙江卷（1月）
+  region: 浙江
+  subject: 地理
+  exam_type: 新高考
+  total_score: 100
+  source:
+    name: 21世纪教育网（转载原卷、参考答案与评分参考）；微信公众号「杨老师的地理便利店」「李岩地理研修共同体」提供官方解析版原卷正文核对
+    url: https://zy.21cnjy.com/22298197
+    accessed: 2026-11-29
+  completeness: full
+  notes: |
+    卷头原文：2025 年 1 月浙江省普通高校招生选考科目考试 地理。本试卷满分 100 分，考试时间 90 分钟。
+    选择题 25 小题×2 分＝50 分；非选择题 26（15 分）、27（15 分）、28（20 分）共 50 分，各小问卷面均标注分值。
+    题干以 21cnjy.com 文字版为准，与 qq.com 微信文章所附官方解析版原卷正文逐题核对；
+    第 18—21 题在 21cnjy 摘录中缺失，依 qq.com 官方解析版补齐，其中第 21 题选项的 OCR 缺字又经
+    cgzdl.com、sjds.net 同题核对为 A.①② B.①④ C.②③ D.③④。
+    选择题答案键三源一致。非选择题 rubric 取自 21cnjy.com 转载的《地理试题答案及评分参考》，
+    逐点带分值，属二手评分参考，已在 rubric_source 标注，不等同于浙江省教育考试院原始评分细则。
+    原卷图件未单独归档，图像信息以来源网页预览为准，本文件不引用不存在的图片路径。
+
+verification:
+  method: dual_domain
+  status: verified
+  checked_at: 2026-11-29
+  rule: 两个及以上不同注册域名的同名试卷，题干、题号、选项与分值逐题一致，即判定试卷真实；答案另行多源比对。
+  sources:
+    - domain: 21cnjy.com
+      title: 2025年1月浙江省高考地理试卷（含答案）
+      url: https://zy.21cnjy.com/22298197
+      format: 网页文本（原卷与答案评分参考）
+      used_for: 题干、题号、分值、参考答案、评分参考
+    - domain: qq.com
+      title: 2025年高考地理浙江卷（1月）及官方答案（含官方解析版原卷正文）
+      url: http://mp.weixin.qq.com/s?__biz=MzE5MTgwOTQ5NA==&mid=2247487024&idx=1&sn=f5889bdd9dc36a103e48b177dca3466b
+      format: 网页文本（微信文章及所链接官方解析版原卷）
+      used_for: 题干、选项、答案键核对
+    - domain: cgzdl.com
+      title: 2025年高考地理试题分类汇编专题09乡村和城镇（含2025浙江1月生活圈题）
+      url: http://m.cgzdl.com/jiaoxue/gaokao/28414.html
+      format: 网页文本
+      used_for: 第20、21题选项与答案旁证
+  question_text: |
+    21cnjy.com 与 qq.com 官方解析版逐题核对：卷头、大题说明（25×2＝50）、第 1—17 题及第 22—25 题
+    题干、选项、题号完全一致；第 18—21 题 21cnjy 摘录缺失，由 qq.com 官方解析版补齐，
+    其中第 20 题（生活圈等级越高）与第 21 题（不同等级生活圈建设）的选项及答案经 cgzdl.com、
+    sjds.net 独立核对一致。两版仅分组提示语不同（“完成1、2题”与“完成下面小题”），不影响题意。
+  answer_key: 1 B、2 A、3 C、4 D、5 A、6 C、7 B、8 A、9 B、10 D、11 D、12 B、13 C、14 C、15 A、16 C、17 D、18 D、19 C、20 B、21 D、22 B、23 B、24 A、25 C
+  discrepancies: |
+    未发现答案冲突。qq.com 微信简洁版答案与官方解析版原卷、21cnjy 答案键完全一致。
+    第 7 题化学方程式在 21cnjy 摘录中缺失，依 qq.com 官方解析版原文补为
+    CaCO3+CO2+H2O=Ca(HCO3)2，并保留此说明。第 21 题选项在微信文本中 OCR 缺字，
+    已据 cgzdl.com、sjds.net 恢复，未据答案反推。
+  rubric_note: |
+    检索 21cnjy.com、qq.com、zizzs.com 等来源，仅 21cnjy.com 转载的《2025年1月浙江省普通高校招生
+    选考科目考试 地理试题答案及评分参考》逐点给出分值与采分点，按 DATA_SPEC 以二手评分参考收录（found），
+    并在 rubric_source 注明“二手”。未获得浙江省教育考试院原始评分细则文件。
+
+sections:
+  - name: 选择题
+    note: 本大题共 25 小题，每小题 2 分，共 50 分。每小题列出的四个备选项中只有一个是符合题目要求的，不选、多选、错选均不得分。
+    materials:
+      M1: |
+        碳中和背景下，发展海上风电成为全球共识。各国政府对海上风电产业，往往通过政策激励和引领，不断提高其经济性，实现快速发展。
+        2021 年我国海上风电新增装机容量位居世界第一。
+      M2: |
+        下图为某地地质剖面图，图中出露岩层经历了晚古生代的泥盆纪、石炭纪、二叠纪和中生代的三叠纪、侏罗纪、白垩纪等地质时期的变迁。
+      M3: |
+        马铃薯具有耐旱、耐寒和耐瘠的习性。将马铃薯列为主粮有利于保障我国粮食安全。下表为 2021 年世界部分国家马铃薯单产比较表。
+
+        | 国家 | 科威特 | 新西兰 | 美国 | 爱尔兰 | 德国 | 中国 | 世界平均 |
+        | --- | --- | --- | --- | --- | --- | --- | --- |
+        | 单产（吨/公顷） | 51.9 | 50.8 | 49.1 | 45.6 | 43.8 | 16.3 | 20.7 |
+      M4: |
+        岩溶作用化学方程式为 CaCO3＋CO2＋H2O＝Ca(HCO3)2。下图为某地喀斯特地貌景观照片。
+      M5: |
+        我国某都市圈 2020 年 0～14 岁、15～64 岁和 65 岁及以上各年龄段人口比重分别比全国平均水平低 6.33、
+        高 4.42、高 1.91 个百分点。下图为该都市圈 2000 年、2010 年和 2020 年人口密度随圈层变化图。
+      M6: |
+        北京时间 2024 年 11 月 11 日 0 时 49 分，古巴南部海域（19.8°N，77.0°W）发生 6.8 级地震，震源深度 20 千米。
+      M7: |
+        下图为南极洲某冰架 30 多年来面积变化遥感监测图。
+      M8: |
+        俄罗斯矿产资源丰富。随着工业生产的发展，俄罗斯对某些特定矿产的需求增加，前苏联时期发现和勘探的矿产储量即将耗尽，
+        矿产进口又因西方国家的经济制裁受到威胁，为此更新了战略性矿产资源清单。下图为俄罗斯战略性矿产资源清单变化示意图。
+      M9: |
+        生活圈是由满足日常生活需求的各类服务活动所构成的空间范围，根据居民到服务设施出行时间的长短可划分不同等级。
+        近年来，我国开展生活圈规划建设以提升居民生活品质。下图为三个等级生活圈示意图。
+      M10: |
+        下图为北半球某地某时刻海平面等压线图（单位：hPa）。
+      M11: |
+        甲、乙两地天文爱好者进行太阳高度观测。具体做法：在平坦地面上方水平放置一块有一个小孔的遮光板，
+        太阳光透过小孔投影到地面上，形成较清晰的太阳投影。下图为两地天文爱好者在两分、两至日正午时刻，
+        在同高度用相同遮光板观测到的太阳影像地面投影。
+    questions:
+      - id: "1"
+        type: 单项选择题
+        score: 2
+        material_ref: M1
+        stem: 近年来，我国海上风电装机容量快速增长的主要原因是（ ）
+        options: ["A. 风能清洁", "B. 国家政策支持", "C. 风能可再生", "D. 市场需求增加"]
+        answer: B
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "2"
+        type: 单项选择题
+        score: 2
+        material_ref: M1
+        stem: 海上风电在我国总发电量中占比低，是因为（ ）
+        options: ["A. ①③", "B. ①④", "C. ②③", "D. ②④"]
+        note: 原卷题干后附列项：①产业发展起步晚 ②海上可利用空间小 ③能源消费总量大 ④海上风能资源匮乏。
+        answer: A
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "3"
+        type: 单项选择题
+        score: 2
+        material_ref: M2
+        stem: 图示石灰岩形成时期（ ）
+        options: ["A. 爬行动物盛行", "B. 被子植物兴盛", "C. 蕨类植物繁盛", "D. 三叶虫开始出现"]
+        answer: C
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "4"
+        type: 单项选择题
+        score: 2
+        material_ref: M2
+        stem: 图中未知岩层可能是（ ）
+        options: ["A. 泥盆纪砂砾岩", "B. 石炭纪粉砂岩", "C. 二叠纪砂页岩", "D. 侏罗纪花岗岩"]
+        answer: D
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "5"
+        type: 单项选择题
+        score: 2
+        material_ref: M3
+        stem: 为提高我国马铃薯单产，下列因素中贡献最大的是（ ）
+        options: ["A. 科学技术", "B. 播种面积", "C. 劳动力数量", "D. 复种指数"]
+        answer: A
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "6"
+        type: 单项选择题
+        score: 2
+        material_ref: M3
+        stem: 未来马铃薯在保障我国粮食安全方面可以发挥重要作用，原因是（ ）
+        options: ["A. ①③", "B. ①④", "C. ②③", "D. ②④"]
+        note: 原卷题干后附列项：①易保鲜储存 ②增产潜力大 ③环境适应能力强 ④符合大众饮食习惯。
+        answer: C
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "7"
+        type: 单项选择题
+        score: 2
+        material_ref: M4
+        stem: 喀斯特洞穴形成过程主要是（ ）
+        options:
+          - "A. 风化，释放 CO2"
+          - "B. 溶蚀，吸收 CO2"
+          - "C. 搬运，释放 CO2"
+          - "D. 沉积，吸收 CO2"
+        answer: B
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "8"
+        type: 单项选择题
+        score: 2
+        material_ref: M4
+        stem: 与钟乳石形成机制相同的是（ ）
+        options: ["A. 珊瑚礁", "B. 玄武岩", "C. 大理岩", "D. 生物化石"]
+        answer: A
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "9"
+        type: 单项选择题
+        score: 2
+        material_ref: M5
+        stem: 20 年来，该都市圈人口增长主要来自（ ）
+        options: ["A. ①③", "B. ①④", "C. ②③", "D. ②④"]
+        note: 原卷题干后附列项：①劳动年龄人口 ②老年人 ③政策性人口集聚 ④自发性人口集聚。
+        answer: B
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "10"
+        type: 单项选择题
+        score: 2
+        material_ref: M5
+        stem: 20 年来，该都市圈 0～50 千米范围内人口密度增长迅速，反映出（ ）
+        options:
+          - "A. 人均居住用地扩大"
+          - "B. 土地人口承载力提高"
+          - "C. 生态环境质量较优"
+          - "D. 公共服务集聚效应强"
+        answer: D
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "11"
+        type: 单项选择题
+        score: 2
+        material_ref: M5
+        stem: 该都市核心圈交通布局形态为“环形＋放射状”的主要目的是（ ）
+        options:
+          - "A. 引导人口向交通沿线分布"
+          - "B. 促进物流功能向市郊聚集"
+          - "C. 吸引服务业沿交通线布局"
+          - "D. 构建方便快捷的通勤网络"
+        answer: D
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "12"
+        type: 单项选择题
+        score: 2
+        material_ref: M6
+        stem: 此次地震（ ）
+        options:
+          - "A. 震中位于大西洋中脊"
+          - "B. 附近为板块消亡边界"
+          - "C. 震源位于太平洋板块"
+          - "D. 引发海啸危及哈瓦那"
+        answer: B
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "13"
+        type: 单项选择题
+        score: 2
+        material_ref: M6
+        stem: 甲、乙、丙、丁四地海底岩石年龄最小的是（ ）
+        options: ["A. 甲", "B. 乙", "C. 丙", "D. 丁"]
+        answer: C
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "14"
+        type: 单项选择题
+        score: 2
+        material_ref: M6
+        stem: 甲、乙、丙、丁四地表层海水性质比较，正确的是（ ）
+        options:
+          - "A. 海水盐度：甲>乙"
+          - "B. 海水温度：甲>乙"
+          - "C. 海水盐度：乙>丙"
+          - "D. 海水密度：丙>丁"
+        answer: C
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "15"
+        type: 单项选择题
+        score: 2
+        material_ref: M7
+        stem: 该冰架面积变化体现的全球气候变化，引发（ ）
+        options:
+          - "A. 北极航道通航能力提升"
+          - "B. 青藏高原湖泊面积缩小"
+          - "C. 我国冬小麦北界向南移"
+          - "D. 我国西北高山雪线下降"
+        answer: A
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "16"
+        type: 单项选择题
+        score: 2
+        material_ref: M7
+        stem: 下列利用遥感技术监测的项目中，可确定甲为岛礁而非浮冰的是（ ）
+        options:
+          - "A. 激光雷达遥感探测冰面起伏"
+          - "B. 热红外遥感获取海表温度分布"
+          - "C. 微波遥感探测水下三维地形"
+          - "D. 可见光遥感获取冰面面积大小"
+        answer: C
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "17"
+        type: 单项选择题
+        score: 2
+        material_ref: M7
+        stem: 图 2（左）所示的海拔高度变化剖面线，对应图 2（右）中的（ ）
+        options: ["A. ①", "B. ②", "C. ③", "D. ④"]
+        answer: D
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "18"
+        type: 单项选择题
+        score: 2
+        material_ref: M8
+        stem: 俄罗斯增加战略性矿产资源种类的主要目的是（ ）
+        options:
+          - "A. 促进高科技产业转型升级"
+          - "B. 提高战略性矿产资源利用率"
+          - "C. 限制战略性矿产资源出口"
+          - "D. 提升在全球供应链中的地位"
+        answer: D
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "19"
+        type: 单项选择题
+        score: 2
+        material_ref: M8
+        stem: 俄罗斯更新其战略性矿产资源清单产生的最主要影响是（ ）
+        options:
+          - "A. 限制外国资本进入战略性矿产领域"
+          - "B. 推动战略性矿产国际合作"
+          - "C. 刺激国内战略性矿产的勘探与开采"
+          - "D. 增加战略性矿产资源储备"
+        answer: C
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "20"
+        type: 单项选择题
+        score: 2
+        material_ref: M9
+        stem: 生活圈等级越高（ ）
+        options:
+          - "A. 服务设施的规模越小"
+          - "B. 居民出行距离越长"
+          - "C. 服务设施分布越均匀"
+          - "D. 居民出行频率越高"
+        answer: B
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "21"
+        type: 单项选择题
+        score: 2
+        material_ref: M9
+        stem: 不同等级生活圈建设，可以（ ）
+        options: ["A. ①②", "B. ①④", "C. ②③", "D. ③④"]
+        note: |
+          原卷题干后附列项：①促进城市功能分区 ②提高 15 分钟生活圈服务设施等级
+          ③缓解城市交通拥堵 ④减轻 60 分钟生活圈服务设施压力。
+          微信文本此处 OCR 缺字，选项经 cgzdl.com、sjds.net 同题核对恢复，未据答案反推。
+        answer: D
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "22"
+        type: 单项选择题
+        score: 2
+        material_ref: M10
+        stem: 图中等压距和 P 地气压值（单位：hPa）可能是（ ）
+        options: ["A. 5.0，1012", "B. 7.5，1008", "C. 5.0，1027", "D. 7.5，1030"]
+        answer: B
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "23"
+        type: 单项选择题
+        score: 2
+        material_ref: M10
+        stem: 甲、乙、丙、丁四地气象要素的垂直变化，可能出现的是（ ）
+        options: ["A. 甲", "B. 乙", "C. 丙", "D. 丁"]
+        answer: B
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "24"
+        type: 单项选择题
+        score: 2
+        material_ref: M11
+        stem: 若冬至日，甲、乙两地日落时世界时相同，则甲位于乙的（ ）
+        options: ["A. 东南", "B. 东北", "C. 西北", "D. 西南"]
+        answer: A
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "25"
+        type: 单项选择题
+        score: 2
+        material_ref: M11
+        stem: 两地正午太阳高度之差（△h）年变化有可能的是（ ）
+        options: ["A. ①", "B. ②", "C. ③", "D. ④"]
+        answer: C
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+  - name: 非选择题
+    note: 本大题共 3 小题，共 50 分。卷面各小问均标注分值。
+    materials:
+      M26: |
+        材料一  20 世纪 60～70 年代，巴西经济快速发展，建立起较为完整的工业体系，成为拉美地区最大的中等收入国家。
+        90 年代以来，巴西转向外向型经济发展模式，因竞争力不足，工业在 GDP 中的比重下降，出现“去工业化”趋势，
+        政府负债居高不下。
+        材料二  巴西总人口约 2 亿，农业用地约 2.4 亿公顷，农业和采矿业发展较快，是全球农矿产品出口大国。
+        几十年来，巴西城镇化水平持续上升，2022 年达 87.6%，“虚假城镇化”和“城镇贫困”问题突出。
+        图 1 为巴西略图。图 2 为 2004～2022 年巴西农业劳动力和农业产值统计图。
+      M27: |
+        材料一  生物是在古老的地质历史和特殊的地理环境下长期演化形成的。青藏高原是新构造运动以来，地球上强烈隆起的
+        最高、最年轻的高原。因高原差异抬升，雅鲁藏布江不同河段形成宽、窄不等的河谷，其中 M 河段河谷较宽阔。
+        材料二  受大气环流和地形的共同影响，河谷地区盛行风向随季节发生明显变化。下图为雅鲁藏布江及周边地区略图。
+      M28: |
+        材料一  巴音河流域地处柴达木盆地东北部德令哈市，年均日照时数 2879 h，年均温仅 1～5℃，年降水量 176.3 mm，
+        夏季降水量占全年的 56%～84%，年蒸发量 2000～2500 mm。该流域草地一般 5 月中旬返青，9 月上旬枯黄，
+        生长期仅 120 天左右。气候、地形和土壤因子是草地所在区域生态系统的原生自然条件，可以反映草地自然质量。
+        材料二  下图为巴音河流域局部地区土地利用和地形图。
+    questions:
+      - id: "26"
+        type: 综合题
+        score: 15
+        material_ref: M26
+        stem: 阅读材料，完成下列问题。（15 分）
+        sub_questions:
+          - id: "26(1)"
+            type: 简答题
+            score: 4
+            stem: 内河水运在巴西国内货物运输中占比较低，简述其原因。（4 分）
+            answer: |
+              巴西东南沿海经济发达，内河水运条件较差，陆路货运量大；北部亚马孙河水运条件优越，但经济不发达，水运量较小。
+            rubric: |
+              巴西东南沿海经济发达，（1 分）内河水运条件较差，陆路货运量大；（1 分）北部亚马孙河水运条件优越，
+              但经济不发达，水运量较小。（2 分）
+            rubric_source: 二手：21cnjy.com《2025年1月浙江省高考地理试卷（含答案）》所附《地理试题答案及评分参考》
+            rubric_status: found
+            verified: true
+
+          - id: "26(2)"
+            type: 简答题
+            score: 4
+            stem: 从竞争力角度，简析巴西工业比重下降的原因。（4 分）
+            answer: |
+              劳动力成本较高，劳动密集型工业成本优势较弱；技术研发投入不足，工业技术落后，技术密集型工业竞争力不强。
+            rubric: |
+              劳动力成本较高，劳动密集型工业成本优势较弱；（2 分）技术研发投入不足，工业技术落后，
+              技术密集型工业竞争力不强。（2 分）
+            rubric_source: 二手：21cnjy.com《2025年1月浙江省高考地理试卷（含答案）》所附《地理试题答案及评分参考》
+            rubric_status: found
+            verified: true
+
+          - id: "26(3)"
+            type: 简答题
+            score: 7
+            stem: 分析巴西农业发展促进城镇化水平上升的原因。（7 分）
+            answer: |
+              农业用地人均占有量大，分布集中连片；劳动力成本较高；使用大型农业机械，实施规模化生产；
+              农业劳动力过剩，农村人口向城镇迁移，促进城镇化水平上升。
+            rubric: |
+              农业用地人均占有量大，分布集中连片；（2 分）劳动力成本较高；（1 分）使用大型农业机械，
+              实施规模化生产；（2 分）农业劳动力过剩，（1 分）农村人口向城镇迁移，（1 分）促进城镇化水平上升。
+            rubric_source: 二手：21cnjy.com《2025年1月浙江省高考地理试卷（含答案）》所附《地理试题答案及评分参考》
+            rubric_status: found
+            verified: true
+
+      - id: "27"
+        type: 综合题
+        score: 15
+        material_ref: M27
+        stem: 阅读材料，完成下列问题。（15 分）
+        sub_questions:
+          - id: "27(1)"
+            type: 简答题
+            score: 6
+            stem: 甲、乙、丙三地物种数量变化趋势是________。解释其自然原因。（6 分）
+            answer: |
+              增加。高原差异抬升，河流下切，相对高差变大，垂直分异显著；降水量增加，水热条件更适宜不同生物生长；
+              生物生存环境多样化，为古老物种避难、延续、分化，新物种的产生创造了条件。
+            rubric: |
+              增加（1 分）高原差异抬升，河流下切，相对高差变大，垂直分异显著；（2 分）降水量增加，
+              水热条件更适宜不同生物生长；（2 分）生物生存环境多样化，为古老物种避难、延续、分化，
+              新物种的产生创造了条件。（1 分）
+            rubric_source: 二手：21cnjy.com《2025年1月浙江省高考地理试卷（含答案）》所附《地理试题答案及评分参考》
+            rubric_status: found
+            verified: true
+
+          - id: "27(2)"
+            type: 简答题
+            score: 6
+            stem: 雅鲁藏布江中游河谷地区冬、夏季盛行风向分别是________风、________风。试分析盛行风冬季强于夏季的原因。（6 分）
+            answer: |
+              偏西；偏东。冬季受南移西风带控制，西风顺河谷地势而下，风力较强；夏季西南季风在下游转向，
+              由东向西逆河谷地势而上，东风较弱。
+            rubric: |
+              偏西（1 分） 偏东（1 分） 冬季受南移西风带控制，西风顺河谷地势而下，风力较强；（2 分）
+              夏季西南季风在下游转向，由东向西逆河谷地势而上，东风较弱。（2 分）
+            rubric_source: 二手：21cnjy.com《2025年1月浙江省高考地理试卷（含答案）》所附《地理试题答案及评分参考》
+            rubric_status: found
+            verified: true
+
+          - id: "27(3)"
+            type: 简答题
+            score: 3
+            stem: 野外考察发现，M 河段河床上经常会冲刷出新水道，试从自然环境整体性的角度说明原因。（3 分）
+            answer: |
+              河谷宽阔，河漫滩面积大；河床比降小，汛期流水侧蚀强；植被覆盖少，沉积物松散；降水、冰雪融水补给为主，
+              水量季节变化大；汛期含沙量大，易造心滩和浅滩，堵塞原水道；季节性冻融；易冲出新水道。
+            rubric: |
+              河谷宽阔，河漫滩面积大；河床比降小，汛期流水侧蚀强；植被覆盖少，沉积物松散；降水、冰雪融水补给为主，
+              水量季节变化大；汛期含沙量大，易造心滩和浅滩，堵塞原水道；季节性冻融；（任答 3 点，给 3 分）易冲出新水道。
+            rubric_source: 二手：21cnjy.com《2025年1月浙江省高考地理试卷（含答案）》所附《地理试题答案及评分参考》
+            rubric_status: found
+            verified: true
+
+      - id: "28"
+        type: 综合题
+        score: 20
+        material_ref: M28
+        stem: 阅读材料，完成下列问题。（20 分）
+        sub_questions:
+          - id: "28(1)"
+            type: 简答题
+            score: 4
+            stem: 从规模和空间分布角度，分析耕地开垦和城乡居民点的关系。（4 分）
+            answer: |
+              城乡居民点规模大（或小），人口多（或少），耕地开垦规模大（或小）；分布在耕作便利的城乡居民点周边。
+            rubric: |
+              城乡居民点规模大（或小），人口多（或少），耕地开垦规模大（或小）；（2 分）
+              分布在耕作便利的城乡居民点周边。（2 分）
+            rubric_source: 二手：21cnjy.com《2025年1月浙江省高考地理试卷（含答案）》所附《地理试题答案及评分参考》
+            rubric_status: found
+            verified: true
+
+          - id: "28(2)"
+            type: 简答题
+            score: 4
+            stem: 简析图示南部地区草地与裸地、湿地交错分布的自然原因。（4 分）
+            answer: |
+              南部地形有起伏，不同地貌部位水热条件小尺度地域分异，形成不同的小环境，影响草类生长。
+            rubric: |
+              南部地形有起伏，（1 分）不同地貌部位，水热条件小尺度地域分异，（2 分）形成不同的小环境，
+              影响草类生长。（1 分）
+            rubric_source: 二手：21cnjy.com《2025年1月浙江省高考地理试卷（含答案）》所附《地理试题答案及评分参考》
+            rubric_status: found
+            verified: true
+
+          - id: "28(3)"
+            type: 简答题
+            score: 6
+            stem: 从气候角度，分析巴音河流域草地生态系统的脆弱性。（6 分）
+            answer: |
+              5～9 月（暖季）天气变化复杂，气温日较差大；并有间断性干旱，草不能正常生长，且生长期短；
+              雨季多阵雨，易造成地面水蚀；10 月至次年 4 月（旱季）地面风蚀强；蒸发量大，土地易盐碱化。
+            rubric: |
+              5～9 月（暖季）天气变化复杂，气温日较差大；（1 分）并有间断性干旱，草不能正常生长，
+              且生长期短；（2 分）雨季多阵雨，易造成地面水蚀；（1 分）10 月至次年 4 月（旱季）
+              地面风蚀强；（1 分）蒸发量大，土地易盐碱化。（1 分）
+            rubric_source: 二手：21cnjy.com《2025年1月浙江省高考地理试卷（含答案）》所附《地理试题答案及评分参考》
+            rubric_status: found
+            verified: true
+
+          - id: "28(4)"
+            type: 简答题
+            score: 6
+            stem: 写出草地质量分等土壤因子中的至少两个评价指标，并说出选择的理由。（6 分）
+            answer: |
+              评价指标：有效土层厚度、土壤质地、土壤有机质含量、腐殖质层厚度。
+              理由：影响植物根系深度、土壤结构、土壤生物多样性等，影响土壤水分、养分储存和运移规律，
+              影响植物吸收利用、草地生产能力，影响草地质量。
+            rubric: |
+              评价指标：有效土层厚度、土壤质地、土壤有机质含量、腐殖质层厚度。（任答 2 点，给 2 分）
+              理由：影响植物根系深度、土壤结构、土壤生物多样性等，影响土壤水分、养分储存和运移规律，
+              （2 分）影响植物吸收利用，草地生产能力，（2 分）影响草地质量。
+            rubric_source: 二手：21cnjy.com《2025年1月浙江省高考地理试卷（含答案）》所附《地理试题答案及评分参考》
+            rubric_status: found
+            verified: true

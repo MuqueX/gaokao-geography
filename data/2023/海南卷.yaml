@@ -1,0 +1,362 @@
+meta:
+  year: 2023
+  paper: 海南卷
+  region: 海南
+  subject: 地理
+  exam_type: 新高考
+  total_score: 100
+  source:
+    name: 北京高考在线（试题与参考答案 PDF）；人人文库（解析版文本）
+    url: https://cdn.gaokzx.com/zixunzhan/202403/371dc9bc-6f67-406d-829e-21057ae52ffb.pdf
+    accessed: 2026-11-29
+  completeness: full
+  notes: |
+    卷头：海南省 2023 年普通高中学业水平选择性考试 地理；选择题本题共 15 小题，每小题 3 分，共 45 分；
+    非选择题本题共 4 小题，共 55 分；满分 100 分。
+    题干、题号、选项与分值以 cdn.gaokzx.com 文字版 PDF 为准，并与 renrendoc.com 解析版文本逐题核对；
+    两源第 1—15 题题干与选项一致。第 2 题答案存在来源分歧（gaokzx.com 为 A，renrendoc.com 为 C），
+    已按 DATA_SPEC 记录并在该题标 verified: false，未擅自判定。
+    卷面未标注非选择题各小题分值，故不填非选择题 score；不为凑满分人为分配，
+    因此 validate 会对“声明满分 100、已录分值合计 45”给出 1 条告警。
+    未找到含得分点与分值的官方评分细则，综合题各小问一律 not_found + rubric: null。
+
+verification:
+  method: dual_domain
+  status: verified
+  checked_at: 2026-11-29
+  rule: 两个不同注册域名的同卷来源，卷头、题号、题干、选项与分值逐题一致，即判定试卷真实；答案分歧单独记录。
+  sources:
+    - domain: gaokzx.com
+      title: 2023 海南高考真题 地理（试题与参考答案）
+      url: https://cdn.gaokzx.com/zixunzhan/202403/371dc9bc-6f67-406d-829e-21057ae52ffb.pdf
+      format: PDF 文字版（10 页，含参考答案）
+      used_for: 卷头、题干、题号、选项、分值、参考答案
+    - domain: renrendoc.com
+      title: 2023 年新高考海南卷地理试题（解析版）
+      url: https://renrendoc.com/paper/322191317.html
+      format: 网页全文预览（解析版 OCR 文本）
+      used_for: 题干、题号、选项、答案核对
+  question_text: |
+    两源逐题核对：第 1 题（人口重心迁移）、第 2 题（影响较小的因素）、第 3 题（古村落空间结构）、
+    第 5 题（水源涵养量变化）、第 12 题（羊背石地貌分布）题干与四个选项完全一致，题号与分值一致。
+    renrendoc.com 个别选项字母前缺“.”，属排版差异，不影响题意。
+  answer_key: 1 B、2 A（分歧，另一来源 C）、3 D、4 C、5 D、6 B、7 B、8 C、9 A、10 D、11 A、12 A、13 B、14 D、15 A。除第 2 题外两源一致。
+  discrepancies: |
+    第 2 题“对我国中部地区 1978—2018 年人口重心迁移影响相对较小的是”：
+    cdn.gaokzx.com 答案页给 A（中部地区人口外流），解析称其对中部内部人口重心迁移影响较小；
+    renrendoc.com 解析版给 C（中部地区跨境贸易），解析称跨境贸易一般不会引起人口迁移。
+    两源均非官方发布、解析各自自洽，无法判定，故该题 verified: false 并在 answer_note 记录分歧。
+  rubric_note: |
+    检索范围：cdn.gaokzx.com、renrendoc.com、max.book118.com、zxxk.com、21cnjy.com。
+    所得均为参考答案或解析，未获得含得分点与分值的官方评分细则，按 DATA_SPEC 一律 not_found。
+
+sections:
+  - name: 选择题
+    note: 本大题共 15 小题，每小题 3 分，共 45 分。在每小题给出的四个选项中，只有一项是符合题目要求的。
+    materials:
+      M1: |
+        人口重心是指区域空间中人口数量可维持空间均衡的受力点，其时序变化可反映区域发展的空间演变轨迹。
+        随着西部大开发、中部崛起等国家发展战略的实施，区域内人口重心迁移明显。图示意 1978—2018 年我国中部和西部地区人口重心迁移轨迹。
+      M2: |
+        岭南某古村落地处滨水低地，因势而建，内修墩塘，外防水患，形成具有“堤围护村，墩塘相间，墩上立宅，基上种桑，塘中养鱼”
+        景观特征的散村聚落结构。右图为该古村落的堤围及水闸分布示意图。
+      M3: |
+        水源涵养是指生态系统通过其特有结构与水相互作用，将水分保持在生态系统的过程与功能。
+        海南岛降水量呈现东部多、西部少的特点。图示意 1996—2020 年海南岛降水量、蒸散量、水源涵养量的年际变化。
+      M4: |
+        气候变化造成的不利影响在空间分布上是不均匀的，一些低收入国家和地区因全球变暖引起海平面上升而受到不利影响，
+        他们的碳排放总量和人均量都很小，但其自然环境和社会经济受到的影响很大。
+      M5: |
+        由中国承建运营的蒙内（蒙巴萨至内罗毕）铁路是肯尼亚在近 100 年间建设的第一条铁路。
+        在铁路建设过程中，为当地创造了约 4.6 万个工作岗位，对肯尼亚国内生产总值的贡献超过 1.5%。图为非洲部分区域图。
+      M6: |
+        冰川作用是塑造地表形态的一种重要外力作用，常形成不同类型的冰川地貌。科研人员通过对典型冰川地貌的研究，
+        可判断冰川的规模、运动方向及古气候环境。图中的羊背石是典型的冰川侵蚀地貌景观，由于冰川侵蚀作用方式不同，
+        迎冰面和背冰面坡度不同。
+      M7: |
+        对日影和太阳高度变化的观测可以判断地理位置、地方时等要素。左图为甲地某日日出至日落期间标杆的日影变化示意图，
+        当日影朝正北方向时，标杆长度与其日影长度相等。右图为乙地同一日正午时刻的太阳高度示意图。图中时间均为北京时间。
+    questions:
+      - id: "1"
+        type: 单项选择题
+        score: 3
+        material_ref: M1
+        stem: 下列关于 2003—2008 年我国中部和西部地区人口重心迁移的描述，正确的是（ ）
+        options: ["A. 人口重心移动速度西部小于中部", "B. 人口重心移动距离西部大于中部", "C. 中部人口重心向西北移动", "D. 西部人口重心向东南移动"]
+        answer: B
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "2"
+        type: 单项选择题
+        score: 3
+        material_ref: M1
+        stem: 对我国中部地区 1978—2018 年人口重心迁移影响相对较小的是（ ）
+        options: ["A. 中部地区人口外流", "B. 中部地区城市群发展", "C. 中部地区跨境贸易", "D. 中部地区矿产资源开发"]
+        answer: A
+        answer_note: |
+          答案存在双源分歧：cdn.gaokzx.com 答案页为 A，renrendoc.com 解析版为 C。两源解析各自自洽，
+          无官方答案可判定，本字段暂按原试题 PDF 答案页记录 A，verified: false。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: false
+      - id: "3"
+        type: 单项选择题
+        score: 3
+        material_ref: M2
+        stem: 下列示意图中，符合该村落空间结构特征的是（ ）
+        options: ["A. A", "B. B", "C. C", "D. D"]
+        answer: D
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "4"
+        type: 单项选择题
+        score: 3
+        material_ref: M2
+        stem: 右图中水闸的主要功能是（ ）
+        options: ["A. 抵御外敌", "B. 蓄水发电", "C. 防洪排涝", "D. 美化环境"]
+        answer: C
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "5"
+        type: 单项选择题
+        score: 3
+        material_ref: M3
+        stem: 据图分析，下列说法正确的是（ ）
+        options: ["A. 水源涵养量与蒸散量的变化趋势相反", "B. 水源涵养量与降水量的变化趋势相反", "C. 水源涵养量与蒸散量的变化趋势大致相同", "D. 水源涵养量与降水量的变化趋势大致相同"]
+        answer: D
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "6"
+        type: 单项选择题
+        score: 3
+        material_ref: M3
+        stem: 据材料推测，海南岛水源涵养量的分布特征是（ ）
+        options: ["A. 东部低西部高", "B. 东部高西部低", "C. 自北向南递减", "D. 自南向北递减"]
+        answer: B
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "7"
+        type: 单项选择题
+        score: 3
+        material_ref: M4
+        stem: 以下区域中，此类国家和地区主要分布在（ ）
+        options: ["A. 欧洲西部", "B. 南太平洋", "C. 南美洲中部", "D. 中亚地区"]
+        answer: B
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "8"
+        type: 单项选择题
+        score: 3
+        material_ref: M4
+        stem: 为减缓上述不利影响，下列措施中合理的是（ ）
+        options: ["A. 禁止发达国家碳交易", "B. 加大区域间产业转移力度", "C. 加强碳减排国际合作", "D. 鼓励发展中国家大量移民"]
+        answer: C
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "9"
+        type: 单项选择题
+        score: 3
+        material_ref: M5
+        stem: 从铁路布局推测图示区域铁路建设的主要目的是（ ）
+        options: ["A. 方便农矿产品输出", "B. 加速区域城市化", "C. 加强人员对外交流", "D. 完善区域铁路网"]
+        answer: A
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "10"
+        type: 单项选择题
+        score: 3
+        material_ref: M5
+        stem: 蒙内铁路在建设期间对肯尼亚产生的直接影响是（ ）
+        options: ["A. 促进人口向外流动", "B. 缩小南北地区差距", "C. 改善区域生态环境", "D. 带动社会经济发展"]
+        answer: D
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "11"
+        type: 单项选择题
+        score: 3
+        material_ref: M5
+        stem: 肯尼亚西南部高原比沿海平原更适宜人类居住的主要原因是（ ）
+        options: ["A. 海拔较高，气候适宜", "B. 资源丰富，就业机会更多", "C. 黑土广布，作物产量高", "D. 交通便利，对外贸易发达"]
+        answer: A
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "12"
+        type: 单项选择题
+        score: 3
+        material_ref: M6
+        stem: 依据所学地理知识，判断该地貌景观目前在我国主要分布于（ ）
+        options: ["A. 青藏高原", "B. 黄土高原", "C. 云贵高原", "D. 内蒙古高原"]
+        answer: A
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "13"
+        type: 单项选择题
+        score: 3
+        material_ref: M6
+        stem: 通过对羊背石的观察，可以直接判断（ ）
+        options: ["A. 古冰川发育的厚度", "B. 古冰川运动的方向", "C. 古冰川作用的规模", "D. 古冰川形成的时间"]
+        answer: B
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "14"
+        type: 单项选择题
+        score: 3
+        material_ref: M7
+        stem: 观测当日（ ）
+        options: ["A. 甲地昼长夜短", "B. 乙地昼短夜长", "C. 甲地昼长大于乙地", "D. 甲乙两地昼夜等长"]
+        answer: D
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "15"
+        type: 单项选择题
+        score: 3
+        material_ref: M7
+        stem: 甲地位于乙地（ ）
+        options: ["A. 东南", "B. 西南", "C. 东北", "D. 西北"]
+        answer: A
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+  - name: 非选择题
+    note: 本大题共 4 小题，共 55 分。卷面未标注各小题分值，故本文件不填非选择题 score。
+    materials:
+      M16: |
+        雅鲁藏布江流域河谷深切，相对高差约 6000 米，有些山谷出口形成了较大规模的冲（洪）积扇。
+        当地居民因地制宜，依山而居，开垦农田、饲养牲畜。
+      M17: |
+        “宁可备而不用，不可用时无备”“要将海水淡化作为水资源战略增量纳入国家水网统一调配，适度超前布局，
+        充分发挥海水淡化水作为沿海缺水地区市政补充水源、工业新增供水和重要应急备用水源的作用。
+        加快推进规模化利用，完善多元供水体系，维护区域水平衡和水安全。”
+        （摘自《全国政协“海水淡化规模化利用”调研综述》）
+      M18: |
+        在极地地区的某些海区，盐度是影响海水密度变化的主要因素。受某些因素的影响，表层海水的盐度会发生较为明显的变化，
+        左图为极地地区某海区由于表层海水盐度升高形成的环流示意图。右图为中低纬地区的某海区受盛行风影响而形成的上升补偿流示意图。
+      M19: |
+        材料 1：荷兰地处大西洋沿岸，地势较低，常遭受风暴潮袭击。1953 年 1 月 31 日夜间至 2 月 1 日凌晨，
+        荷兰遭遇由强风引发的风暴潮，适逢涨潮，水位异常抬升，有些地方浪高接近 7 米。夜间持续的暴雨导致河水泛滥，
+        在洪水和海浪的夹击下，无数房屋被毁，数千人丧生，数万人流离失所。
+        材料 2：菲律宾每年都要遭遇大约 20 次台风，莱特岛是菲律宾遭受台风和地质灾害的重灾区之一。
+        长期以来，莱特岛居民在附近的山上乱砍滥伐。2006 年 2 月，当地连续两周暴雨，发生了大规模的泥石流，
+        导致数百人丧生，千余人失踪。
+    questions:
+      - id: "16"
+        type: 综合题
+        material_ref: M16
+        stem: 阅读图文材料，完成下列要求。
+        sub_questions:
+          - id: "16(1)"
+            type: 简答题
+            stem: 利用所学地理知识，分析居民在该地定居生活的原因。
+            answer: |
+              河谷海拔较低，气温较高；冲积扇地形平坦；有泥沙堆积，土壤肥沃；有河流流经，水源充足。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索 cdn.gaokzx.com、renrendoc.com、book118.com、zxxk.com，仅见参考答案与解析，无含得分点的官方细则。
+            verified: false
+      - id: "17"
+        type: 综合题
+        material_ref: M17
+        stem: 阅读材料，完成下列要求。
+        sub_questions:
+          - id: "17(1)"
+            type: 简答题
+            stem: 结合我国水资源的数量和分布特征，从资源与国家安全的角度分析上述论断的合理之处。
+            answer: |
+              我国人均水资源拥有量少；我国水资源的季节分配不均匀，夏季水资源较多，冬季水资源较少；
+              我国水资源空间分布不均匀，总体从东南部向西北部递减。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索上述来源，仅见参考答案与解析，无含得分点的官方细则。
+            verified: false
+      - id: "18"
+        type: 综合题
+        material_ref: M18
+        stem: 阅读图文材料，完成下列要求。
+        sub_questions:
+          - id: "18(1)"
+            type: 简答题
+            stem: 说明左图所示环流的形成原因。
+            answer: |
+              表层海水盐度升高，密度增大，受重力作用水体下沉；底层海水盐度更低，密度较小，被下沉的高盐度海水顶托抬升，从而形成图示环流。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索上述来源，仅见参考答案与解析，无含得分点的官方细则。
+            verified: false
+          - id: "18(2)"
+            type: 简答题
+            stem: 分析右图中盛行风减弱对该海区生物资源的影响。
+            answer: 盛行风减弱，导致上升流减弱，海底上泛的营养盐类减少，不利于浮游生物的生长，饵料减少，该海区生物资源减产。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索上述来源，仅见参考答案与解析，无含得分点的官方细则。
+            verified: false
+      - id: "19"
+        type: 综合题
+        material_ref: M19
+        stem: 阅读图文材料，完成下列要求。
+        sub_questions:
+          - id: "19(1)"
+            type: 简答题
+            stem: 据材料 1 分析该次风暴潮危害严重的原因。
+            answer: |
+              强风且适逢涨潮，风暴潮强度大；出现在夜间，大部分居民已入睡；荷兰经济发达，人口稠密，风暴潮带来的经济损失大。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索上述来源，仅见参考答案与解析，无含得分点的官方细则。
+            verified: false
+          - id: "19(2)"
+            type: 简答题
+            stem: 从地理位置角度分别说明荷兰常受风暴潮影响、菲律宾常受台风影响的原因。
+            answer: |
+              荷兰位于欧洲西部，处于盛行西风控制区，属于向岸风，风力强劲，故常受风暴潮影响；
+              菲律宾位于副热带海区太平洋西岸，夏季海水温度高，极易形成台风，故菲律宾常受台风影响。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索上述来源，仅见参考答案与解析，无含得分点的官方细则。
+            verified: false
+          - id: "19(3)"
+            type: 简答题
+            stem: 据材料 2 说明不合理的人类活动、气象灾害、地质灾害三者之间的关联性。
+            answer: |
+              不合理的人类活动破坏植被，使植被涵养水源、保持水土的能力下降，对气候的调节作用减弱；
+              遇到暴雨容易引发洪涝等气象灾害；洪涝灾害水量大，水流急，地表缺乏植被保护，容易导致滑坡、泥石流等地质灾害。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索上述来源，仅见参考答案与解析，无含得分点的官方细则。
+            verified: false
