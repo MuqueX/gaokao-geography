@@ -150,3 +150,35 @@
 - 第二源尝试：21 世纪教育网返回数据库错误（500）、学科网组卷页无静态文本、tthaoke/7cxk 需登录或 403。
 - 仅做卷内一致性核对：题号 1—25 连续、选择题分值合计 55、非选择题四题合计 45，总分 100。
 - 答案键：1 B、2 C、3 A、4 A、5 D、6 D、7 B、8 C、9 D、10 A、11 D、12 C、13 D、14 B、15 A、16 C、17 C、18 B、19 A、20 B、21 B、22 A、23 C、24 D、25 C。
+
+---
+
+# 东北地区（辽宁 / 吉林 / 黑龙江）验证记录（2026-11-29 批次）
+
+> 本批次由 6+6 个子智能体分两批采集，全部执行双域名交叉验证。辽宁自 2021 年、吉林与黑龙江自 2024 年进入新高考选择性考试；2024 起东三省（2025/2026 含内蒙古）地理为**共用卷**，清单按省份分列条目，各文件在 `notes` 与 `province` 中如实标注共用关系。
+
+## 汇总表
+
+| 年份 | 卷别 | 题数（含小问） | 完整性 | 双源验证 | 评分细则 | 主要来源域名 |
+| --- | --- | --- | --- | --- | --- | --- |
+| 2021 | 辽宁卷 | 24 | full | verified | 8 小问 not_found | gengsan.com、kimooc.com、cooco.net.cn |
+| 2022 | 辽宁卷 | 25 | full | verified | 9 小问 not_found | gaokao.eol.cn、cgzdl.com、cooco.net.cn |
+| 2023 | 辽宁卷 | 25 | full | verified | 9 小问 found（二手评分参考转录） | pptku.net、mp.weixin.qq.com、kimooc.com |
+| 2024 | 辽宁卷 | 25 | full | verified | 9 小问 not_found | gaokao.cn、985ks.com、renrendoc.com |
+| 2024 | 吉林卷 | 25 | full | verified | 9 小问 not_found | gaokzx.com、gaokao.cn、book118.com |
+| 2024 | 黑龙江卷 | 25 | full | verified | 9 小问 not_found | gaokao.cn、985ks.com、qq.com |
+| 2025 | 辽宁卷 | 25 | full | verified | 9 小问 not_found | jhgk.cn、985ks.com、sjds.net |
+| 2025 | 吉林卷 | 25 | full | verified | 9 小问 not_found | gaokao.cn、jhgk.cn、gaokzx.com |
+| 2025 | 黑龙江卷 | 25 | full | verified | 9 小问 not_found | gaokao.cn、jhgk.cn、985ks.com |
+| 2026 | 辽宁卷 | 25 | partial | verified | 9 小问 not_found | gaokaozhitongche.com、sjds.net、cgzdl.com |
+| 2026 | 吉林卷 | 25 | full | verified | 9 小问 found（二手逐点 2 分） | gaokaozhitongche.com、51jiaoxi.com、cgzdl.com |
+| 2026 | 黑龙江卷 | 25 | full | verified | 9 小问 found（二手逐点 2 分） | mp.weixin.qq.com、yeyulingfeng.com、renrendoc.com |
+
+## 共用卷与交叉核对结论
+
+1. **2024 卷**：辽宁、吉林、黑龙江三份的 25 个叶子题答案与题号一致，逐题核对题干/题号/选项/分值相同，确认为同一份“2024 年黑吉辽卷”。差异仅在转录空格与答案措辞，非实质冲突。
+2. **2025 卷**：辽宁、吉林、黑龙江三份指纹完全一致（`ac4954542256`），首题“黄杜村白茶衍生产业”，确认为同一份“黑吉辽蒙卷”；源标题含内蒙古。
+3. **2026 卷**：辽宁、吉林、黑龙江三份选择题 1—16 答案逐题一致（1 D、2 B、3 D、4 A、5 C、6 D、7 D、8 C、9 D、10 A、11 A、12 C、13 A、14 B、15 B、16 C）；指纹差异来自转录排版。第 3 题、第 12 题的网络异说已记入各卷 `discrepancies`；2026 辽宁卷因部分小问分值来源标错未填，标 `partial`。
+4. **答案性质**：全部为网络整理版 / 考生回忆版 / 解析版，非省考试院官方发布；分歧均记录在各卷 `verification.discrepancies`，未静默取舍。
+5. **评分细则**：2023 辽宁、2026 吉林/黑龙江找到网络转载的《参考答案和评分参考》且逐点给出分值，按 `found` 收录并在 `rubric_source` 标注“二手”，**非考试院原件**；其余各卷三组检索仅得解析或试题评析，一律 `not_found` + `rubric: null`，未以解析冒充细则。
+6. **图片**：多数卷原卷配图未取得可用文件，未写 `figures`，材料注明“原图见来源链接”；2024 黑龙江卷归档了 8 张原图。

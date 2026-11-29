@@ -1,0 +1,8 @@
+# 来源归档记录
+
+| 访问日期 | 域名 | 标题 | 用途 | 文件 | URL |
+| --- | --- | --- | --- | --- | --- |
+| 2026-11-29 | 985ks.com | 2024年辽宁高考地理试题及答案 | 题干、题号、分值、答案、解析 | [985ks.com.txt](985ks.com.txt) | http://www.985ks.com/show/172961.html |
+| 2026-11-29 | renrendoc.com | 2024年辽宁省高考地理试题答案 | 题干、答案、解析（第二来源核对） | [renrendoc.com.txt](renrendoc.com.txt) | https://renrendoc.com/paper/336020325.html |
+| 2026-11-29 | mp.weixin.qq.com | 2024年高考地理(黑、吉、辽卷) | 题干、各小问分值、答案（第三来源核对） | [mp.weixin.qq.com.txt](mp.weixin.qq.com.txt) | http://mp.weixin.qq.com/s?__biz=Mzg2ODczNjMxNg==&mid=2247514744&idx=2&sn=a785511a69a5b6a6c03638deca2598ad |
+| 2026-11-29 | gaokao.cn | 2024年黑吉辽地理高考真题（含参考答案） | 题干、答案、原图 | [gaokao.cn-1.pdf](gaokao.cn-1.pdf) | https://static-gkcx.gaokao.cn/upload/zhenti/20240613/1718250264_6379.pdf |

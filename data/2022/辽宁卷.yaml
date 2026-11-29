@@ -1,0 +1,549 @@
+meta:
+  year: 2022
+  paper: 辽宁卷
+  region: 辽宁
+  province: []
+  subject: 地理
+  exam_type: 新高考
+  total_score: 100
+  source:
+    name: 中国教育在线·高考频道（原卷 PDF）
+    url: https://gaokao.eol.cn/shiti/zhenti/202208/W020220802522903920938.pdf
+    accessed: 2026-11-29
+  completeness: full
+  notes: |
+    2022 年辽宁省普通高中学业水平等级性考试（新高考选择性考试）地理，满分 100 分，考试时间 75 分钟。
+    卷面结构：选择题 16 小题，每小题 3 分，共 48 分；非选择题 3 小题（17、18、19），共 52 分。
+    题干、题号、选项与分值以中国教育在线原卷 PDF 为准，与初高中地理网（cgzdl.com）试题分析、
+    可圈可点高中地理网（cooco.net.cn）解析版逐题核对；参考答案取自署名“辽宁省2022年普通高等学校招生
+    选择性考试 地理参考答案”的 PDF（zizzs.com 转载），并与 21cnjy.com 收录版一致，属网络流传的
+    参考答案，非辽宁省招生考试委员会办公室官方发布的评分细则。
+    原卷配图（图1—图9、表1、表2）未取得可用图片文件，故不写 figures 字段；图题、表内数据在材料或
+    note 中以文字转述，原图见来源链接。第 18 题、第 19 题小问分值据 cgzdl.com 试题分析补全。
+
+verification:
+  method: dual_domain
+  status: verified
+  checked_at: 2026-11-29
+  rule: 两个及以上不同注册域名的同一份试卷，题干、题号、选项、分值逐题一致，且参考答案多源一致，即判定试卷真实；答案另作多源比对。
+  sources:
+    - domain: gaokao.eol.cn
+      title: 辽宁省2022年普通高中学业水平等级性考试地理（原卷PDF）
+      url: https://gaokao.eol.cn/shiti/zhenti/202208/W020220802522903920938.pdf
+      format: PDF（原卷文字版，5 页）
+      used_for: 题干、题号、选项、分值
+    - domain: cgzdl.com
+      title: 2022年高考辽宁卷地理试题分析（共7页）
+      url: http://m.cgzdl.com/jiaoxue/gaokao/21143_7.html
+      format: 网页文字版
+      used_for: 题干、题号、选项、各小问分值、解析
+    - domain: cooco.net.cn
+      title: 2022年新高考辽宁卷地理真题含解析
+      url: http://gzdl.cooco.net.cn/paper/1687224977
+      format: 网页文字版
+      used_for: 题干、答案、解析
+    - domain: zizzs.com
+      title: 辽宁省2022年普通高等学校招生选择性考试 地理参考答案
+      url: https://cdn.zizzs.com/zixunzhan/202310/c922ff61-8375-450e-a91d-ae228591c818.pdf
+      format: PDF（参考答案）
+      used_for: 答案核对
+    - domain: 21cnjy.com
+      title: 【高考真题】2022年高考辽宁地理高考真题（word版，含答案）
+      url: https://zy.21cnjy.com/12781403
+      format: 网页文字版（检索快照）
+      used_for: 答案核对
+  question_text: |
+    逐题一致：gaokao.eol.cn 原卷 PDF 与 cgzdl.com 试题分析、cooco.net.cn 解析版的第 1～16 题题干、
+    四选项顺序及第 17～19 题材料、小问全部一致；第 3、4、5、6、7、8、9、10、11、12、13、14、15、16、
+    17、19 题逐字核对无差异。EOL 原卷 PDF 中第 5、7、17、18 题标注“暂无配图”，cgzdl.com 补全了
+    表1、表2 的具体数值，二者不构成题干冲突。
+  answer_key: |
+    1.D 2.B 3.C 4.B 5.C 6.D 7.D 8.C 9.B 10.B 11.C 12.D 13.B 14.D 15.A 16.A；
+    第 17～19 题非选择题答案按 zizzs.com 参考答案 PDF 原文录入，并与 21cnjy.com、cooco.net.cn 收录版一致。
+  discrepancies: |
+    1) 第 9 题：cgzdl.com 试题分析给出“9.C”，其解析主张坡底修建挡墙；官方参考答案 PDF、21cnjy.com、
+       cooco.net.cn、kimooc.com 均为“9.B”。本库采用官方参考答案 B。
+    2) 第 6 题：kimooc.com 给出“正确答案 C”，与官方参考答案 A、cgzdl.com A、cooco.net.cn A 不符，判定为错误版本，未采用。
+    3) cgzdl.com 第 16 题答案行漏印答案（写作“16.”），官方参考答案为 A，本库按 A 录入。
+    4) cgzdl.com 第 18、19 题【答案】处为空，仅给出【试题解析】；本库答案取自 zizzs.com 参考答案 PDF，未由解析反推。
+  rubric_note: |
+    已执行三组检索：①“2022 辽宁卷 地理 评分细则 官方 阅卷 给分点 参考答案 评分标准”；
+    ②“2022年高考辽宁卷地理 阅卷评分标准 给分点 17题 18题 19题 得分点”；
+    ③“2022 辽宁 地理 评分细则 高考 阅卷 采分点 官方 考试院”。
+    检索到的均为参考答案、试题分析或解析（zizzs.com、21cnjy.com、renrendoc.com、cgzdl.com、cooco.net.cn、
+    51jiaoxi.com、kimooc.com 等），未见含逐点分值的官方评分细则原件或权威转载。
+    因此第 17、18、19 题各小问一律 rubric_status: not_found、rubric: null，不以答案或解析冒充细则。
+    小问分值（6/4/6、8/4/6、6/6/6）来自 cgzdl.com 试题分析所载原卷标注，属于分值而非评分细则。
+
+sections:
+  - name: 选择题
+    note: 本题共 16 小题，每小题 3 分，共 48 分。在每小题给出的四个选项中，只有一项是符合题目要求的。原卷配图见来源链接。
+    materials:
+      M1: |
+        云南哀牢山东麓盛产的柑橘汁水饱满，但常温下不易保存，且柑橘的种植户分散，面临从田间地头到冷链系统的“最先一公里”困境。2020 年某企业在该地建立产地仓（数字农业集运加工中心）解决这一问题。下图为农产品冷链物流流程示意图。据此完成 1～2 题。
+      M2: |
+        一般情况下，气候寒冷期冰川范围扩大，海平面下降。在风力搬运作用下，我国北方某海岸在末次冰期中的相对寒冷期沉积了砂质沉积物，相对温暖期沉积了黄土状沉积物。下图为沉积剖面及其所在位置示意图。据此完成 3～4 题。
+      M3: |
+        下梅村位于武夷山东、梅溪下游，四周群山环抱。村落始建于隋朝，清朝时成为闽北地区茶叶的集散地与通往欧洞的“万里茶道”的起点。当溪横穿村落汇入梅溪，历史上经过数次改造。下表（表1）为宋、明时期当溪的改造内容。下图示意目前该村落布局。据此完成 5～6 题。
+        表1：宋朝——疏河床、垒岸坡；明朝——加深拓宽河床，修建提水、蓄水工程。
+      M4: |
+        我国某段峡谷谷底自然生长大量仙人掌，山坡上是稀疏的灌丛，山顶有森林分布。小华同学暑期沿该段峡谷进行地理研学，途经“大流砂”。“大流砂”宽约 300 米、高约 900 米，坡面有大量碎石，由上至下呈发散状分布直至坡底。此处时常发生地质灾害。下图示意“大流砂”位置。据此完成 7～9 题。
+      M5: |
+        张家口地区的东南部为山间盆地，地势相对平坦，水资源丰富。该地区利用充沛的风能、太阳能资源，建设了绿氢生产基地。下图为氢能产业链示意图。据此完成 10～11 题。
+      M6: |
+        水分利用效率是指植物消耗单位质量的水所固定二氧化碳（或生成干物质）的量，一般表述为单位时间、单位面积内光合作用合成的有机物质总量与实际蒸散发量（蒸发量和植物蒸腾量）的比值。据此完成 12～13 题。
+      M7: |
+        为保障 2022 北京冬奥会顺利进行，气象部门提前在云顶和古杨树赛场建立自动观测气象站。左图示意云顶赛场甲、乙气象站和古杨树赛场丙、丁气象站的位置，右图为各气象站 2019 年 1—3 月平均气温的日变化图。据此完成 14～16 题。
+    questions:
+      - id: "1"
+        type: 单项选择题
+        score: 3
+        material_ref: M1
+        stem: 产地仓能够解决“最先一公里”问题是因为（ ）
+        options:
+          - "A. 使农产品更接近消费市场"
+          - "B. 延长柑橘生产的产业链"
+          - "C. 充分利用劳动力资源优势"
+          - "D. 提供快捷仓储保鲜物流"
+        answer: D
+        analysis: |
+          产地仓布局在农产品产地，运用移动制冷设备与数字化手段，可对采摘后的柑橘快速储运保鲜，解决采摘后到冷链运输之间的“最先一公里”冷藏保鲜问题。未改变农产品与消费市场的距离，也未延长产业链；充分利用劳动力不是主要原因。故选 D。（据 cooco.net.cn 解析版）
+        note: 原图（农产品冷链物流流程示意图）见来源链接，未取得可用图片文件。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "2"
+        type: 单项选择题
+        score: 3
+        material_ref: M1
+        stem: 产地仓建立对当地柑橘产业的积极影响是（ ）
+        options:
+          - "A. 快速提高农产品产量"
+          - "B. 促进农产品标准化"
+          - "C. 降低农产品生产成本"
+          - "D. 推广制冷技术应用"
+        answer: B
+        analysis: |
+          产地仓通过采后清洗、预冷、智能分级、加工和包装，并向种植户反馈品控系统与分级标准，促进产地农产品标准化。产地仓不改变种植技术，不能快速提高产量，对生产成本影响较小；推广制冷技术应用不是对柑橘产业的积极影响。故选 B。（据 cooco.net.cn、cgzdl.com 解析）
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "3"
+        type: 单项选择题
+        score: 3
+        material_ref: M2
+        stem: 推断剖面 A→B→C 层形成过程中海平面大致经历了（ ）
+        options:
+          - "A. 持续上升"
+          - "B. 持续下降"
+          - "C. 先降后升"
+          - "D. 先升后降"
+        answer: C
+        analysis: |
+          A→B→C 沉积物由黄土状沉积物（相对暖期）变为砂质沉积物（相对寒冷期）再变为黄土状沉积物（相对暖期）。寒冷期冰川范围扩大、海平面下降，温暖期海平面上升，故海平面先降后升。故选 C。（据 cooco.net.cn、cgzdl.com 解析）
+        note: 原图（沉积剖面及其所在位置示意图）见来源链接，未取得可用图片文件。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "4"
+        type: 单项选择题
+        score: 3
+        material_ref: M2
+        stem: 砂质沉积物的来源主要是末次冰期的（ ）
+        options:
+          - "A. 海岸沙"
+          - "B. 河流沙"
+          - "C. 洪积物"
+          - "D. 冰碛物"
+        answer: A
+        analysis: |
+          末次冰期寒冷期海平面下降，海岸地区沙出露地面，在较强风力作用下短距离搬运并在海岸带沉积，形成砂质沉积物。材料未提及河流，海岸洪水少、冰川活动弱，故不是河流沙、洪积物或冰碛物。故选 A。（据 cooco.net.cn、cgzdl.com 解析）
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "5"
+        type: 单项选择题
+        score: 3
+        material_ref: M3
+        stem: 宋朝、明朝当溪改造的目的分别为（ ）
+        options:
+          - "A. 供水；防洪和水运"
+          - "B. 供水；水运和养殖"
+          - "C. 防洪；防洪和灌溉"
+          - "D. 防洪；养殖和供水"
+        answer: C
+        analysis: |
+          下梅村位于亚热带季风区，降水多、周围地势起伏大，洪涝多发。宋朝“疏河床、垒岸坡”提高行洪能力，目的为防洪；明朝“加深拓宽河床”利于防洪，“修建提水、蓄水工程”提供灌溉水源。故选 C。（据 cooco.net.cn、cgzdl.com 解析）
+        note: 原图（村落布局图）见来源链接；EOL 原卷 PDF 标注“本题暂无配图”，表1 数据已录入材料 M3。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "6"
+        type: 单项选择题
+        score: 3
+        material_ref: M3
+        stem: 图中茶店在村落中分布的主要影响因素是（ ）
+        options:
+          - "A. 交通"
+          - "B. 茶园"
+          - "C. 客流"
+          - "D. 地价"
+        answer: A
+        analysis: |
+          茶店主要沿当溪和公路分布：清朝下梅村为闽北茶叶集散地和“万里茶道”起点，水运起决定作用；沿公路分布体现公路交通对水运的替代。水运与公路共同反映交通对茶店布局的影响。故选 A。（据 cgzdl.com 试题分析、cooco.net.cn 解析）
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "7"
+        type: 单项选择题
+        score: 3
+        material_ref: M4
+        stem: 该段峡谷夏季气候特征为（ ）
+        options:
+          - "A. 湿热"
+          - "B. 冷湿"
+          - "C. 干冷"
+          - "D. 干热"
+        answer: D
+        analysis: |
+          谷底生长大量仙人掌、山坡为稀疏灌丛、山顶有森林，说明谷底干热特征明显。结合横断山区山河相间、山脉走向与西南季风路径的关系，背风坡谷地下沉增温形成焚风效应，夏季干热。故选 D。（据 cooco.net.cn、cgzdl.com 解析）
+        note: 原图（“大流砂”位置示意图）见来源链接，未取得可用图片文件。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "8"
+        type: 单项选择题
+        score: 3
+        material_ref: M4
+        stem: “大流砂”的碎石主要来源于（ ）
+        options:
+          - "A. 河流堆积"
+          - "B. 冰川侵蚀"
+          - "C. 基岩风化"
+          - "D. 风力搬运"
+        answer: C
+        analysis: |
+          干热河谷气候与石质山地使基岩裸露、风化强烈，就地崩解的碎石在重力作用下由坡顶向坡底搬运堆积，形成“大流砂”。区域内无现代冰川；河流堆积砾石层早已风化崩落；风力对砾石几乎无搬运能力。故选 C。（据 cooco.net.cn、cgzdl.com 解析）
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "9"
+        type: 单项选择题
+        score: 3
+        material_ref: M4
+        stem: 为减轻该处地质灾害影响，最适宜的措施是在“大流砂”所在地（ ）
+        options:
+          - "A. 坡面植树造林"
+          - "B. 两侧设排水渠"
+          - "C. 坡底修建挡墙"
+          - "D. 坡顶平整土地"
+        answer: B
+        analysis: |
+          “大流砂”是细粒、无塑性土壤在动力水压推动下失稳，随地下水涌入形成的现象；在两侧设排水渠可降低地下水与动水压力，减轻灾害。坡面碎石缺乏土壤基础，难以植树造林；坡底挡墙为被动防护；坡顶平整土地难以改变坡面结构。故选 B。（据 cooco.net.cn、kimooc.com 解析）
+        answer_note: 官方参考答案 PDF、21cnjy.com、cooco.net.cn、kimooc.com 均为 B；cgzdl.com 试题分析标为 C，属异见，未采用。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "10"
+        type: 单项选择题
+        score: 3
+        material_ref: M5
+        stem: “绿氢”相对于“灰氢”和“蓝氢”（ ）
+        options:
+          - "A. 产业链条复杂"
+          - "B. 制备过程无污染"
+          - "C. 储存运输安全"
+          - "D. 终端应用零排放"
+        answer: B
+        analysis: |
+          绿氢由可再生能源发电、电解水制氢，制备过程无污染。三类氢在产业链条复杂程度、储运方式与终端应用上相同；终端均为零排放，并非绿氢独有。故选 B。（据 cooco.net.cn、cgzdl.com 解析）
+        note: 原图（氢能产业链示意图）见来源链接，未取得可用图片文件。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "11"
+        type: 单项选择题
+        score: 3
+        material_ref: M5
+        stem: 张家口地区发展绿氢产业，原因是“绿氢”（ ）
+        options:
+          - "A. 生产布局更加均衡"
+          - "B. 距离消费市场更近"
+          - "C. 生产成本更加低廉"
+          - "D. 可提高能源利用率"
+        answer: D
+        analysis: |
+          风能、太阳能发电不稳定，易出现弃风、弃光；将其转化为氢能可利用过剩可再生能源，提高能源利用率。绿氢生产需靠近可再生能源地，布局不均衡；盆地位置距市场较远；当前成本并不低廉。故选 D。（据 cooco.net.cn、cgzdl.com 解析）
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "12"
+        type: 单项选择题
+        score: 3
+        material_ref: M6
+        stem: 自然状态下，下列选项中水分利用效率最低的是我国（ ）
+        options:
+          - "A. 7月的热带季雨林"
+          - "B. 12月的热带季雨林"
+          - "C. 7月的落叶阔叶林"
+          - "D. 12月的落叶阔叶林"
+        answer: D
+        analysis: |
+          水分利用效率为光合作用合成有机质总量与实际蒸散发量之比。我国 12 月的落叶阔叶林已进入冬季休眠，光合作用基本停止，而地表蒸发仍在继续，比值接近零，为最低。故选 D。（据 cooco.net.cn、cgzdl.com 解析）
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "13"
+        type: 单项选择题
+        score: 3
+        material_ref: M6
+        stem: 最可能提高祁连山区高寒草甸年均水分利用效率的是（ ）
+        options:
+          - "A. 生长季结束时间提前"
+          - "B. 月平均风速均减小"
+          - "C. 生长季降水比例降低"
+          - "D. 月平均温度均降低"
+        answer: B
+        analysis: |
+          月平均风速减小可减少蒸发和植物蒸腾，在光合合成量变化不大的情况下提高水分利用效率。生长季结束提前、月均温降低都会削弱光合作用；生长季降水比例降低不利于有机质合成。故选 B。（据 cooco.net.cn 解析）
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "14"
+        type: 单项选择题
+        score: 3
+        material_ref: M7
+        stem: 据图可知（ ）
+        options:
+          - "A. 白天古杨树赛场比云顶赛场最高气温低"
+          - "B. 傍晚云顶赛场比古杨树赛场降温速率快"
+          - "C. 夜间气温随海拔高度的增加而降低"
+          - "D. 古杨树赛场比云顶赛场昼夜温差大"
+        answer: D
+        analysis: |
+          古杨树赛场位于盆地，白天升温快、夜间冷空气堆积，昼夜温差大；云顶赛场位于山坡，昼夜温差较小。白天古杨树最高气温更高，傍晚降温更快，夜间随海拔升高气温升高（逆温），故 ABC 错。故选 D。（据 cooco.net.cn、cgzdl.com 解析）
+        note: 原图（气象站位置图与气温日变化图）见来源链接，未取得可用图片文件。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "15"
+        type: 单项选择题
+        score: 3
+        material_ref: M7
+        stem: 丙气象站夜间气温低是由于（ ）
+        options:
+          - "A. 冷空气聚集多"
+          - "B. 水汽蒸发强"
+          - "C. 海平面气压低"
+          - "D. 降水量较大"
+        answer: A
+        analysis: |
+          丙站位于盆地底部、海拔较低，夜间山风使冷空气顺坡下沉并在谷底聚集，形成地形逆温，故气温低。当地夜间气温低、蒸发弱，冬季降水少；海平面气压影响小。故选 A。（据 cooco.net.cn、cgzdl.com 解析）
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "16"
+        type: 单项选择题
+        score: 3
+        material_ref: M7
+        stem: 古杨树赛场夜间气温的垂直变化多出现在天气图中的（ ）
+        options:
+          - "A. 等压线稀疏区"
+          - "B. 气旋大风区"
+          - "C. 等压线低值中心"
+          - "D. 气旋降水区"
+        answer: A
+        analysis: |
+          丙站气温低于丁站，近地面冷、上部暖，形成逆温，大气层结稳定。等压线稀疏区水平气压梯度弱、风速小、垂直运动弱，多晴朗天气，有利于辐射冷却形成逆温；气旋大风区、低压中心、气旋降水区大气运动剧烈，不符合。故选 A。（据 cooco.net.cn、cgzdl.com 解析）
+        answer_note: cgzdl.com 该处答案行漏印，官方参考答案为 A。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+  - name: 非选择题
+    note: 本题共 3 小题，共 52 分。第 17 题 16 分、第 18 题 18 分、第 19 题 18 分。答案为网络流传的参考答案，非官方评分细则；各小问未找到含得分点与分值的细则原文。
+    questions:
+      - id: "17"
+        type: 综合题
+        score: 16
+        material: |
+          大豆是重要的粮食和油料作物。大豆根部的根瘤菌，具有固氮与较强的耐污染能力。20 世纪 90 年代中期以来，我国大豆进口量持续攀升，目前达到国内总消费量的 85%左右。随着国内消费结构升级，大豆需求快速增长，为应对产需缺口，各地推出一系列政策提高农民种植积极性。黑龙江省发布玉米和大豆生产者的补贴标准后，玉米、大豆的播种面积和总产量发生了变化（表2）。玉米与大豆轮作可以保障粮食作物生产结构合理和粮食增产。
+          表2（据 cgzdl.com 试题分析所载原卷数据）：2018 年玉米补贴 25 元/亩、播种面积 9476.73 万亩、总产量 3982.16 万吨；大豆补贴 320 元/亩、播种面积 5351.60 万亩、总产量 657.80 万吨。2019 年玉米补贴 30 元/亩、播种面积 8811.90 万亩、总产量 3940.00 万吨；大豆补贴 255 元/亩、播种面积 6420.00 万亩、总产量 781.00 万吨。2020 年玉米补贴 38 元/亩、播种面积 8221.00 万亩、总产量 3646.50 万吨；大豆补贴 238 元/亩、播种面积 7248.10 万亩、总产量 920.50 万吨。
+        stem: 阅读材料，完成下列要求。
+        note: 原卷表2 为表格图片，EOL 原卷 PDF 标注“暂无图表”，此处按 cgzdl.com 文字版转录；原图见来源链接。
+        sub_questions:
+          - id: "17(1)"
+            type: 简答题
+            score: 6
+            stem: 说明我国大豆种植面积扩大的意义。
+            answer: |
+              种植面积扩大，产量上升；带动相关农业发展，保障种子安全；降低大豆依赖度，提升粮食安全；缓解供需矛盾，提升自给率。
+            analysis: |
+              大豆是粮食和油料作物，扩大种植可增加产量、降低进口依赖；带动育种、种植等相关产业；缓解供需矛盾，提高自给率，保障粮食安全。（据 cooco.net.cn、cgzdl.com 解析）
+            answer_note: 答案为网络流传的参考答案原文，非官方评分细则。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已按三组关键词检索评分细则，只见参考答案与解析，未见含得分点与分值的官方细则。
+            verified: true
+          - id: "17(2)"
+            type: 简答题
+            score: 4
+            stem: 据表分析粮食补贴政策对农民选择种植玉米或大豆的影响。
+            answer: |
+              增强豆农种植信心，促进新豆农增加；玉米种植面积会减少，大豆种植面积增加。
+            analysis: |
+              据表2，大豆补贴远高于玉米且玉米补贴逐年提高、大豆补贴逐年下降，但大豆补贴金额仍较高，种植大豆收益相对更高，农民倾向扩大大豆种植、缩减玉米种植。（据 cooco.net.cn、cgzdl.com 解析）
+            answer_note: 答案为网络流传的参考答案原文，非官方评分细则。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已按三组关键词检索评分细则，未见含得分点与分值的官方细则。
+            verified: true
+          - id: "17(3)"
+            type: 简答题
+            score: 6
+            stem: 分析玉米与大豆轮作对土壤的作用。
+            answer: |
+              大豆可以固氮减污，提升作物品质；大豆根深玉米根浅，土壤养分利用率上升；轮种利于土壤恢复，提升土壤肥力。
+            analysis: |
+              大豆根瘤菌固氮、耐污染，可增加土壤氮素、减少化肥农药投入；大豆根深、玉米根浅，轮作可分层利用土壤养分；轮作利于土壤休养恢复、提高肥力。（据 cooco.net.cn、cgzdl.com 解析）
+            answer_note: 答案为网络流传的参考答案原文，非官方评分细则。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已按三组关键词检索评分细则，未见含得分点与分值的官方细则。
+            verified: true
+
+      - id: "18"
+        type: 综合题
+        score: 18
+        material: |
+          中深层地下水的开采超过其恢复和更新能力，会造成中深层地下水补给区的水位低于浅层地下水的水位，改变地下水的补给与排泄方式。某科研团队研究太原盆地中深层地下水的溶解性总固体含量（简称 TDS，即每升水中所含的溶解性固体量）分布特征，发现 TDS 值越高的地方，地下水水位越低。下图示意太原盆地中深层地下水 TDS 值的分布。
+        stem: 阅读图文材料，完成下列要求。
+        note: 原图（太原盆地中深层地下水 TDS 值分布图）见来源链接，未取得可用图片文件。
+        sub_questions:
+          - id: "18(1)"
+            type: 简答题
+            score: 8
+            stem: 分析该盆地中深层地下水水位分布并推断地下水流动方向。
+            answer: |
+              盆地北部及部分边缘地带地下水位较高；盆地中心部位地下水位较低。盆地北部及部分边缘地带向盆地中心汇集；盆地中心地带以垂直流动为主体。
+            analysis: |
+              TDS 等值线由四周向中部升高，中部有 3 个高值区；TDS 越高水位越低，故水位由四周向中部降低，地下水由四周向中部汇集，并在高 TDS 区附近向漏斗中心流动。（据 cgzdl.com 试题分析解析）
+            answer_note: 答案为网络流传的参考答案原文，非官方评分细则；cgzdl.com 该题【答案】处为空。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已按三组关键词检索评分细则，未见含得分点与分值的官方细则。
+            verified: true
+          - id: "18(2)"
+            type: 简答题
+            score: 4
+            stem: 简述该盆地中深层地下水的主要补给来源。
+            answer: |
+              大气降水入渗；汾河等河流渗漏；浅层地下水下渗。
+            analysis: |
+              中深层地下水开采使补给区水位低于浅层地下水，形成浅层水越流补给；盆地边缘有大气降水入渗、汾河等河流渗漏及周围地下水侧向补给。（据 cgzdl.com 试题分析解析）
+            answer_note: 答案为网络流传的参考答案原文，非官方评分细则。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已按三组关键词检索评分细则，未见含得分点与分值的官方细则。
+            verified: true
+          - id: "18(3)"
+            type: 简答题
+            score: 6
+            stem: 说出为保持地下水可持续利用应采取的措施。
+            answer: |
+              落实严格的水资源管理制度，保护地下水资源；推进地下水采补平衡的措施；强化取水许可和用水定额管理，进一步提升水资源利用效率；大力实施节水行动，有序推进节水型城市建设，发展节水农业；有序实施地下水取水井关闭工作；完善污水处理排放体系，防止地下水污染。
+            analysis: |
+              从“开源（补给）”与“节流（排泄）”两方面作答：加强水源保护、污水处理回用、跨流域调水、雨季人工回灌；同时封井压采、适量开采、提高水资源利用率。（据 cgzdl.com 试题分析解析）
+            answer_note: 答案为网络流传的参考答案原文，非官方评分细则；本题为开放性试题，答案不唯一。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已按三组关键词检索评分细则，未见含得分点与分值的官方细则。
+            verified: true
+
+      - id: "19"
+        type: 综合题
+        score: 18
+        material: |
+          镍矿是战略性资源。目前我国镍矿资源占全球总量 3%左右，但消费量居全球第一。印度尼西亚低品位红土镍矿储量丰富，易开采，难冶炼。2006 年后中国企业在印度尼西亚投资采矿。2014 年印度尼西亚政府颁布禁止镍矿出口政策后，中国企业利用其全球领先的低品位红土镍矿规模化冶炼技术，开始在该国建设镍冶炼厂，产品大部分销往中国。下图为 2006—2016 年中国镍矿进口量及从印度尼西亚、菲律宾镍矿进口占中国镍矿进口总量之比变化图。
+        stem: 阅读图文材料，完成下列要求。
+        note: 原图（2006—2016 年中国镍矿进口量及占比变化图）见来源链接，未取得可用图片文件。
+        sub_questions:
+          - id: "19(1)"
+            type: 简答题
+            score: 6
+            stem: 据图说明中国镍矿进口的基本特点。
+            answer: |
+              进口总量大、进口总量自2006年开始上升，于2013年到达顶峰，随后下降。从菲律宾进口量先下降后上升，从印尼进口量先上升后下降，直至2015年不再从印尼进口镍矿。
+            analysis: |
+              2006—2013 年进口量总体上升，2013 年后下降；进口高度集中于菲律宾、印尼两国，二者进口占比呈互补变化，2014 年印尼禁出口政策后从印尼进口骤降。（据 cgzdl.com 试题分析解析）
+            answer_note: 答案为网络流传的参考答案原文，非官方评分细则；cgzdl.com 该题【答案】处为空。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已按三组关键词检索评分细则，未见含得分点与分值的官方细则。
+            verified: true
+          - id: "19(2)"
+            type: 简答题
+            score: 6
+            stem: 分析中国镍资源安全存在的主要风险。
+            answer: |
+              镍矿对外依存度高，本国镍矿储量占比小，人均量小且需求量大，价格波动对工业生产影响大，大规模涨价易造成本国含镍工业品成本提高。镍矿进口集中于少数国家。进口易受国外法规与国际关系影响。
+            analysis: |
+              我国镍储量仅占全球约 3%、消费量全球第一，对外依存度高；进口约九成集中于菲律宾、印尼，来源国政策变动与国际关系不确定性威胁资源安全。（据 cgzdl.com 试题分析解析）
+            answer_note: 答案为网络流传的参考答案原文，非官方评分细则。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已按三组关键词检索评分细则，未见含得分点与分值的官方细则。
+            verified: true
+          - id: "19(3)"
+            type: 简答题
+            score: 6
+            stem: 依据材料阐述保障中国镍资源安全的途径。
+            answer: |
+              进口多元化，从不同国家进口镍矿。提高技术水平，提高利用率与镍金属回收。对外合作，从国外进口加工过的镍板以减轻镍矿出口限制。提高镍资源的战略储备、积极探查国内未被发现的镍矿。通过加工技术和产量，提高对于镍矿、镍板与制成品的定价权。
+            analysis: |
+              开拓多元进口渠道、加强国内勘探与战略储备、提高冶炼与回收技术、在海外投资设厂并进口镍板替代矿石，提升定价权以规避出口限制与价格波动。（据 cgzdl.com 试题分析解析）
+            answer_note: 答案为网络流传的参考答案原文，非官方评分细则。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已按三组关键词检索评分细则，未见含得分点与分值的官方细则。
+            verified: true

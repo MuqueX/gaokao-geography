@@ -1,0 +1,631 @@
+meta:
+  year: 2025
+  paper: 吉林卷
+  region: 吉林
+  province: [吉林, 黑龙江, 辽宁, 内蒙古]
+  subject: 地理
+  exam_type: 新高考
+  total_score: 100
+  source:
+    name: 掌上高考（中国教育在线）
+    url: https://static-gkcx.gaokao.cn/upload/zhenti/20250611/1749605439_6254.pdf
+    accessed: 2026-11-29
+  completeness: full
+  notes: |
+    原卷标题以来源为准：gaokao.cn 真题 PDF 页眉为《2025年黑龙江省(吉林辽宁内蒙古)普通高等学校招生选择性考试 地理试题》；
+    jhgk.cn 解析版 PDF 页眉为《2025年普通高等学校招生选择性考试（适用地区：黑龙江、吉林、辽宁、内蒙古）地理》。
+    即 2025 年地理为黑、吉、辽、内蒙古“东北三省一区”共用卷，而非仅黑吉辽三省共用，故 province 按原卷所列四省区填写
+    （任务单提示“若为黑吉辽共用卷填 [吉林, 黑龙江, 辽宁]”，但原卷明确含内蒙古，遵循“以来源原卷标题为准”与证据优先原则）。
+    满分 100 分：选择题 16 小题×3 分=48 分；非选择题 17～19 题共 52 分
+    （17 题 16 分，小问 4/6/6 分；18 题 18 分，小问 4/6/8 分；19 题 18 分，小问 4/6/8 分，分值据 gaokzx.com、21cnjy.com 原卷版）。
+    题干、题号、选项、分值以 gaokao.cn、jhgk.cn、gaokzx.com 三份 PDF 逐题核对，并以 985ks.com 网页全文交叉验证；
+    选择题 1～16 题答案四源一致（1B 2A 3D 4A 5D 6B 7D 8A 9C 10B 11A 12C 13D 14C 15B 16A）。
+    参考答案为网络整理版（gaokao.cn / gaokzx.com / 985ks.com 同版），非省级考试院官方发布原件；
+    综合题存在另一套网络流传答案（jhgk.cn / renrendoc.com / zixin.com.cn / gaokaozhitongche.com），详见 verification.discrepancies。
+    原卷含多幅图（西班牙物流公司分布、地层界线地形图、河源区河谷剖面、西高止山太阳高度与雨季、断陷谷水系演化、
+    长丰县产业集群、环南海降水与风场、武鄂黄黄组团），未取得可归档的真实图片文件，故不写 figures 字段，题干注明“原图见来源链接”。
+    评分细则：三组关键词检索后未找到省考试院官方原件；21cnjy 带分值答案与微信公众号“评分标准”件均为网络整理/机器生成，
+    与采用版答案冲突且非官方细则，一律标 not_found、rubric: null，详见 verification.rubric_note。
+
+verification:
+  method: dual_domain
+  status: verified
+  checked_at: 2026-11-29
+  rule: |
+    同一份试卷（2025 年黑吉辽蒙卷地理，题干/题号/选项/分值一致）从两个及以上不同注册域名取得并逐题核对；
+    本次逐题核对第 1、2、3、4、9、14、15、16 题的题干/题号/选项/分值，三份 PDF 与网页全文全部一致，判试卷真实。
+    选择题答案另行多源比对；综合题答案异版记入 discrepancies，不改判试卷真伪。
+  sources:
+    - domain: gaokao.cn
+      title: 2025年黑龙江省(吉林辽宁内蒙古)普通高等学校招生选择性考试 地理试题（含答案与解析）
+      url: https://static-gkcx.gaokao.cn/upload/zhenti/20250611/1749605439_6254.pdf
+      format: PDF（14页，含逐题解析）
+      used_for: 题干、题号、选项、分值、参考答案、解析
+    - domain: jhgk.cn
+      title: 2025年普通高等学校招生选择性考试（适用地区：黑龙江、吉林、辽宁、内蒙古）地理（解析版）
+      url: https://www.jhgk.cn/upload/file/20250616/1750064322000058447.pdf
+      format: PDF（13页，含逐题解析）
+      used_for: 题干、题号、选项、分值、异版答案、解析
+    - domain: gaokzx.com
+      title: 2025 黑龙江、吉林、辽宁、内蒙高考真题地理（含小问分值）
+      url: https://cdn.gaokzx.com/zixunzhan/17497067183652025%E9%BB%91%E9%BE%99%E6%B1%9F%E3%80%81%E5%90%89%E6%9E%97%E3%80%81%E8%BE%BD%E5%AE%81%E3%80%81%E5%86%85%E8%92%99%E9%AB%98%E8%80%83%E5%9C%B0%E7%90%86%E8%AF%95%E9%A2%98%E5%8F%8A%E7%AD%94%E6%A1%88.pdf
+      format: PDF（原卷+答案，小问分值齐全）
+      used_for: 题干、分值、参考答案核对
+    - domain: 985ks.com
+      title: 2025年吉林普通高中学业水平选择性考试地理真题及答案
+      url: http://www.985ks.com/show/191632.html
+      format: 网页全文（985考试网，GBK 页面）
+      used_for: 题干、选择题答案、综合题答案
+    - domain: 21cnjy.com
+      title: 2025年黑吉辽蒙普通高等学校招生选择性考试地理试卷(网络参考版,含答案)
+      url: https://zy.21cnjy.com/23181435
+      format: 网页文字版（WebSearch 快照）
+      used_for: 小问分值核对、评分细则检索
+    - domain: mp.weixin.qq.com
+      title: 2025年黑龙江、吉林、辽宁、内蒙古普通高等学校招生选择性考试地理试题（含逐题“评分标准”）
+      url: http://mp.weixin.qq.com/s?__biz=MzkxOTMzOTkyNw==&mid=2247485001&idx=1&sn=4ebaa2afb4c0d8e9b758efdfab734a37
+      format: 微信公众号文章（WebSearch 快照）
+      used_for: 小问分值核对、官方答案讨论、评分细则检索
+    - domain: renrendoc.com
+      title: 2025年黑龙江、吉林、辽宁、内蒙古高考地理真题(含答案)
+      url: https://renrendoc.com/paper/453080360.html
+      format: 网页文字版（WebSearch 快照）
+      used_for: 异版答案记录
+    - domain: zixin.com.cn
+      title: 2025年黑龙江、吉林、辽宁、内蒙古高考地理真题(纯答案版).docx
+      url: https://m.zixin.com.cn/doc/11171862.html
+      format: 网页文字版（WebSearch 快照）
+      used_for: 异版答案记录
+    - domain: gaokaozhitongche.com
+      title: 2025 年黑龙江省(吉林辽宁内蒙古)普通高等学校招生选择性考试 地理试题
+      url: http://imgs.app.gaokaozhitongche.com/resource/pdf/paper/202506/20250612024340_YBItCn.pdf
+      format: PDF 文字版（WebSearch 快照）
+      used_for: 异版答案记录
+  question_text: |
+    逐题一致。gaokao.cn、jhgk.cn、gaokzx.com 三份 PDF 与 985ks.com 网页全文的试卷标题（含适用地区）、
+    题号（1～16、17～19）、题干文字、A/B/C/D 四个选项与分值（选择题每题 3 分共 48 分，非选择题共 52 分）
+    全部一致；已逐题核对第 1、2、3、4、9、14、15、16 题，无差异。
+  answer_key: |
+    四源一致：1 B、2 A、3 D、4 A、5 D、6 B、7 D、8 A、9 C、10 B、11 A、12 C、13 D、14 C、15 B、16 A。
+    综合题采用 gaokao.cn / gaokzx.com / 985ks.com 同版网络整理答案；异版见 discrepancies。
+  discrepancies: |
+    综合题存在两套网络流传答案，选择题答案无分歧。
+    A 版（本库采用，gaokao.cn / gaokzx.com / 985ks.com 同版）：
+      17(1) 长丰县南部靠近合肥市辖区，地理位置优越，便于承接合肥的产业转移、人才流动和基础设施辐射；南部交通等基础设施更完善……
+      18(1) 甲海域降水总量大，降水日变化幅度大；降水频次高，多连续性降水；降水峰值出现时间早且峰值高。
+      19(1) 武昌组团作为武汉中心城区组团，土地利用呈现出以商业和居住用地为主，土地利用强度大、利用率高……
+    B 版（jhgk.cn / renrendoc.com / zixin.com.cn / gaokaozhitongche.com）：
+      17(1) 长丰县南北狭长，经济实力有限，难以同步发展，集中力量发展龙头地区能够快速培育优势产业；南部临近省会合肥市辖区，
+      交通便利，受大城市辐射带动作用更强；（北部有县城带动，）形成南部产业园区、北部县城双核发展格局。
+      18(1) 夏季风爆发后 20 天的降水总量更大，且降水量总体呈波动下降趋势，夏季风刚爆发时降水最强；存在更多的降水峰值。
+      19(1) 土地总面积小，规划城镇建设用地面积小，但占总面积的比例大，土地开发密度高、强度大，更集约紧凑；无可用土地，未来土地开发潜力小。
+    18(2)、18(3) 两版在“地形抬升 / 辐合 / 锋面 / 上升流”表述上亦不同；19(2)、19(3) 两版详略不同。
+    另有 21cnjy.com 带 (2 分) 标注的答案与微信公众号“评分标准”件，两者答案串与 A、B 版又各有出入（详见 rubric_note），均不采信。
+    本库采用 A 版，理由是 gaokao.cn（中国教育在线）、gaokzx.com、985ks.com 三个较早且独立的域名逐字一致；
+    B 版全部记此备查，不与 A 版混写。
+  rubric_note: |
+    已执行三组检索：①“2025 黑吉辽蒙卷 地理 评分细则 阅卷 给分点”；②“2025年东北三省一区 地理 评分标准 17题 18题 19题 答案”；
+    ③“2025年 长丰县 地理 18分/16分 评分 17题 19题”，并补查 21cnjy、gaokzx、jhgk、微信公众号等来源。
+    找到的“带分值”材料均非官方评分细则：
+    （1）zy.21cnjy.com/24900226 给出 18(1)“甲海域降水总量更大(2分)；降水变化幅度大(2分)”等逐点分值，
+         但该资源标题为“pdf版，含答案和答题卡”，属网站整理的参考答案，答案要点与本库采用版及其他来源均不一致；
+    （2）mp.weixin.qq.com 文章逐题给出“评分标准：……（2 分）”，但正文多处为“根据提供的信息，我们可以分析如下”“正确答案可能是 B”
+         等机器生成表述，且选择题答案（如第 5、15、16 题）与四源一致答案冲突，判为不可信；
+    （3）其余来源（gaokao.cn、gaokzx.com、jhgk.cn、985ks.com）只有参考答案与解析，不含得分点与分值。
+    按“找不到就留空”“禁止用解析反推细则”“二手来源须逐点给分且非冲突”的原则，17～19 题各小问一律
+    rubric_status: not_found、rubric: null、rubric_source: null；未找到省级考试院官方评分细则原件。
+
+sections:
+  - name: 选择题
+    note: 本题共16小题，每小题3分，共48分。在每小题给出的四个选项中，只有一项是符合题目要求的。
+    materials:
+      M1: |
+        乡村绿色发展是实现乡村全面振兴的重要途径，具有阶段性特征。安吉县黄杜村位于浙江省北部，1997年开始种植白茶，走绿色发展之路，
+        先后完成了开（茶）园保绿、村庄环境治理、有机茶园、茶庄园等项目建设，成效显著。黄杜村从种茶到茶旅、茶文化休闲产业融合发展，
+        茶衍生产业不断迭代升级。2025年，该村采取措施全面推动生产、生活向更高层次绿色发展。据此完成下面小题。
+      M2: |
+        物流公司的区位选择对物流业发展至关重要。研究发现，在西班牙本土，物流公司距高速公路的平均距离从1997年的3.1千米变为2014年的2千米。
+        下图示意2014年西班牙本土物流公司的空间分布状况（原图见来源链接）。据此完成下面小题。
+      M3: |
+        牡蛎、贻贝等双壳贝类环境适应性强，主要滤食浮游生物和有机颗粒，其生长过程中吸收并固定二氧化碳。福建省莆田市秀屿区是重要的双壳贝类养殖基地。
+        近年未，莆田市持续开展海上养殖转型升级，引导海上养殖向生态化方向发展。2022年5月，福州市某企业出资20余万元，
+        向秀屿区某水产养殖公司购买双壳贝类碳汇，用于抵消其生产经营活动中的碳排放，是全国首例双壳贝类碳汇交易。据此完成下面小题。
+      M4: |
+        科研团队对某区域地层进行调查后，将地层界线绘制在地形图上（下图，原图见来源链接）。地层对应的地质年代由老到新为早石炭纪至晚新近纪，
+        其中，中三叠纪至早新近纪之间的地层缺失。据此完成下面小题。
+      M5: |
+        某河发源于祁连山脉，其河源区分布的厚层松散沉积物构成了地下水的主要含水层。长期监测发现，随着气候变暖，
+        冻土退化导致地下水的存储、运移及出露发生变化。下图为监测初期和后期该河河源区河谷剖面示意图（原图见来源链接）。据此完成下面小题。
+      M6: |
+        西高止山沿印度半岛西海岸分布，呈西北—东南走向。位于该山地的甲、乙两区土壤水分特征受气温、降水和坡向影响显著。
+        下图示意从上一年12月21日到当年12月21日甲、乙两区不同日期正午太阳高度以及雨季（灰色）多年平均时长（原图见来源链接）。据此完成下面小题。
+      M7: |
+        青藏高原某断陷谷地势西高东低，海拔3470—3650米。距今1.8万年前，断陷谷中的P河沉积了深厚的松散物质。
+        分水岭以北，L河源区发育了深切峡谷，河床海拔3280—3320米。距今1.8万年以来，L河通过潮源侵蚀切穿分水岭，
+        在断陷谷内向上游持续延伸近80千米。此后，L河的支流X河开始发育。图1、图2分别示意距今1.8万年前和现代断陷谷及其周边地貌与水系格局
+        （原图见来源链接）。据此完成下面小题。
+    questions:
+      - id: "1"
+        type: 单项选择题
+        score: 3
+        material_ref: M1
+        stem: 黄杜村白茶衍生产业不断迭代升级的驱动力是（ ）
+        options:
+          - "A. 良好的区位交通"
+          - "B. 多元的市场需求"
+          - "C. 优美的生态环境"
+          - "D. 知名的绿色品牌"
+        answer: B
+        analysis: |
+          黄杜村从种茶发展到茶旅、茶文化休闲产业融合，产业升级是为满足多元市场需求、拓展市场空间，B正确；
+          生态环境是基础条件，不能直接驱动迭代升级，C错误；材料未提区位交通与品牌效应，A、D错误。故选B。（jhgk.cn 解析版PDF）
+        answer_note: 网络整理版答案，gaokao.cn、gaokzx.com、985ks.com、jhgk.cn 四源一致。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "2"
+        type: 单项选择题
+        score: 3
+        material_ref: M1
+        stem: 推动黄杜村向更高层次绿色发展的有力措施是（ ）
+        options:
+          - "A. 推广清洁能源使用全覆盖"
+          - "B. 完善垃圾分类与收集系统"
+          - "C. 扩大规模化茶园的种植面积"
+          - "D. 大力吸引各类外来投资项目"
+        answer: A
+        analysis: |
+          推广清洁能源使用全覆盖可从生产、生活能源消费端减少污染排放、优化能源结构，推动更高层次绿色发展，A正确；
+          垃圾分类属末端处理的基础环节，B错误；扩大茶园面积可能破坏生态，C错误；外来投资项目质量参差，D错误。故选A。（jhgk.cn 解析版PDF）
+        answer_note: 网络整理版答案，四源一致。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "3"
+        type: 单项选择题
+        score: 3
+        material_ref: M2
+        stem: 影响西班牙本土物流公司分布的主导因素是（ ）
+        options:
+          - "A. 土地价格、交通条件"
+          - "B. 信息服务、土地价格"
+          - "C. 信息服务、市场规模"
+          - "D. 市场规模、交通条件"
+        answer: D
+        analysis: |
+          物流公司距高速公路平均距离缩小，说明交通条件是主导因素之一；图中城市地区物流公司分布较多，城市市场需求量大，
+          说明市场规模亦为主导因素，D正确；交通便利处与城区地价高，地价不是主导因素，A、B错误；信息服务影响较小，C错误。故选D。（jhgk.cn 解析版PDF）
+        answer_note: 网络整理版答案，四源一致。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "4"
+        type: 单项选择题
+        score: 3
+        material_ref: M2
+        stem: 西班牙本土物流公司与高速公路平均距离的变化，使物流公司（ ）
+        options:
+          - "A. 效率提高"
+          - "B. 客户增多"
+          - "C. 规模扩大"
+          - "D. 服务改善"
+        answer: A
+        analysis: |
+          距高速越近，货物集散运输时间越短、周转越快、效率越高，A正确；客户数量取决于市场需求，与距高速距离无直接因果，
+          B错误；规模扩大需资金、市场、政策等综合条件，C错误；服务改善涉及服务态度、网点覆盖，与距高速距离关系较小，D错误。故选A。（jhgk.cn 解析版PDF）
+        answer_note: 网络整理版答案，四源一致。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "5"
+        type: 单项选择题
+        score: 3
+        material_ref: M3
+        stem: 扩大秀屿区牡蛎养殖碳汇量的有效措施是（ ）
+        options:
+          - "A. 增加养殖品种"
+          - "B. 降低企业的碳排放"
+          - "C. 改善养殖水质"
+          - "D. 提升养殖单产水平"
+        answer: D
+        analysis: |
+          碳汇量取决于贝类固定二氧化碳的总量，与单位面积贝类生物量（产量）直接相关，提升养殖单产水平可扩大碳汇量，D正确；
+          降低企业碳排放属“减排”而非“增汇”，B错误；材料未体现品种固碳能力差异，A错误；改善水质未直接提升固碳量，C错误。故选D。（jhgk.cn 解析版PDF）
+        answer_note: 网络整理版答案，四源一致。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "6"
+        type: 单项选择题
+        score: 3
+        material_ref: M3
+        stem: 秀屿区开展双壳贝类碳汇交易能够（ ）
+        options:
+          - "A. 提高资源利用率"
+          - "B. 鼓励生态养殖"
+          - "C. 改善海岸带景观"
+          - "D. 提升贝类价格"
+        answer: B
+        analysis: |
+          碳汇交易使养殖企业因固碳功能获得额外收入，直接激励其采用生态养殖方式，B正确；碳汇交易不涉及资源循环利用，A错误；
+          双壳贝类对海岸带景观改善不明显，C错误；交易的是碳汇额度而非贝类本身，对贝类价格影响小，D错误。故选B。（jhgk.cn 解析版PDF）
+        answer_note: 网络整理版答案，四源一致。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "7"
+        type: 单项选择题
+        score: 3
+        material_ref: M4
+        stem: 该区域内呈水平分布的地层对应的地质年代是（ ）
+        options:
+          - "A. 早石炭纪、晚石炭纪"
+          - "B. 中二叠纪、晚二叠纪"
+          - "C. 早三叠纪、中三叠纪"
+          - "D. 早新近纪、晚新近纪"
+        answer: D
+        analysis: |
+          图中 N1、N2（早新近纪、晚新近纪）地层界线与等高线大致平行，说明岩层未明显弯曲、呈水平分布，D正确；
+          早石炭纪至中三叠纪地层界线与等高线相交，岩层发生褶皱弯曲，A、B、C错误。故选D。（jhgk.cn 解析版PDF）
+        answer_note: 网络整理版答案，四源一致；原题需读图，原图见来源链接。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "8"
+        type: 单项选择题
+        score: 3
+        material_ref: M4
+        stem: 早石炭纪至早三叠纪时期，该区域主要经历（ ）
+        options:
+          - "A. 沉积过程"
+          - "B. 侵蚀过程"
+          - "C. 褶皱变形"
+          - "D. 断裂位移"
+        answer: A
+        analysis: |
+          早石炭纪至早三叠纪地层没有缺失，主要经历沉积过程，A正确；褶皱发生在中三叠纪之后，C错误；
+          该时期地层连续分布，无明显断裂错位，D错误；地层未缺失，非侵蚀为主，B错误。故选A。（jhgk.cn 解析版PDF）
+        answer_note: 网络整理版答案，四源一致；原题需读图，原图见来源链接。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "9"
+        type: 单项选择题
+        score: 3
+        material_ref: M5
+        stem: 地下水出露点移动的原因及方向是（ ）
+        options:
+          - "A. 冻土活动层变厚，向坡上移动"
+          - "B. 多年冻结层密度变大，向坡下移动"
+          - "C. 多年冻结层变薄，向坡下移动"
+          - "D. 多年冻结层面积变小，向坡上移动"
+        answer: C
+        analysis: |
+          与监测初期相比，后期地下水位与山坡交点（出露点）向坡下移动；气候变暖使多年冻土层变薄、上限降低，
+          对地下水下渗阻挡减弱，地下水位降低并向低处移动，C正确；与多年冻土密度变化关系较小，B错误。故选C。（jhgk.cn 解析版PDF）
+        answer_note: 网络整理版答案，四源一致；原题需读图，原图见来源链接。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "10"
+        type: 单项选择题
+        score: 3
+        material_ref: M5
+        stem: 河流接受地下水补给的径流量（ ）
+        options:
+          - "A. 增加且峰值提前"
+          - "B. 增加且峰值推迟"
+          - "C. 减少且峰值提前"
+          - "D. 减少且峰值推迟"
+        answer: B
+        analysis: |
+          冻土融化使河流两侧山坡地下水补给量增加；补给时间变长、径流量增加，接受地下水补给的径流量峰值推迟，B正确。（jhgk.cn 解析版PDF）
+        answer_note: 网络整理版答案，四源一致；原题需读图，原图见来源链接。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "11"
+        type: 单项选择题
+        score: 3
+        material_ref: M6
+        stem: 5月和10月的甲、乙两区多年平均土壤含水率中最小值出现在（ ）
+        options:
+          - "A. 5月甲区"
+          - "B. 10月甲区"
+          - "C. 5月乙区"
+          - "D. 10月乙区"
+        answer: A
+        analysis: |
+          5月两区均处旱季、气温高蒸发大，土壤含水率低；10月在雨季之后，含水率较高。由夏至日正午太阳高度差推算甲区约18.5°N、
+          乙区约8.5°N，5月太阳直射点在甲地附近，甲区太阳辐射更强、蒸发更大，含水率最小，A正确。（jhgk.cn 解析版PDF）
+        answer_note: 网络整理版答案，四源一致；原题需读图，原图见来源链接。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "12"
+        type: 单项选择题
+        score: 3
+        material_ref: M6
+        stem: 甲、乙两区南北坡太阳辐射存在差异，由此导致旱季土壤含水率（ ）
+        options:
+          - "A. 南坡高于北坡，且甲区南北坡之间差异更小"
+          - "B. 南坡高于北坡，且乙区南北坡之间差异更小"
+          - "C. 北坡高于南坡，且甲区南北坡之间差异更大"
+          - "D. 北坡高于南坡，且乙区南北坡之间差异更大"
+        answer: C
+        analysis: |
+          旱季正午太阳位于两地南方天空，南坡为阳坡、接受辐射多、蒸发大，土壤含水率低于北坡，A、B错误；
+          甲区纬度高于乙区，太阳位于偏南方时间更长，南北坡辐射差异更大，甲区旱季含水率南北坡差异更大，C正确。（jhgk.cn 解析版PDF）
+        answer_note: 网络整理版答案，四源一致；原题需读图，原图见来源链接。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "13"
+        type: 单项选择题
+        score: 3
+        material_ref: M6
+        stem: 雨季甲区山脉西坡土壤表层物质较东坡更易发生的变化是（ ）
+        options:
+          - "A. 粗粒比例降低"
+          - "B. 盐分聚集"
+          - "C. 风化碎屑增加"
+          - "D. 养分流失"
+        answer: D
+        analysis: |
+          西高止山西坡为西南季风迎风坡，降水显著多于东坡，流水侵蚀搬运更强，土壤表层养分流失更多，D正确；
+          细颗粒被侵蚀带走使粗粒比例增加，A错误；盐分被淋失不聚集，B错误；风化碎屑被搬走而减少，C错误。（jhgk.cn 解析版PDF）
+        answer_note: 网络整理版答案，四源一致；原题需读图，原图见来源链接。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "14"
+        type: 单项选择题
+        score: 3
+        material_ref: M7
+        stem: L河从基岩山地延伸至断陷谷时，其（ ）
+        options:
+          - "A. 河水流量减少"
+          - "B. 泥沙含量减少"
+          - "C. 溯源侵蚀加快"
+          - "D. 沉积物质增多"
+        answer: C
+        analysis: |
+          L河向上游溯源侵蚀切穿分水岭后进入断陷谷，谷中P河松散物质多、岩性软，溯源侵蚀速度加快，C正确；
+          袭夺P河部分河道使流量增加，A错误；河道落差增加、流速加快，侵蚀搬运增强，泥沙含量增加、沉积物质减少，B、D错误。（jhgk.cn 解析版PDF）
+        answer_note: 网络整理版答案，四源一致；原题需读图，原图见来源链接。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "15"
+        type: 单项选择题
+        score: 3
+        material_ref: M7
+        stem: 推断P河变化的先后顺序是（ ）
+        options:
+          - "A. ①③②④"
+          - "B. ④③①②"
+          - "C. ①②④③"
+          - "D. ④②③①"
+        answer: B
+        analysis: |
+          L河溯源侵蚀袭夺P河下游→P河下游断流（③）；X河发育使P河上游改道进入X河（①）；P河上游失去补给，最终中游断流（②），
+          顺序为④③①②，B正确。（jhgk.cn 解析版PDF）
+        answer_note: 网络整理版答案，四源一致；原题需读图，原图见来源链接。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "16"
+        type: 单项选择题
+        score: 3
+        material_ref: M7
+        stem: 断陷谷内，L河比X河（ ）
+        options:
+          - "A. 河床纵比降更小"
+          - "B. 年均径流量更小"
+          - "C. 沉积物粒径更大"
+          - "D. 河流阶地面更窄"
+        answer: A
+        analysis: |
+          断陷谷西高东低，X河谷落差大且水平长度小于L河（约80千米），故X河纵比降大于L河，即L河纵比降更小，A正确；
+          X河汇水面积小、流量更小，B错误；X河流速快、侵蚀强，沉积物粒径更大、阶地面更窄，C、D错误。（jhgk.cn 解析版PDF）
+        answer_note: 网络整理版答案，四源一致；原题需读图，原图见来源链接。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+  - name: 综合题
+    note: |
+      本题共3小题，共52分。17题16分（小问4/6/6分），18题18分（小问4/6/8分），19题18分（小问4/6/8分）。
+      分值据 gaokzx.com 与 21cnjy.com 原卷版核对；各小问参考答案为网络整理版，官方评分细则未找到。
+    questions:
+      - id: "17"
+        type: 综合题
+        score: 16
+        stem: |
+          阅读图文材料，完成下列要求。（16分）
+          长丰县位于合肥市北部，长期以农业为主。2001年，长丰县实施了“工业立县”“先南后北、非均衡发展”战略。
+          2007年，长丰县岗集园区、双凤经济开发区初步形成以汽配、食品加工、建材等为主的产业集群。2024年，长丰县围绕“一区六园”
+          高质量培育产业集群，并依托北部智慧农业谷推进农业现代化，逐步构建城乡空间均衡发展格局。
+          下图为2024年长丰县主要产业集群情况以及“一区六园”、智慧农业谷等位置示意图（原图见来源链接）。
+        note: 含3小问，共16分。
+        sub_questions:
+          - id: "17(1)"
+            type: 简答题
+            score: 4
+            stem: 根据区位条件，说明长丰县实施“先南后北、非均衡发展”战略的主要原因。
+            answer: |
+              长丰县南部靠近合肥市辖区，地理位置优越，便于承接合肥的产业转移、人才流动和基础设施辐射；
+              南部交通等基础设施更完善，北部距合肥远，初期工业基础弱，工业发展条件差。因此优先发展南部，实施“先南后北、非均衡发展”战略。
+            answer_note: 网络整理版（gaokao.cn / gaokzx.com / 985ks.com 同版）；异版答案见 verification.discrepancies。
+            rubric_note: 已检索三组关键词，仅见网站整理带分值答案与机器生成“评分标准”件，非官方细则且答案冲突，未采信。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            verified: false
+          - id: "17(2)"
+            type: 简答题
+            score: 6
+            stem: 概括2007—2024年长丰县产业集群变化的主要特征。
+            answer: |
+              产业类型从传统产业（汽配、食品加工、建材）向高端制造（新能源汽车）、智慧产业（智能家居）、生物医药等新兴产业转变；
+              产业集群数量增加，产业布局范围扩大，从南部扩展至北部；产业不断升级，产业附加值提升，技术含量提高。
+            answer_note: 网络整理版（gaokao.cn / gaokzx.com / 985ks.com 同版）；异版答案见 verification.discrepancies。
+            rubric_note: 已检索三组关键词，未找到官方评分细则原文，不以解析反推细则。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            verified: false
+          - id: "17(3)"
+            type: 简答题
+            score: 6
+            stem: 分析智慧农业谷对长丰县空间均衡发展的作用。
+            answer: |
+              智慧农业谷位于长丰县北部，推动北部农业现代化发展，缩小南北产业发展差距；吸引资源向北部集聚，
+              带动北部基础设施建设和人口集聚，促进城乡空间均衡布局；北部以农业现代化为特色，与南部工业集群互补，
+              优化县域产业空间结构，推动空间均衡发展。
+            answer_note: 网络整理版（gaokao.cn / gaokzx.com / 985ks.com 同版）；异版答案见 verification.discrepancies。
+            rubric_note: 已检索三组关键词，未找到官方评分细则原文，不以解析反推细则。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            verified: false
+
+      - id: "18"
+        type: 综合题
+        score: 18
+        stem: |
+          阅读图文材料，完成下列要求。（18分）
+          受季风系统、海陆位置等因素影响，甲、乙海域降水在南海夏季风爆发后表现出显著差异。乙海域表层水体盐度、温度较高，
+          富含营养盐，吸引大洋鱼类聚集。图1示意2011—2020年南海夏季风爆发后20天内甲、乙海域的日平均降水量。
+          图2示意2011—2020年南海夏季风爆发后甲海域出现强降水时环南海区域的低空平均风速和主要风向分布（原图见来源链接）。
+        note: 含3小问，共18分。
+        sub_questions:
+          - id: "18(1)"
+            type: 简答题
+            score: 4
+            stem: 据图1，指出与乙海域相比，甲海域降水的主要特征。
+            answer: |
+              甲海域降水总量大，降水日变化幅度大；降水频次高，多连续性降水；降水峰值出现时间早且峰值高。
+            answer_note: 网络整理版（gaokao.cn / gaokzx.com / 985ks.com 同版）；异版答案见 verification.discrepancies。
+            rubric_note: |
+              21cnjy 网站整理的 18(1) 给“降水总量更大(2分)、降水变化幅度大(2分)”，但属网站自编参考答案，
+              与采用版答案要点不同且非省级考试院细则，故标 not_found。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            verified: false
+          - id: "18(2)"
+            type: 简答题
+            score: 6
+            stem: 分析甲海域强降水的成因。
+            answer: |
+              南海夏季风爆发后，来自低纬海洋的西南夏季风携带大量水汽，在甲海域受地形抬升易形成降水；
+              甲海域周边地区盛行偏南气流与偏东气流，气流在甲海域汇合，形成辐合上升气流，促使水汽凝结成云致雨。
+            answer_note: |
+              网络整理版（gaokao.cn / gaokzx.com / 985ks.com 同版）。微信公众号解析文章指出网上答案中“地形雨”等点位不得分，
+              并提出官方答案含“低空西南风风速增大、暖湿气流输送增强；海岸地形阻挡抬升；冷空气（锋面）影响”，可备查；本库不改写采用版。
+            rubric_note: 已检索三组关键词，未找到官方评分细则原文，不以解析反推细则。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            verified: false
+          - id: "18(3)"
+            type: 简答题
+            score: 8
+            stem: 结合降水差异和夏季风的影响，分析乙海域大洋鱼类聚集条件的形成原因。
+            answer: |
+              降水差异方面：乙海域降水较少，光照充足，利于浮游植物进行光合作用，生产更多的有机物质，为鱼类提供丰富的饵料；
+              晴天多，表层海水温度较高，盐度较高，适合大洋鱼类生存。夏季风影响方面：夏季风在乙海域形成离岸风，
+              导致海水离岸流动，深层海水上泛，将海底的营养盐类带到表层，促进浮游生物生长，为鱼类提供充足食物；
+              夏季风使海水流动，有利于改善海域水质，增加水中溶氧量，适宜鱼类聚集。
+            answer_note: 网络整理版（gaokao.cn / gaokzx.com / 985ks.com 同版）；异版答案见 verification.discrepancies。
+            rubric_note: 已检索三组关键词，未找到官方评分细则原文，不以解析反推细则。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            verified: false
+
+      - id: "19"
+        type: 综合题
+        score: 18
+        stem: |
+          阅读图文材料，完成下列要求。（18分）
+          “多中心组团式”是都市圈空间组织的重要形态，各组团依据位置、交通等条件，通过要素流动形成分工明确、联系紧密的关联网络。
+          为强化关联网络实现一体化发展，2022年湖北省将“武鄂黄黄”地区划分为8个城市组团（下图），其中西部的武昌、汉口和汉阳为武汉中心城区组团，
+          人口密度大、房价较高；东部的鄂州、黄冈、黄石-大冶3个外围组团经济发展水平相对较低，主导产业趋同；武汉新城组团位于“武鄂黄黄”区域中心，
+          光电子、新材料等产业已初具规模，应不断强化集聚与辐射功能，逐步成为武汉都市圈的增长极（原图见来源链接）。
+        note: 含3小问，共18分。
+        sub_questions:
+          - id: "19(1)"
+            type: 简答题
+            score: 4
+            stem: 与武汉新城组团比较，指出武昌组团土地利用的特点。
+            answer: |
+              武昌组团作为武汉中心城区组团，土地利用呈现出以商业和居住用地为主，土地利用强度大、利用率高；
+              土地利用混合程度高，城市功能分区相对模糊；土地价格高，开发成本大；公共服务设施用地占比较大，基础设施更为完善等特点。
+            answer_note: 网络整理版（gaokao.cn / 985ks.com 同版）；异版答案见 verification.discrepancies。
+            rubric_note: 已检索三组关键词，未找到官方评分细则原文，不以解析反推细则。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            verified: false
+          - id: "19(2)"
+            type: 简答题
+            score: 6
+            stem: 说明武汉新城组团的位置对其人口集聚的积极影响。
+            answer: |
+              武汉新城组团位于“武鄂黄黄”区域的中心地带，这一地理位置为其人口集聚带来了显著优势。首先，其交通便利，
+              多条高速公路、铁路和水运线路交汇于此，使得人员流动更加便捷。其次，作为光电子、新材料等产业的集聚区，
+              武汉新城组团提供了丰富的就业机会，吸引了大量劳动力前来就业和生活。此外，其良好的城市环境和配套设施也进一步促进了人口的集聚。
+            answer_note: 网络整理版（gaokao.cn / 985ks.com 同版）；异版答案见 verification.discrepancies。
+            rubric_note: 已检索三组关键词，未找到官方评分细则原文，不以解析反推细则。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            verified: false
+          - id: "19(3)"
+            type: 简答题
+            score: 8
+            stem: 分析黄石-大冶组团依托不同交通方式融入“武鄂黄黄”关联网络的途径。
+            answer: |
+              高速公路：通过建设和完善高速公路网络，实现与武汉、鄂州、黄石和黄冈等城市的快速连接，促进人员和物资的流通。
+              铁路：利用现有的铁路资源，加强与其他城市的铁路交通联系，提高运输效率和便捷性。
+              水运：依托长江黄金水道，发展水运交通，加强与武汉等城市的水上联系，降低物流成本。
+              公共交通：优化公共交通系统，提高区域内公共交通的覆盖率和便捷性，方便居民出行和交流。
+            answer_note: 网络整理版（gaokao.cn / 985ks.com 同版）；异版答案见 verification.discrepancies。
+            rubric_note: 已检索三组关键词，未找到官方评分细则原文，不以解析反推细则。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            verified: false
