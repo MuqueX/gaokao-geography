@@ -1,0 +1,403 @@
+meta:
+  year: 2023
+  paper: 天津卷
+  region: 天津
+  subject: 地理
+  exam_type: 新高考
+  total_score: 100
+  source:
+    name: 2023年天津市普通高中学业水平选择性考试 地理（微信公众号“教师用卷”全文转录；mayiwenku.com、“永恒的地理”重绘版核对）
+    url: http://mp.weixin.qq.com/s?__biz=MzkyOTkwNzEzNQ==&mid=2247484149&idx=1&sn=1e130f82ba28f660b050a41980858168&chksm=c37e914f0923f68ee4e748e10b6d4a90f1bae5d7be19b2d53585d6a300d5717a6c772afa67d5#rd
+    accessed: 2026-11-29
+  completeness: full
+  notes: |
+    卷头原文（永恒的地理重绘版）：2023年天津市普通高中学业水平选择性考试 地理；本试卷分第 I 卷（选择题）和第 II 卷（非选择题）两部分，
+    共 100 分，考试用时 60 分钟。第 I 卷 15 题每题 3 分共 45 分；第 II 卷 3 题（16—18）共 55 分。
+    本卷原卷各题及各小问均印有分值（16/17/18 题分别 18/19/18 分），故按原卷填写 score。
+    题干与参考答案主要依据微信公众号“2023年天津普通高中学业水平等级性考试地理试题（教师用卷）”全文转录，
+    并与 mayiwenku.com、“永恒的地理”重绘版逐题核对。
+    第 1 题选项顺序在“永恒的地理”重绘版中被重排，本文件采用教师用卷版与 mayiwenku.com 一致的顺序。
+    未检索到天津市教育考试院官方评分细则，综合题一律 not_found。
+    原卷含多幅图（天津工业旧址景观、天开高教科创园、雅鲁藏布江河面宽度、印度洋风场、区域地质图、
+    高铁通行过程、福建村落形态、太阳高度方位图、天津沿海、伏牛山、埃及区域图等），
+    本文件以文字转录题干，图片暂未逐张归档。
+
+verification:
+  method: dual_domain
+  status: verified
+  checked_at: 2026-11-29
+  rule: 多个不同注册域名（qq.com、mayiwenku.com）指向同一场考试，逐题核对卷头、题号、题干、选项与分值一致；答案另行多源比对。
+  sources:
+    - domain: qq.com
+      title: 2023年天津普通高中学业水平等级性考试地理试题（教师用卷）
+      url: http://mp.weixin.qq.com/s?__biz=MzkyOTkwNzEzNQ==&mid=2247484149&idx=1&sn=1e130f82ba28f660b050a41980858168&chksm=c37e914f0923f68ee4e748e10b6d4a90f1bae5d7be19b2d53585d6a300d5717a6c772afa67d5#rd
+      format: 网页文本（试题+参考答案+解析）
+      used_for: 题干、题号、分值、参考答案、解析
+    - domain: mayiwenku.com
+      title: 2023年高考真题——地理(天津卷) 含答案
+      url: https://www.mayiwenku.com/p-57901306.html
+      format: 网页文本
+      used_for: 题干、题号、选项、参考答案核对
+    - domain: qq.com
+      title: "[真题考古]2023天津市高考地理真题（永恒的地理重绘版）"
+      url: http://mp.weixin.qq.com/s?__biz=MzkzMzc4MjEyMQ==&mid=2247484806&idx=3&sn=3eb0eee5182127bd1dc5a5278091fab2&chksm=c3c2be9d765fd081140e5968392b76327371dfd749b47f3e5196c1a9678f719f6d7b0cdef61f#rd
+      format: 网页文本（重绘版卷面）
+      used_for: 卷头、分值说明、题干核对
+  question_text: |
+    教师用卷版与 mayiwenku.com 逐题核对：第 1—15 题题干与选项一致，16—18 题及各小问分值一致。
+    抽查第 1—4 题（天津工业旧址、天开高教科创园、雅鲁藏布江）、第 9—10 题（高铁通行）、
+    第 14—15 题（太阳高度方位）及第 16—18 题各小问的题干、题号、分值逐字一致。
+    “永恒的地理”重绘版卷头、分值说明、题干与两源一致（第 1 题选项顺序被重排，见 discrepancies）。
+  answer_key: 1 D、2 A、3 D、4 A、5 B、6 D、7 D、8 A、9 B、10 C、11 A、12 C、13 C、14 D、15 B
+  discrepancies: |
+    第 1 题选项顺序：“永恒的地理”重绘版作“A.工业类型多样 B.功能区布局调整 C.工业趋向集聚 D.规模和等级提升”，
+    教师用卷版与 mayiwenku.com 作“A.工业趋向集聚 B.规模和等级提升 C.工业类型多样 D.功能区布局调整”，
+    本文件采用后者（答案 D 对应“功能区布局调整”）。
+    教师用卷版第一部分导语误写“共 30 分”，重绘版与 15 题×3 分均为 45 分，按后者更正。
+  rubric_note: |
+    检索范围：qq.com 教师用卷全文、mayiwenku.com 试题页、“永恒的地理”重绘版、21cnjy.com、网络“评分细则/阅卷给分点/评分标准”关键词。
+    结果：仅得到参考答案与解析，无任何含得分点与分值的官方评分细则，全部综合题标 not_found。
+
+sections:
+  - name: 第Ⅰ卷（选择题）
+    note: 本卷共 15 题，每题 3 分，共 45 分。在每题给出的四个选项中，只有一项是最符合题目要求的。
+    materials:
+      M1: |
+        天津市为我国北方的工业中心。随着时代发展，天津拖拉机厂、天津电车电灯公司、天津外贸地毯厂、天津碱厂的旧址分别被改造利用，赋予新的功能。图1是四地改造后的景观图（商住中心、电力科技博物馆、创意产业园、紫云公园）。回答第1题。
+      M2: |
+        图2所示区域为天津市正在建设的天开高教科创园核心区，在功能上以科技创新和成果转化为主。读图，回答第2题。
+      M3: |
+        图3为雅鲁藏布江干流2000年至2020年河面宽度波动范围与河面海拔高度示意图。读图，回答3、4题。
+      M4: |
+        图4为某时刻印度洋海平面风向、风力示意图。读图，回答5、6题。
+      M5: |
+        图5是某区域地形地质示意图（含奥陶纪、志留纪、泥盆纪、石炭纪、二叠纪地层及白垩纪地层、花岗岩）。读图，回答7、8题。
+      M6: |
+        某城市通过一系列优化措施，压缩高铁乘客下车后到达目的地的时间。图6是高铁乘客下车后至目的地通行过程示意图（Ⅰ步行区、Ⅱ换乘区、Ⅲ集疏运区）。读图，回答9、10题。
+      M7: |
+        图7是福建省地形及两种村落形态示意图。读图，回答11、12题。
+      M8: |
+        图8是2010年和2018年制约福建省各地市可持续发展的主要因素空间分布示意图（经济因素、人口因素、资源环境因素）。读图，回答第13题。
+      M9: |
+        图9是我国某城市冬至日、夏至日及L日不同时刻的太阳高度及方位示意图。读图，回答14、15题。
+    questions:
+      - id: "1"
+        type: 单项选择题
+        score: 3
+        material_ref: M1
+        stem: 这种变化直接体现了天津市（ ）
+        options:
+          - "A. 工业趋向集聚"
+          - "B. 规模和等级提升"
+          - "C. 工业类型多样"
+          - "D. 功能区布局调整"
+        answer: D
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "2"
+        type: 单项选择题
+        score: 3
+        material_ref: M2
+        stem: 某大型企业最适合在此布局的部门是（ ）
+        options:
+          - "A. 设计研发"
+          - "B. 组装制造"
+          - "C. 销售推广"
+          - "D. 维修服务"
+        answer: A
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "3"
+        type: 单项选择题
+        score: 3
+        material_ref: M3
+        stem: 河流流速最大的河段是（ ）
+        options: ["A. ①", "B. ②", "C. ③", "D. ④"]
+        answer: D
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "4"
+        type: 单项选择题
+        score: 3
+        material_ref: M3
+        stem: 雅鲁藏布江干流各处河面宽度波动范围不同，主要影响因素是（ ）
+        options:
+          - "A. 河流水量和河谷宽度"
+          - "B. 植被状况和含沙量"
+          - "C. 河水流速和侵蚀强度"
+          - "D. 海拔高度和结冰期"
+        answer: A
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "5"
+        type: 单项选择题
+        score: 3
+        material_ref: M4
+        stem: 此时航行在印度洋中的四艘船处于高压区的是（ ）
+        options:
+          - "A. 甲船"
+          - "B. 乙船"
+          - "C. 丙船"
+          - "D. 丁船"
+        answer: B
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "6"
+        type: 单项选择题
+        score: 3
+        material_ref: M4
+        stem: 此时四个沿海城市中降水概率最小的是（ ）
+        options: ["A. a城", "B. b城", "C. c城", "D. d城"]
+        answer: D
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "7"
+        type: 单项选择题
+        score: 3
+        material_ref: M5
+        stem: 该区域地表出露的花岗岩可能形成于（ ）
+        options:
+          - "A. 奥陶纪后，泥盆纪前"
+          - "B. 志留纪后，石炭纪前"
+          - "C. 泥盆纪后，二叠纪前"
+          - "D. 二叠纪后，白垩纪前"
+        answer: D
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "8"
+        type: 单项选择题
+        score: 3
+        material_ref: M5
+        stem: 依据图中信息判断，A到B之间的地貌类型是（ ）
+        options: ["A. 向斜山", "B. 背斜山", "C. 向斜谷", "D. 背斜谷"]
+        answer: A
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "9"
+        type: 单项选择题
+        score: 3
+        material_ref: M6
+        stem: 优化前Ⅰ区、Ⅱ区用时较多的主要原因是（ ）①距离换乘站点较远 ②换乘旅客人数较多 ③交通工具速度较慢 ④交通工具类型和数量较少
+        options: ["A. ①③", "B. ①④", "C. ②③", "D. ②④"]
+        answer: B
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "10"
+        type: 单项选择题
+        score: 3
+        material_ref: M6
+        stem: 为缩短Ⅲ区用时，应采用最有效的措施是（ ）
+        options:
+          - "A. 控制城市用地规模"
+          - "B. 优化城市功能分区"
+          - "C. 完善城市交通网络"
+          - "D. 改变城市空间形态"
+        answer: C
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "11"
+        type: 单项选择题
+        score: 3
+        material_ref: M7
+        stem: 两种村落形态存在差异，主要影响因素是（ ）
+        options: ["A. 地形", "B. 气候", "C. 水源", "D. 植被"]
+        answer: A
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "12"
+        type: 单项选择题
+        score: 3
+        material_ref: M7
+        stem: 福建省基岩海岸以侵蚀为主，岸线曲折，沿海多天然良港。这些港口具备的优势是（ ）
+        options:
+          - "A. 潮差较小，港口水位稳定"
+          - "B. 岛屿暗礁较少，利于通行"
+          - "C. 坡陡水深，利于船舶停靠"
+          - "D. 海滩广阔，利于货物装卸"
+        answer: C
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "13"
+        type: 单项选择题
+        score: 3
+        material_ref: M8
+        stem: 关于制约福建省各地区可持续发展的主要因素，叙述正确的是（ ）
+        options:
+          - "A. 2010年受人口因素制约的地市分布在内陆"
+          - "B. 2010年沿海地市均受资源环境因素的制约"
+          - "C. 2018年内陆地市的制约因素较以前均发生改变"
+          - "D. 2018年经济因素是制约全省地市的最主要因素"
+        answer: C
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "14"
+        type: 单项选择题
+        score: 3
+        material_ref: M9
+        stem: 据图可以推知该城市可能为（ ）
+        options: ["A. 成都", "B. 上海", "C. 昆明", "D. 广州"]
+        answer: D
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "15"
+        type: 单项选择题
+        score: 3
+        material_ref: M9
+        stem: L日可能处于（ ）
+        options:
+          - "A. 1月上旬"
+          - "B. 4月中旬"
+          - "C. 7月上旬"
+          - "D. 10月中旬"
+        answer: B
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+  - name: 第Ⅱ卷（非选择题）
+    note: 本卷共 3 题（16—18），共 55 分。原卷各题及各小问后均印有分值。
+    questions:
+      - id: "16"
+        type: 综合题
+        score: 18
+        material: |
+          天津市利用临海优势，大力发展海洋运输、海洋工业、海洋文旅、海洋渔业等产业，积极推动区域海洋资源的开发、利用和保护。图10为天津市沿海地区示意图。天津市滨海新区围绕国家海洋博物馆、古海岸贝壳堤遗迹博物馆、大沽口炮台、航母主题公园、妈祖文化园、海昌极地海洋世界、东疆亲海公园等打造海洋文化旅游示范区，涵盖文化旅游、商业购物、休闲娱乐、体育康养等业态，吸引了京津冀及其他省区的很多游客。近年来为维护海洋生态安全，天津市在近海划定海洋生态保护区。天津港现已建成了全球首个智慧零碳码头，利用沿海地区的太阳能、风能发电，通过储能和国家电网调节，满足港口用电负荷，实现了“风光储荷一体化”（图11）。
+        stem: 阅读图文材料，回答下列问题。
+        sub_questions:
+          - id: "16(1)"
+            type: 简答题
+            score: 6
+            stem: 说明天津市滨海新区发展海洋文旅产业的优势条件。
+            answer: 海洋文旅资源数量多（特色突出、类型齐全）；市场广阔；配套设施完善（交通便利）；政策支持。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 仅找到参考答案，未找到含得分点的官方评分细则。
+            verified: true
+          - id: "16(2)"
+            type: 简答题
+            score: 6
+            stem: 在该海洋生态保护区内开展生态修复，应采取哪些措施？
+            answer: 禁止过度捕捞，设置休渔期、禁渔区（禁止破坏性的开发活动）；制定严格的排放标准，限制生活、生产废水的排放（加强污染防治）；放置人工生物礁，恢复生态系统，保护生物多样性（投放鱼苗、虾苗，恢复渔业资源）。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 仅找到参考答案，未找到含得分点的官方评分细则。
+            verified: true
+          - id: "16(3)"
+            type: 简答题
+            score: 6
+            stem: 说明天津港实现“风光储荷一体化”的意义。
+            answer: 获得清洁能源，减少环境污染；减少温室气体排放（在生产和使用能源过程中实现零碳排放）；保障港口能源供给的稳定（保证生产安全）；提高能源利用率（优化能源结构）。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 仅找到参考答案，未找到含得分点的官方评分细则。
+            verified: true
+      - id: "17"
+        type: 综合题
+        score: 19
+        material: |
+          伏牛山是秦岭向东延伸的一条重要山脉（图12），矿产资源丰富，植被覆盖良好。其南坡河流两岸有多级阶地，上游有众多瀑布。伏牛山南坡是南水北调中线工程起点——丹江口水库的重要水源地，矿产资源现已禁止开发。镇平县玉雕产业历史悠久，是远近闻名的“中国玉雕之乡”，但当地的独山玉石资源现已严禁开采。
+        stem: 阅读图文材料，回答下列问题。
+        sub_questions:
+          - id: "17(1)"
+            type: 简答题
+            score: 6
+            stem: 分析伏牛山南坡瀑布众多的自然原因。
+            answer: 地处东南季风（夏季风）迎风坡，降水丰富；多次构造抬升，地形陡峭（河流落差大）；河流较多。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 仅找到参考答案，未找到含得分点的官方评分细则。
+            verified: true
+          - id: "17(2)"
+            type: 简答题
+            score: 7
+            stem: 说明伏牛山南坡禁止矿产开发这种做法为什么能保护水源。
+            answer: 保护植被，防止水土流失，减少河流含沙量，涵养水源，保持水量稳定；减少污染，保护水质。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 仅找到参考答案，未找到含得分点的官方评分细则。
+            verified: true
+          - id: "17(3)"
+            type: 简答题
+            score: 6
+            stem: 当地要继续发展玉雕产业，应采取哪些措施？
+            answer: 引进玉石资源；延长产业链（产业多元化）；提高玉雕技术（工艺）水平；拓展市场范围（发展电子商务）。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 仅找到参考答案，未找到含得分点的官方评分细则。
+            verified: true
+      - id: "18"
+        type: 综合题
+        score: 18
+        material: |
+          埃及国土面积约100万平方千米（图13），人口超过1亿。农业是埃及的重要产业部门，农业产值占总产值的18%，农业劳动力占全国劳动力的31%。农产品中柑橘、洋葱、葡萄等果蔬产品主要用于出口，但粮食需要进口。中埃·泰达苏伊士经贸合作区是中国、埃及合作建设的国家级境外经贸合作区。园区将建成可容纳200家企业入驻，提供超过4万个就业岗位，以“四生（生产+生活+生态+生命）一体”规划建设的产城融合的活力新城。“四生一体”理念中的生产、生活、生态是指从经济、社会、环境的角度使园区实现可持续发展，生命是指使生产、生活、生态都具有生机和活力。
+        stem: 阅读图文材料，回答下列问题。
+        sub_questions:
+          - id: "18(1)"
+            type: 简答题
+            score: 6
+            stem: 分析埃及农业发展的限制性条件。
+            answer: 大部分地区受副热带高气压带和信风带影响，气候干旱，降水少；河流少，水资源短缺；沙漠面积大，可利用土地面积小，耕地不足；农业从业人口多，农业技术相对落后。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 仅找到参考答案，未找到含得分点的官方评分细则。
+            verified: true
+          - id: "18(2)"
+            type: 简答题
+            score: 6
+            stem: 针对埃及农业生产状况，埃及政府一方面提高粮食种植面积的比重，另一方面继续大力发展果蔬生产，说明这种做法的意义。
+            answer: 增加粮食产量，减少粮食进口；增加果蔬出口创汇（增加收入）；保障本国粮食安全。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 仅找到参考答案，未找到含得分点的官方评分细则。
+            verified: true
+          - id: "18(3)"
+            type: 简答题
+            score: 6
+            stem: |
+              填表说明园区为落实“四生一体”理念、实现可持续发展，应从经济、社会、环境角度各采取哪些措施？（角度：生产（经济）①；生活（社会）②；生态（环境）③）
+            answer: |
+              生产（经济）：培育、引进适合当地条件、具有竞争力的产业（发展清洁生产方式；产业优化、转型）。
+              生活（社会）：建设以人为本、宜居的生活环境（营造全面系统的生活配套设施；增加就业岗位，提高当地居民收入）。
+              生态（环境）：减少资源消耗和环境污染，防止环境退化。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 仅找到参考答案，未找到含得分点的官方评分细则。
+            verified: true

@@ -1,0 +1,429 @@
+meta:
+  year: 2022
+  paper: 天津卷
+  region: 天津
+  subject: 地理
+  exam_type: 新高考
+  total_score: 100
+  source:
+    name: 2022年天津市普通高中学业水平等级性考试 地理（gaokao.eol.cn 试题+答案 PDF；cdn.gaokzx.com 试题 PDF）
+    url: https://gaokao.eol.cn/shiti/dl/202303/W020230314517775707124.pdf
+    accessed: 2026-11-29
+  completeness: full
+  notes: |
+    卷头原文：2022年天津市普通高中学业水平等级性考试 地理；第 I 卷共 15 题每题 3 分共 45 分，第 II 卷共 3 题共 55 分。
+    本卷原卷各题及各小问均印有分值（16/17/18 题分别 16/21/18 分），故按原卷填写 score。
+    选择题答案与综合题参考答案经 gaokao.eol.cn、cdn.gaokzx.com、renrendoc.com 多源比对一致。
+    未检索到天津市教育考试院官方评分细则，综合题一律 not_found。
+    原卷含多幅图（天津四处景观、地质剖面、皖南景观、粮食产量与自给率图、天气图、黄河流域图、
+    粤港澳人口迁移图、日出照片、京津冀数据中心图、舟山群岛图、智利区域图等），
+    本文件以文字转录题干，图片暂未逐张归档。
+
+verification:
+  method: dual_domain
+  status: verified
+  checked_at: 2026-11-29
+  rule: 多个不同注册域名（eol.cn、gaokzx.com、renrendoc.com、21cnjy.com）指向同一场考试，逐题核对卷头、题号、题干、选项与分值一致；答案另行多源比对。
+  sources:
+    - domain: eol.cn
+      title: 2022年天津市普通高中学业水平等级性考试地理
+      url: https://gaokao.eol.cn/shiti/dl/202303/W020230314517775707124.pdf
+      format: PDF 文字版（试题+参考答案）
+      used_for: 卷头、题号、题干、选项、分值、参考答案
+    - domain: gaokzx.com
+      title: 2022年天津市普通高中学业水平等级性考试 地理（试题+参考答案）
+      url: https://cdn.gaokzx.com/zixunzhan/202403/53066de6-0717-4918-ad99-febe0f6802e4.pdf
+      format: PDF（部分文字层）
+      used_for: 题干、题号、分值、参考答案核对
+    - domain: renrendoc.com
+      title: 2022年高考真题-地理(天津卷)含答案
+      url: https://renrendoc.com/paper/302380976.html
+      format: 网页文本
+      used_for: 题干、参考答案核对
+    - domain: 21cnjy.com
+      title: 2022年高考真题——地理(天津卷) Word版含解析
+      url: https://zy.21cnjy.com/14513839
+      format: 网页文本（解析版）
+      used_for: 选择题解析旁证
+  question_text: |
+    gaokao.eol.cn 与 cdn.gaokzx.com 两份 PDF 逐题核对：卷头、分值说明、16—18 题及各小问分值完全一致。
+    抽查第 1—4 题（天津景观、地质剖面）、第 10—11 题（黄河流域）、第 14—15 题（日出昼长）
+    及第 16—18 题各小问的题干、选项、题号、分值逐字一致；renrendoc.com 全文一致。
+  answer_key: 1 D、2 C、3 A、4 B、5 B、6 A、7 C、8 B、9 D、10 A、11 B、12 D、13 C、14 C、15 D
+  discrepancies: 未发现题干或选择题答案冲突。
+  rubric_note: |
+    检索范围：gaokao.eol.cn 试题答案 PDF、cdn.gaokzx.com 试题答案 PDF、renrendoc.com 试题页、21cnjy.com 解析版、
+    网络“评分细则/阅卷给分点/评分标准”关键词。
+    结果：仅得到参考答案与解析，无任何含得分点与分值的官方评分细则，全部综合题标 not_found。
+
+sections:
+  - name: 第Ⅰ卷（选择题）
+    note: 本卷共 15 题，每题 3 分，共 45 分。在每题给出的四个选项中，只有一个是最符合题目要求的。
+    materials:
+      M1: |
+        下列是天津四处的景观图片（甲沿海防潮堤、乙下沉式广场居民区、丙地下贝壳层、丁明代古街道）。回答1、2题。
+      M2: |
+        下图为某地不同地质时期形成的沉积地层在地表出露情况的示意图。回答3、4题。
+      M3: |
+        地处皖南的古徽州是我国历史上的经济文化重地。自古以来，人们利用当地低山丘陵上生长的松树和油桐为原料制作徽墨。下图是皖南地区的景观图片。回答5、6题。
+      M4: |
+        粮食生产是保障我国粮食安全的重要环节。下图是1983—2018年我国粮食总产量和自给率变化图。回答第7题。
+      M5: |
+        为落实粮食发展战略，我国积极研发耐盐碱的“海水稻”，在江苏、山东等地的沿海地区建立了“海水稻”试验基地，并推广种植。回答第8题。
+      M6: |
+        下图为某日某时刻的天气图。回答第9题。
+      M7: |
+        黄河流域生态环境脆弱，深受人类活动影响。左图为1990—2019年黄河流域土壤侵蚀面积变化示意图，右图为2000—2020年黄河流经省区土地利用转型方向及面积示意图。回答10、11题。
+      M8: |
+        粤港澳大湾区要实现高质量发展，必须发挥广州、深圳、香港、澳门四个中心城市的辐射带动作用，通过产业升级和转移，促进区域协调发展。2003—2018年粤港澳大湾区累计净迁入人口650余万，其中四个中心城市迁入450余万。各中心城市净迁入人口数如下图所示。回答12、13题。
+      M9: |
+        一位摄影爱好者在我国某山拍摄日出照片，下图是他在不同时间拍摄的两幅照片。回答14、15题。
+    questions:
+      - id: "1"
+        type: 单项选择题
+        score: 3
+        material_ref: M1
+        stem: 四图中能反映历史时期本市平原地区地面沉降的是（ ）
+        options: ["A. 甲、丙", "B. 甲、乙", "C. 乙、丁", "D. 丙、丁"]
+        answer: D
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "2"
+        type: 单项选择题
+        score: 3
+        material_ref: M1
+        stem: 图乙所示的居民区位于滨海地区，当地居民经常能感受到海陆风。在夏季时，若只考虑海陆热力性质差异，一天中海风风力最大的时段是（ ）
+        options:
+          - "A. 6:00—7:00"
+          - "B. 10:00—11:00"
+          - "C. 14:00—15:00"
+          - "D. 20:00—21:00"
+        answer: C
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "3"
+        type: 单项选择题
+        score: 3
+        material_ref: M2
+        stem: 从奥陶纪到二叠纪，该地区经历的地质过程为（ ）
+        options:
+          - "A. 下降沉积、抬升侵蚀、下降沉积"
+          - "B. 抬升侵蚀、下降沉积、水平挤压"
+          - "C. 下降沉积、水平挤压、抬升侵蚀"
+          - "D. 抬升侵蚀、下降沉积、抬升侵蚀"
+        answer: A
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "4"
+        type: 单项选择题
+        score: 3
+        material_ref: M2
+        stem: 该地区三叠纪地层中发育有落水洞、天坑等地貌。关于该地层的描述，正确的是（ ）
+        options:
+          - "A. 可找到被子植物化石"
+          - "B. 岩石受到水的溶蚀作用"
+          - "C. 明显受到过风力侵蚀"
+          - "D. 位于背斜构造中心部位"
+        answer: B
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "5"
+        type: 单项选择题
+        score: 3
+        material_ref: M3
+        stem: 关于当地低山丘陵上的土壤，描述正确的是（ ）
+        options:
+          - "A. 母质为冲积物，土质黏重"
+          - "B. 淋溶作用强，土壤呈酸性"
+          - "C. 有机质含量高，土壤肥沃"
+          - "D. 物理风化作用强，土层厚"
+        answer: B
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "6"
+        type: 单项选择题
+        score: 3
+        material_ref: M3
+        stem: 徽墨成为宣传皖南地区的符号，最主要的原因是当地（ ）
+        options:
+          - "A. 历史文化厚重"
+          - "B. 制墨原料丰富"
+          - "C. 水陆交通便利"
+          - "D. 销售市场广阔"
+        answer: A
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "7"
+        type: 单项选择题
+        score: 3
+        material_ref: M4
+        stem: 据图分析，近年来我国粮食自给率变化的原因是（ ）
+        options:
+          - "A. 城镇化速度加快，耕地面积持续减少"
+          - "B. 人口增长速度快，对粮食需求量增加"
+          - "C. 物质生活水平提高，品种需求多样化"
+          - "D. 近年气象灾害频发，粮食减产幅度大"
+        answer: C
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "8"
+        type: 单项选择题
+        score: 3
+        material_ref: M5
+        stem: 上述地区推广种植“海水稻”的优势区位条件是（ ）
+        options:
+          - "A. 地形平坦，机械化水平高"
+          - "B. 滩涂宽广，开发潜力较大"
+          - "C. 经济发达，市场需求量大"
+          - "D. 土壤肥沃，稻米品质较高"
+        answer: B
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "9"
+        type: 单项选择题
+        score: 3
+        material_ref: M6
+        stem: 据图判断，此时图中阴影所示地区最可能出现降水的是（ ）
+        options: ["A. 甲", "B. 乙", "C. 丙", "D. 丁"]
+        answer: D
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "10"
+        type: 单项选择题
+        score: 3
+        material_ref: M7
+        stem: 据左图分析，关于黄河流域土壤侵蚀变化描述正确的是（ ）
+        options:
+          - "A. 区域生态环境治理措施使土壤侵蚀强度减弱"
+          - "B. 气候变化导致各等级的土壤侵蚀面积均减少"
+          - "C. 受到重度侵蚀的土壤面积和比例无显著变化"
+          - "D. 1990—1999年间土壤侵蚀治理成效最为明显"
+        answer: A
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "11"
+        type: 单项选择题
+        score: 3
+        material_ref: M7
+        stem: 据右图推断，该区域生态环境建设的最主要措施是（ ）
+        options:
+          - "A. 矿区生态修复"
+          - "B. 退耕还林还草"
+          - "C. 沙漠裸地农垦"
+          - "D. 生活环境治理"
+        answer: B
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "12"
+        type: 单项选择题
+        score: 3
+        material_ref: M8
+        stem: 据图文分析，粤港澳大湾区人口迁移的特点是（ ）
+        options:
+          - "A. 随着产业转移人口主要向大湾区以外迁移"
+          - "B. 中心城市中广州对外来人口吸引力最大"
+          - "C. 人口集中迁入区人均GDP增速更快"
+          - "D. 迁入人口主要向四个中心城市集聚"
+        answer: D
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "13"
+        type: 单项选择题
+        score: 3
+        material_ref: M8
+        stem: 关于图中各地人均GDP增速差异及其原因的分析，合理的是（ ）
+        options:
+          - "A. 大湾区四个中心城市最快，经济实力最强"
+          - "B. 大湾区内非中心城市最快，城镇化水平高"
+          - "C. 湾区外城市快于湾区内，承接产业转移多"
+          - "D. 深圳快于广州，城市的服务功能更加完善"
+        answer: C
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "14"
+        type: 单项选择题
+        score: 3
+        material_ref: M9
+        stem: 该地这两天的昼长大约是（ ）
+        options:
+          - "A. 12小时和8小时"
+          - "B. 13小时和11小时"
+          - "C. 14小时和10小时"
+          - "D. 16小时和8小时"
+        answer: C
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "15"
+        type: 单项选择题
+        score: 3
+        material_ref: M9
+        stem: 推测该山可能是（ ）
+        options:
+          - "A. 山东泰山"
+          - "B. 海南五指山"
+          - "C. 安徽黄山"
+          - "D. 四川峨眉山"
+        answer: D
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+  - name: 第Ⅱ卷（非选择题）
+    note: 本卷共 3 题（16—18），共 55 分。原卷各题及各小问后均印有分值。
+    questions:
+      - id: "16"
+        type: 综合题
+        score: 16
+        material: |
+          数字经济是提升生产效率的一种智能化行为模式和经济形态。京津冀地区大力推进数字经济发展，以北京为核心，在天津及河北省张家口、廊坊等环京区域布局多个数据中心，形成京津冀数据中心集群。坐落在天津市西青区的国家级高新技术产业园区聚集了多个数据中心。健康码、行程卡、场所码成为天津疫情防控的有力武器，相关部门通过大数据分析为政府防控疫情提供信息支持。京津冀三地发挥各自优势，逐渐形成了区域数字产业一体化发展的格局。
+        stem: 读图文材料，回答下列问题。
+        sub_questions:
+          - id: "16(1)"
+            type: 简答题
+            score: 6
+            stem: 说明数据中心在这里集聚的原因。
+            answer: 有便捷的交通与中心城区和北京相连，可共享完善的基础设施；是国家级高新技术园区，可享受优惠的政策；周边地区高校较多，可提供人才、科技的支持；利于企业间联系，形成规模效益。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 仅找到参考答案，未找到含得分点的官方评分细则。
+            verified: true
+          - id: "16(2)"
+            type: 简答题
+            score: 6
+            stem: 说明天津可以利用大数据有效防控疫情的原因。
+            answer: 有多个数据中心，数据处理分析能力强；信息技术发达，网络覆盖率高（信息产业基础好）；政府大力推动（公众参与度高）。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 仅找到参考答案，未找到含得分点的官方评分细则。
+            verified: true
+          - id: "16(3)"
+            type: 简答题
+            score: 4
+            stem: 说明京津冀区域数字产业一体化对促进区域协同发展的意义。
+            answer: 促进区域内产业的合理分工与合作（优化产业布局）；促进产业的转型与升级；形成产业集群优势，提高区域的竞争优势。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 仅找到参考答案，未找到含得分点的官方评分细则。
+            verified: true
+      - id: "17"
+        type: 综合题
+        score: 21
+        material: |
+          舟山群岛拥有较长的深水岸线、优越的国际航道，位于该海域的洋山港、宁波港、舟山港均为世界级深水港，货物吞吐量巨大。杭州湾及周边地区通过建设跨海大桥与海底隧道工程，形成了跨海通道群（图1）。图1所示的秀山岛西侧甲地为淤泥质海岸（图2）。舟山群岛地区潮流能丰富，秀山岛南部乙地沿海建有潮流发电站（图3）。图4为浙江沿海月平均海平面变化示意图。
+        stem: 读图文材料，回答下列问题。
+        sub_questions:
+          - id: "17(1)"
+            type: 简答题
+            score: 6
+            stem: 说明图中所示地区建设跨海通道群的意义。
+            answer: 修建跨海通道群有利于加强区域内城市间、岛屿与大陆间的地域联系（完善交通网络，提高区域通达性）；促进区域内资源和产业布局的优化；扩大区域（港口）服务范围，提升竞争力。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 仅找到参考答案，未找到含得分点的官方评分细则。
+            verified: true
+          - id: "17(2)"
+            type: 简答题
+            score: 6
+            stem: 图1所示的秀山岛西侧甲地为淤泥质海岸（图2），说明其形成原因。
+            answer: 甲处位于岛屿西侧，面向河口，接受河流泥沙沉积明显；有岛屿阻挡，风浪较小；海岸地区平坦开阔。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 仅找到参考答案，未找到含得分点的官方评分细则。
+            verified: true
+          - id: "17(3)"
+            type: 简答题
+            score: 4
+            stem: 说明利用潮流能发电对秀山岛的有利影响。
+            answer: 利用清洁能源发电，保护生态环境；提供充足的电能，便利生活（利于生产）。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 仅找到参考答案，未找到含得分点的官方评分细则。
+            verified: true
+          - id: "17(4)"
+            type: 简答题
+            score: 5
+            stem: 据图4说明浙江沿海地区海平面季节变化规律并分析原因。
+            answer: |
+              规律：夏秋季节（6—11月）高，冬春季节（12—次年5月）低。
+              原因：夏秋季节气温（水温）较高，海水体积膨胀；夏秋季盛行东南风，向岸风推升海平面（沿岸河流处于丰水期，入海径流量较大）。或：冬春季节气温（水温）较低，海水体积收缩；冬春季盛行西北风，离岸风使海平面下降（沿岸河流处于枯水期，入海径流量较小）。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 仅找到参考答案，未找到含得分点的官方评分细则。
+            verified: true
+      - id: "18"
+        type: 综合题
+        score: 18
+        material: |
+          智利是首个与我国签署自由贸易协定的南美洲国家，并于2019年与我国签署共建“一带一路”谅解备忘录。近年来，中智两国经贸合作日益紧密，我国向智利出口机电、轻工等产品，从智利主要进口矿产、农林产品，两国合作前景广阔。
+        stem: 读图文材料，回答下列问题。
+        sub_questions:
+          - id: "18(1)"
+            type: 简答题
+            score: 6
+            stem: 智利被称为世界上最“孤独的国家”，从位置和自然环境的角度分析原因。
+            answer: 智利西临太平洋，与其他国家距离遥远；南部隔海与南极洲相望，南极大陆无人定居；陆上东部有高大的安第斯山脉阻挡，北部有沙漠阻隔，与邻国交往不便。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 仅找到参考答案，未找到含得分点的官方评分细则。
+            verified: true
+          - id: "18(2)"
+            type: 简答题
+            score: 6
+            stem: 从S市和M市中任选一地，说明该地的气候特征，并分析成因。
+            answer: |
+              S市：气候特点为夏季高温少雨、冬季温和湿润。原因：地处30°S—40°S大陆西岸，夏季受副热带高气压带控制；冬季受西风影响。
+              或M市：气候特点为全年温和多雨。原因：地处40°S—60°S大陆西岸，全年受西风控制；山脉迎风坡降水多。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 仅找到参考答案，未找到含得分点的官方评分细则。
+            verified: true
+          - id: "18(3)"
+            type: 简答题
+            score: 6
+            stem: 分析我国和智利在经贸合作中各自的优势条件。
+            answer: |
+              中国：市场广阔；技术、资金充足。
+              智利：资源丰富；农产品种类多样，价格低。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 仅找到参考答案，未找到含得分点的官方评分细则。
+            verified: true

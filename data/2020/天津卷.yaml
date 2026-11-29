@@ -1,0 +1,428 @@
+meta:
+  year: 2020
+  paper: 天津卷
+  region: 天津
+  subject: 地理
+  exam_type: 新高考
+  total_score: 100
+  source:
+    name: 2020年天津市普通高中学业水平等级性考试 地理（微信公众号“雨田地理”“樊勇地理工作室”全文转录；ksft.cn、21cnjy.com 旁证）
+    url: http://mp.weixin.qq.com/s?__biz=MjM5MDM2Njg1OA==&mid=2454728108&idx=2&sn=98ffd6223a82c240ab3a4ea9b39f6e43&chksm=b0c8db0cba2d7d0c7b48a5510ef40503a38b237ef847921b250eca14fa7cb2408d285e35a648#rd
+    accessed: 2026-11-29
+  completeness: full
+  notes: |
+    卷头原文：2020年天津市普通高中学业水平等级性考试 地理；本试卷分为第 I 卷（选择题）和第 II 卷（非选择题）两部分，
+    共 100 分，考试用时 60 分钟。第 I 卷 15 题每题 3 分共 45 分；第 II 卷 3 题（16—18）共 55 分。
+    本卷原卷各题及各小问均印有分值（16/17/18 题分别 18/19/18 分），故按原卷填写 score。
+    全文与参考答案取自微信公众号“雨田地理”转录版（来源标注天津市教育招生考试院），
+    并与“樊勇地理工作室”（天津新东方解析）全文逐题核对；ksft.cn、21cnjy.com 作结构旁证。
+    雨田地理转录版参考答案处误印“Ⅱ卷共 3 题，共 45 分”（应为 55 分），按卷头及其他来源更正。
+    未检索到天津市教育考试院官方评分细则，综合题一律 not_found。
+    原卷含多幅图（生态城景观照片、丹霞地貌、企业劳动力回流、人口流入表、公共服务设施密度图、
+    气压场图、日影图、寿光日照区域图、贵州地形气温降水图、伊朗铁路图等），本文件以文字转录题干，图片暂未逐张归档。
+
+verification:
+  method: dual_domain
+  status: verified
+  checked_at: 2026-11-29
+  rule: 多个不同注册域名（qq.com、ksft.cn、21cnjy.com）指向同一场考试，逐题核对卷头、题号、题干、选项与分值一致；答案另行多源比对。
+  sources:
+    - domain: qq.com
+      title: 2020年天津市普通高中学业水平等级测试地理试题（含答案及源文件下载）-雨田地理
+      url: http://mp.weixin.qq.com/s?__biz=MjM5MDM2Njg1OA==&mid=2454728108&idx=2&sn=98ffd6223a82c240ab3a4ea9b39f6e43&chksm=b0c8db0cba2d7d0c7b48a5510ef40503a38b237ef847921b250eca14fa7cb2408d285e35a648#rd
+      format: 网页文本（试题+参考答案）
+      used_for: 卷头、题号、题干、选项、分值、参考答案
+    - domain: ksft.cn
+      title: 2020年天津市普通高中学业水平等级性考试地理试卷(含答案)
+      url: https://www.ksft.cn/article/rdqn
+      format: 网页文本
+      used_for: 卷头、第 1—3 题题干与选项核对
+    - domain: 21cnjy.com
+      title: 2020年高考 天津卷 地理试题（Word版，含答案）
+      url: https://mip.21cnjy.com/H/7571704.shtml
+      format: 网页文本预览
+      used_for: 卷头、分值说明、第 1—2 题题干核对
+    - domain: qq.com
+      title: 2020年天津市高考地理试卷（高清word解析版）-樊勇地理工作室
+      url: http://mp.weixin.qq.com/s?__biz=MzI1MzkxMzc0OA==&mid=2247514425&idx=2&sn=614944b8a73d58b184bb1b4c86e843b2&chksm=e8f6383c188da1ababfe4f752a016c18b210e1b9819ed8bb29816a666b80aece3b114a189815#rd
+      format: 网页文本（试题+参考答案+解析）
+      used_for: 题干、题号、选项、参考答案、解析核对
+  question_text: |
+    雨田地理、樊勇地理工作室两份全文与 ksft.cn、21cnjy.com 逐题核对：
+    卷头“2020年天津市普通高中学业水平等级性考试 地理”“共 100 分，考试用时 60 分钟”，
+    第 I 卷“15 题，每题 3 分，共 45 分”，第 II 卷“3 题，共 55 分”，16—18 题及各小问分值完全一致。
+    抽查第 1—3 题（中新天津生态城）、第 8—9 题（跨省流入人口表）、第 14—15 题（楼影）
+    及第 16—18 题各小问的题干、选项、题号、分值逐字一致。
+  answer_key: 1 C、2 A、3 B、4 D、5 A、6 B、7 C、8 B、9 D、10 A、11 B、12 A、13 D、14 D、15 C
+  discrepancies: |
+    雨田地理转录版参考答案处误印“Ⅱ卷共 3 题，共 45 分”，卷头与樊勇地理工作室版均为 55 分，按后者更正。
+    部分公众号转录版第 15 题答案处因 OCR 缺字，21cnjy.com 与樊勇地理工作室版均为 C，采用 C。
+  rubric_note: |
+    检索范围：qq.com 两份全文转录、ksft.cn 试卷页、21cnjy.com 解析版、网络“评分细则/阅卷给分点/评分标准”关键词。
+    结果：仅得到参考答案与解析，无任何含得分点与分值的官方评分细则，全部综合题标 not_found。
+
+sections:
+  - name: 第Ⅰ卷（选择题）
+    note: 本卷共 15 题，每题 3 分，共 45 分。在每题给出的四个选项中，只有一项是最符合题目要求的。
+    materials:
+      M1: |
+        中新天津生态城是在盐碱荒滩上建设起来的一座新城。图1为四幅能反映生态城发展特色的景观照片（动漫产业园区、智能公交站、南堤滨海步道公园、太阳能发电设施）。读图文材料，回答1—3题。
+      M2: |
+        图2所示地貌景观位于粤北地区，其形成需要特定的地质条件。读图文材料，回答4—5题。
+      M3: |
+        20世纪80年代，M镇的服装企业迁至省会W市进行生产经营。近年来，这些企业又陆续迁回M镇，劳动力也随之迁移流动。企业和劳动力的回流过程及原因如图3所示。读图文材料，回答6—7题。
+      M4: |
+        表1为2000年和2010年我国部分省区跨省流入人口数量统计表（万人）。读表1，回答8—9题。
+      M5: |
+        图4表示我国西北地区某城市中心城区交通、金融、医疗和文化等公共服务设施的分布密度。读图文材料，回答10—11题。
+      M6: |
+        图5为某日14时海平面气压场分布图。读图，回答12—13题。
+      M7: |
+        图6为我国某地一住宅小区示意图，图7中四个方向的阴影分别为小区内某栋住宅楼二至日8:00和16:00的日影。读图文材料，回答14—15题。
+    questions:
+      - id: "1"
+        type: 单项选择题
+        score: 3
+        material_ref: M1
+        stem: 在中新天津生态城发展特色的描述中，与图1中的景观依次对应的是（ ）
+        options:
+          - "A. 智慧城市、低碳环保、高新产业、生态宜居"
+          - "B. 生态宜居、高新产业、低碳环保、智慧城市"
+          - "C. 高新产业、智慧城市、生态宜居、低碳环保"
+          - "D. 低碳环保、生态宜居、智慧城市、高新产业"
+        answer: C
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "2"
+        type: 单项选择题
+        score: 3
+        material_ref: M1
+        stem: 南堤滨海步道公园紧邻永定新河，园内湖泊对当地水循环的影响是（ ）
+        options:
+          - "A. 调节地表径流量"
+          - "B. 减少地下径流量"
+          - "C. 减少水的下渗量"
+          - "D. 减少地表水蒸发"
+        answer: A
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "3"
+        type: 单项选择题
+        score: 3
+        material_ref: M1
+        stem: 中新天津生态城的林地大多分布在堆土形成的高地上，主要是因为高地（ ）
+        options:
+          - "A. 受风沙影响小"
+          - "B. 盐碱化程度低"
+          - "C. 受干旱影响小"
+          - "D. 热量条件较好"
+        answer: B
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "4"
+        type: 单项选择题
+        score: 3
+        material_ref: M2
+        stem: 形成图2所示地貌景观的岩石类型、地质构造和所需的外力作用分别是（ ）
+        options:
+          - "A. 变质岩、水平裂隙、流水侵蚀"
+          - "B. 沉积岩、水平裂隙、风力侵蚀"
+          - "C. 岩浆岩、垂直裂隙、风力侵蚀"
+          - "D. 沉积岩、垂直裂隙、流水侵蚀"
+        answer: D
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "5"
+        type: 单项选择题
+        score: 3
+        material_ref: M2
+        stem: 导致图2所示景观岩层出露地表的最直接的内力作用形式是（ ）
+        options:
+          - "A. 垂直抬升"
+          - "B. 水平拉张"
+          - "C. 水平挤压"
+          - "D. 岩浆喷发"
+        answer: A
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "6"
+        type: 单项选择题
+        score: 3
+        material_ref: M3
+        stem: 关于该镇企业和劳动力回流原因的叙述符合实际的是（ ）
+        options:
+          - "A. W市的产业结构调整和城市化进程促进了劳动力的主动回流"
+          - "B. M镇承接产业转移，企业第二波回流带动了劳动力主动回流"
+          - "C. M镇提供优惠的就业和投资政策，促成了企业的第一波回流"
+          - "D. 在企业回流和本地就业利好的作用下，更多劳动力被动回流"
+        answer: B
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "7"
+        type: 单项选择题
+        score: 3
+        material_ref: M3
+        stem: 导致服装企业从M镇迁往W市，后又迁回的主导区位因素分别是（ ）
+        options:
+          - "A. 技术和环保"
+          - "B. 交通和劳动力"
+          - "C. 市场和政策"
+          - "D. 动力和原材料"
+        answer: C
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "8"
+        type: 单项选择题
+        score: 3
+        material_ref: M4
+        stem: 据表1信息，对跨省人口流动状况的正确判断是（ ）
+        options:
+          - "A. 三大经济地带流入人口的数量均衡"
+          - "B. 东部经济地带的流入人口规模增大"
+          - "C. 西部经济地带中云南流入人口最多"
+          - "D. 上海流入人口在直辖市中增速最快"
+        answer: B
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "9"
+        type: 单项选择题
+        score: 3
+        material_ref: M4
+        stem: 广东是跨省人口流入最多的省份，最主要原因是（ ）
+        options:
+          - "A. 交通发达，出行方便"
+          - "B. 生态环境优，居住条件好"
+          - "C. 政府鼓励，政策引导"
+          - "D. 经济活力强，就业机会多"
+        answer: D
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "10"
+        type: 单项选择题
+        score: 3
+        material_ref: M5
+        stem: 图中虚线圈内区域最可能的城市功能是（ ）
+        options:
+          - "A. 商业和住宅"
+          - "B. 工业和行政"
+          - "C. 旅游和休闲"
+          - "D. 仓储和物流"
+        answer: A
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "11"
+        type: 单项选择题
+        score: 3
+        material_ref: M5
+        stem: 影响该市中心城区形态的主要因素是（ ）
+        options: ["A. 交通", "B. 地形", "C. 气候", "D. 科技"]
+        answer: B
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "12"
+        type: 单项选择题
+        score: 3
+        material_ref: M6
+        stem: 华北平原此时的天气状况最可能是（ ）
+        options:
+          - "A. 风和日丽"
+          - "B. 狂风暴雨"
+          - "C. 阴雨连绵"
+          - "D. 大雪纷飞"
+        answer: A
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "13"
+        type: 单项选择题
+        score: 3
+        material_ref: M6
+        stem: 下列城市中，此时风向偏南的是（ ）
+        options:
+          - "A. 乌鲁木齐"
+          - "B. 贵阳"
+          - "C. 上海"
+          - "D. 福州"
+        answer: D
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "14"
+        type: 单项选择题
+        score: 3
+        material_ref: M7
+        stem: 该小区最可能位于（ ）
+        options: ["A. 北京", "B. 银川", "C. 杭州", "D. 海口"]
+        answer: D
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "15"
+        type: 单项选择题
+        score: 3
+        material_ref: M7
+        stem: 小区内各住宅楼楼高一致，休闲广场被楼影遮挡面积最大的时段是（ ）
+        options:
+          - "A. 夏至日8:00—12:00"
+          - "B. 夏至日12:00—16:00"
+          - "C. 冬至日8:00—12:00"
+          - "D. 冬至日12:00—16:00"
+        answer: C
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+  - name: 第Ⅱ卷（非选择题）
+    note: 本卷共 3 题（16—18），共 55 分。原卷各题及各小问后均印有分值。
+    questions:
+      - id: "16"
+        type: 综合题
+        score: 18
+        material: |
+          图8为山东寿光蔬菜大棚与日照茶园区域示意图。在当地政府扶持下，山东寿光地区利用现代农业科技大力发展温室蔬菜种植，成为我国主要的蔬菜生产基地。在抗击新冠肺炎疫情期间，该地为武汉及其他地区提供大量新鲜蔬菜，保障了民生。山东临沂市现已发展成为我国北方最大的小商品集散中心，自疫情发生以来，当地商家进一步扩大了线上销售的规模。茶树一般生长在热带、亚热带湿润地区。山东日照市原本无茶树生长，通过“南茶北引”，现已成为“中国北方绿茶之乡”。与南方产茶区相比，当地气候条件独特，茶树生长缓慢，生产的绿茶具有叶片厚、香味浓、耐冲泡的特点。
+        stem: 读图文材料，回答问题。
+        sub_questions:
+          - id: "16(1)"
+            type: 简答题
+            score: 6
+            stem: 说明寿光成为我国重要蔬菜供应地的有利条件。
+            answer: 土地资源丰富（地形平坦开阔）；蔬菜基地规模大；运用温室技术（农业新技术），保障蔬菜全年生产；交通便利；政策扶持。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 仅找到参考答案，未找到含得分点的官方评分细则。
+            verified: true
+          - id: "16(2)"
+            type: 简答题
+            score: 6
+            stem: 与传统销售方式相比，通过互联网进行销售有哪些好处？
+            answer: 扩大市场范围（增强销售时间灵活性）；提高效益（降低成本）；满足客户个性化需求；减少人员直接接触（利于防疫）。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 仅找到参考答案，未找到含得分点的官方评分细则。
+            verified: true
+          - id: "16(3)"
+            type: 简答题
+            score: 6
+            stem: 日照绿茶特色鲜明，从气候角度分析其原因。
+            answer: 光照条件较好，昼夜温差较大；积温（热量或气温）相对南方较低，茶树生长缓慢。以上条件利于有益物质积累。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 仅找到参考答案，未找到含得分点的官方评分细则。
+            verified: true
+      - id: "17"
+        type: 综合题
+        score: 19
+        material: |
+          贵州省自然环境复杂多样，岩溶地貌广布，旅游开发是当地脱贫致富的重要途径。图9为贵州省及周边地区地形图，图10为贵州省1月、7月等温线分布图，图11为贵州省年降水量分布图。
+        stem: 读图文材料，回答下列问题。
+        sub_questions:
+          - id: "17(1)"
+            type: 简答题
+            score: 4
+            stem: |
+              据图中信息完成下列表格，评价该区域旅游资源开发条件。
+              图中信息：拥有世界自然遗产 → 评价①；交通通达性差 → 评价②。
+            answer: ①游览价值高（知名度高；特色突出）；②山区面积广大（地表崎岖）。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 仅找到参考答案，未找到含得分点的官方评分细则。
+            verified: true
+          - id: "17(2)"
+            type: 简答题
+            score: 1
+            stem: 兴义气温年较差最大不超过多少℃？
+            answer: 16
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 仅找到参考答案，未找到含得分点的官方评分细则。
+            verified: true
+          - id: "17(3)"
+            type: 简答题
+            score: 8
+            stem: 兴义与铜仁相比，冬季气温高，夏季气温低，分析其形成原因。
+            answer: |
+              兴义比铜仁纬度低，冬季获得太阳辐射量较大（正午太阳高度更大，昼长更长）；受冬季风影响较小，所以兴义气温较高。
+              夏季，两地获得太阳辐射量相近（兴义正午太阳高度更大，昼长较短）；但兴义海拔较高，所以兴义气温较低。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 仅找到参考答案，未找到含得分点的官方评分细则。
+            verified: true
+          - id: "17(4)"
+            type: 简答题
+            score: 6
+            stem: 说明川、滇、黔交界处多发泥石流灾害的自然条件。
+            answer: 山地坡度较大（相对高差大）；年降水量较大；地表多碎屑物。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 仅找到参考答案，未找到含得分点的官方评分细则。
+            verified: true
+      - id: "18"
+        type: 综合题
+        score: 18
+        material: |
+          伊朗是“丝绸之路经济带”与“21世纪海上丝绸之路”的交汇点。近年来，中伊两国合作领域日益广泛。交通运输业在伊朗国民经济中占有重要地位，该国计划在现有铁路网络基础上进行大规模建设和改造。图12为伊朗及周边区域图（含现有铁路与在建和规划铁路）。中伊两国签订了渔业协议，共同开发伊朗附近海域的渔业资源，实现了互惠共赢。甲湖和乙湖所在地区气候干旱，蒸发量大，两湖都是内流湖，且湖面海拔相近，但甲湖为淡水湖，乙湖为盐湖。
+        stem: 读图文材料，回答问题。
+        sub_questions:
+          - id: "18(1)"
+            type: 简答题
+            score: 6
+            stem: 说明伊朗铁路路网的建设和改造对促进该国经济发展的作用。
+            answer: 加强对外运输联系；完善本国交通网络，提高运力（促进本国客货运输的发展）；带动相关产业发展（增加就业）。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 仅找到参考答案，未找到含得分点的官方评分细则。
+            verified: true
+          - id: "18(2)"
+            type: 简答题
+            score: 6
+            stem: 中伊开展渔业合作，说明两国各自有哪些优势条件。
+            answer: 伊朗渔业资源丰富；中国市场广阔；资金充足（技术先进）。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 仅找到参考答案，未找到含得分点的官方评分细则。
+            verified: true
+          - id: "18(3)"
+            type: 简答题
+            score: 6
+            stem: 分析甲湖为淡水湖、乙湖为盐湖的原因。
+            answer: 甲湖有多条河流汇入，丰水期水位升高；甲湖湖水顺河道流向乙湖，带走盐分。乙湖只有河流汇入，但无河流流出；湖水蒸发强烈，使盐分积累。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 仅找到参考答案，未找到含得分点的官方评分细则。
+            verified: true

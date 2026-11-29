@@ -1,0 +1,370 @@
+meta:
+  year: 2022
+  paper: 广东卷
+  region: 广东
+  subject: 地理
+  exam_type: 新高考
+  source:
+    name: 2022年广东省普通高中学业水平选择性考试 地理（21世纪教育网转载原卷+答案）
+    url: https://zy.21cnjy.com/12781159
+    accessed: 2026-11-30
+  completeness: full
+  notes: |
+    卷头原文：2022年广东省普通高中学业水平选择性考试 地理；本试卷共6页，20小题，满分100分，
+    考试用时75分钟。一、选择题：本大题共16小题，每小题3分，共48分。二、非选择题：共52分；
+    第17、18题为必考题（共42分），第19、20题为选考题（共10分，二选一）。
+    本文件同时收录两道选考题，各题分值合计为110分（含未被选答的另一题），故 meta 不声明
+    total_score，以免与二选一计分规则冲突；实际计分满分仍为100分。
+    题干、题号、选项与小问分值经 21cnjy.com 原卷文字版与 mp.weixin.qq.com（地玄学理）转载版
+    逐题核对一致；答案经 21cnjy.com、mp.weixin.qq.com 两源比对一致，
+    仅第18(3)题一处用词差异记入 verification.discrepancies。
+    未检索到广东省教育考试院评分细则原件，综合题各小问及选考题一律 not_found + rubric: null。
+verification:
+  method: dual_domain
+  status: verified
+  checked_at: 2026-11-30
+  rule: 两个不同注册域名的同卷，逐题核对卷头、题号、题干、选项与分值一致；答案另行多源比对。
+  sources:
+    - domain: 21cnjy.com
+      title: 【高考真题】2022年新高考广东地理高考试卷（Word版，含答案）
+      url: https://zy.21cnjy.com/12781159
+      format: 网页文本（原卷文字版+答案）
+      used_for: 卷头、题干、题号、选项、分值、参考答案
+    - domain: qq.com
+      title: 2022年广东省普通高中地理学业水平选择性考试（附参考答案和解析）
+      url: http://mp.weixin.qq.com/s?__biz=MzIxMzk0MjQzOQ==&mid=2247486068&idx=1&sn=441fdb918688cb5544ccb580cff385f5&chksm=97ae63bca0d9eaaa8bb8d1d24c91f73cb6f02dacb5a0e3a659bb11d85f59bfe015e96c25d6a1#rd
+      format: 网页文本（微信）
+      used_for: 题干、题号、选项、分值、参考答案与解析
+  question_text: |
+    21cnjy.com 与 mp.weixin.qq.com 两源卷头（6页20小题、满分100分、75分钟）与选择题导语
+    （16小题、每小题3分、共48分）一致。第1—2题（交通流三模式）、第3—4题（帕隆藏布江河床
+    纵剖面）、第9—10题（超强气旋）、第15—16题（城市群建设用地规模）的题干与 A—D 选项
+    逐字一致；第17题20分（6+6+8）、第18题22分（6+8+8）、第19、20题各10分一致。
+  answer_key: 1 B、2 D、3 D、4 A、5 C、6 B、7 A、8 D、9 A、10 C、11 D、12 C、13 D、14 B、15 B、16 A
+  discrepancies: |
+    1. 第18(3)题答案：21cnjy.com 作“提供民俗、餐饮、休闲等生活配套服务”，
+       mp.weixin.qq.com 作“提供民宿、餐饮、休闲等生活配套服务”。YAML 采用 21cnjy.com
+       原卷文字版的“民俗”，并保留此差异记录。
+    2. 第19题答案表述：21cnjy.com 强调“东北信风带影响该海域”，mp.weixin.qq.com 强调
+       “来自亚欧大陆的冬季风和东北信风影响该海域”；实质一致，按后者较完整表述录入。
+  rubric_note: |
+    检索 21cnjy.com、mp.weixin.qq.com、docin.com 等，可得参考答案与逐题解析，
+    但未发现按采分点逐点给分的广东省教育考试院评分细则原件。
+    故综合题各小问及两道选考题全部 not_found、rubric: null，不以解析反推细则。
+
+sections:
+  - name: 选择题
+    note: 本大题共16小题，每小题3分，共48分。在每小题列出的四个选项中，只有一项符合题目要求。图见来源原卷。
+    materials:
+      M1: |
+        交通是城市间要素流动的重要载体，不同的交通流模式能够反映出城市间的相互联系状况。有学者基于G省2019年9月的日平均车流量数据信息，提出了该省高速公路交通流三种模式（图1）。据此完成1—2题。
+      M2: |
+        河床纵剖面是指由河源至河口的河床最低点的连线剖面。青藏高原东南部的帕隆藏布江某段河床纵剖面呈阶梯状形态；近几十年来，在该河段有湖泊发育。图2示意该段河床纵剖面形态。据此完成3—4题。
+      M3: |
+        汞是一种易挥发的重金属元素，大气汞主要以气态形式存在。南岭周边省区是我国重要的有色金属冶炼企业分布区。在南岭国家森林公园某山顶附近监测得知，该地大气汞含量日变化明显，最高值在午后出现；秋冬季比夏春季大气汞含量高且变幅大。据此完成5—6题。
+      M4: |
+        2021年10月16日，神舟十三号载人飞船在酒泉卫星发射中心成功发射，将我国3名航天员顺利送入距离地表约400 km的中国空间站。2022年4月16日，航天员安全返回地球。据此完成7—8题。
+      M5: |
+        某研究统计了50°N以北地区1979—2016年发生的所有气旋，并将中心气压值最低的前5%的气旋定义为超强气旋。图3示意该地区1979—2016年超强气旋总频数空间分布。据此完成9—10题。
+      M6: |
+        田螺是广西稻田养殖的重要水产品。近年来，为助力乡村振兴，当地一些农民在传统稻田养螺基础上，开挖螺沟，发展了新型“稻—螺”生态循环农业模式（图4）。据此完成11—12题。
+      M7: |
+        我国某特大城市一老旧厂区经过近十年的改造，于2006年被评为国家最佳文化创意产业园。2008年以来，该产业园又持续转型为文创旅游空间，大众游客替代文创从业者和爱好者成为消费的主要群体。图5示意2008—2019年该产业园功能分区演化。据此完成13—14题。
+      M8: |
+        图6反映国内某城市群15个城市1990—2018年城市建设用地规模及排序的变动情况。据此完成15—16题。
+    questions:
+      - id: "1"
+        type: 单项选择题
+        score: 3
+        material_ref: M1
+        stem: 这三种模式中，对一般城市向区域中心城市要素集聚起促进作用（ ）
+        options: ["A. 最大的是甲模式", "B. 最大的是乙模式", "C. 最大的是丙模式", "D. 三种模式一样大"]
+        answer: B
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "2"
+        type: 单项选择题
+        score: 3
+        material_ref: M1
+        stem: 从丙模式判断，各区域中心城市之间存在（ ）
+        options: ["A. 职能一致性", "B. 区域均衡性", "C. 空间封闭性", "D. 等级差异性"]
+        answer: D
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "3"
+        type: 单项选择题
+        score: 3
+        material_ref: M2
+        stem: 第Ⅰ段河床纵剖面阶梯状形态形成的自然原因是（ ）
+        options: ["A. 地质构造差异抬升", "B. 河流的阶段性下切", "C. 原始河床地形差异", "D. 滑坡、泥石流作用"]
+        answer: D
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "4"
+        type: 单项选择题
+        score: 3
+        material_ref: M2
+        stem: 在第Ⅱ段河床，纵剖面①→②→③的发育过程反映该段河床（ ）
+        options: ["A. 淤积大于侵蚀", "B. 侵蚀大于淤积", "C. 侵蚀—淤积平衡", "D. 持续不断侵蚀"]
+        answer: A
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "5"
+        type: 单项选择题
+        score: 3
+        material_ref: M3
+        stem: 导致该地大气汞含量在午后出现最高值的原因是午后（ ）
+        options: ["A. ①②", "B. ①③", "C. ②④", "D. ③④"]
+        note: 原卷列项为①对流雨多发 ②谷风环流较强 ③植被蒸腾较弱 ④地面蒸发旺盛。
+        answer: C
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "6"
+        type: 单项选择题
+        score: 3
+        material_ref: M3
+        stem: 该地秋冬季比夏春季大气汞含量变幅大，原因可能是秋冬季（ ）
+        options: ["A. 土壤汞排放量更多", "B. 南下冷空气更频繁", "C. 准静止锋更加强盛", "D. 植被的覆盖度更低"]
+        answer: B
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "7"
+        type: 单项选择题
+        score: 3
+        material_ref: M4
+        stem: 符合航天员驻留期间空间站绕太阳运动角速度大小变化的是（ ）
+        options: ["A. ①", "B. ②", "C. ③", "D. ④"]
+        note: 原卷四选项为四幅曲线图，见来源原卷；文字来源无法还原图形内容。
+        answer: A
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "8"
+        type: 单项选择题
+        score: 3
+        material_ref: M4
+        stem: 驻留期间，酒泉卫星发射中心发射塔与广州市区广州塔两地每天正午太阳高度的差值（ ）
+        options: ["A. 先变大后变小", "B. 先变小后变大", "C. 持续不断变大", "D. 始终保持不变"]
+        answer: D
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "9"
+        type: 单项选择题
+        score: 3
+        material_ref: M5
+        stem: 影响图中北大西洋地区超强气旋生成的气压带、风带主要是（ ）
+        options: ["A. ①③④", "B. ①③⑤", "C. ②③④", "D. ②④⑤"]
+        note: 原卷列项为①副极地低气压带 ②副热带高气压带 ③极地东风带 ④盛行西风带 ⑤东北信风带。
+        answer: A
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "10"
+        type: 单项选择题
+        score: 3
+        material_ref: M5
+        stem: 冬季甲区域的超强气旋比乙区域多发，从洋流的影响考虑，是因为甲区域（ ）
+        options: ["A. 寒流的范围更广", "B. 离岸流规模更大", "C. 暖流的势力更强", "D. 沿岸上升流更盛"]
+        answer: C
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "11"
+        type: 单项选择题
+        score: 3
+        material_ref: M6
+        stem: 稻田中开挖螺沟主要是为了（ ）
+        options: ["A. 增加稻田光照强度", "B. 加强稻田通风透气", "C. 减少田螺天敌威胁", "D. 改善田螺生长环境"]
+        answer: D
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "12"
+        type: 单项选择题
+        score: 3
+        material_ref: M6
+        stem: 图中生态循环过程最为复杂的区域是（ ）
+        options: ["A. 进水区", "B. 出水区", "C. 水稻区", "D. 螺沟区"]
+        answer: C
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "13"
+        type: 单项选择题
+        score: 3
+        material_ref: M7
+        stem: 该产业园功能分区演化的原因不包括（ ）
+        options: ["A. 政府政策引导", "B. 产业结构转型", "C. 消费需求推动", "D. 建筑布局调整"]
+        answer: D
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "14"
+        type: 单项选择题
+        score: 3
+        material_ref: M7
+        stem: 图示的功能分区演化对该产业园带来的影响是（ ）
+        options: ["A. ①②", "B. ①④", "C. ②④", "D. ③④"]
+        note: 原卷列项为①土地租金上涨 ②商业规模缩小 ③消费群体减少 ④文创功能收缩。
+        answer: B
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "15"
+        type: 单项选择题
+        score: 3
+        material_ref: M8
+        stem: 由图可判断，该城市群呈现（ ）
+        options: ["A. 单核模式发展", "B. 双核模式发展", "C. 多核模式发展", "D. 金字塔式发展"]
+        answer: B
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "16"
+        type: 单项选择题
+        score: 3
+        material_ref: M8
+        stem: 影响各城市建设用地规模变化的主要因素是（ ）
+        options: ["A. ①②", "B. ①④", "C. ②③", "D. ③④"]
+        note: 原卷列项为①人口规模 ②产业发展 ③建城历史 ④生态环境。
+        answer: A
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+  - name: 非选择题（必考题）
+    note: 第17、18题为必考题，共42分。原卷小问分值：17题6+6+8，18题6+8+8。
+    materials:
+      M17: |
+        纳木错位于念青唐古拉山北侧，湖泊面积2015 km²，湖面海拔4718 m。在其沿岸，曾发现高于现代湖面30 m的古湖岸线。仁错位于纳木错西侧，湖面海拔4648 m。雄曲和那曲两河分别汇入纳木错和仁错。纳木错地处夏季风影响边缘区，冬半年盛行西风，在10—11月期间，湖泊东侧区域降水相对较多。图(a)示意纳木错和仁错所在区域自然地理环境；图(b)示意两湖分水岭区域水系与地形特征。图见来源原卷。
+      M18: |
+        Z村位于岭南某城市边缘，国道穿村而过，附近有高速公路出入口。2018年全村土地面积1605.2 hm²，其中农林用地占85.36%；户籍人口3430人，常住人口2114人，外出务工人口占38.37%，村民总体收入水平不高。该村经济以种植与养殖为主，仅有一家自办企业，服务业几乎空白；另有三家外来重工业企业和一个度假村，企业原料与市场“两头在外”。与2008年相比，2018年该村的农林用地显著减少，建设用地增加明显。图8反映2018年该村村民主要收入来源构成。图见来源原卷。
+    questions:
+      - id: "17"
+        type: 综合题
+        score: 20
+        material_ref: M17
+        stem: 阅读图文资料，完成下列要求。
+        sub_questions:
+          - id: "17(1)"
+            type: 简答题
+            score: 6
+            stem: 分析10—11月期间纳木错东侧区域降水相对较多的原因。
+            answer: 此期间纳木错东侧区域位于西风下风向，西风影响加强；西风经过湖区时，湖泊为西风提供热量和水汽；湖泊东侧区域地形较高，易产生地形雨。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 仅找到参考答案与解析，未获得广东省教育考试院评分细则原件。
+            verified: true
+          - id: "17(2)"
+            type: 简答题
+            score: 6
+            stem: 结合河流侵蚀的知识，分析图(b)中虚线框所示区域水系演化过程与趋势。
+            answer: 那曲凹岸处向东侵蚀，雄曲凹岸处向西侵蚀；侵蚀持续进行，分水岭将被切开；发生河流袭夺，两河流连通。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 仅找到参考答案与解析，未获得广东省教育考试院评分细则原件。
+            verified: true
+          - id: "17(3)"
+            type: 简答题
+            score: 8
+            stem: 从全球变暖的角度考虑，说明未来纳木错能够与仁错贯通的理由。
+            answer: 两湖分水岭海拔低于4740 m；纳木错湖面海拔曾达到4748 m，高于分水岭和仁错湖面海拔，说明两湖曾经贯通；随着全球变暖，注入两湖的冰雪融水和降水增加，湖面上涨；如果湖面上涨超过分水岭海拔，两湖将再次贯通。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 仅找到参考答案与解析，未获得广东省教育考试院评分细则原件。
+            verified: true
+      - id: "18"
+        type: 综合题
+        score: 22
+        material_ref: M18
+        stem: 阅读图文资料，完成下列要求。
+        sub_questions:
+          - id: "18(1)"
+            type: 简答题
+            score: 6
+            stem: 推测2008—2018年该村农林用地显著减少的主要原因。
+            answer: 满足城镇发展的用地需求，部分农林用地转变为城镇建设用地；外来企业建设需要征用农林用地；村庄道路、住宅建设占用农林用地。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 仅找到参考答案与解析，未获得广东省教育考试院评分细则原件。
+            verified: true
+          - id: "18(2)"
+            type: 简答题
+            score: 8
+            stem: 分析该村村民外出务工收入占比高的原因。
+            answer: 外来企业提供的就业机会少；外出务工人员多；靠近城市，交通便利，外出务工方便；与传统农业相比，外出务工收入水平相对较高。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 仅找到参考答案与解析，未获得广东省教育考试院评分细则原件。
+            verified: true
+          - id: "18(3)"
+            type: 简答题
+            score: 8
+            stem: 从该村与外来企业合作的角度，提出增加村民收入的具体措施。
+            answer: 发挥该村资源优势，为企业提供农副产品；满足企业需求，提供民俗、餐饮、休闲等生活配套服务；发挥区位优势，配合企业发展物流、租赁等生产性服务业；发挥企业技术和资金优势，加强村民技能培训，提高村民就业能力。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 仅找到参考答案与解析，未获得广东省教育考试院评分细则原件；来源用词差异见 verification.discrepancies。
+            verified: true
+
+  - name: 非选择题（选考题）
+    note: 第19、20题为选考题，共10分，考生任选一题作答；两题分值合计含未被选答的一题，故 meta 不声明 total_score。原卷未逐点标注小问分值，不填 score。
+    materials:
+      M19: |
+        卡里马塔海峡是热带西太平洋和印度洋水体交换的通道。该海峡表层流流向季节变化明显：在北半球夏季，其流向向北；冬季，转向南流且流速达到最大值。图示意卡里马塔海峡及周边区域自然地理环境。图见来源原卷。
+      M20: |
+        近年来，我国快递业发展迅速，2019年快递总量超过635亿件，快递包装以纸箱和塑料袋为主。不同的快递包装方式产生的碳排放不同，不同的运输方式碳排放各异。图示意某研究得出的我国城际间（500 km以上）快型、慢型两种不同快递运输模式下，单件快递耗时、碳排放与运输距离之间的关系。图见来源原卷。
+    questions:
+      - id: "19"
+        type: 综合题
+        material_ref: M19
+        stem: "[海洋地理] 卡里马塔海峡表层流对爪哇海水体物理性质的影响主要体现在哪些方面？分析在北半球冬季，该海峡表层海水向南流且流速达到最大的原因。"
+        answer: |
+          影响主要体现在：一是海水温度，在北半球夏季海水温度较高，冬季海水温度较低；二是海水盐度，在北半球夏季海水盐度较高，冬季海水盐度较低。
+          原因：北半球冬季，气压带、风带南移，来自亚欧大陆的冬季风和东北信风影响该海域，表层海水在偏北风吹拂下并向受海陆轮廓影响向南流动；冬季风风力大，海水流速较快；海峡北部海域较宽阔，摩擦力小，风力大，海水流速快；受南海南部地形影响海面升高，叠加海峡地形的狭管效应，进一步抬升海面高度、加快流速，达到最大。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_found
+        rubric_note: 选考题，未检索到含得分点与分值的官方评分细则原件。
+        verified: true
+      - id: "20"
+        type: 综合题
+        material_ref: M20
+        stem: "[环境保护] 比较图中两种快递运输模式碳排放差异。如果你从广东寄快递到北京，从有利于碳减排的角度，应采取哪些具体做法？"
+        answer: |
+          差异：相同距离下，快型模式较慢型模式碳排放高；随距离增加，二者碳排放差距增大。
+          做法：根据缓急程度，选择适当快递类型（可寄慢件的不寄快件）；尽量选择简易、轻便的包装；采用可降解、可回收的包装材料。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_found
+        rubric_note: 选考题，未检索到含得分点与分值的官方评分细则原件。
+        verified: true

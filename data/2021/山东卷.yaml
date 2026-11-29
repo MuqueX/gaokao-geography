@@ -1,0 +1,520 @@
+meta:
+  year: 2021
+  paper: 山东卷
+  region: 山东
+  subject: 地理
+  exam_type: 新高考
+  total_score: 100
+  source:
+    name: 山东省2021年普通高中学业水平等级考试 地理试题 Word版含答案（21世纪教育网转载）
+    url: https://zy.21cnjy.com/9749310
+    accessed: 2026-11-29
+  completeness: full
+  notes: |
+    卷头原文：2021 年山东省普通高中学业水平等级考试 地理；选择题 15 小题×3 分＝45 分；
+    非选择题 16（10 分）、17（14 分）、18（16 分）、19（15 分）共 55 分，合计 100 分。
+    题干与答案以 qq.com（刘览地理公众号）转载全文为准，与 21cnjy.com Word 版逐题核对；
+    小问分值以 21cnjy.com 原卷文字为准。gaokaozhitongche.com 作第三源旁证。
+    未检索到山东省教育招生考试院评分细则原件，综合题全部标 not_found。
+
+verification:
+  method: dual_domain
+  status: verified
+  checked_at: 2026-11-29
+  rule: 两个不同注册域名的同卷，逐题核对题干、题号、选项与分值一致；答案另行多源比对。
+  sources:
+    - domain: 21cnjy.com
+      title: 山东省2021年普通高中学业水平等级考试 地理试题 Word版含答案
+      url: https://zy.21cnjy.com/9749310
+      format: 网页文本（Word 版文字摘录）
+      used_for: 题干、题号、分值、参考答案
+    - domain: qq.com
+      title: 高考真题｜2021年高考地理山东卷（附参考答案）
+      url: http://mp.weixin.qq.com/s?__biz=MzU0MTAyNTk4NQ==&mid=2247486165&idx=1&sn=96130cea695f339c621e895334fcd14d&chksm=fafbf15904969502aa201a68be79eaf850857daf73b7da2c25f83b50453f0bab220377d4ffe3#rd
+      format: 网页文本（微信公众号转载）
+      used_for: 题干、题号、答案核对
+    - domain: gaokaozhitongche.com
+      title: 2021山东高考地理真题及参考答案
+      url: https://app.gaokaozhitongche.com/newsexam/h/aD4JpWw8
+      format: 网页文本
+      used_for: 第 7 题题干、答案解析旁证
+  question_text: |
+    卷头“山东省 2021 年普通高中学业水平等级考试 地理”与选择题导语“本题共 15 小题，每小题 3 分，共 45 分”、
+    “二、非选择题：本题共 4 小题，共 55 分”在 qq.com 与 21cnjy.com 两域一致。
+    第 1—15 题题干（F 村、莫高窟、大兴安岭草原、某地级市人口、刚果新城、广场日影、克拉香天气）
+    与 A—D 选项逐题一致；非选择题 16—19 材料与设问一致，小问分值 4/6、4/6/4、4/6/6、3/4/8 见 21cnjy.com。
+  answer_key: 1 C、2 D、3 B、4 C、5 C、6 B、7 B、8 D、9 C、10 D、11 A、12 B、13 C、14 A、15 A
+  discrepancies: |
+    1. 21cnjy.com 第 7 题题干作“2010～2019 年户籍人口变化”，qq.com 与 gaokaozhitongche.com 均作
+       “2016～2019 年”，且 qq.com 的解析按 2016—2019 年论证，按两源一致版本录为 2016～2019 年。
+    2. 21cnjy.com 文本有若干 OCR 讹字（如“山植桃/山核桃”“壁面/壁画”“流城/流域”“疏泼/疏浚”），
+       按 qq.com 与 gaokaozhitongche.com 校正，未改动题意。
+    3. qq.com 第 19(1) 题答案为“答对 1 个得 1 分…”的判分提示，21cnjy.com 题面标注该小问 3 分，
+       二者不矛盾，前者作为参考答案原文录入。
+  rubric_note: |
+    检索 21cnjy.com、qq.com、gaokaozhitongche.com、ksft.cn、tthaoke.com 等来源，仅找到参考答案与解析，
+    按 VERIFICATION.md 属“答案/解析”而非评分细则原件；未获得山东省教育招生考试院评分细则，
+    故综合题全部 not_found。第 19(1) 题答案中的“答对 1 个得 1 分”系该小问答案说明，非完整评分细则，
+    不据此标 found。
+
+sections:
+  - name: 选择题
+    note: 本题共 15 小题，每小题 3 分，共 45 分。每小题只有一个选项符合题目要求。
+    materials:
+      M1: |
+        20 世纪 90 年代以来，长三角地区 F 村农民的主要收入来源经历了数次转变（表 1）。近年来，该村每年都会吸引
+        来自杭州、上海等地的老年人在此休闲居住，短则 1 个月，长达 5 个月。旺季时，该村外来老年人与本村村民的
+        人数比例超过 6∶1，吸引周边村庄 500 余人就业。F 村已成为远近闻名的休闲养老型村落。据此完成 1～2 题。
+        表 1：1990 年以前—木材、木柴、木炭等；1991～1997 年—茶叶、笋干、山核桃等；1998～2009 年—观光旅游型
+        农家乐；2010 年至今—休闲养老旅游服务。
+      M2: |
+        敦煌莫高窟位于河西走廊西端，开凿在大泉河西岸第四级阶地的砂砾岩崖壁上（图 1）。崖壁最高达 50 m，
+        洞窟主要分布在 10～40 m 高度之间，一般为 2～3 层。由于洞窟开凿和长期自然作用的影响，洞窟所在崖体
+        出现大量裂隙。据此完成 3～4 题。（图见来源网页原图）
+      M3: |
+        图示意大兴安岭中段东坡自山顶到山麓洪积扇的植被垂直分布，图中三类草原水分状况不同。据此完成 5～6 题。
+        （图见来源网页原图）
+      M4: |
+        图 3 示意我国某地级市 2007～2019 年户籍人口和常住人口的变化情况。读图完成 7～9 题。（图见来源网页原图）
+      M5: |
+        刚果首都布拉柴维尔在老城区东北方向的滨河湿地规划建设新城。图示意新城区的功能分区，其中住宅区规划为
+        三个不同等级。O、P 区的住宅设计为装配式木质建筑，Q 区的住宅设计为钢筋混凝土建筑。据此完成 10～11 题。
+        （图见来源网页原图）
+      M6: |
+        某日，小李在某地（110°E，40°N）广场游玩时，发现广场平面图中的指向标模糊不清（图 a）。他通过观测广场
+        石柱影子的长度和方向（图 b），确定了平面图的指向标。据此完成 12～13 题。（图见来源网页原图）
+      M7: |
+        “克拉香天气”出现在越南沿海地区，是一种持续时间较长的雾天伴随濛濛细雨的天气，这种天气在越南北部沿海
+        比南部沿海出现的几率更大。图 6 示意克拉香天气出现时段的风向。据此完成 14～15 题。（图见来源网页原图）
+    questions:
+      - id: "1"
+        type: 单项选择题
+        score: 3
+        material_ref: M1
+        stem: F 村产业向观光旅游型农家乐转变的主导因素是（ ）
+        options:
+          - A. 政策
+          - B. 交通
+          - C. 市场
+          - D. 生态环境
+        answer: C
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "2"
+        type: 单项选择题
+        score: 3
+        material_ref: M1
+        stem: 休闲养老型村落的形成，可以（ ）
+        options:
+          - A. 提高城镇化水平
+          - B. 解决都市养老难题
+          - C. 降低乡村生活成本
+          - D. 促进乡村文化繁荣
+        answer: D
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "3"
+        type: 单项选择题
+        score: 3
+        material_ref: M2
+        stem: 洞窟开凿在大泉河西岸崖壁，能够（ ）
+        options:
+          - A. 降低开凿难度
+          - B. 减弱风沙侵蚀
+          - C. 减轻风化破坏
+          - D. 方便生活取水
+        answer: B
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "4"
+        type: 单项选择题
+        score: 3
+        material_ref: M2
+        stem: 与下层洞窟相比，对上层洞窟内壁画的破坏影响更大的因素是（ ）
+        options:
+          - A. 构造运动
+          - B. 太阳辐射
+          - C. 大气降水
+          - D. 人类活动
+        answer: C
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "5"
+        type: 单项选择题
+        score: 3
+        material_ref: M3
+        stem: 图中三类草原的水分条件由好到差依次为（ ）
+        options:
+          - A. 草原Ⅱ、草原Ⅰ、草原Ⅲ
+          - B. 草原Ⅱ、草原Ⅲ、草原Ⅰ
+          - C. 草原Ⅲ、草原Ⅰ、草原Ⅱ
+          - D. 草原Ⅲ、草原Ⅱ、草原Ⅰ
+        answer: C
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "6"
+        type: 单项选择题
+        score: 3
+        material_ref: M3
+        stem: 平台到察尔森出现草原Ⅱ的主要影响因素是（ ）
+        options:
+          - A. 东南季风
+          - B. 局地环流
+          - C. 山地坡度
+          - D. 土壤肥力
+        answer: B
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "7"
+        type: 单项选择题
+        score: 3
+        material_ref: M4
+        stem: 推测该市 2016～2019 年户籍人口变化的主要原因是（ ）
+        options:
+          - A. 生育政策调整
+          - B. 落户政策放宽
+          - C. 医疗条件改善
+          - D. 行政区划变动
+        answer: B
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "8"
+        type: 单项选择题
+        score: 3
+        material_ref: M4
+        stem: 2010 年后，该市常住人口变化缓慢，主要是由于当地（ ）
+        options:
+          - A. 人口老龄化加剧
+          - B. GDP 增长缓慢
+          - C. 环境承载力下降
+          - D. 产业结构优化
+        answer: D
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "9"
+        type: 单项选择题
+        score: 3
+        material_ref: M4
+        stem: 该市的支柱产业是（ ）
+        options:
+          - A. 采矿业
+          - B. 旅游业
+          - C. 制造业
+          - D. 物流业
+        answer: C
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "10"
+        type: 单项选择题
+        score: 3
+        material_ref: M5
+        stem: 新城区内设计“串珠状”湖泊的首要目的是（ ）
+        options:
+          - A. 改善市民居住环境
+          - B. 提升土地商业价值
+          - C. 提供生产生活用水
+          - D. 应对城市内涝灾害
+        answer: D
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "11"
+        type: 单项选择题
+        score: 3
+        material_ref: M5
+        stem: O、P 区住宅设计成装配式木质建筑，主要是为了（ ）
+        options:
+          - A. 降低成本
+          - B. 提升品质
+          - C. 隔热防潮
+          - D. 生态环保
+        answer: A
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "12"
+        type: 单项选择题
+        score: 3
+        material_ref: M6
+        stem: 该广场平面图的指向标应该是图 c 中的（ ）
+        options:
+          - A. ①
+          - B. ②
+          - C. ③
+          - D. ④
+        answer: B
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "13"
+        type: 单项选择题
+        score: 3
+        material_ref: M6
+        stem: 一周后的相同时刻，小李再次测量发现该石柱的影长变长，则第二次观测日期可能在（ ）
+        options:
+          - A. 2 月 16 日前后
+          - B. 5 月 8 日前后
+          - C. 8 月 20 日前后
+          - D. 11 月 10 日前后
+        answer: C
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "14"
+        type: 单项选择题
+        score: 3
+        material_ref: M7
+        stem: 越南北部沿海出现克拉香天气的几率更大，主要因为北部沿海比南部沿海（ ）
+        options:
+          - A. ①②
+          - B. ①③
+          - C. ②④
+          - D. ③④
+        answer: A
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "15"
+        type: 单项选择题
+        score: 3
+        material_ref: M7
+        stem: 克拉香天气易出现的时间段是（ ）
+        options:
+          - A. 2～4 月
+          - B. 5～7 月
+          - C. 8～10 月
+          - D. 11～次年 1 月
+        answer: A
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+  - name: 非选择题
+    note: 本题共 4 小题，共 55 分（16 题 10 分、17 题 14 分、18 题 16 分、19 题 15 分）。
+    materials:
+      M16: |
+        “翻坝”运输是指来往的客船、集装箱船、汽车滚装船等船舶或运输紧急物资和鲜活食品的船舶，在候闸船舶过多的
+        情况下，为避免花费较长时间候闸过坝，而采用的“水运→陆运→水运”或“水运→陆运”的转运方式。作为三峡水利枢纽
+        的重要组成部分，翻坝物流系统提高了三峡水利枢纽的通过能力。图 7 示意三峡翻坝物流系统，其中秭归三峡翻坝
+        物流园（含茅坪港）属于货运枢纽型的港口物流园区（图 8），是长江南岸三峡翻坝物流转运的空间载体和依托。
+        （图见来源网页原图）
+      M17: |
+        山西省大同市是中国大型煤炭能源基地之一，素有“煤都”之称。近年来，大同市多措并举，实现了从“煤都黑”到
+        “大同蓝”的转型。在此过程中，大同市大力发展新能源，把太阳能、风能、煤炭资源富集优势转化为绿色产业优势，
+        打造“新能源产业之都”，并积极融入京津冀协同发展。自 2017 年以来，大同市相继建设能源改革科技创新产业园和
+        新能源产业城，培育和发展氢能与燃料电池先导、储能蓄能、新能源汽车装备制造、光伏全产业链和煤炭清洁高效利用
+        五大产业集群。图 9 示意大同市新能源产业链。（图见来源网页原图）
+      M18: |
+        海巴洛沟流域位于青藏高原东南缘，横断山脉中段（图 10），面积 53.4 km²。主沟发源于哈巴雪山西侧，汇入金沙江
+        一级支流冲江河，长度 12.8 km。流域自上而下分为高山寒带峰脊区和宽谷区、温带窄谷区、亚热带低谷区。
+        该流域降水量随海拔升高而显著增加，其中海拔 4200 m 以上的峰脊区年降水量超过 1100 mm。2019 年 7 月 28 日，
+        峰脊区 6 小时降雨量达 60.4 mm，激发了特大规模降雨—冰川融水混合型泥石流。（图见来源网页原图）
+      M19: |
+        荷兰北部的马肯湖是围海造陆工程的遗留物，由人工堤坝与相邻水域隔开，水深仅 2～4 m，风浪较小（图 11）。
+        长期以来，马肯湖淤积严重，水体浑浊，生态系统受到损害。2015 年，荷兰政府决定采用人工群岛方案对湖泊进行治理。
+        该方案提出利用疏浚淤泥、人工抛沙等技术，构建由沙坝、沼泽、浅滩、沟渠和植物等组成的人工岛（图 12）。
+        其中，沙坝是抵挡盛行风引起的风浪的主要屏障，沼泽是由湖底淤泥堆积而成。在风、波浪、地势高差和水流等
+        自然力量驱动下，人工岛内外形成了弱环流。（图见来源网页原图）
+    questions:
+      - id: "16"
+        type: 综合题
+        score: 10
+        material_ref: M16
+        stem: 阅读图文资料，完成下列要求。（10 分）
+        sub_questions:
+          - id: "16(1)"
+            type: 简答题
+            score: 4
+            stem: 从航运角度分析三峡大坝建成后其上游物流量扩大的原因。（4 分）
+            answer: |
+              水域面积扩大，水深增加，通航里程增加，通航能力增强（航道条件改善）；港口规模扩大，数量增加，
+              港口腹地扩大。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 仅见参考答案与解析转载，未取得省考试院评分细则原件。
+            verified: false
+
+          - id: "16(2)"
+            type: 简答题
+            score: 6
+            stem: 说明与候闸过坝运输相比，三峡翻坝物流系统的优势。（6 分）
+            answer: |
+              通过与公路、铁路、管道等的连接，实现多种交通运输方式联运，运输方式灵活；缩短物流时间，提高运输效率；
+              通过秭归三峡翻坝物流园，实现对货物的仓储、加工和贸易，延长物流产业链。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 仅见参考答案与解析转载，未取得省考试院评分细则原件。
+            verified: false
+
+      - id: "17"
+        type: 综合题
+        score: 14
+        material_ref: M17
+        stem: 阅读图文资料，完成下列要求。（14 分）
+        sub_questions:
+          - id: "17(1)"
+            type: 简答题
+            score: 4
+            stem: 指出与太阳能和风能相比，氢能的优点。（4 分）
+            answer: 氢能的生产受时空限制小；利用方式灵活多样。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 仅见参考答案与解析转载，未取得省考试院评分细则原件。
+            verified: false
+
+          - id: "17(2)"
+            type: 简答题
+            score: 6
+            stem: 分析发展新能源产业对大同市产业结构优化的作用。（6 分）
+            answer: |
+              改变以煤为主的产业结构，构建以新能源为基础的产业体系，促进产业结构多元化；有利于提高研发能力，
+              带动产业创新，促进高新技术产业发展（促进产业结构升级）；提高清洁能源使用比例，促使产业向低碳、
+              绿色、可循环方向发展。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 仅见参考答案与解析转载，未取得省考试院评分细则原件。
+            verified: false
+
+          - id: "17(3)"
+            type: 简答题
+            score: 4
+            stem: 简述大同市打造“新能源产业之都”对京津冀地区的生态意义。（4 分）
+            answer: |
+              为京津冀地区提供清洁能源（新能源），助力其生态环境的改善；巩固“大同蓝”，持续改善大同市环境质量，
+              为京津冀地区的生态安全提供保障。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 仅见参考答案与解析转载，未取得省考试院评分细则原件。
+            verified: false
+
+      - id: "18"
+        type: 综合题
+        score: 16
+        material_ref: M18
+        stem: 阅读图文资料，完成下列要求。（16 分）
+        sub_questions:
+          - id: "18(1)"
+            type: 简答题
+            score: 4
+            stem: 指出海巴洛沟流域形成泥石流的四类固体物质来源。（4 分）
+            answer: 冰碛物（冰川搬运堆积物）；崩滑体堆积物；风化碎屑物；断层破碎物。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 仅见参考答案与解析转载，未取得省考试院评分细则原件。
+            verified: false
+
+          - id: "18(2)"
+            type: 简答题
+            score: 6
+            stem: 分析海巴洛沟流域主沟道 AB 段、BC 段和 CD 段地形对泥石流形成的作用。（6 分）
+            answer: |
+              AB 段：地形陡峻，易发生崩塌，且径流汇流速度快，为泥石流形成提供物质和水动力条件；
+              BC 段：地形较和缓开阔，为大量松散固体物质积累提供场所；
+              CD 段：沟道狭窄顺直、坡度大，加快泥石流的通过速度。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 仅见参考答案与解析转载，未取得省考试院评分细则原件。
+            verified: false
+
+          - id: "18(3)"
+            type: 简答题
+            score: 6
+            stem: 分析海巴洛沟流域泥石流对当地构成严重威胁的自然原因。（6 分）
+            answer: |
+              丰富的松散固体物源和水源条件，导致泥石流易发；泥石流运动速度快，规模大，冲击力强；
+              峰脊区降水量大，并叠加冰雪融水，使得泥石流多发育在高海拔地区，下游不易察觉，隐蔽性强。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 仅见参考答案与解析转载，未取得省考试院评分细则原件。
+            verified: false
+
+      - id: "19"
+        type: 综合题
+        score: 15
+        material_ref: M19
+        stem: 阅读图文资料，完成下列要求。（15 分）
+        sub_questions:
+          - id: "19(1)"
+            type: 简答题
+            score: 3
+            stem: 从图 12 中找出人工岛周边建造沙坝的合理位置，并在相应虚线框内填涂阴影。（3 分）
+            answer: 答对 1 个得 1 分，答对 2 个得 2 分，答对 3 个得 3 分；错答、多答不得分。（图见来源网页原图）
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 仅见答案说明与解析转载，未取得省考试院评分细则原件。
+            verified: false
+
+          - id: "19(2)"
+            type: 简答题
+            score: 4
+            stem: 从抵御风浪的角度，分析与石质堤坝相比，沙坝所具有的优势。（4 分）
+            answer: |
+              沙坝疏松多孔，并可以生长植物，消能作用更强，能更有效地降低风浪速度；能吸附、固定悬浮物，
+              可以自我修复或扩大规模，持续抵御风浪。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 仅见参考答案与解析转载，未取得省考试院评分细则原件。
+            verified: false
+
+          - id: "19(3)"
+            type: 简答题
+            score: 8
+            stem: 说明人工岛是如何实现马肯湖水环境质量改善的。（8 分）
+            answer: |
+              在风与地势高差的驱动下，湖水从各个方向流入人工岛，并沿沟渠、沼泽、浅滩缓慢流动，水中的悬浮物逐渐
+              沉积下来；岛内营造的地势高差，使大气降水经斜坡汇集到雨水蓄积区，改善了岛内水环境；岛内水环境的
+              改善有利于水生生物的生长，水生生物进一步截留、吸附悬浮物；净化后的水体通过人工岛内外的水体交换
+              进入马肯湖，改善了马肯湖水环境质量。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 仅见参考答案与解析转载，未取得省考试院评分细则原件。
+            verified: false

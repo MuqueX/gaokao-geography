@@ -1,0 +1,452 @@
+meta:
+  year: 2026
+  paper: 福建卷
+  region: 福建
+  subject: 地理
+  exam_type: 新高考
+  total_score: 100
+  source:
+    name: 21 世纪教育网（福建省 2026 年高考真题·网络参考版）；高考直通车（2026 福建卷地理回忆版试题及参考答案）
+    url: https://zy.21cnjy.com/26850155
+    accessed: 2026-11-29
+  completeness: full
+  notes: |
+    两域卷头指向同一场考试：21 世纪教育网作“2026 年福建高考地理真题”，高考直通车作
+    “2026 福建高考（新高考Ⅰ卷）地理回忆版试题及参考答案”。选择题导语两域一致：
+    “本题共 16 小题，每小题 3 分，共 48 分”；非选择题导语“本题共 3 小题，共 52 分”。
+    非选择题分值两域正文一致：17 题 24 分（4＋6＋8＋6），18 题 18 分（8＋6＋4），
+    19 题 10 分（4＋6），合计 52 分。
+    两域选择题答案完全一致（1 C、2 D、3 A、4 B、5 D、6 D、7 B、8 C、9 D、10 A、
+    11 C、12 A、13 D、14 A、15 B、16 B）；非选择题参考答案两域一致。
+    第 18(2) 题为流程图补全题，两域文字版均未提供小问(2)的文字答案，不臆测补写，verified: false。
+    未检索到福建省教育考试院含得分点与分值的评分细则原件，综合题各小问一律 not_found + rubric: null。
+
+verification:
+  method: dual_domain
+  status: verified
+  checked_at: 2026-11-29
+  rule: 两个不同注册域名的同卷，逐题核对卷头、题号、题干、选项与分值一致方判 verified；答案另行多源比对。
+  sources:
+    - domain: 21cnjy.com
+      title: 福建省2026年高考真题地理试卷（网络参考版）(有答案)
+      url: https://zy.21cnjy.com/26850155
+      format: 网页文本（含试题与参考答案）
+      used_for: 题干、题号、选项、分值、参考答案
+    - domain: gaokaozhitongche.com
+      title: 2026福建高考（新高考Ⅰ卷）地理回试题及参考答案
+      url: https://app.gaokaozhitongche.com/newsexam/pc/3gqVX5jD
+      format: 网页文本（含试题与参考答案）
+      used_for: 卷头、题干、题号、分值核对、参考答案
+  question_text: |
+    两域卷头、分值与导语一致。第 1—3 题（F 县再生铅产业）、第 4—5 题（高铁站换乘空间）、
+    第 6—8 题（生态保护红线与耕地占补平衡）、第 9—10 题（嫦娥八号月球南极）、
+    第 11—13 题（日本冬季沙尘暴）、第 14—16 题（冰岛近海盐度）的题干与 A—D 选项逐字一致；
+    17—19 题材料、图号、小问及各小问分值一致。示意图两域文字版均仅保留图号。
+  answer_key: 1 C、2 D、3 A、4 B、5 D、6 D、7 B、8 C、9 D、10 A、11 C、12 A、13 D、14 A、15 B、16 B
+  discrepancies: |
+    1. 第 18(2) 题要求“完成图 3 的后续部分”，两域文字版均只保留“图 3”占位，未提供文字答案；
+       按找不到就留空原则，不臆测流程图内容，该题 verified: false。
+    2. 第 19 题表 8 在高考直通车网页中被压缩为无分隔的字符串，21 世纪教育网网页保留了完整表格；
+       本题表格按 21 世纪教育网版录入，数值一致。
+    3. 未发现两域之间的题干、选择题答案或分值冲突。
+  rubric_note: |
+    检索 21cnjy.com、gaokaozhitongche.com 等来源，所得为参考答案与逐题解析（部分来源另附“官方评析”文字），
+    未发现福建省教育考试院发布的含得分点与分值的评分细则原件，故综合题全部 not_found、rubric: null。
+
+sections:
+  - name: 选择题
+    note: 本题共 16 小题，每小题 3 分，共 48 分。在每小题给出的四个选项中，只有一项是符合题目要求的。图见来源网页。
+    materials:
+      M1: |
+        F 县位于我国中部某省偏远地区，曾为贫困县，其再生铅产业园区现已成为国家级循环经济示范试点园区。
+        下图示意该县再生铅产业的发展历程。
+      M2: |
+        高铁站换乘空间是旅客换乘交通工具的区域，例如乘坐地铁、公交等到站的旅客经此换乘高铁。
+        下图是我国某大型高铁站换乘空间的两种设计草图，其中商店以快餐、零售为主，主要服务于换乘旅客。
+      M3: |
+        某小组为完成生态保护红线划定和耕地占补平衡的实习任务，绘制了福建省某地景观图（如图）。
+        图中六个地点包括荒草地、河漫滩和农田等，水库周边森林茂密。
+      M4: |
+        我国嫦娥八号探测器拟于 2028 年着陆月球南极地区的指定区域。月球南极地区存在长久光照区和永久阴影区。
+        图 1 示意月球南极地区某地点模拟的太阳高度角随时间的变化，图 2 示意月相变化。
+      M5: |
+        2022 年 12 月 11 日，日本南部遭遇罕见的冬季沙尘暴。与春季沙尘暴相比，冬季沙尘暴风力较弱，源区位置偏东，
+        但对日本的危害更大。图 6 示意该次沙尘暴天气过程中某时刻的海平面等压线分布。
+      M6: |
+        下图示意冰岛周围海域年平均表层海水盐度的空间分布，图中各象限的百分比表示流入该象限海域的河流水量
+        占冰岛全年河流入海总水量的比例。
+    questions:
+      - id: "1"
+        type: 单项选择题
+        score: 3
+        material_ref: M1
+        stem: 在阶段四，该县能够顺利推广再生铅冶炼产业，主要得益于（ ）
+        options:
+          - "A. 先进技术形成优势"
+          - "B. 地理位置优越"
+          - "C. 前期产业提供基础"
+          - "D. 交通运输便利"
+        answer: C
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "2"
+        type: 单项选择题
+        score: 3
+        material_ref: M1
+        stem: 相比阶段五，阶段四再生铅（ ）
+        options:
+          - "A. 产品品牌价值较高"
+          - "B. 产业组织协作更加紧密"
+          - "C. 产业体系更加完善"
+          - "D. 单位产品生态足迹较大"
+        answer: D
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "3"
+        type: 单项选择题
+        score: 3
+        material_ref: M1
+        stem: 阶段六产生的直接影响是该县（ ）
+        options:
+          - "A. 再生铅产业链延长"
+          - "B. 城镇空间结构优化"
+          - "C. 再生铅从业者外迁"
+          - "D. 城镇行政等级提高"
+        answer: A
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "4"
+        type: 单项选择题
+        score: 3
+        material_ref: M2
+        stem: 与左图相比，右图所示布局最有可能（ ）
+        options:
+          - "A. 减轻高峰期出站压力"
+          - "B. 刺激旅客消费增长"
+          - "C. 降低商店的租金成本"
+          - "D. 增加站点客运总量"
+        answer: B
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "5"
+        type: 单项选择题
+        score: 3
+        material_ref: M2
+        stem: 图中商店以快餐、零售为主而非休闲娱乐，主要原因是（ ）
+        options:
+          - "A. 站点的人流量小"
+          - "B. 旅客消费能力高"
+          - "C. 站点辐射范围大"
+          - "D. 旅客停留时间短"
+        answer: D
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "6"
+        type: 单项选择题
+        score: 3
+        material_ref: M3
+        stem: 最有可能划定在生态保护红线范围内的是（ ）
+        options: ["A. ②", "B. ③", "C. ④", "D. ⑥"]
+        answer: D
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "7"
+        type: 单项选择题
+        score: 3
+        material_ref: M3
+        stem: 要实现耕地占补平衡，该地可补充的耕地优先来自（ ）
+        options: ["A. ①", "B. ②", "C. ⑤", "D. ⑥"]
+        answer: B
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "8"
+        type: 单项选择题
+        score: 3
+        material_ref: M3
+        stem: 为精准测算占用和补充耕地的面积并获得相关分布信息，主要利用地理信息系统的功能是（ ）
+        options:
+          - "A. 数据输入"
+          - "B. 数据存储"
+          - "C. 空间查询与分析"
+          - "D. 制图与产品输出"
+        answer: C
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "9"
+        type: 单项选择题
+        score: 3
+        material_ref: M4
+        stem: 月球南极地区的永久阴影区主要位于地势低洼处（如陨石撞击坑的底部），主要原因是月球（ ）
+        options:
+          - "A. 自转周期长"
+          - "B. 绕地公转周期小"
+          - "C. 极夜时间长"
+          - "D. 自转轴的倾角小"
+        answer: D
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "10"
+        type: 单项选择题
+        score: 3
+        material_ref: M4
+        stem: 已知点 P 对应的月相为上弦月，则（ ）
+        options:
+          - "A. Q 对应蛾眉月，R 对应满月"
+          - "B. Q 对应凸月，R 对应新月"
+          - "C. R 对应满月，S 对应上弦月"
+          - "D. R 对应新月，S 对应下弦月"
+        answer: A
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "11"
+        type: 单项选择题
+        score: 3
+        material_ref: M5
+        stem: 在该次沙尘暴天气过程中，为其持续提供大风的天气系统是（ ）
+        options: ["A. 甲", "B. 乙", "C. 丙", "D. 丁"]
+        answer: C
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "12"
+        type: 单项选择题
+        score: 3
+        material_ref: M5
+        stem: 与历史同期多年平均状态相比，推测 2022 年 12 月 1 日至该次沙尘暴起沙前，沙尘暴源区（ ）
+        options:
+          - "A. 气压偏高"
+          - "B. 能见度偏低"
+          - "C. 气温偏低"
+          - "D. 降水量偏高"
+        answer: A
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "13"
+        type: 单项选择题
+        score: 3
+        material_ref: M5
+        stem: 与春季沙尘暴相比，冬季沙尘暴对日本的危害更大，主要原因是冬季的沙尘（ ）
+        options:
+          - "A. 移动速度较快"
+          - "B. 颗粒粒径较大"
+          - "C. 移动距离较短"
+          - "D. 悬浮高度较低"
+        answer: D
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "14"
+        type: 单项选择题
+        score: 3
+        material_ref: M6
+        stem: 在 400 m 等深线范围内，冰岛西北近海低盐度表层海水面积比西南近海更大，主要影响因素是（ ）
+        options:
+          - "A. 沿岸流"
+          - "B. 蒸发"
+          - "C. 径流量"
+          - "D. 降水"
+        answer: A
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "15"
+        type: 单项选择题
+        score: 3
+        material_ref: M6
+        stem: 从冬季到夏季，甲、乙两处表层海水盐度的变化是（ ）
+        options:
+          - "A. 都减小"
+          - "B. 甲减小，乙增大"
+          - "C. 都增大"
+          - "D. 甲增大，乙减小"
+        answer: B
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "16"
+        type: 单项选择题
+        score: 3
+        material_ref: M6
+        stem: 相比冰岛其他海域，西南海域近海的渔业生产最稳定，全年都可以保证一定的捕捞量，主要原因是西南海域近海渔场全年（ ）
+        options:
+          - "A. 寒暖流交汇"
+          - "B. 水温适宜"
+          - "C. 向岸流较强"
+          - "D. 盐度较高"
+        answer: B
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+  - name: 非选择题
+    note: 本题共 3 小题，共 52 分：17（24 分）、18（18 分）、19（10 分）；各小问分值两域正文一致。
+    materials:
+      M17: |
+        旅游小镇瓜尔达马尔（如图）有较多来自英国的移民。该地具有典型的地带性气候，沙丘上遍植松树且长势良好。
+        植物生长需要考虑不利和有利条件的对比，通常强风不利于植物生长，适量土壤水分有利于植物生长。
+        当地时有强风，全球变暖导致强风频率增加；研究表明当地持续时间长的强风有利于沙丘稳定。
+        沙滩堆积物主要是河流携带的泥沙。河口防浪堤建成后，其南部沙滩宽度加速减小；
+        沙滩上的老房屋蕴含地域文化，近年来面临倒塌风险。
+      M18: |
+        稀土金属元素（以下简称稀土）是高新技术材料的重要组成部分。图 1 示意福建省某稀土矿区的原地浸矿开采工艺
+        （开挖地表布设注液孔，注入溶浸液浸出矿体中的稀土），图 2 示意该矿区代表性地点注液孔的分布。
+        通常土壤中稀土含量适宜有利于植物生长，但含量较高会抑制植物生长，导致土地难以种植作物。
+        M 植物能够大量吸收稀土，在矿区生长相对较好。该植物具有趋湿和趋肥性，收割地上部分后还会继续生长。
+        该矿区开采后，部分地点土壤稀土含量仍较高。有研究提出一种治理方法：M 植物恢复到一定程度后，
+        定期收割其地上部分，并制成生物炭，适量施用于非矿区的苗圃地。
+      M19: |
+        土壤容重指单位体积烘干土壤的质量。通常容重越大土壤越紧实，适宜的容重有利于土壤各要素协调、促进植物根系生长等。
+        某研学小组在三个野外露营地（面积和开发前自然环境均相似）调查游客数对土壤的影响，
+        其中露营地①土壤肥力最高，植物生长最好。下图示意该小组采用的仪器，其中每个环刀的容积已知；
+        表 8 示意该小组完成的部分数据。
+
+        | 露营地 | 月均游客数/人 | 环刀质量/g | 烘干后土壤与环刀总质量/g | 环刀容积/cm³ | 土壤容重/g·cm⁻³ |
+        | --- | --- | --- | --- | --- | --- |
+        | ① | 1500 | 42 | 123 | 60 | — |
+        | ② | 3000 | 41 | 131 | 60 | — |
+        | ③ | 4500 | 43 | 141 | 60 | — |
+
+        注：烘干前后土壤体积视为不变。
+    questions:
+      - id: "17"
+        type: 综合题
+        score: 24
+        material_ref: M17
+        stem: 阅读图文材料，完成下列要求。（24 分）
+        sub_questions:
+          - id: "17(1)"
+            type: 简答题
+            score: 4
+            stem: 指出该镇吸引英国移民的气候条件。
+            answer: 气温较高；日照较充足。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 仅找到参考答案与解析，未获得福建省教育考试院评分细则原件。
+            verified: true
+          - id: "17(2)"
+            type: 简答题
+            score: 6
+            stem: 当地沙丘稳定性主要受松林生长的影响，分析持续时间长的强风有利于沙丘稳定的原因。
+            answer: 强风来自海洋，持续时间长，输送水汽多，增加土壤水分含量，对松树生长的有利影响大于不利影响，提高松林的防风固沙能力。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 仅找到参考答案与解析，未获得福建省教育考试院评分细则原件。
+            verified: true
+          - id: "17(3)"
+            type: 简答题
+            score: 8
+            stem: 从全球变暖和防浪堤的角度，说明防浪堤南部沙滩宽度减小的原因。
+            answer: 全球变暖，海平面上升；强风频率增加，海浪侵蚀加剧；防浪堤向海延伸，河流携带的泥沙远离海岸，由北向南的沿岸流减弱，南部沙滩堆积物减少。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 仅找到参考答案与解析，未获得福建省教育考试院评分细则原件。
+            verified: true
+          - id: "17(4)"
+            type: 简答题
+            score: 6
+            stem: 为了解老房屋是否得到有效保护，列出现场调查内容的要点。
+            answer: 破损情况；保护措施；保护效果；受损原因；利用情况等等。
+            answer_note: 列举类开放题，所录为两域一致的参考答案示例，非唯一答案。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 仅找到参考答案与解析，未获得福建省教育考试院评分细则原件。
+            verified: false
+      - id: "18"
+        type: 综合题
+        score: 18
+        material_ref: M18
+        stem: 阅读图文材料，完成下列要求。（18 分）
+        sub_questions:
+          - id: "18(1)"
+            type: 简答题
+            score: 8
+            stem: 从该矿区开采的角度，分析需防范稀土污染周边水体的原因。
+            answer: |
+              地处亚热带季风气候区，降水量大且集中，具有一定地势起伏，土壤稀土含量高；
+              开挖地表，布设的注液孔密集，破坏植被，流失的水土进入周边水体；含有稀土的溶浸液进入周边水体；
+              可能对生产生活造成一定影响。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 仅找到参考答案与解析，未获得福建省教育考试院评分细则原件。
+            verified: true
+          - id: "18(2)"
+            type: 简答题
+            score: 6
+            stem: 从沟谷角度完成图 3 的后续部分，以说明开采前 M 植物扩大沟谷与脊部土壤有机质含量差异的原因（可用多分支流程说明多个原因）。
+            answer: 本题要求在图 3 中补画流程图；两域网页文字版均只保留“图 3”，未提供该小问的文字答案，故不臆测补写。
+            answer_note: "图形作答、文字来源缺失，verified: false。"
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 未检索到该小问的答案原文，更未获得福建省教育考试院评分细则原件。
+            verified: false
+          - id: "18(3)"
+            type: 简答题
+            score: 4
+            stem: 不考虑稀土对苗圃地的影响，指出该治理方法可产生的经济价值。
+            answer: 降低土壤稀土含量，土地可再次利用；生物炭改良土壤，提高苗圃地产值。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 仅找到参考答案与解析，未获得福建省教育考试院评分细则原件。
+            verified: true
+      - id: "19"
+        type: 综合题
+        score: 10
+        material_ref: M19
+        stem: 阅读图文材料，完成下列要求。（10 分）
+        sub_questions:
+          - id: "19(1)"
+            type: 简答题
+            score: 4
+            stem: 描述采用上图中仪器获取土壤容重的主要操作步骤。
+            answer: 使用环刀采集土壤；使用烘箱烘干采集的土壤；使用天平称取烘干后土壤与环刀总质量；使用天平称取环刀质量。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 仅找到参考答案与解析，未获得福建省教育考试院评分细则原件。
+            verified: true
+          - id: "19(2)"
+            type: 简答题
+            score: 6
+            stem: 指出月均游客数与土壤容重的关系，并据此说明合理控制游客数对露营地土壤的支撑服务功能的影响。
+            answer: |
+              月均游客数越大，土壤容重越大；合理控制游客数可避免过度影响土壤容重，有利于保持土壤肥力，促进植物生长，
+              维护生物栖息地、维持生物多样性等，有利于土壤的支撑服务功能稳定与恢复。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 仅找到参考答案与解析，未获得福建省教育考试院评分细则原件。
+            verified: true

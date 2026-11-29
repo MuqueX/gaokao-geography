@@ -1,0 +1,416 @@
+meta:
+  year: 2023
+  paper: 上海卷
+  region: 上海
+  subject: 地理
+  exam_type: 学业水平考试
+  total_score: 100
+  source:
+    name: 地理拾贝间（2023年上海市高考地理试卷 等级性 回忆版）
+    url: http://mp.weixin.qq.com/s?__biz=MzkyOTkwNzEzNQ==&mid=2247484148&idx=1&sn=14b32115e6c7f1f6437c48051ba35c19
+    accessed: 2026-11-29
+  completeness: partial
+  notes: |
+    卷头（回忆版）：“一、综合题：本大题共5小题，共100分”。全卷为五大主题综合题，共28个小问。
+    上海考试院不公开该卷官方原件，所获均为网络回忆版：qq.com 上“地理拾贝间”与另一公众号“菁优网转载版”
+    题干与参考答案一致，bilibili.com 个人解析（明确声明“题目来源于网络回忆版，答案和解析均为个人观点”）
+    亦支持主题与主要答案。各回忆版均未标注各小问分值，故本文件不填 score，不为凑满分人为分配。
+    各版题号体系不同（连续1—28 vs 五大题内(1)—(6)/(7)/(5)），第17题实验步骤答案排印疑似讹误，
+    均记入 verification.discrepancies；verification.status: partial，题目级 verified: false。
+    未检索到含得分点与分值的官方评分细则，综合题各小问一律 rubric_status: not_found。
+verification:
+  method: dual_domain
+  status: partial
+  checked_at: 2026-11-29
+  rule: 两个不同注册域名的同名试卷，题干、题号、选项与分值逐题一致才判定 verified；回忆版无官方原件且无分值，故降级 partial。
+  sources:
+    - domain: qq.com
+      title: 2023年上海市高考地理试卷（等级性）（回忆版）—地理拾贝间
+      url: http://mp.weixin.qq.com/s?__biz=MzkyOTkwNzEzNQ==&mid=2247484148&idx=1&sn=14b32115e6c7f1f6437c48051ba35c19
+      format: 微信公众号网页全文（回忆版题干、参考答案、解析）
+      used_for: 题干、题号、参考答案、解析
+    - domain: bilibili.com
+      title: 【2023年上海地理等级考】回忆版个人解析（上）—哔哩哔哩
+      url: https://m.bilibili.com/opus/796604090209533955
+      format: 网页个人解析（声明题目来源于网络回忆版）
+      used_for: 主题、题干与答案核对
+  question_text: |
+    逐题比对 qq.com 两篇回忆版与 bilibili.com 个人解析：五大主题（上海南通第三机场、海南研学旅游、
+    中巴经济走廊、浙江绍兴产业转型、土耳其地震）及28个小问的设问内容一致。
+    qq.com“地理拾贝间”版将小问连续编号为1—28；另一篇“菁优网转载版”按五大题内(1)—(6)、(1)—(7)、
+    (1)—(5)、(1)—(5)、(1)—(5)编号，映射关系为一大题=1—6、二大题=7—13、三大题=14—18、
+    四大题=19—23、五大题=24—28。各版均未标注小问分值。
+  answer_key: |
+    qq.com 两篇回忆版参考答案一致：
+    1 B；2 A、B；3 利：距市区近、交通便利、地势平坦开阔土地丰富，弊：候鸟迁徙地威胁飞行安全、占用滩涂湿地、
+    污染环境、生物多样性减少、与生态岛目标不符；4 ②③④；5 B；6 见题目。
+    7 D；8 A、B；9 丙；10 非地带性地域分异规律及成因；11 A、A；12 ①④；13 上升补偿流及渔场成因。
+    14 C；15 B、B、A、A；16 A、高山冰雪融水、夏、下午；17 ④①③②（原卷答案排印为“ADCI”，存疑）；18 见题目。
+    19 平原、亚热带季风气候、1400mm；20 ①③④；21 B；22 见题目；23 见题目。
+    24 见题目；25 黑海、地中海、西；26 B、A、D；27 C；28 崩塌/滑坡/泥石流及防治措施。
+  discrepancies: |
+    1. 题号体系：qq.com“地理拾贝间”版连续编号1—28，另一篇转载版按五大题内(1)—(5/6/7)编号，已建立映射，
+       本文件采用五大题结构，小问 id 按“大题号(小问序号)”编排，与连续题号一一对应。
+    2. 第17题实验步骤顺序：qq.com 回忆版答案排印为“ADCI”，其中 I 非 A—D 选项之一，疑为“④①③②”的讹误；
+       保留原文并标 verified: false，不臆改。
+    3. 分值：所有回忆版均只标“本大题共5小题，共100分”，未给各小问分值；本文件不填 score。
+    4. renrendoc.com/paper/261575637.html 标题为“2023年上海地理学业等级考试”，但内容为“海南文昌发射基地区位”
+       等，与五大主题不一致，判为错卷，未采用。
+    5. bilibili.com 个人解析仅覆盖部分小问且明确声明为个人观点，不作为答案唯一依据。
+  rubric_note: |
+    检索范围：qq.com（地理拾贝间、菁优网转载版）、bilibili.com、renrendoc.com、21cnjy.com。
+    所获为网络回忆版参考答案与逐题解析（含【考点】【分析】【解答】），解析仅说明“为什么”，
+    未逐点给出分值，不是官方评分细则。
+    未获得上海市教育考试院发布的含得分点与分值的评分细则，综合题各小问 rubric_status: not_found，rubric: null。
+
+sections:
+  - name: 综合题
+    note: |
+      全卷五大主题综合题，共100分，28个小问。各回忆版均未标注小问分值，按规范不填 score。
+      id 采用“大题号(小问序号)”格式，对应连续题号1—28，与五大题内小问顺序一一对应。
+    questions:
+      - id: "1"
+        type: 综合题
+        stem: 一、上海将在南通建设第三机场，未来南通机场将成为上海国际航空枢纽的重要组成部分。阅读相关图文资料，回答下列问题。
+        material: |
+          材料一：在经济全球化和区域一体化的宏观背景下，机场作为所在城市的门户，越来越体现其重要作用。
+          美国纽约市有三个机场，上海已经有浦东和虹桥两个机场。
+          材料二：位于候鸟迁徙线路上的崇明岛，生态环境宜人。根据上海市政府规划，到2035年将崇明世界级生态岛打造成
+          绿色生态“桥头堡”、绿色生产“先行区”、绿色生活“示范地”，成为引领全国、影响全球的国家生态文明名片的总体目标。
+        sub_questions:
+          - id: "1(1)"
+            type: 简答题
+            stem: |
+              飞机1月5日11:30从上海（东八区）起飞，飞行15个小时，到达纽约（西五区）时当地时间为（单项选择）
+              A. 12:30  B. 13:30  C. 13:00  D. 14:00
+            answer: B（1月5日13:30）
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 回忆版只有参考答案与解析，未获官方评分细则与原卷分值。
+            verified: false
+          - id: "1(2)"
+            type: 简答题
+            stem: |
+              浦东机场与肯尼迪机场都选在沿海滩涂地区，目的是（选择：A. 地形平坦，利于飞机起降 B. 昼夜温差小，利于飞机维护）。
+              南通机场与纽瓦克机场位置选择的意义在于（选择：A. 地形平坦，利于飞机起降 B. 有利于融入大都市圈，实现区域发展）。
+            answer: A；B
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 回忆版只有参考答案与解析，未获官方评分细则与原卷分值。
+            verified: false
+          - id: "1(3)"
+            type: 简答题
+            stem: 崇明也曾经是上海第三机场的热门选址，分析在崇明建设机场的利弊。
+            answer: |
+              利：距离上海市区近，运输便利；地势平坦开阔，土地资源丰富。
+              弊：崇明岛是候鸟迁徙地，候鸟会威胁到飞行安全；建设机场占用滩涂、湿地，
+              机场建设和运营中各类污染物的排放威胁候鸟栖息地环境质量，导致生物多样性减少，
+              与把崇明岛建设成世界级生态岛的目标不相符合。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 回忆版只有参考答案与解析，未获官方评分细则与原卷分值。
+            verified: false
+          - id: "1(4)"
+            type: 简答题
+            stem: 利用地理信息系统进行机场选址时，应考虑到以下哪些图层的叠加。（四选三）①土壤类型 ②人口密度 ③地质构造 ④气候水文
+            answer: ②③④
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 回忆版只有参考答案与解析，未获官方评分细则与原卷分值。
+            verified: false
+          - id: "1(5)"
+            type: 简答题
+            stem: |
+              下列为某机场调查问卷的调查项目（机票价格、到达机场的交通成本、机场的服务水平、机场的航空公司、飞机的准点率），
+              推测该问卷的主题应该是（单项选择）
+              A. 机场服务满意度调查  B. 出行选择机场的因素  C. 机场的基础设施评价  D. 航空公司的选择因素
+            answer: B
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 回忆版只有参考答案与解析，未获官方评分细则与原卷分值。
+            verified: false
+          - id: "1(6)"
+            type: 简答题
+            stem: 说明在超大型或大型城市建设“一市多机场”的必要性。
+            answer: |
+              在经济全球化宏观背景下，机场作为城市门户作用巨大；大型城市人口多、经济发达，客货运输需求量增大，
+              原有机场难以满足市场需求；不同机场服务对象和功能不同，多个机场分工协作可提高运输效率；
+              在郊区或周边城市新增机场，可加大与中心城市、其他地区的联系，形成人口和产业新的集聚点，促进区域一体化发展。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 回忆版只有参考答案与解析，未获官方评分细则与原卷分值。
+            verified: false
+      - id: "2"
+        type: 综合题
+        stem: 二、2022年海南省发布了“行走天涯，研学海南”研学旅游路线。阅读相关图文资料，回答下列问题。
+        material: |
+          材料一：海南岛中部为山地，沿海为平原。夏季盛行东南风，冬季盛行东北风。
+          材料二：海南岛环岛旅游公路儋州段专门给青蛙设置了生态通道，通道设置在公路下方、呈阶梯状，
+          保障青蛙迁徙和繁衍生息。
+          材料三：某研学小队队员记录了沿海某地海水潮位一日变化图。
+        sub_questions:
+          - id: "2(1)"
+            type: 简答题
+            stem: |
+              海南岛北部的岩石颜色呈黑色，有气孔构造，该岩石类型为（单项选择）
+              A. 沉积岩  B. 变质岩  C. 侵入岩  D. 喷出岩
+            answer: D
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 回忆版只有参考答案与解析，未获官方评分细则与原卷分值。
+            verified: false
+          - id: "2(2)"
+            type: 简答题
+            stem: |
+              儋州公路段专门给青蛙设置了生态通道的作用是（选择：A. 保护当地生态环境 B. 保护动物栖息地）。
+              生态廊道中的高台可以为蛙类在（选择：A. 旱季 B. 雨季）时提供移动通道。
+            answer: A；B
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 回忆版只有参考答案与解析，未获官方评分细则与原卷分值。
+            verified: false
+          - id: "2(3)"
+            type: 简答题
+            stem: 冬季最早且最适宜观看日出的地点在甲、乙、丙、丁中的哪一个。
+            answer: 丙
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 回忆版只有参考答案与解析，未获官方评分细则与原卷分值。
+            verified: false
+          - id: "2(4)"
+            type: 简答题
+            stem: 海南岛中甲、丙、丁三地均为热带森林景观，唯独乙地为热带荒漠，说明其体现的地域分异规律，并分析其成因。
+            answer: |
+              非地带性地域分异规律。
+              成因：夏季盛行东南风，冬季盛行东北风，中部山地，位于西部沿海的乙地全年位于山地背风坡，降水少；
+              纬度低，全年气温高、晴天多、蒸发旺盛；西部沿海海区受偏东风影响出现上升寒流，降温减湿，
+              降水量少于蒸发量，气候干旱、植被稀疏；加上人类过度开垦、放牧、樵采等破坏植被，最终形成热带荒漠。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 回忆版只有参考答案与解析，未获官方评分细则与原卷分值。
+            verified: false
+          - id: "2(5)"
+            type: 简答题
+            stem: |
+              丙处为山地丘陵海岸，主要受到海水的（选择：A. 侵蚀 B. 沉积）作用，其海岸线形态（选择：A. 曲折 B. 平直）。
+            answer: A；A
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 回忆版只有参考答案与解析，未获官方评分细则与原卷分值。
+            verified: false
+          - id: "2(6)"
+            type: 简答题
+            stem: 研学小队队员记录的海水潮位一日变化图14点—16点的潮水水位变化体现的是（四选二）①潮 ②汐 ③涨潮 ④落潮
+            answer: ①④
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 回忆版只有参考答案与解析，未获官方评分细则与原卷分值。
+            verified: false
+          - id: "2(7)"
+            type: 简答题
+            stem: 根据海南岛的盛行风向判断海南岛西部的洋流类型，分析该洋流对渔场的作用。
+            answer: |
+              海南岛夏季盛行东南风、冬季盛行东北风，西部沿海冬夏季均为离岸风，表层海水偏离海岸，
+              下层海水上泛形成上升流，属于补偿流。该洋流将深层海水营养盐类带入表层，
+              浮游生物大量繁殖、饵料丰富，吸引鱼虾聚集觅食，形成渔场。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 回忆版只有参考答案与解析，未获官方评分细则与原卷分值。
+            verified: false
+      - id: "3"
+        type: 综合题
+        stem: 三、中巴经济走廊是一条贸易走廊，也是中国“一带一路”的重要组成部分。阅读图文资料，回答下列问题。
+        material: |
+          材料一：中巴经济走廊全长3000公里，北接“丝绸之路经济带”，南连“21世纪海上丝绸之路”，
+          是贯通南北丝路的关键枢纽，是一条包括公路、铁路、油气和光缆通道在内的贸易走廊。
+          材料二：地理学家研究并绘制巴基斯坦北部某地沟谷气温与径流量日变化关系图、沟谷降水量、
+          径流量和气温的年变化关系图。
+        sub_questions:
+          - id: "3(1)"
+            type: 简答题
+            stem: |
+              巴基斯坦瓜达尔港近年来发展迅速的主要原因是（单项选择）
+              A. 交通便利  B. 优越的地理位置  C. 中国的援建  D. 港阔水深
+            answer: C
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 回忆版只有参考答案与解析，未获官方评分细则与原卷分值。
+            verified: false
+          - id: "3(2)"
+            type: 简答题
+            stem: |
+              巴基斯坦北部是印度洋板块与（选择：A. 太平洋板块 B. 亚欧板块）的（选择：A. 生长 B. 消亡）边界。
+              北部沟谷易出现（选择：A. 洪水 B. 热带风暴）灾害，南部平原易发生（选择：A. 风沙 B. 寒潮）灾害。
+            answer: B；B；A；A
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 回忆版只有参考答案与解析，未获官方评分细则与原卷分值。
+            verified: false
+          - id: "3(3)"
+            type: 简答题
+            stem: |
+              北部沟谷地区的河流日径流量变化与（选择：A. 气温 B. 降水）有关，推测其河水的补给类型为____补给，
+              一年中的洪水易发生在____季，一天中的洪水易发生在____。
+            answer: A；高山冰雪融水；夏；下午
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 回忆版只有参考答案与解析，未获官方评分细则与原卷分值。
+            verified: false
+          - id: "3(4)"
+            type: 简答题
+            stem: |
+              地理学家还进行了与泥石流相关的实验，具体进行了以下4个实验设计：
+              ①设置实验的步骤和目的；②将泥石流发生的程度与径流量、坡度数据绘制成图表；
+              ③观察不同径流量和坡度情况下泥石流的发生情况，并记录数据；④到泥石流发生地实地探访，采集泥土样本并制作沟谷模型。
+              判断实验步骤的先后顺序为：实验设计____（A.① B.② C.③ D.④）×4。分析设计模拟实验的目的。
+            answer: 顺序为④①③②（qq.com 回忆版答案排印为“ADCI”，其中 I 非选项之一，疑为讹误，保留原文不臆改）；目的：探究地表坡度大小和径流量变化对泥石流发生规模的影响。
+            answer_note: 原回忆版答案字符串“ADCI”无法与 A—D 选项一一对应，按解析逻辑还原为④①③②，该题标为未核验。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 回忆版答案排印存疑，且未获官方评分细则与原卷分值。
+            verified: false
+          - id: "3(5)"
+            type: 简答题
+            stem: 瓜达尔港的海洋资源十分丰富，从可持续发展的角度，说明应如何开发海洋资源。
+            answer: |
+              利用瓜达尔港深水港海洋空间资源、邻近波斯湾沿岸石油产地与中巴经济走廊南端的地理位置优势，
+              引进中国资金、技术，加大港口、公路、铁路、管道、现代通信等基础设施建设，
+              大力发展海洋运输、海洋国际转口贸易、石油加工工业；利用丰富海洋生物资源发展海洋渔业、
+              水产品加工工业，延长产业链、提高附加值；同时合理开发利用海洋资源，保护海洋生态环境，
+              防止海洋污染和生态破坏，促进海洋经济可持续发展。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 回忆版只有参考答案与解析，未获官方评分细则与原卷分值。
+            verified: false
+      - id: "4"
+        type: 综合题
+        stem: 四、浙江省绍兴市因有历史悠久的酿酒业和印染业，有“酒缸”“染缸”的美誉。目前该市结合特色产业转型升级，细分产业领域，差异化开展小微企业园建设集聚，形成“一园区一主业”的发展大格局，实施了产业“退城入园”。阅读下列图文材料，回答问题。
+        material: |
+          材料一：绍兴市位置简图、浙江省降水分布图。
+          材料二：近年来绍兴通过产业结构调整，三大产业比重变化明显（1978年、1980年、1991年、2004年数据图）。
+        sub_questions:
+          - id: "4(1)"
+            type: 简答题
+            stem: 绍兴主城区的地形类型是____，气候类型是____，年降水量在____以上。
+            answer: 平原；亚热带季风气候；1400mm
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 回忆版只有参考答案与解析，未获官方评分细则与原卷分值。
+            verified: false
+          - id: "4(2)"
+            type: 简答题
+            stem: |
+              绍兴三大产业结构变化依次经历了____三个阶段。（多项选择）
+              ①一二三 ②一三二 ③二一三 ④二三一 ⑤三一二 ⑥三二一
+            answer: ①③④
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 回忆版只有参考答案与解析，未获官方评分细则与原卷分值。
+            verified: false
+          - id: "4(3)"
+            type: 简答题
+            stem: |
+              早期绍兴企业规模小、数量多、布局分散的原因是（单项选择）
+              A. 历史悠久，生产经验丰富  B. 市场门槛低，品牌意识弱  C. 少高素质人才  D. 专业化程度高
+            answer: B
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 回忆版只有参考答案与解析，未获官方评分细则与原卷分值。
+            verified: false
+          - id: "4(4)"
+            type: 简答题
+            stem: 简述绍兴企业印染和酿酒企业“退城入园”的合理性。
+            answer: 中心城区为商业和居住用地，郊区地价低，企业外迁可降低生产成本、扩大生产规模；企业进入工业园区可共用交通、通信等基础设施，降低成本、获得规模效应；利于企业间加强生产协作和创新、打造品牌；企业生产产生大量废气废水，工业用地向郊区迁移可减轻城区环境污染。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 回忆版只有参考答案与解析，未获官方评分细则与原卷分值。
+            verified: false
+          - id: "4(5)"
+            type: 简答题
+            stem: 分析绍兴发展文化旅游产业的资源优势。
+            answer: 亚热带季风气候，气候适宜、植被丰富多样；多山地丘陵，地貌多样、河湖众多、山清水秀，自然旅游资源丰富多样、品质高；绍兴是历史文化名城，文化古迹众多，酿酒、印染等传统工艺精良，传统特色产业众多，人文旅游资源丰富多样、独特性强。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 回忆版只有参考答案与解析，未获官方评分细则与原卷分值。
+            verified: false
+      - id: "5"
+        type: 综合题
+        stem: 五、北京时间2023年2月6日9时17分（当地时间2月6日4时17分），土耳其发生7.8级地震，随后邻近地区3天内发生了多次震级较大的地震和余震，损失巨大。震中5公里范围内平均海拔超1000米，加上降雪严寒天气，给救援带来巨大困难。阅读图文材料，回答问题。
+        material: |
+          材料一：土耳其位置简图、2023年2月6日天气形势图（等压线图）。
+          材料二：2023年2月6日—8日土耳其地震相关数据统计表（依据中国地震台网正式测定，
+          含发震时刻、当地时间、经纬度、震源深度、震级等数据）。
+        sub_questions:
+          - id: "5(1)"
+            type: 简答题
+            stem: 根据材料二，写一份地震简报。
+            answer: 据中国地震台网正式测定，北京时间2023年2月6日9时17分（当地时间2月6日4时17分），在土耳其南部发生7.8级地震，震源深度20千米，震中位于北纬37.15°、东经36.95°；随后直到8日震中附近地区又发生多次强烈地震和余震，土耳其多地救援工作正在紧张进行，但本次震群型地震危害性大、救援困难。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 回忆版只有参考答案与解析，未获官方评分细则与原卷分值。
+            verified: false
+          - id: "5(2)"
+            type: 简答题
+            stem: 土耳其南临地中海，北临____，土耳其沿海地区为____气候，冬季受____风控制。
+            answer: 黑海；地中海；西
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 回忆版只有参考答案与解析，未获官方评分细则与原卷分值。
+            verified: false
+          - id: "5(3)"
+            type: 简答题
+            stem: |
+              本次地震震中为（选择：A. 高压 B. 低压）中心，形成的天气系统为（选择：A. 气旋 B. 反气旋）。
+              我国政府于2月8日派出救援队前往救援，此时土耳其的天气特征为（单项选择）
+              A. 寒冷干燥  B. 暖风细雨  C. 炎热干燥  D. 寒冷降雪
+            answer: B；A；D
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 回忆版只有参考答案与解析，未获官方评分细则与原卷分值。
+            verified: false
+          - id: "5(4)"
+            type: 简答题
+            stem: |
+              若要运用地理信息技术设计一条救援路线，应使用以下哪种技术（单项选择）
+              A. 虚拟现实  B. 遥感  C. 地理信息系统  D. 北斗卫星导航系统
+            answer: C
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 回忆版只有参考答案与解析，未获官方评分细则与原卷分值。
+            verified: false
+          - id: "5(5)"
+            type: 简答题
+            stem: 列举地震可能会引发的一个次生灾害，并提出解决的措施。
+            answer: 次生灾害：崩塌、滑坡、泥石流。措施：加强监测和预报，严禁诱发滑坡和泥石流的人为活动，对可能诱发滑坡和泥石流的区域及时治理；平时加强保护和改善山区生态环境，禁止滥伐乱垦，提高植被覆盖率。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 回忆版只有参考答案与解析，未获官方评分细则与原卷分值。
+            verified: false

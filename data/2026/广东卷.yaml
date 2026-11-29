@@ -1,0 +1,428 @@
+meta:
+  year: 2026
+  paper: 广东卷
+  region: 广东
+  subject: 地理
+  exam_type: 新高考
+  total_score: 100
+  source:
+    name: 高考直通车（2026 广东卷地理回忆版试题及参考答案）；21 世纪教育网（网络参考版试题与解析）
+    url: https://app.gaokaozhitongche.com/newsexam/pc/7DR8B0jw
+    accessed: 2026-11-29
+  completeness: full
+  notes: |
+    两域卷头指向同一场考试：高考直通车作“2026 年广东省高考地理真题／2026 广东高考（新高考Ⅰ卷）地理回忆版试题及参考答案”，
+    21 世纪教育网作“广东省 2026 年高考地理试题（网络参考版）”。选择题导语两域一致：
+    “本题共 16 小题，每小题 3 分，共 48 分”；非选择题导语“共 3 小题，共 52 分”。
+    非选择题分值据高考直通车网页转录版录入：17 题 10 分（原因与过程合为一问，无编号小问），
+    18 题 22 分（6＋10＋6），19 题 20 分（4＋4＋6＋6），与卷头 52 分合计相符。
+    网络流传的“广东卷官方答案”在各得分点后标注 2 分等分值，但属于整理版参考答案，
+    并非广东省教育考试院发布的评分细则原件，故全部综合题 rubric_status: not_found、rubric: null。
+    两域选择题答案完全一致（1 B、2 B、3 C、4 C、5 A、6 D、7 A、8 C、9 B、10 D、11 A、12 B、
+    13 D、14 A、15 A、16 C）；非选择题非开放题答案一致，第 18(2) 题为列举区位条件的参考答案示例，verified: false。
+
+verification:
+  method: dual_domain
+  status: verified
+  checked_at: 2026-11-29
+  rule: 两个不同注册域名的同卷，逐题核对卷头、题号、题干、选项与分值一致方判 verified；答案另行多源比对。
+  sources:
+    - domain: 21cnjy.com
+      title: 【精品解析】【高考真题】广东省2026年高考地理试题（网络参考版）
+      url: https://zy.21cnjy.com/26245227
+      format: 网页文本（含试题、解析与参考答案）
+      used_for: 题干、题号、选项、参考答案、解析
+    - domain: gaokaozhitongche.com
+      title: 2026广东高考（新高考Ⅰ卷）地理回忆版试题及参考答案
+      url: https://app.gaokaozhitongche.com/newsexam/pc/7DR8B0jw
+      format: 网页文本（含试题与参考答案）
+      used_for: 卷头、题干、题号、分值、参考答案
+  question_text: |
+    两域卷头与分值结构一致。第 1—2 题（能源转型“四轮驱动”）、第 3—4 题（北京昌平气象站焚风）、
+    第 5—6 题（天津某区镇街首位联系）、第 7—8 题（河北 H 市中心城区存量工业用地）、
+    第 9—10 题（分水岭迁移模式）、第 11—12 题（光伏面板太阳高度角/方位角）、
+    第 13—14 题（西藏食物产销）、第 15—16 题（土岩镶嵌坡面人工降雨实验）的题干、①②③④列项与
+    A—D 选项逐字一致；17—19 题材料与小问一致。图片为示意图，两域文字版均仅保留图号，未还原图件。
+  answer_key: 1 B、2 B、3 C、4 C、5 A、6 D、7 A、8 C、9 B、10 D、11 A、12 B、13 D、14 A、15 A、16 C
+  discrepancies: |
+    1. 第 18(2) 题两域均只给出“技术水平／文化／市场／劳动力／基础设施／政策与资金”等区位条件要点，
+       属非唯一答案的列举题，所录为参考答案示例，verified: false。
+    2. 两域非选择题正文均未逐小问标注分值（仅 17/18/19 大题总分），各小问分值据高考直通车“广东卷官方答案”
+       段落中的括号分值录入（18(1) 6 分、18(2) 10 分、18(3) 6 分；19(1) 4 分、19(2) 4 分、
+       19(3) 6 分、19(4) 6 分），合计与卷头 52 分一致；未据解析自行推定分值。
+    3. 题干文字存在细微排版差异（如“据上图”与“据图”、“~”与“—”），不影响题意，按 21cnjy 文字版录入。
+  rubric_note: |
+    检索 21cnjy.com、gaokaozhitongche.com 等来源，所得为参考答案、逐题解析及网络整理版“官方答案”，
+    虽在答案中逐点标注 2 分等分值，但未见广东省教育考试院发布的含得分点与分值的评分细则原件，
+    按规范全部标 not_found、rubric: null，未由解析反推细则。
+
+sections:
+  - name: 选择题
+    note: 本题共 16 小题，每小题 3 分，共 48 分。在每小题给出的四个选项中，只有一项符合题目要求。图见来源网页。
+    materials:
+      M1: |
+        针对传统能源结构中化石能源的清洁性、经济性和安全性难以同时实现的困境，有学者认为通过能源转型“四轮驱动”，
+        可促进化石能源“不可能三角”（模式Ⅰ）转变为新能源“可实现三角”（模式Ⅱ）（图 1）。
+      M2: |
+        图 2（a）示意北京市昌平气象站位置及周边地形；图 2（b）反映 2015 年 12 月 30 日该站所测气象要素变化。
+      M3: |
+        基于人口规模、经济产业、交通成本等要素综合计算出的城镇间空间联系强度，能反映城镇的综合实力及对外联系能力；
+        城镇间人口通勤强度则反映两地实际人口流动联系的强弱。图 3（a）和图 3（b）分别示意 2020 年一段时间内天津市某区各镇街之间
+        的空间联系强度和人口通勤强度的首位联系（某一镇街与其他所有镇街联系中强度最高的联系）分布。
+      M4: |
+        下图反映 2010 年和 2021 年河北省 H 市中心城区自火车站（位于市中心）向外 500 m 间距的不同圈层的存量工业用地面积变化。
+      M5: |
+        分水岭的迁移对自然地理环境有重要影响。某研学小组在考虑了降水、构造运动和岩性软硬差异三个影响分水岭迁移的关键因素后，
+        绘出如下图所示四种分水岭迁移模式。
+      M6: |
+        某光伏发电场利用太阳自动跟踪系统维持光伏面板始终垂直于太阳光线，以达到最大发电效率。
+        下图表示 2024 年冬至日 6—18 时该光伏发电场所在地的太阳高度角和太阳方位角变化。
+      M7: |
+        受自然地理条件影响，一些地区的食物产量与消费量常存在差异，使得本地食物供需不平衡，需要跨区域调运。
+        下图反映 2022 年西藏自治区食物产量与消费量情况。
+      M8: |
+        有学者在实验室采用人工模拟降雨方法，研究了相同降雨（三场次，每场次间隔 24 h）、坡度和土壤条件下，
+        全埋、半埋和覆盖三类土岩镶嵌坡面（图 1）的土壤侵蚀过程。图 2 示意这三场次降雨对不同类型土岩镶嵌坡面径流的影响。
+    questions:
+      - id: "1"
+        type: 单项选择题
+        score: 3
+        material_ref: M1
+        stem: 据图 1 可判断，在模式Ⅰ向模式Ⅱ转变过程中，能源转型“四轮驱动”中最关键的驱动因素是（ ）
+        options: ["A. “双碳”目标的引领", "B. 新能源技术创新应用", "C. 能源利用的成本下降", "D. 能源安全的迫切需求"]
+        answer: B
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "2"
+        type: 单项选择题
+        score: 3
+        material_ref: M1
+        stem: 新能源“可实现三角”模式的实践，对于我国能源转型的积极影响表现为（ ）
+        options: ["A. ①③", "B. ①④", "C. ②③", "D. ②④"]
+        note: 原卷列项为①有利于促进能源消费结构多元化 ②改变我国化石能源的自然禀赋格局 ③有效降低新能源研发的技术门槛 ④有利于降低对进口化石能源的依赖。
+        answer: B
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "3"
+        type: 单项选择题
+        score: 3
+        material_ref: M2
+        stem: 据上图判断，该日 4—8 时昌平气象站所在地经历的最显著天气过程是（ ）
+        options: ["A. 寒潮入侵", "B. 强沙尘暴掠过", "C. 焚风过境", "D. 温带气旋经过"]
+        answer: C
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "4"
+        type: 单项选择题
+        score: 3
+        material_ref: M2
+        stem: 在图 b 所示四个阶段中（ ）
+        options:
+          - "A. 阶段Ⅰ谷风风速最大，相对湿度最高"
+          - "B. 阶段Ⅱ太阳辐射最强，气温变幅最大"
+          - "C. 阶段Ⅲ气温最高，地面长波辐射最强"
+          - "D. 阶段Ⅳ风向变化最大，海风影响最强"
+        answer: C
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "5"
+        type: 单项选择题
+        score: 3
+        material_ref: M3
+        stem: 据图 a 可判断，该区镇街的（ ）
+        options: ["A. 城镇规模存在层级性", "B. 服务范围和功能相同", "C. 产业趋同且均衡发展", "D. 交通网络缺乏互通性"]
+        answer: A
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "6"
+        type: 单项选择题
+        score: 3
+        material_ref: M3
+        stem: 上图信息表明，该区（ ）
+        options:
+          - "A. 其他镇街的人口通勤均与中心镇街有首位联系"
+          - "B. 中心镇街与其他镇街的通勤人口数量大致相等"
+          - "C. 各镇街间空间距离对通勤人口流动的影响不大"
+          - "D. 综合实力最强的镇街对通勤人口吸引并非最强"
+        answer: D
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "7"
+        type: 单项选择题
+        score: 3
+        material_ref: M4
+        stem: 上图显示，相较于 2010 年，2021 年 2~4 km 圈层存量工业用地面积发生变化，其最可能的原因是该圈层（ ）
+        options:
+          - "A. 工业企业外迁，用地功能调整"
+          - "B. 工业企业上楼，工业用地增加"
+          - "C. 城市人口外迁，用工规模减小"
+          - "D. 工业厂房翻新，配套设施完善"
+        answer: A
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "8"
+        type: 单项选择题
+        score: 3
+        material_ref: M4
+        stem: 2010—2021 年，不同圈层存量工业用地面积变化给该市中心城区带来的整体影响是（ ）
+        options:
+          - "A. 逆城市化进程加速"
+          - "B. 单位工业产值能耗增加"
+          - "C. 利于产业结构升级"
+          - "D. 中心城区地租水平降低"
+        answer: C
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "9"
+        type: 单项选择题
+        score: 3
+        material_ref: M5
+        stem: 上图中，正确反映以侵蚀作用为主导的分水岭迁移模式是（ ）
+        options: ["A. 甲", "B. 乙", "C. 丙", "D. 丁"]
+        answer: B
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "10"
+        type: 单项选择题
+        score: 3
+        material_ref: M5
+        stem: 丁模式所示分水岭的迁移可导致（ ）
+        options: ["A. ①②", "B. ②③", "C. ③④", "D. ①④"]
+        note: 原卷列项为①分水岭两侧水热空间分布调整 ②扩张流域地表侵蚀强度减弱 ③分水岭两侧垂直带谱趋于简单 ④萎缩流域的物种间竞争加强。
+        answer: D
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "11"
+        type: 单项选择题
+        score: 3
+        material_ref: M6
+        stem: 据上图可确定，该地的地理坐标约为（ ）
+        options:
+          - "A. 38.5°N，106.0°E"
+          - "B. 38.5°N，134.0°E"
+          - "C. 28.0°N，119.0°E"
+          - "D. 28.0°N，106.0°E"
+        answer: A
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "12"
+        type: 单项选择题
+        score: 3
+        material_ref: M6
+        stem: 据上图可知，在冬至日该地地方时正午时刻，光伏面板朝向的方位角是（ ）
+        options: ["A. 135°", "B. 180°", "C. 195°", "D. 210°"]
+        answer: B
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "13"
+        type: 单项选择题
+        score: 3
+        material_ref: M7
+        stem: 正确反映如图所示西藏自治区不同食物产量与消费量关系特征及其自然成因的是（ ）
+        options:
+          - "A. 青稞供不应求；冻土分布较广"
+          - "B. 蔬菜供大于求；平原面积广阔"
+          - "C. 小麦的自给率最高；土壤肥沃"
+          - "D. 稻谷需求缺口大；水热条件差"
+        answer: D
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "14"
+        type: 单项选择题
+        score: 3
+        material_ref: M7
+        stem: 向西藏自治区输入的肉类食物中，猪肉的运输产生的碳排放较高，最可能的原因是猪肉（ ）
+        options:
+          - "A. 存在需求缺口，多采用冷链储运"
+          - "B. 保鲜要求较高，需采用航空运输"
+          - "C. 运量比较大，储存了大量的有机碳"
+          - "D. 运输经高寒地区，温室效应影响强"
+        answer: A
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "15"
+        type: 单项选择题
+        score: 3
+        material_ref: M8
+        stem: 据图 2 分析，造成此三类坡面的坡面径流量差异的原因是，不同土岩镶嵌方式改变了土壤的（ ）
+        options: ["A. ①②", "B. ①④", "C. ②③", "D. ③④"]
+        note: 原卷列项为①孔隙度 ②暴露面积 ③母岩性质 ④矿物质组成。
+        answer: A
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "16"
+        type: 单项选择题
+        score: 3
+        material_ref: M8
+        stem: 该实验模拟的水土流失情况出现最普遍的地区是（ ）
+        options:
+          - "A. 黄土高原黄土冲沟区"
+          - "B. 东北平原黑土区"
+          - "C. 云贵高原喀斯特地区"
+          - "D. 江南丘陵红壤区"
+        answer: C
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+  - name: 非选择题
+    note: 本题共 3 小题，共 52 分。原卷两域网页转录版未逐题标分，各小问分值据高考直通车“广东卷官方答案”段落括号分值录入（见 meta.notes）。
+    materials:
+      M17: |
+        贵州省某流域岩溶地貌发育。该地具有较长的煤炭（含黄铁矿）开采历史，现今煤炭矿井多已废弃。
+        监测发现，矿井废弃后，从该流域某处泉眼溢出的泉水中铁元素含量明显增高。
+        下图示意该泉眼附近地区废弃煤炭矿井和水文地质情况。
+      M18: |
+        江西省樟树市拥有悠久的中医药文化历史，有“中国药都”之称，位于其西南部丘陵区的 S 园艺场种有多种中草药，
+        种植面积达七千余亩。2024 年，该园艺场在气象部门、高校和相关企业支持下，建立了多个气象观测点，
+        将气象要素深度融入中药材产业中，建成为全国首个“中药气象小镇”，实现了药材提质增产及旅游增收。
+        其所打造的“气象+中药+文旅”融合发展模式具有一定的推广价值。下图示意该园艺场地理位置及地形。
+      M19: |
+        位于我国西南地区乌蒙山余脉的某山区冬季多雨雾，气温常低于零摄氏度。2025 年 2 月上旬，该地一处高陡斜坡突发山体滑坡，
+        滑源区位于主要由粉砂岩和粉砂质泥岩（岩性较粉砂岩软，且吸湿性较强）构成的三叠系飞仙关组地层。
+        此次滑坡发生前已连续多日降水，有雾气从滑源区顶部宽大裂隙中冒出，呈现“水汽升腾”现象。
+        图 12（a）示意此次滑坡发生的地貌部位和地层剖面；图 12（b）示意飞仙关组地层结构；
+        图 12（c）反映 2024 年 12 月至 2025 年 2 月当地日降水量。
+    questions:
+      - id: "17"
+        type: 综合题
+        score: 10
+        material_ref: M17
+        stem: |
+          阅读图文资料，完成下列要求。（10 分）
+          分析矿井废弃后，泉水中铁元素含量增高的原因及富铁水体自泉眼处溢出的过程。
+        note: 原卷本题为单一设问，未编号小问，故不拆分 sub_questions。
+        answer: |
+          原因：矿井废弃后，坑道积水；地下水与黄铁矿接触（反应），水体中铁元素增多。
+          过程：富铁积水与岩溶管道地下水混合；岩溶管道存在高差，富铁地下径流流向泉眼；泉眼位于断层破碎带，泉水自此溢出。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_found
+        rubric_note: 仅找到网络整理版参考答案（部分版本逐点标注分值），未获得广东省教育考试院评分细则原件。
+        verified: true
+      - id: "18"
+        type: 综合题
+        score: 22
+        material_ref: M18
+        stem: 阅读图文资料，完成下列要求。（22 分）
+        sub_questions:
+          - id: "18(1)"
+            type: 简答题
+            score: 6
+            stem: 从气象条件与中草药种植关系的角度，分析 S 园艺场建立多个气象观测点的必要性。
+            answer: 丘陵地形，水热条件的空间分布差异较大；草药种类多，对水热条件的需求差异大；设置多个气象站，为关注中草药的种植情况提供气象数据。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 仅找到参考答案与解析，未获得广东省教育考试院评分细则原件。
+            verified: true
+          - id: "18(2)"
+            type: 简答题
+            score: 10
+            stem: “中药气象小镇”建成后，该园艺场哪些方面的区位条件得以改善？请说明理由。
+            answer: |
+              技术水平：气象要素（数据）服务于中草药种植，提升农文旅产业技术含量；
+              文化：“中药气象小镇”农文旅融合进一步弘扬中药历史文化；
+              市场：药材提质增产，游客量增多，增强品牌与市场影响力；
+              劳动力：校—企合作，增强劳动力专业素质和服务能力；
+              基础设施：产业融合改善了基础设施，增强了集聚效应；
+              政策与资金：政—校—企的支持与合作，政策、资金、产业协作等条件得到优化。
+            answer_note: 列举类开放题，所录为两域一致的参考答案示例，非唯一答案。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 仅找到参考答案与解析，未获得广东省教育考试院评分细则原件。
+            verified: false
+          - id: "18(3)"
+            type: 简答题
+            score: 6
+            stem: 浙江省 Y 镇（上图）有大量银杏树和多样的岩溶、构造地貌，2021 年被评为国家地质文化镇。有人建议，该镇可借鉴江西省 S 园艺场“中药气象小镇”建设经验，打造“地质+银杏+文旅”新发展模式，以期进一步促进“农-文-旅”深度融合。请从 Y 镇特色资源的融合角度，说明该建议所提出的新发展模式具有的合理性。
+            answer: |
+              该镇拥有独特的地质资源和优质的银杏资源；地质和银杏具有较高的融合性和地理适配度，产业融合和产业链延长，可以吸引大量游客；
+              该镇已被评为地质文化镇，知名度高，可以利用品牌效应增强旅游吸引力。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 仅找到参考答案与解析，未获得广东省教育考试院评分细则原件。
+            verified: true
+      - id: "19"
+        type: 综合题
+        score: 20
+        material_ref: M19
+        stem: 阅读图文资料，完成下列要求。（20 分）
+        sub_questions:
+          - id: "19(1)"
+            type: 简答题
+            score: 4
+            stem: 图 12（a）所示 7 组地层中，只有 2 组属于中生代，请写出它们的名称。
+            answer: 三叠系；侏罗系。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 仅找到参考答案与解析，未获得广东省教育考试院评分细则原件。
+            verified: true
+          - id: "19(2)"
+            type: 简答题
+            score: 4
+            stem: 根据图 12（a），分析此次滑坡所在谷地的形成原因。
+            answer: 该谷地位于背斜顶部，受到较强张力作用；岩石易风化破碎，后期遭受侵蚀形成负地形（背斜谷）。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 仅找到参考答案与解析，未获得广东省教育考试院评分细则原件。
+            verified: true
+          - id: "19(3)"
+            type: 简答题
+            score: 6
+            stem: 阐述图 12（b）中飞仙关组地层结构和岩性特征对此次滑坡的诱发作用。
+            answer: |
+              较硬岩层互层，存在差异风化，联结性较差（裂隙发育）；粉砂质泥岩吸湿性较强，遇水易软化（形成润滑层）；
+              软岩易在上覆岩体挤压下发生蠕变破坏（形变），导致岩体失稳，促使滑坡发生。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 仅找到参考答案与解析，未获得广东省教育考试院评分细则原件。
+            verified: true
+          - id: "19(4)"
+            type: 简答题
+            score: 6
+            stem: 解释此次滑坡发生前滑源区顶部裂隙处“水汽升腾”现象的发生机理。
+            answer: |
+              顶部温度较裂隙中低，裂隙中空气受热上升；顶部地表空气流动更快，气压较裂隙中较低，利于裂隙中水汽上升；
+              裂隙中水汽向上运动冒出地表，遇冷凝结，形成水汽升腾现象。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 仅找到参考答案与解析，未获得广东省教育考试院评分细则原件。
+            verified: true

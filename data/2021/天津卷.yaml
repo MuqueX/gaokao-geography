@@ -1,0 +1,415 @@
+meta:
+  year: 2021
+  paper: 天津卷
+  region: 天津
+  subject: 地理
+  exam_type: 新高考
+  total_score: 100
+  source:
+    name: 2021年天津市普通高中学业水平等级性考试 地理（微信公众号“润物地理”全文转录；21cnjy.com、renrendoc.com 核对）
+    url: http://mp.weixin.qq.com/s?__biz=MzI5MjU3OTQ2Mw==&mid=2247531154&idx=3&sn=ed75afc4476f43ba085df4daf9747d57&chksm=ed712461d7caecf6bc3c601d5f150c7e3fea514d79bb9a9d47682088ecc8fd75f7be5cbf905e#rd
+    accessed: 2026-11-29
+  completeness: full
+  notes: |
+    卷头原文：2021年天津市普通高中学业水平等级性考试 地理；满分 100 分，考试时间 60 分钟。
+    第 I 卷 15 题每题 3 分共 45 分；第 II 卷 3 题（16—18）共 55 分。
+    本卷原卷各题及各小问均印有分值（16/17/18 题分别 18/19/18 分），故按原卷填写 score。
+    全文与参考答案取自微信公众号“润物地理”转录版，并与 21cnjy.com、renrendoc.com 逐题核对。
+    未检索到天津市教育考试院官方评分细则，综合题一律 not_found。
+    原卷含多幅图（蓟州景观照片、华北地质剖面、沙尘暴天气形势与分布图、川藏铁路图、农民工输入地变化图、
+    城市人口净流入图、京津冀区域图、甘青川交界区域图、北冰洋块状冰分布图等），
+    本文件以文字转录题干，图片暂未逐张归档。
+
+verification:
+  method: dual_domain
+  status: verified
+  checked_at: 2026-11-29
+  rule: 多个不同注册域名（qq.com、21cnjy.com、renrendoc.com）指向同一场考试，逐题核对卷头、题号、题干、选项与分值一致；答案另行多源比对。
+  sources:
+    - domain: qq.com
+      title: 2021年新高考天津地理高考真题文档版(含答案)-润物地理
+      url: http://mp.weixin.qq.com/s?__biz=MzI5MjU3OTQ2Mw==&mid=2247531154&idx=3&sn=ed75afc4476f43ba085df4daf9747d57&chksm=ed712461d7caecf6bc3c601d5f150c7e3fea514d79bb9a9d47682088ecc8fd75f7be5cbf905e#rd
+      format: 网页文本（试题+参考答案）
+      used_for: 卷头、题号、题干、选项、分值、参考答案
+    - domain: 21cnjy.com
+      title: 2021年新高考天津地理高考真题(含答案)
+      url: https://zy.21cnjy.com/12401096
+      format: 网页文本
+      used_for: 题干、题号、分值、参考答案核对
+    - domain: renrendoc.com
+      title: 2021年高考真题-地理(天津卷)(含答案)
+      url: https://renrendoc.com/paper/337426248.html
+      format: 网页文本
+      used_for: 题干、题号、选项核对
+  question_text: |
+    润物地理、21cnjy.com、renrendoc.com 三源逐题核对：卷头“2021年天津市普通高中学业水平等级性考试 地理”，
+    第 I 卷“15 题，每题 3 分，共 45 分”，第 II 卷“3 题，共 55 分”，16—18 题及各小问分值完全一致。
+    抽查第 1—3 题（蓟州景观、地质剖面）、第 6—7 题（川藏铁路雪豹）、第 14—15 题（北极太阳高度）
+    及第 16—18 题各小问的题干、选项、题号、分值逐字一致。
+  answer_key: 1 B、2 D、3 A、4 B、5 C、6 B、7 C、8 A、9 C、10 D、11 A、12 D、13 A、14 C、15 D
+  discrepancies: 未发现题干或选择题答案冲突。
+  rubric_note: |
+    检索范围：qq.com 全文转录、21cnjy.com 真题页、renrendoc.com 试题页、网络“评分细则/阅卷给分点/评分标准”关键词。
+    结果：仅得到参考答案与解析，无任何含得分点与分值的官方评分细则，全部综合题标 not_found。
+
+sections:
+  - name: 第Ⅰ卷（选择题）
+    note: 本卷共 15 题，每题 3 分，共 45 分。在每题给出的四个选项中，只有一项是最符合题目要求的。
+    materials:
+      M1: |
+        天津蓟州北部山区四幅景观照片（翠屏湖、中上元古界地层、黄崖关长城、八仙山天然次生林）中，能记录地球沧海桑田变化的是哪一景观？
+      M2: |
+        图1为我国华北某地的地质剖面示意图（图例：黄土、砂岩、页岩、石灰岩、白云岩、断层）。读图文材料，回答2、3题。
+      M3: |
+        2021年3月中旬我国北方地区发生了一次大规模沙尘暴天气。据气象专家分析，此次沙尘暴源于蒙古国。图2是此次沙尘暴在我国过境时某时刻的天气形势图，图3表示此次沙尘暴移动过程中四个时刻沙尘天气的分布状况。读图文材料，回答4、5题。
+      M4: |
+        川藏铁路东起成都，西至拉萨，2021年雅安至林芝段开工建设。林芝附近的山地有雪豹活动。雪豹通常在雪线之下、林线之上的地带活动（林线指森林分布高度的上限）。读图文材料，回答6、7题。
+      M5: |
+        随着产业结构调整，我国农民工输入地的地区分布正在悄然变化。图5为2010—2019年全国农民工输入地的地区分布变化图。读图文材料，回答第8题。
+      M6: |
+        人口迁移影响着不同区域的城镇化进程。图6为2000年和2018年中国城市人口净流入量分布图。读图文材料，回答第9题。
+      M7: |
+        东伦敦科技城位于伦敦东区，是科技、数字和创意等企业集聚的中心。这里原来是重工业区，也有低收入者在此居住，后来得到政府投资和政策扶持，吸引了大型跨国公司投资、进驻，邻近的多所大学不断提供人才，成为“欧洲科技硅谷”。回答10、11题。
+      M8: |
+        株洲作为铁路枢纽，被称为“火车拖来的城市”，如今已发展成为“中国动力谷”，形成了“3+5+2”现代产业体系。回答12、13题。
+      M9: |
+        科考队在北极圈内某地进行科考时，于北京时间6月22日16时测得了当地一天中太阳高度的最小值为10°。回答14、15题。
+    questions:
+      - id: "1"
+        type: 单项选择题
+        score: 3
+        material_ref: M1
+        stem: 天津蓟州北部山区四幅景观照片中，能记录地球沧海桑田变化的是（ ）
+        options:
+          - "A. 翠屏湖"
+          - "B. 中上元古界地层"
+          - "C. 黄崖关长城"
+          - "D. 八仙山天然次生林"
+        answer: B
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "2"
+        type: 单项选择题
+        score: 3
+        material_ref: M2
+        stem: 图中四处地层由老到新的时间顺序，排序正确的是（ ）
+        options: ["A. ①②③④", "B. ②③④①", "C. ②③①④", "D. ①④③②"]
+        answer: D
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "3"
+        type: 单项选择题
+        score: 3
+        material_ref: M2
+        stem: 与我国西南地区同类岩层发育的岩溶地貌相比，甲地的地表岩溶地貌发育程度较低，其原因在于甲地（ ）
+        options:
+          - "A. 水热条件较差"
+          - "B. 岩石的可溶性低"
+          - "C. 地表植被茂密"
+          - "D. 地质构造较复杂"
+        answer: A
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "4"
+        type: 单项选择题
+        score: 3
+        material_ref: M3
+        stem: 图3四幅图片中，沙尘天气的分布与图2天气形势相吻合的是（ ）
+        options: ["A. 甲", "B. 乙", "C. 丙", "D. 丁"]
+        answer: B
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "5"
+        type: 单项选择题
+        score: 3
+        material_ref: M3
+        stem: 根据此次沙尘暴的移动路径，判断推动此次沙尘暴快速移动的主要原因是（ ）
+        options:
+          - "A. 气旋西移"
+          - "B. 反气旋东进"
+          - "C. 冷锋南下"
+          - "D. 暖锋北上"
+        answer: C
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "6"
+        type: 单项选择题
+        score: 3
+        material_ref: M4
+        stem: 据图中判断，川藏铁路沿线（ ）
+        options:
+          - "A. 为亚热带常绿阔叶林带"
+          - "B. 气温和干湿状况差异大"
+          - "C. 位于地势第一级阶梯"
+          - "D. 所有河流均注入印度洋"
+        answer: B
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "7"
+        type: 单项选择题
+        score: 3
+        material_ref: M4
+        stem: 林芝附近的山地中，雪豹在迎风坡的活动范围比背风坡小，这是因为迎风坡（ ）
+        options:
+          - "A. 雪线低、林线低"
+          - "B. 雪线高、林线高"
+          - "C. 雪线低、林线高"
+          - "D. 雪线高、林线低"
+        answer: C
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "8"
+        type: 单项选择题
+        score: 3
+        material_ref: M5
+        stem: 分析我国农民工流动的特点，并推断其原因是（ ）
+        options:
+          - "A. 向中西部地区流动比例上升，劳动密集型产业向中西部转移"
+          - "B. 向东部地区流动的比例上升，东部地区的高新产业发展迅速"
+          - "C. 向中部地区流动的比例上升，中部地区生态环境根本性改善"
+          - "D. 向西部地区流动的比例上升，西部地区农业生产的效率提高"
+        answer: A
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "9"
+        type: 单项选择题
+        score: 3
+        material_ref: M6
+        stem: 通过图6可以推断，城市规模扩张最显著的是（ ）
+        options:
+          - "A. 西北内陆省会城市"
+          - "B. 东北边境口岸城市"
+          - "C. 东部沿海大城市群"
+          - "D. 中部交通枢纽城市"
+        answer: C
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "10"
+        type: 单项选择题
+        score: 3
+        material_ref: M7
+        stem: 东伦敦科技城形成的区位条件是（ ）
+        options:
+          - "A. 靠近市场、地价低廉"
+          - "B. 交通便利、环境优美"
+          - "C. 资本雄厚、原料充足"
+          - "D. 政策支持、人才集中"
+        answer: D
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "11"
+        type: 单项选择题
+        score: 3
+        material_ref: M7
+        stem: 该区域演变为科技城，城市功能明显改变，最主要表现为（ ）
+        options:
+          - "A. 技术引领，研发创新功能增强"
+          - "B. 资本涌入，金融服务功能增加"
+          - "C. 人口增加，居住功能明显改善"
+          - "D. 交通改善，商贸服务功能提升"
+        answer: A
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "12"
+        type: 单项选择题
+        score: 3
+        material_ref: M8
+        stem: 据图7中的信息判断，对株洲产业发展过程的概括最准确的是（ ）
+        options:
+          - "A. 铁路枢纽的区位优势起到决定性作用"
+          - "B. 各个产业间的生产都具有上下游关系"
+          - "C. 轻工业替代了轨道交通为主的重工业"
+          - "D. 由交通装备制造专业化向综合性发展"
+        answer: D
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "13"
+        type: 单项选择题
+        score: 3
+        material_ref: M8
+        stem: 株洲集聚了动力装备制造产业群，主要目的是（ ）
+        options:
+          - "A. 扩大产业规模，提高竞争力"
+          - "B. 加强企业间交流，减少能源消耗"
+          - "C. 集中处理废弃物，保护环境"
+          - "D. 降低劳动力成本，提高经济效益"
+        answer: A
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "14"
+        type: 单项选择题
+        score: 3
+        material_ref: M9
+        stem: 该地的纬度为（ ）
+        options:
+          - "A. 83°26′N"
+          - "B. 80°34′N"
+          - "C. 76°34′N"
+          - "D. 72°34′N"
+        answer: C
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "15"
+        type: 单项选择题
+        score: 3
+        material_ref: M9
+        stem: 该地位于（ ）
+        options:
+          - "A. 欧洲北部"
+          - "B. 亚洲西部"
+          - "C. 亚洲东部"
+          - "D. 北美北部"
+        answer: D
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+  - name: 第Ⅱ卷（非选择题）
+    note: 本卷共 3 题（16—18），共 55 分。原卷各题及各小问后均印有分值。
+    questions:
+      - id: "16"
+        type: 综合题
+        score: 18
+        material: |
+          “京津冀协同发展”是我国发展战略之一。京津冀交通一体化、生态环境保护、产业升级转移被确定为京津冀协同发展要率先取得突破的重点领域。北京的非首都功能向周边地区转移，天津市、河北省成为制造业的主要承接地。图8为京津冀局部区域图。
+        stem: 读图文材料，回答下列问题。
+        sub_questions:
+          - id: "16(1)"
+            type: 简答题
+            score: 6
+            stem: 说明天津武清区承接北京先进制造业的优势条件。
+            answer: 距北京近；有多条高速公路和铁路通过；生产成本低；工业基础雄厚；政策支持。（答出3点即可）
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 仅找到参考答案，未找到含得分点的官方评分细则。
+            verified: true
+          - id: "16(2)"
+            type: 简答题
+            score: 6
+            stem: 图8所示区域内规划修建一条轻轨客运铁路。说明这一举措对促进京津冀交通一体化的意义。
+            answer: 推动不同运输方式之间的联程联运（与京津地铁连接）；完善京津冀交通运输网络（增加轨道交通的覆盖区域）；节省交通出行时间。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 仅找到参考答案，未找到含得分点的官方评分细则。
+            verified: true
+          - id: "16(3)"
+            type: 简答题
+            score: 6
+            stem: 历史上的天津因运河而兴，运河文化是天津地域文化之一。京津冀三地正在共同建设运河文化带，你认为天津市应当采取哪些措施，保护性开发运河文化遗产。
+            answer: 挖掘运河沿岸的历史和民俗文化；在运河文化带建设中突出地域文化特色；整治沿河景观，保护生态环境；利用运河文化遗产发展旅游业等相关产业。（答出3点即可）
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 仅找到参考答案，未找到含得分点的官方评分细则。
+            verified: true
+      - id: "17"
+        type: 综合题
+        score: 19
+        material: |
+          甘肃、青海和四川三省交界地区（图9），有河流、湖沼、雪山、草甸、藏寨、寺院等，还有多处红军长征纪念地。其中甘南藏区是天津市对口扶贫地区之一，天津援建了许多基础设施和商业网点，修建了藏式民舍、度假村，通过旅游扶贫为当地的脱贫致富做出了贡献。在图中所示草甸地区，当地藏族人民因地制宜，发展以放养牦牛、藏绵羊为主的特色畜牧业，实现了与自然环境的和谐相处。
+        stem: 读图文材料，回答下列问题。
+        sub_questions:
+          - id: "17(1)"
+            type: 简答题
+            score: 4
+            stem: 评价当地红色旅游资源的功能和价值。
+            answer: 革命传统教育功能突出；历史文化价值高。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 仅找到参考答案，未找到含得分点的官方评分细则。
+            verified: true
+          - id: "17(2)"
+            type: 简答题
+            score: 6
+            stem: 分析天津旅游扶贫的举措对当地旅游业发展的影响。
+            answer: 改善当地的旅游服务设施，提高接待能力；开发并保护了当地的旅游资源；提高知名度（增强吸引力），扩大客源市场。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 仅找到参考答案，未找到含得分点的官方评分细则。
+            verified: true
+          - id: "17(3)"
+            type: 简答题
+            score: 9
+            stem: 分析当地形成这种特色畜牧业的自然条件。
+            answer: 海拔较高（气候冷湿、空气稀薄）；草甸面积大；水源充足。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 仅找到参考答案，未找到含得分点的官方评分细则。
+            verified: true
+      - id: "18"
+        type: 综合题
+        score: 18
+        material: |
+          近几十年来，全球气候呈现变暖趋势，给北极地区的自然环境带来了很大的影响，而北极地区自然环境的变化也会对全球的气候产生影响。图10所示北冰洋永久性块状冰的区域分布特征见下表（永久性块状冰区域分布特征：在极点附近地区分布；在欧洲以北海区分布面积小）。我国北极科考站——黄河站建立在斯瓦尔巴群岛上。该群岛生态环境脆弱，对气候变化非常敏感。研究表明，全球变暖会造成北极地区冰川、冻土、植被的变化。这种变化可能会导致温室效应增强，也可能会导致温室效应减弱。
+        stem: 读图文材料，回答下列问题。
+        sub_questions:
+          - id: "18(1)"
+            type: 简答题
+            score: 6
+            stem: 图10所示北冰洋永久性块状冰的区域分布特征见下表，填表分析原因。（①在极点附近地区分布的原因；②在欧洲以北海区分布面积小的原因；③另一原因）
+            answer: |
+              ①极点附近地区温度更低。
+              ②受北大西洋暖流的影响，海水增温。
+              ③与大西洋之间通道较宽，与温度较高的海水交换多。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 仅找到参考答案，未找到含得分点的官方评分细则。
+            verified: true
+          - id: "18(2)"
+            type: 简答题
+            score: 6
+            stem: 分析该群岛生态环境脆弱，一旦破坏很难恢复的原因。
+            answer: 该群岛气温低，环境极端；生物数量、种类少，生长缓慢；岛屿面积小，相对封闭。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 仅找到参考答案，未找到含得分点的官方评分细则。
+            verified: true
+          - id: "18(3)"
+            type: 简答题
+            score: 6
+            stem: 任选一角度（温室效应增强或减弱），说明上述变化影响温室效应的过程。
+            answer: |
+              角度一：温室效应增强。①过程：冰川面积减小，地表吸收太阳辐射增加，地面辐射增强，导致温室效应增强。②过程：冻土融化，土层中释放温室气体，导致温室效应增强。
+              角度二：温室效应减弱。过程：地表植被覆盖率增加，光合作用能够吸收更多二氧化碳，导致温室效应减弱。
+              （考生须从两个角度任选其一回答问题，其中角度一的两个答案中答出一个即可）
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 仅找到参考答案，未找到含得分点的官方评分细则。
+            verified: true

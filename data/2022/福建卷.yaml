@@ -1,0 +1,381 @@
+meta:
+  year: 2022
+  paper: 福建卷
+  region: 福建
+  subject: 地理
+  exam_type: 新高考
+  source:
+    name: 2022年福建省普通高中学业水平选择性考试 地理（中国教育信息网转载试题与答案）
+    url: https://www.e-chinaedu.cn/html/gaokao/2023/05-27/c_103997.shtml
+    accessed: 2026-11-30
+  completeness: full
+  notes: |
+    卷头原文：2022年福建省普通高中学业水平选择性考试 地理。
+    一、选择题：本大题共16小题，每小题3分，共48分。二、非选择题：共52分
+    （17题20分、18题22分、19题10分）；无选考题。
+    题干、题号、选项经 e-chinaedu.cn 网页全文与 imgs.app.gaokaozhitongche.com 扫描版 PDF
+    （人工看图核对第1—6题）核对一致；kimooc.com、mp.weixin.qq.com 提供第9—16题完整题干与答案，
+    补齐 e-chinaedu.cn 页面标注“9-16题暂无”的空缺。
+    答案经 kimooc.com、mp.weixin.qq.com、gaokaozhitongche.com 三源比对一致。
+    未检索到福建省教育考试院评分细则原件，综合题各小问一律 not_found + rubric: null。
+verification:
+  method: dual_domain
+  status: verified
+  checked_at: 2026-11-30
+  rule: 两个不同注册域名的同卷，逐题核对卷头、题号、题干、选项与分值一致；答案另行多源比对。
+  sources:
+    - domain: e-chinaedu.cn
+      title: 2022年福建省普通高中学业水平选择性考试地理试题及答案
+      url: https://www.e-chinaedu.cn/html/gaokao/2023/05-27/c_103997.shtml
+      format: 网页文本
+      used_for: 卷头、题干、题号、分值、第1—8题答案
+    - domain: gaokaozhitongche.com
+      title: 2022年福建省普通高中学业水平选择性考试 地理
+      url: https://imgs.app.gaokaozhitongche.com/resource/pdf/paper/202305/20230529041430_ncxdFN.pdf
+      format: 扫描版 PDF（pdftotext 无法抽取，人工看图核对）
+      used_for: 卷头、第1—6题题干与选项、解析
+    - domain: kimooc.com
+      title: 2022年高考真题 地理 (福建卷)
+      url: https://kimooc.com/moni-show-8262.html
+      format: 网页文本（含逐题答案与解析）
+      used_for: 第9—16题题干、答案、非选择题参考答案与分值
+    - domain: mp.weixin.qq.com
+      title: 2022年福建卷（附参考答案与解析）
+      url: http://mp.weixin.qq.com/s?__biz=MzU3MDg3NTk4MA==&mid=2247488405&idx=1&sn=af84b460731431da621aeb349391ccc2&chksm=fd5c7784642fc238c952e40de1c74a9435589ebb8f345cf64d36965bca1ab78750f7184654e3#rd
+      format: 网页文本（微信）
+      used_for: 全卷题干、答案与解析核对
+  question_text: |
+    e-chinaedu.cn 与 gaokaozhitongche.com 扫描版导语“本大题共16小题，每小题3分，共48分”
+    一致。第1题“该地推广杨梅种植的首要目的是”及 B 减轻水土流失等四选项、第2题
+    “以下最适宜大规模种植杨梅的是”及 A 集水坡面等四选项、第3题“该企业延迟杨梅成熟时间
+    主要是为了”及 C 提高市场竞争力等四选项、第4—6题（土壤冻结期）的题干、选项与题号
+    在两源逐字一致；kimooc.com 与微信版补足第9—16题（总和生育率、冷杉育苗、丹江口水库）。
+  answer_key: 1 B、2 A、3 C、4 D、5 C、6 B、7 B、8 D、9 B、10 C、11 C、12 B、13 D、14 C、15 D、16 A
+  discrepancies: |
+    1. e-chinaedu.cn 页面仅给出第1—8题答案，第9—16题标注“暂无”；该空缺由 kimooc.com
+       与 mp.weixin.qq.com 两源补齐，两源答案一致（9B、10C、11C、12B、13D、14C、15D、16A）。
+    2. gaokaozhitongche.com 网页转载版把非选择题重新编号为 9、10、11，e-chinaedu.cn 与
+       kimooc.com、微信版均按原卷编号 17、18、19；按原卷题号录入。
+    3. 第17题材料“在我国某区域（上图）”在不同转载版中作“图1”“左图”，指向同一地图，
+       按 e-chinaedu.cn 原样录入。
+  rubric_note: |
+    检索 e-chinaedu.cn、gaokaozhitongche.com、kimooc.com、mp.weixin.qq.com、docin.com 等，
+    可得参考答案与逐题解析，但未发现按采分点逐点给分的福建省教育考试院评分细则原件。
+    故综合题各小问全部 not_found、rubric: null，不以解析反推细则。
+
+sections:
+  - name: 选择题
+    note: 本大题共16小题，每小题3分，共48分。在每小题列出的四个选项中，只有一项是符合题目要求的。图见来源原卷。
+    materials:
+      M1: |
+        崩岗是我国南方山坡岩土体在流水和重力作用下，遭受侵蚀、产生崩塌而形成的地貌，高度从几米到几十米不等。福建省某地在崩岗分布区推广杨梅种植，取得了良好的生态效益，同时也获得了一定的经济效益。杨梅采收时间多集中在6月中下旬，某企业拟在该地采用新栽培技术以延迟杨梅成熟时间。据此完成1—3题。
+      M2: |
+        冻结期是指一年内土壤冻结第一天至冻结最后一天的天数，冻结天数是指一年内土壤发生冻结的所有天数。由于冻结期内土壤并非每天都会冻结，因而冻结期往往大于冻结天数。下图示意1981—2010年北半球土壤平均冻结期和平均冻结天数随纬度的变化。据此完成4—6题。
+      M3: |
+        非对称结构保温大棚的保温被通常白天收卷至顶部，以便棚内作物进行光合作用，收卷的保温被在棚内地面形成遮阴带（下图）。陕西省某地理研学小组观测当地大棚正午地面遮阴带的年内变化（忽略收卷的保温被厚度影响），发现棚内地面遮阴带在2月26日出现，3月29日面积最大，一段时间后变小……据此完成7—8题。
+      M4: |
+        总和生育率是指平均每对夫妇生育的子女数。国际上通常以2.1作为人口世代更替水平，即平均每对夫妇需要生育2.1个孩子才能维持两代人之间人数相等。图示意某国1965—2015年人口数量、总和生育率和死亡率的变化。据此完成9—10题。
+      M5: |
+        冷杉为常绿针叶乔木，喜湿耐阴。某研究团队在中国某山地开展冷杉育苗试验，发现：冷杉林内育苗的成活率远高于林外；林外采用秸秆覆盖土壤后，育苗成活率显著提高。下图示意该地冷杉林冬季林内外多年平均气温日变化情况。据此完成11—13题。
+      M6: |
+        丹江口水库始建于1973年，2003年起作为南水北调中线工程的核心水源地。2005—2013年，大坝由原来的162米加高至176.6米。河南省淅川县地处丹江口水库沿岸，石漠化土地面积占26.4%。为配合大坝的加高，该县实施移土培肥工程，即在大坝加高后可能淹没的地区，将耕地表层（20—50厘米）的肥沃土壤剥离，并将剥离的表土转运至周边石漠化坡地，改造和修建梯田10.84万亩。据此完成14—16题。
+    questions:
+      - id: "1"
+        type: 单项选择题
+        score: 3
+        material_ref: M1
+        stem: 该地推广杨梅种植的首要目的是（ ）
+        options: ["A. 提高土壤肥力", "B. 减轻水土流失", "C. 增加农民收入", "D. 降低种植成本"]
+        answer: B
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "2"
+        type: 单项选择题
+        score: 3
+        material_ref: M1
+        stem: 以下最适宜大规模种植杨梅的是（ ）
+        options: ["A. 集水坡面", "B. 崩壁", "C. 沟道", "D. 洪积扇"]
+        answer: A
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "3"
+        type: 单项选择题
+        score: 3
+        material_ref: M1
+        stem: 该企业延迟杨梅成熟时间主要是为了（ ）
+        options: ["A. 延长产业的链条", "B. 增加产品的产量", "C. 提高市场竞争力", "D. 提升产品的质量"]
+        answer: C
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "4"
+        type: 单项选择题
+        score: 3
+        material_ref: M2
+        stem: 从27°N到37°N土壤平均冻结天数大幅上升，主要影响因素是（ ）
+        options: ["A. 植被", "B. 土壤", "C. 洋流", "D. 地形"]
+        answer: D
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "5"
+        type: 单项选择题
+        score: 3
+        material_ref: M2
+        stem: 下列土壤平均冻结期范围中，对应陆地面积最大的是（ ）
+        options: ["A. 120—150天", "B. 150—180天", "C. 210—240天", "D. 310—340天"]
+        answer: C
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "6"
+        type: 单项选择题
+        score: 3
+        material_ref: M2
+        stem: 北半球高纬地区土壤平均冻结期与平均冻结天数差异较小，主要原因是冻结期内（ ）
+        options: ["A. 昼夜温差较小", "B. 气温波动较小", "C. 光照时间较短", "D. 地表反射较强"]
+        answer: B
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "7"
+        type: 单项选择题
+        score: 3
+        material_ref: M3
+        stem: 棚内正午地面遮阴带面积开始变小的日期出现在（ ）
+        options: ["A. 6月29日前后", "B. 9月15日前后", "C. 10月16日前后", "D. 12月14日前后"]
+        answer: B
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "8"
+        type: 单项选择题
+        score: 3
+        material_ref: M3
+        stem: 仅支撑柱高度增加1米，则棚内正午地面最大遮阴带（ ）
+        options:
+          - "A. 出现日期提前，面积减小"
+          - "B. 出现日期提前，面积不变"
+          - "C. 出现日期推迟，面积增大"
+          - "D. 出现日期推迟，面积不变"
+        answer: D
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "9"
+        type: 单项选择题
+        score: 3
+        material_ref: M4
+        stem: 推测该国1980—1990年期间人口数量变化的主要原因是（ ）
+        options: ["A. 生态环境恶化", "B. 战争难民外迁", "C. 自然灾害频发", "D. 技术人员流失"]
+        answer: B
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "10"
+        type: 单项选择题
+        score: 3
+        material_ref: M4
+        stem: 该国（ ）
+        options: ["A. 位于欧洲西部", "B. 城市化水平较高", "C. 工业基础薄弱", "D. 人口老龄化严重"]
+        answer: C
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "11"
+        type: 单项选择题
+        score: 3
+        material_ref: M5
+        stem: 据图可知（ ）
+        options:
+          - "A. 6时，林外地面辐射达到最小值"
+          - "B. 10时，林内外太阳辐射差值最小"
+          - "C. 16时，林外大气辐射达到最大值"
+          - "D. 20时，林内外大气辐射差值最大"
+        answer: C
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "12"
+        type: 单项选择题
+        score: 3
+        material_ref: M5
+        stem: 推测该地冬季林外育苗成活率较低的主要原因是（ ）
+        options: ["A. 气温日较差较大", "B. 土壤湿度较小", "C. 空气湿度较小", "D. 太阳辐射较强"]
+        answer: B
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "13"
+        type: 单项选择题
+        score: 3
+        material_ref: M5
+        stem: 该地可能位于（ ）
+        options: ["A. 吉林省东部", "B. 内蒙古自治区北部", "C. 浙江省西部", "D. 西藏自治区南部"]
+        answer: D
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "14"
+        type: 单项选择题
+        score: 3
+        material_ref: M6
+        stem: 丹江口水库大坝加高的主要目的是（ ）
+        options: ["A. 改善航运条件", "B. 提升水库水质", "C. 增加调水水量", "D. 扩大灌溉面积"]
+        answer: C
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "15"
+        type: 单项选择题
+        score: 3
+        material_ref: M6
+        stem: 移土培肥工程的实施，可使加高后的丹江口水库（ ）
+        options: ["A. 含沙量较高", "B. 水位较高", "C. 库区较大", "D. 水质较好"]
+        answer: D
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "16"
+        type: 单项选择题
+        score: 3
+        material_ref: M6
+        stem: 淅川县境内剥离表土的区域（ ）
+        options:
+          - "A. 海拔较低、坡度较小"
+          - "B. 海拔较高、坡度较大"
+          - "C. 海拔较低、坡度较大"
+          - "D. 海拔较高、坡度较小"
+        answer: A
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+  - name: 非选择题
+    note: 共52分。17题20分（8+6+6）、18题22分（4+8+6+4）、19题10分。
+    materials:
+      M17: |
+        在我国某区域（上图），森林、村寨、鱼塘和梯田等构成了动人的美景，其中鱼塘兼具为梯田储水的功能。该区域甲地的传统村寨食物自给自足；海拔越高，水稻和鱼的产量越低；鱼可弥补粮食不足。甲地森林茂密，保护较好；乙地植被矮小稀疏。2019年发生极端干旱事件时，甲地的干旱程度低于乙地，然而地表温度上升幅度大于乙地。下图示意该极端干旱事件对地表环境要素的影响。图见来源原卷。
+      M18: |
+        珊瑚藻主要生长在温暖石质海岸潮间带（高潮水位和低潮水位之间的地带），且海浪作用相对较弱的环境，其所在位置代表生长时期的海平面。北大西洋东部的某岛屿（左图）目前不存在珊瑚藻，但存在珊瑚藻化石。该岛甲、乙两地出露于海平面之上的地层剖面（右图）中，砂岩层含有海洋生物化石，乙地珊瑚藻化石层水平连续性比甲地好。图见来源原卷。
+      M19: |
+        为了提高贵州省高原峡谷喀斯特地貌区多种自然资源的利用效率，某科研团队设计了一种新型太阳能热水器（下图），新增了带有出水孔的反射镜面面板、雨水接水板和集水管等。图见来源原卷。
+    questions:
+      - id: "17"
+        type: 综合题
+        score: 20
+        material_ref: M17
+        stem: 阅读图文资料，完成下列要求。
+        sub_questions:
+          - id: "17(1)"
+            type: 简答题
+            score: 8
+            stem: 甲地的村寨中，海拔最低的村寨鱼塘总面积最小，合理解释此现象。
+            answer: 甲地海拔最低的村寨汇水面积最大，且可以从高处梯田、鱼塘和森林获得补给水源，无需更多鱼塘为梯田储水；海拔最低的村寨水稻产量最高，粮食相对充足，无需更多的鱼塘产鱼。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 仅找到参考答案与解析，未获得福建省教育考试院评分细则原件。
+            verified: true
+          - id: "17(2)"
+            type: 简答题
+            score: 6
+            stem: 与甲地相比，分析2019年乙地地表温度上升幅度较小的原因。
+            answer: 乙地地处背风坡谷地，盛行下沉气流，高温干燥（干热河谷），植被稀疏且耐热耐旱；极端干旱事件时降水减少，植被所受影响较小，植被覆盖率下降较小，到达地面的太阳辐射增幅较小，地表吸收热量增幅较小。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 仅找到参考答案与解析，未获得福建省教育考试院评分细则原件。
+            verified: true
+          - id: "17(3)"
+            type: 简答题
+            score: 6
+            stem: 从甲地植被覆盖率的角度提出措施，并选择右图中任一与之关联的要素，说明该措施对缓解旱情的作用。
+            answer: |
+              植树造林（封山育林，不乱砍滥伐）。
+              “地表水体面积”：植被覆盖率提高，涵养水源能力增强，利于地表水下渗，地下水增加，补给河湖水量增加，地表水体面积增加。
+              “土壤水分”：植被覆盖率提高，涵养水源能力增强，利于地表水下渗，土壤水分增加。
+              “地表温度”：植被覆盖率提高，到达地面的太阳辐射减少（蒸腾作用增强），地表温度下降，土壤蒸发减弱，土壤水分增加（或地表蒸发减弱，地表水体面积增加）。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 仅找到参考答案与解析，未获得福建省教育考试院评分细则原件。
+            verified: true
+      - id: "18"
+        type: 综合题
+        score: 22
+        material_ref: M18
+        stem: 阅读材料，完成下列任务。
+        sub_questions:
+          - id: "18(1)"
+            type: 简答题
+            score: 4
+            stem: 简述该岛风向的季节变化特点。
+            answer: 冬季为西北风（偏西或西风），夏季无盛行风向（无风，少风）。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 仅找到参考答案与解析，未获得福建省教育考试院评分细则原件。
+            verified: true
+          - id: "18(2)"
+            type: 简答题
+            score: 8
+            stem: 从位置和地层特征的角度，判断甲、乙两地海浪作用相对大小，并说明判断依据。
+            answer: 甲地海浪作用比乙地大。依据：甲地位于迎风海岸，风力较大；砂岩层厚度较小，说明侵蚀作用较强，沉积作用较弱；珊瑚藻化石层水平连续性较差，说明侵蚀作用较强（从乙地角度作答亦可）。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 仅找到参考答案与解析，未获得福建省教育考试院评分细则原件。
+            verified: true
+          - id: "18(3)"
+            type: 简答题
+            score: 6
+            stem: 推测该岛从珊瑚藻时期到砂岩时期，再到现阶段的海平面升降。有人认为，如果不考虑气候等因素，海平面的升降是由地壳运动决定的；也有人认为，如果不考虑地壳运动等因素，海平面的升降是由气候变化决定的。请选择其中一个观点，对你的推测给予合理解释。
+            answer: |
+              先上升后下降。
+              选“地壳运动”：砂岩层含有海洋生物化石，说明地壳下降，海平面上升；地层剖面出露于当前海平面之上，说明地壳上升，海平面下降。
+              选“气候变化”：砂岩层含有海洋生物化石，说明气候变暖，海平面上升；地层剖面出露于当前海平面之上，说明气候变冷，海平面下降。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 仅找到参考答案与解析，未获得福建省教育考试院评分细则原件。
+            verified: true
+          - id: "18(4)"
+            type: 简答题
+            score: 4
+            stem: 该岛海洋生物化石独特，简述发展旅游中保护化石可采取的措施。
+            answer: 加强海洋生物化石的科普宣传，增加游客对海洋生物的了解；加大宣传力度，提高游客的保护意识；做好景区规划，控制游客人数；保护海岸海滩，建立自然保护区；制定和完善相应法规。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 仅找到参考答案与解析，未获得福建省教育考试院评分细则原件。
+            verified: true
+      - id: "19"
+        type: 综合题
+        score: 10
+        material_ref: M19
+        stem: 阅读材料，完成下列任务。根据当地自然条件，结合新型太阳能热水器的新增设计，分析其如何提升自然资源的利用效率。
+        answer: 地处贵州省高原峡谷，日照时间较短，且阴雨天气较多，到达地面的太阳辐射少；该热水器反射镜面面板使太阳能集热管背光一侧获得更多太阳辐射，提高太阳能利用率；喀斯特地貌区地面多裂隙，地表水易渗漏，该热水器反射镜面面板有出水孔，通过雨水接水板和集水管接收雨水，提高水资源利用效率。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_found
+        rubric_note: 原卷本题只有一个整体设问，无编号小问，故不拆分为 sub_questions；未检索到官方评分细则原件。
+        verified: true
