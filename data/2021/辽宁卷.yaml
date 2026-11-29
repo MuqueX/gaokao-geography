@@ -63,14 +63,23 @@ verification:
     另：gengsan.com PDF 与 gaokao.eol.cn DOCX 的正文、答案措辞高度一致，疑为同一文档的不同站点转载，
     故双源判定实际依赖 gengsan.com + kimooc.com + gzdl.cooco.net.cn 三个来源。
   rubric_note: |
-    已按协议检索三组关键词：①“2021 辽宁卷 地理 评分细则 评分标准 得分点”；
-    ②“2021 辽宁 高考地理 阅卷 给分点 17题 18题 19题 评分细则”；
-    ③“2021年辽宁省普通高等学校招生选择性考试地理 试题评析 官方 评分参考 辽宁招生考试”。
-    检索到微信公众号“高考真题系列——21年辽宁卷19题(官方解析)”（含[命题意图][试题解析]，未逐点给出分值），
-    以及《2021年辽宁省普通高等学校招生选择性考试地理试题分析》（载《辽宁招生考试》2021~2022 学年第 2 期，
-    含试题评价与难度系数，未列得分点分值）。kimooc.com、gzdl.cooco.net.cn、huixiang.com 等解析版
-    只给出参考答案与分析，不提供含分值的评分细则。依据“只有参考答案/解析一律 not_found、
-    禁止由解析反推细则”的规则，17、18、19 题共 8 个小问全部标 rubric_status: not_found、rubric: null。
+    第二轮按协议执行三组关键词检索并加一组定向检索：
+    ①“2021 辽宁卷 地理 评分细则 评分标准 得分点”；
+    ②“2021 辽宁 高考地理 阅卷 给分点 采分点 17题 18题 19题 评分细则”；
+    ③“2021年辽宁省普通高等学校招生选择性考试 地理 试题参考答案 评分参考 每点给分 辽宁招生考试”；
+    ④（补充）“辽宁招生考试 2021 地理 试题分析 评分细则 采分点 每题分值”。
+    按三档归类逐题判定：
+    - 仅参考答案文字（无得分点拆解、无给分）：gengsan.com 原卷 PDF 参考答案转录、wenku.baidu.com
+      “2021年辽宁普通高中学业水平选择性考试地理真题及答案”、ima.qq.com 知识库转录——均属此类。
+    - 参考答案+每题分值（有分值无逐点给分）：kimooc.com、gzdl.cooco.net.cn、huixiang.com、
+      baijia.baidu.com、jinchutou.com、docin.com 解析版——题干标 6/6/6 等小问分值，但只列要点，
+      未给每个得分点的分值；按规范不认定 found（已找到每题分值，但无逐点给分点）。
+    - 逐点给分（得分点+每点分值）：本轮未检索到任何来源符合。微信公众号“21年辽宁卷19题(官方解析)”
+      （mp.weixin.qq.com）含[命题意图][试题解析]，仅在题干标每小问6分，未逐点给出分值；
+      辽宁招生考试之窗 lnzsks.com《2021年辽宁省适应性测试地理试卷评析》系八省联考适应性测试且无分值，
+      均不构成评分细则。新来源 mp.weixin.qq.com.txt、huixiang.com.txt、wenku.baidu.com.txt 已归档。
+    依据“仅参考答案/解析一律 not_found、禁止由解析反推细则、不得把每题分值包装成逐点给分”的规则，
+    17、18、19 题共 8 个小问全部维持 rubric_status: not_found、rubric: null。
 
 sections:
   - name: 选择题
@@ -466,7 +475,7 @@ sections:
             rubric: null
             rubric_source: null
             rubric_status: not_found
-            rubric_note: 三组关键词检索后仅见试题解析与网络整理版答案，无含得分点与分值的评分细则原文。
+            rubric_note: 三组检索+定向检索：gengsan.com、wenku.baidu.com 仅给参考答案文字，kimooc.com、huixiang.com 等仅给解析与题干分值，均无逐点给分点与每点分值；属“仅参考答案/参考答案+每题分值”，不认定 found，维持 not_found。
             verified: true
           - id: "17(2)"
             type: 简答题
@@ -480,7 +489,7 @@ sections:
             rubric: null
             rubric_source: null
             rubric_status: not_found
-            rubric_note: 已检索评分细则，未找到含得分点与分值的原文。
+            rubric_note: 三组检索+定向检索：仅见参考答案转录（gengsan.com、wenku.baidu.com）与网络解析版，题干标本小问分值但无逐点给分点与每点分值；属“仅参考答案/参考答案+每题分值”，按规范不认定 found，维持 not_found。
             verified: true
           - id: "17(3)"
             type: 简答题
@@ -494,7 +503,7 @@ sections:
             rubric: null
             rubric_source: null
             rubric_status: not_found
-            rubric_note: 已检索评分细则，未找到含得分点与分值的原文。
+            rubric_note: 三组检索+定向检索：仅见参考答案转录（gengsan.com、wenku.baidu.com）与网络解析版，题干标本小问分值但无逐点给分点与每点分值；属“仅参考答案/参考答案+每题分值”，按规范不认定 found，维持 not_found。
             verified: true
 
       - id: "18"
@@ -529,7 +538,7 @@ sections:
             rubric: null
             rubric_source: null
             rubric_status: not_found
-            rubric_note: 三组关键词检索后仅见试题解析与网络整理版答案，无含得分点与分值的评分细则原文。
+            rubric_note: 三组检索+定向检索：gengsan.com、wenku.baidu.com 仅给参考答案文字，kimooc.com、huixiang.com 等仅给解析与题干分值，均无逐点给分点与每点分值；属“仅参考答案/参考答案+每题分值”，不认定 found，维持 not_found。
             verified: true
           - id: "18(2)"
             type: 简答题
@@ -543,7 +552,7 @@ sections:
             rubric: null
             rubric_source: null
             rubric_status: not_found
-            rubric_note: 已检索评分细则，未找到含得分点与分值的原文。
+            rubric_note: 三组检索+定向检索：仅见参考答案转录（gengsan.com、wenku.baidu.com）与网络解析版，题干标本小问分值但无逐点给分点与每点分值；属“仅参考答案/参考答案+每题分值”，按规范不认定 found，维持 not_found。
             verified: true
 
       - id: "19"
@@ -576,8 +585,9 @@ sections:
             rubric_source: null
             rubric_status: not_found
             rubric_note: |
-              已检索三组关键词；微信公众号“21年辽宁卷19题(官方解析)”只有[命题意图][试题解析]，
-              未逐点给出分值，不能作为评分细则。
+              三组检索+定向检索：微信公众号“21年辽宁卷19题(官方解析)”（mp.weixin.qq.com）
+              含[命题意图][试题解析]，仅在题干标(6分)，未逐点给出得分点与每点分值；
+              gengsan.com、wenku.baidu.com 参考答案转录亦无逐点给分。禁止由解析反推细则，维持 not_found。
             verified: true
           - id: "19(2)"
             type: 简答题
@@ -591,7 +601,7 @@ sections:
             rubric: null
             rubric_source: null
             rubric_status: not_found
-            rubric_note: 已检索评分细则，未找到含得分点与分值的原文；官方解析文章不给分值。
+            rubric_note: 三组检索+定向检索：官方解析文章（mp.weixin.qq.com）只有[试题解析]文字与题干(6分)，无逐点给分点与每点分值；参考答案转录亦无，维持 not_found。
             verified: true
           - id: "19(3)"
             type: 简答题
@@ -605,5 +615,5 @@ sections:
             rubric: null
             rubric_source: null
             rubric_status: not_found
-            rubric_note: 已检索评分细则，未找到含得分点与分值的原文。
+            rubric_note: 三组检索+定向检索：仅见参考答案转录（gengsan.com、wenku.baidu.com）与网络解析版，题干标本小问分值但无逐点给分点与每点分值；属“仅参考答案/参考答案+每题分值”，按规范不认定 found，维持 not_found。
             verified: true

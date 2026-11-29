@@ -8,3 +8,6 @@
 | 2026-11-29 | 21cnjy.com | 2024年新高考辽宁地理高考真题(含答案)(辽宁、黑龙江、吉林)-二一教育 | 题干、答案和分值核对（WebSearch快照） | [21cnjy.com.txt](21cnjy.com.txt) | https://zy.21cnjy.com/20613774 |
 | 2026-11-29 | book118.com | 2024年高考地理试题与评分.pdf（2024年黑吉辽普通高等学校选择性考试 地理及评分细则） | 评分细则（二手）与选择题答案串 | [book118-scoring.txt](book118-scoring.txt) | https://max.book118.com/html/2026/0916/5134123003013322.shtm |
 | 2026-11-29 | gaokao.cn | 2024年黑吉辽地理高考真题（含答案）-掌上高考/中国教育在线 | 题干、答案核对 | [gaokao.cn-1.pdf](gaokao.cn-1.pdf) | https://static-gkcx.gaokao.cn/upload/zhenti/20240613/1718250264_6379.pdf |
+| 2026-11-29 | 21cnjy.com | 2024年黑吉辽卷普通高等学校招生选择性考试--地理(解析版) | 第二轮细则检索：解析版，仅分句末尾标分值，无逐点给分 | [21cnjy.com-23405964.txt](21cnjy.com-23405964.txt) | https://zy.21cnjy.com/23405964 |
+| 2026-11-29 | book118.com | 高考辽宁卷:2024年-2022年《地理》考试真题与参考答案 | 第二轮细则检索：真题+参考答案，无评分细则 | [book118-liaoning-2024-2022.txt](book118-liaoning-2024-2022.txt) | https://m.book118.com/html/2025/0517/8140021043007066.shtm |
+| 2026-11-29 | mp.weixin.qq.com | 2024年高考地理试卷及答案解析(辽宁)（解析卷） | 第二轮细则检索：预览仅见题干，无分值无细则 | [weixin-liaoning-2024.txt](weixin-liaoning-2024.txt) | http://mp.weixin.qq.com/s?__biz=MzkzMjg5ODg4MQ==&mid=2247510854&idx=1&sn=7ac5aca0afce8446b3f5b4faa04e7ae5 |

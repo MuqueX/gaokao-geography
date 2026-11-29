@@ -57,7 +57,7 @@
 | 2026 | 河南卷 | 河南 | full | ✅ | [data/2026/河南卷.yaml](../data/2026/河南卷.yaml) |
 | 2026 | 湖北卷 | 湖北 | full | ✅ | [data/2026/湖北卷.yaml](../data/2026/湖北卷.yaml) |
 | 2026 | 湖南卷 | 湖南 | full | ✅ | [data/2026/湖南卷.yaml](../data/2026/湖南卷.yaml) |
-| 2026 | 辽宁卷 | 辽宁 | partial | ✅ | [data/2026/辽宁卷.yaml](../data/2026/辽宁卷.yaml) |
+| 2026 | 辽宁卷 | 辽宁 | full | ✅ | [data/2026/辽宁卷.yaml](../data/2026/辽宁卷.yaml) |
 | 2026 | 黑龙江卷 | 黑龙江 | full | ✅ | [data/2026/黑龙江卷.yaml](../data/2026/黑龙江卷.yaml) |
 | 2025 | 上海卷 | 上海 | partial | — | [data/2025/上海卷.yaml](../data/2025/上海卷.yaml) |
 | 2025 | 北京卷 | 北京 | full | ✅ | [data/2025/北京卷.yaml](../data/2025/北京卷.yaml) |

@@ -67,13 +67,21 @@ verification:
     3) cgzdl.com 第 16 题答案行漏印答案（写作“16.”），官方参考答案为 A，本库按 A 录入。
     4) cgzdl.com 第 18、19 题【答案】处为空，仅给出【试题解析】；本库答案取自 zizzs.com 参考答案 PDF，未由解析反推。
   rubric_note: |
-    已执行三组检索：①“2022 辽宁卷 地理 评分细则 官方 阅卷 给分点 参考答案 评分标准”；
+    第二轮按协议执行三组关键词检索：
+    ①“2022 辽宁卷 地理 评分细则 官方 阅卷 给分点 参考答案 评分标准”；
     ②“2022年高考辽宁卷地理 阅卷评分标准 给分点 17题 18题 19题 得分点”；
-    ③“2022 辽宁 地理 评分细则 高考 阅卷 采分点 官方 考试院”。
-    检索到的均为参考答案、试题分析或解析（zizzs.com、21cnjy.com、renrendoc.com、cgzdl.com、cooco.net.cn、
-    51jiaoxi.com、kimooc.com 等），未见含逐点分值的官方评分细则原件或权威转载。
-    因此第 17、18、19 题各小问一律 rubric_status: not_found、rubric: null，不以答案或解析冒充细则。
-    小问分值（6/4/6、8/4/6、6/6/6）来自 cgzdl.com 试题分析所载原卷标注，属于分值而非评分细则。
+    ③“2022 辽宁 地理 评分细则 高考 阅卷 采分点 官方 考试院 每点给分”。
+    按三档归类逐题判定：
+    - 仅参考答案文字（无得分点拆解、无给分）：zizzs.com 参考答案 PDF、21cnjy.com、renrendoc.com、
+      gaokaozhitongche.com 原卷+参考答案 PDF——均为署名"地理参考答案"的转录件，只有答案文字。
+    - 参考答案+每题分值（有分值无逐点给分）：cgzdl.com《2022年高考辽宁卷地理试题分析》含
+      [答案][命题意图][试题解析]，小问分值（6/4/6、8/4/6、6/6/6）系其所载原卷标注，但只列要点、
+      未给每个得分点分值；kimooc.com、51jiaoxi.com、cooco.net.cn 解析版同属此类；按规范不认定 found
+      （已找到每题分值，但无逐点给分点）。
+    - 逐点给分（得分点+每点分值）：本轮未检索到任何来源符合。新来源 gaokaozhitongche.com.txt、
+      51jiaoxi.com.txt 已归档。
+    依据“仅参考答案/解析一律 not_found、禁止由解析反推细则、不得把每题分值包装成逐点给分”的规则，
+    第 17、18、19 题共 9 个小问全部维持 rubric_status: not_found、rubric: null，不以答案或解析冒充细则。
 
 sections:
   - name: 选择题
@@ -415,7 +423,7 @@ sections:
             rubric: null
             rubric_source: null
             rubric_status: not_found
-            rubric_note: 已按三组关键词检索评分细则，只见参考答案与解析，未见含得分点与分值的官方细则。
+            rubric_note: 三组检索：参考答案转录（zizzs.com、21cnjy.com、renrendoc.com）仅给答案文字，cgzdl.com 试题分析含[答案][命题意图][试题解析]与(6分)但无逐点给分点与每点分值；属“仅参考答案/参考答案+每题分值”，维持 not_found。
             verified: true
           - id: "17(2)"
             type: 简答题
@@ -429,7 +437,7 @@ sections:
             rubric: null
             rubric_source: null
             rubric_status: not_found
-            rubric_note: 已按三组关键词检索评分细则，未见含得分点与分值的官方细则。
+            rubric_note: 三组检索：zizzs.com、21cnjy.com、renrendoc.com、gaokaozhitongche.com 仅给参考答案文字；cgzdl.com 试题分析含[命题意图][试题解析]与小问分值，但无逐点给分点与每点分值；属“仅参考答案/参考答案+每题分值”，按规范不认定 found，维持 not_found。
             verified: true
           - id: "17(3)"
             type: 简答题
@@ -443,7 +451,7 @@ sections:
             rubric: null
             rubric_source: null
             rubric_status: not_found
-            rubric_note: 已按三组关键词检索评分细则，未见含得分点与分值的官方细则。
+            rubric_note: 三组检索：zizzs.com、21cnjy.com、renrendoc.com、gaokaozhitongche.com 仅给参考答案文字；cgzdl.com 试题分析含[命题意图][试题解析]与小问分值，但无逐点给分点与每点分值；属“仅参考答案/参考答案+每题分值”，按规范不认定 found，维持 not_found。
             verified: true
 
       - id: "18"
@@ -466,7 +474,7 @@ sections:
             rubric: null
             rubric_source: null
             rubric_status: not_found
-            rubric_note: 已按三组关键词检索评分细则，未见含得分点与分值的官方细则。
+            rubric_note: 三组检索：zizzs.com、21cnjy.com、renrendoc.com、gaokaozhitongche.com 仅给参考答案文字；cgzdl.com 试题分析含[命题意图][试题解析]与小问分值，但无逐点给分点与每点分值；属“仅参考答案/参考答案+每题分值”，按规范不认定 found，维持 not_found。
             verified: true
           - id: "18(2)"
             type: 简答题
@@ -480,7 +488,7 @@ sections:
             rubric: null
             rubric_source: null
             rubric_status: not_found
-            rubric_note: 已按三组关键词检索评分细则，未见含得分点与分值的官方细则。
+            rubric_note: 三组检索：zizzs.com、21cnjy.com、renrendoc.com、gaokaozhitongche.com 仅给参考答案文字；cgzdl.com 试题分析含[命题意图][试题解析]与小问分值，但无逐点给分点与每点分值；属“仅参考答案/参考答案+每题分值”，按规范不认定 found，维持 not_found。
             verified: true
           - id: "18(3)"
             type: 简答题
@@ -494,7 +502,7 @@ sections:
             rubric: null
             rubric_source: null
             rubric_status: not_found
-            rubric_note: 已按三组关键词检索评分细则，未见含得分点与分值的官方细则。
+            rubric_note: 三组检索：zizzs.com、21cnjy.com、renrendoc.com、gaokaozhitongche.com 仅给参考答案文字；cgzdl.com 试题分析含[命题意图][试题解析]与小问分值，但无逐点给分点与每点分值；属“仅参考答案/参考答案+每题分值”，按规范不认定 found，维持 not_found。
             verified: true
 
       - id: "19"
@@ -517,7 +525,7 @@ sections:
             rubric: null
             rubric_source: null
             rubric_status: not_found
-            rubric_note: 已按三组关键词检索评分细则，未见含得分点与分值的官方细则。
+            rubric_note: 三组检索：zizzs.com、21cnjy.com、renrendoc.com、gaokaozhitongche.com 仅给参考答案文字；cgzdl.com 试题分析含[命题意图][试题解析]与小问分值，但无逐点给分点与每点分值；属“仅参考答案/参考答案+每题分值”，按规范不认定 found，维持 not_found。
             verified: true
           - id: "19(2)"
             type: 简答题
@@ -531,7 +539,7 @@ sections:
             rubric: null
             rubric_source: null
             rubric_status: not_found
-            rubric_note: 已按三组关键词检索评分细则，未见含得分点与分值的官方细则。
+            rubric_note: 三组检索：zizzs.com、21cnjy.com、renrendoc.com、gaokaozhitongche.com 仅给参考答案文字；cgzdl.com 试题分析含[命题意图][试题解析]与小问分值，但无逐点给分点与每点分值；属“仅参考答案/参考答案+每题分值”，按规范不认定 found，维持 not_found。
             verified: true
           - id: "19(3)"
             type: 简答题
@@ -545,5 +553,5 @@ sections:
             rubric: null
             rubric_source: null
             rubric_status: not_found
-            rubric_note: 已按三组关键词检索评分细则，未见含得分点与分值的官方细则。
+            rubric_note: 三组检索：zizzs.com、21cnjy.com、renrendoc.com、gaokaozhitongche.com 仅给参考答案文字；cgzdl.com 试题分析含[命题意图][试题解析]与小问分值，但无逐点给分点与每点分值；属“仅参考答案/参考答案+每题分值”，按规范不认定 found，维持 not_found。
             verified: true
