@@ -1,0 +1,418 @@
+meta:
+  year: 2021
+  paper: 湖北卷
+  region: 湖北
+  province: [湖北]
+  subject: 地理
+  exam_type: 新高考
+  total_score: 100
+  source:
+    name: 夜雨聆风学习网（2021年高考地理试卷湖北解析卷）
+    url: https://www.yeyulingfeng.com/wendang/67143.html
+    accessed: 2026-11-29
+  completeness: full
+  notes: |
+    2021 年湖北省普通高中学业水平选择性考试地理。选择题 15 题×3 分=45 分，非选择题 3 题共 55 分，满分 100 分，考试用时 75 分钟。
+    题干、题号、选项以 yeyulingfeng.com 解析卷与 cooco.net.cn 题库两源逐题核对一致；分值由微信公众号"地平经度"据《湖北省学考选择考试题精析》整理的卷面补出
+    （16 题 18 分、17 题 15 分、18 题 22 分，各小问分值同该来源）。
+    选择题答案以标注★官方答案的整理版为准；第 7、15 题与网络解析版存在分歧，已在 verification.discrepancies 记录。
+    参考答案非考试院原件，为网络整理版；未找到官方评分细则，综合题一律 rubric_status: not_found。
+
+verification:
+  method: dual_domain
+  status: verified
+  checked_at: 2026-11-29
+  rule: 两个不同域名来源的同名试卷，题干、题号、选项、分值逐题一致即判定试卷真实；答案另行多源比对，冲突题目标注。
+  sources:
+    - domain: yeyulingfeng.com
+      title: 2021年高考地理试卷（湖北）（解析卷）
+      url: https://www.yeyulingfeng.com/wendang/67143.html
+      format: 文档预览（PDF 文字版 15 页）
+      used_for: 题干、题号、选项、参考答案、解析
+    - domain: cooco.net.cn
+      title: 2021年高考湖北卷地理真题含答案解析
+      url: http://gzdl.cooco.net.cn/paper/1637560142
+      format: 网页题库
+      used_for: 题干、题号、选项、答案核对
+    - domain: xuebawang.net
+      title: 2021年湖北省普通高中学业水平选择性考试(地理试题)
+      url: https://www.xuebawang.net/t/50224
+      format: 网页文字版
+      used_for: 分值、官方答案、采分点
+  question_text: 逐题一致（yeyulingfeng.com、cooco.net.cn 两源的选择题 1—15 与非选择题 16—18 题干、题号、选项全部相符）
+  answer_key: 1 A、2 C、3 D、4 B、5 C、6 C、7 D、8 B、9 A、10 A、11 D、12 C、13 B、14 B、15 A
+  discrepancies: |
+    第 7 题：yeyulingfeng.com、cooco.net.cn 解析版答案均为 C（南北变化大于东西变化），但依据考试院《湖北省学考选择考试题精析》的"官方解析"文章
+    （mp.weixin.qq.com，2021 湖北卷碳排放强度空间分布）给出官方答案 D（北高南低），21cnjy、xuebawang 亦作 D。采用官方答案 D，相关题目 verified: false。
+    第 15 题：解析版答案 C（②④），而标注★官方答案的整理版（mp.weixin.qq.com"地平经度"）、xuebawang.net、匠心地理均作 A（①②），理由是①②地处非洲干燥区、
+    大气透明度高且与我国现有站东西距离适中。采用官方答案 A，相关题目 verified: false。
+    第 4 题设问，部分来源作"图中所反映的城市化表现"，另一来源作"图中直接和间接反映的城市化表现"，选项与答案一致，按 yeyulingfeng 原卷文字录入。
+    非选择题 16—18 的小问分值不见于 yeyulingfeng、cooco 两源，据微信公众号据官方精析整理的卷面补出。
+  rubric_note: |
+    已检索 yeyulingfeng.com、cooco.net.cn、xuebawang.net 及多个微信公众号整理版。仅见参考答案与逐点采分说明（如"(2 分)"），
+    未取得湖北省教育考试院官方发布的评分细则原文，故 16—18 题各小问一律 rubric_status: not_found，不以解析或采分说明冒充官方细则。
+
+sections:
+  - name: 选择题
+    note: 本题共 15 小题，每小题 3 分，共 45 分。在每小题给出的四个选项中，只有一项是符合题目要求的。
+    materials:
+      M1: |
+        党的十八大以来，革命老区井冈山贯彻新发展理念，加强通信网络建设，推动经济高质量发展。随着网络全覆盖，农民通过开网店，直播卖货，足不出户就可将农林土特产品迅速销往全国各地。图 1 示意井冈山地理概况。据此完成 1～3 题。
+      M2: |
+        亦庄新城由 1992 年开始建设的北京经济技术开发区（简称开发区）发展而来，起步面积约 4 km²，目前面积已达 66 km²。根据《亦庄新城规划（2017 年—2035 年）》，未来其将建成为面积达 225 km² 的北京科技成果转化承载区和产城融合、宜业宜居的综合新城。图 2 示意亦庄新城规划功能区布局。据此完成 4～6 题。
+      M3: |
+        我国高耗能产业碳排放量大，降低高耗能产业碳排放强度是我国实现 2030 年碳达峰和 2060 年碳中和目标的重要抓手。图 3 示意 2015 年我国高耗能产业碳排放强度的空间分布。据此完成 7～9 题。
+      M4: |
+        留尼汪岛是印度洋上的一个火山岛，为著名的度假胜地。岛上气候终年湿热，夏季常出现特大暴雨，圣罗斯是世界上日降雨量最大的地方。图 4 示意留尼汪岛地理概况。据此完成 10～12 题。
+      M5: |
+        深空网是支持深空探测活动，放飞人类太空梦想的核心系统。深空站作为深空网的重要组成部分，主要任务是建立天地联系通道，实现对航天器的跟踪测量和数据传输，其系统复杂，对站址环境条件要求苛刻，建设维护成本极高。我国已基本建成功能完备、性能先进、全球布局的深空网，为"天问一号"火星探测保驾护航。图 5 示意佳木斯深空站，图 6 示意全球主要深空站分布。据此完成 13～15 题。
+    questions:
+      - id: "1"
+        type: 单项选择题
+        score: 3
+        material_ref: M1
+        stem: 井冈山农林土特产品丰富，其形成的主要自然条件是（ ）①地形复杂多样 ②气候温暖湿润 ③生物物种丰富 ④水域面积广大
+        options: ["A. ①②③", "B. ①②④", "C. ①③④", "D. ②③④"]
+        answer: A
+        analysis: |
+          井冈山位于江西西南部罗霄山脉中段，地形复杂多样；纬度较低，属亚热带季风气候，温暖湿润、雨量充沛，形成山地亚热带常绿阔叶林区，生物资源丰富，①②③正确。地形起伏大、排水好，湖沼少，水域面积不大，④错误。故选 A。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "2"
+        type: 单项选择题
+        score: 3
+        material_ref: M1
+        stem: 直播卖货让井冈山的农林土特产品不愁卖了，这主要得益于（ ）
+        options: ["A. 产业产能提升", "B. 产品工艺革新", "C. 基础设施改善", "D. 生产成本降低"]
+        answer: C
+        analysis: |
+          加强通信网络建设实现网络全覆盖，农民开网店直播卖货，扩大农林土特产品市场范围，得益于基础设施改善，C 正确。产业产能提升是销量增加的结果而非原因；与工艺革新、生产成本无关。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "3"
+        type: 单项选择题
+        score: 3
+        material_ref: M1
+        stem: 井冈山大力发展"互联网+电商"，可进一步（ ）①促进人口集聚 ②助力产品销售 ③夯实产业根基 ④实现增产增收
+        options: ["A. ①②③", "B. ①②④", "C. ①③④", "D. ②③④"]
+        answer: D
+        analysis: |
+          大力发展"互联网+电商"可吸引外出务工青年回乡创业，但不是促进人口集聚，①错；可扩大农林产品销售范围、助力销售，夯实特色产业根基、实现增产增收，②③④正确。故选 D。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "4"
+        type: 单项选择题
+        score: 3
+        material_ref: M2
+        stem: 图中直接和间接反映的城市化表现是（ ）①人口规模持续扩大 ②地价向北部地区递增 ③用地规模不断扩张 ④人口向中心城区集聚
+        options: ["A. ①②", "B. ①③", "C. ②③", "D. ③④"]
+        answer: B
+        analysis: |
+          开发区面积由起步约 4 km² 扩至 66 km²，反映用地规模扩张，③正确；用地扩张可推测人口规模扩大，①正确。地价递增不是城市化表现，②错；开发区位于外围，不反映人口向中心城区集聚，④错。故选 B。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "5"
+        type: 单项选择题
+        score: 3
+        material_ref: M2
+        stem: 开发区发展成为亦庄新城的主要驱动力是（ ）
+        options: ["A. 劳动力丰富", "B. 市场广阔", "C. 产业集聚", "D. 环境优美"]
+        answer: C
+        analysis: |
+          该地区为开发新区，劳动力不丰富、市场不广阔；未来将建成为北京科技成果转化承载区，推动高新技术产业集聚，产业集聚是主要驱动力，C 正确。环境优美不是城市发展的驱动力。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "6"
+        type: 单项选择题
+        score: 3
+        material_ref: M2
+        stem: 有利于亦庄新城未来建设的措施是（ ）①完善公共服务设施 ②保障各功能区等量投入 ③建立智慧交通体系 ④建设产业协同创新平台
+        options: ["A. ①②③", "B. ①②④", "C. ①③④", "D. ②③④"]
+        answer: C
+        analysis: |
+          完善公共服务设施、建立智慧交通体系、建设产业协同创新平台均有利于亦庄新城建设，①③④正确；各功能区不可能等量投入，②错误。故选 C。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "7"
+        type: 单项选择题
+        score: 3
+        material_ref: M3
+        note: 网络解析版答案作 C，官方答案作 D，本库采用官方答案，详见 verification.discrepancies。
+        stem: 2015 年，我国高耗能产业碳排放强度的空间差异表现为（ ）
+        options: ["A. 东西差异大于南北差异", "B. 东高西低", "C. 南北变化大于东西变化", "D. 北高南低"]
+        answer: D
+        analysis: |
+          官方解析：北方新疆、内蒙古、宁夏、山西、黑龙江等为碳排放高强度省区，南方除贵州、广西、海南为中高强度外多中低或低强度；碳排放强度自北向南呈高强度、中高强度、中低强度、低强度四个层次，自西向东呈中高强度、中低强度、低强度三个层次，表现出"西高东低"与"北高南低"并存格局，且东西部差异小于南北部。正确答案为 D。
+        answer_note: 官方答案 D；网络解析版多作 C，存在分歧。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: false
+
+      - id: "8"
+        type: 单项选择题
+        score: 3
+        material_ref: M3
+        stem: 影响我国高耗能产业碳排放强度空间差异的主要因素是（ ）①能源消费结构 ②国内生产总值 ③能源利用技术 ④地区人口总量
+        options: ["A. ①②", "B. ①③", "C. ②③", "D. ③④"]
+        answer: B
+        analysis: |
+          高强度区主要在北方煤炭资源丰富地区，能源消费结构以煤炭为主，①正确；这些地区经济发展水平较低、能源利用技术水平低，碳排放强度高，③正确；与国内生产总值、地区人口总量关系不大，②④错误。故选 B。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "9"
+        type: 单项选择题
+        score: 3
+        material_ref: M3
+        stem: 为实现我国碳减排目标，下列区域差异化减排措施合理的是（ ）①东部地区推进自主创新，大力发展循环经济 ②西部地区加强环境监管，合理推进产业布局 ③北方地区优化能源消费结构，逐步降低高消耗、高排放产业比例 ④南方地区大力开发太阳能，提高清洁能源在能源消费结构中比重
+        options: ["A. ①②③", "B. ①②④", "C. ①③④", "D. ②③④"]
+        answer: A
+        analysis: |
+          东部经济发达、技术水平高，应推进自主创新、发展循环经济，①正确；西部煤炭等资源开采加工污染大，应加强环境监管、合理布局，②正确；北方以煤炭为主、重工业发达，应优化能源结构、降低高消耗高排放产业比例，③正确；南方阴雨天气多，太阳能并非最富集，不宜大力开发太阳能，④错误。故选 A。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "10"
+        type: 单项选择题
+        score: 3
+        material_ref: M4
+        stem: 留尼汪岛年降雨量最多的地区位于岛屿（ ）
+        options: ["A. 东部", "B. 南部", "C. 西部", "D. 北部"]
+        answer: A
+        analysis: |
+          该岛位于南半球，受东南信风影响，东部为迎风坡，年降水量大；西坡为背风坡降水较少。故选 A。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "11"
+        type: 单项选择题
+        score: 3
+        material_ref: M4
+        stem: 导致圣罗斯成为世界日降雨量最大的地方的主要天气系统是（ ）
+        options: ["A. 冷锋", "B. 暖锋", "C. 温带气旋", "D. 热带气旋"]
+        answer: D
+        analysis: |
+          该地位于低纬度热带，四周临海，海洋上升气流旺盛，易形成热带气旋并带来强降水；锋面雨在中纬度最典型，温带气旋主要影响温带地区。故选 D。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "12"
+        type: 单项选择题
+        score: 3
+        material_ref: M4
+        stem: 影响留尼汪岛环岛公路布局的主要区位因素是（ ）
+        options: ["A. 气候、人口分布", "B. 河流、海港分布", "C. 地形、城市分布", "D. 景点、机场分布"]
+        answer: C
+        analysis: |
+          岛屿平原狭小，人口和城市主要分布在沿海平原；岛屿中部高四周低，中部山区地势陡峭、修建难度大，故地形和城市分布是环岛公路布局的主要因素。故选 C。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "13"
+        type: 单项选择题
+        score: 3
+        material_ref: M5
+        stem: 单个深空站无法实现对航天器的连续测控覆盖，主要是因为（ ）
+        options: ["A. 地球公转", "B. 地球自转", "C. 地球形状", "D. 地球大小"]
+        answer: B
+        analysis: |
+          由于地球自转，当航天器背对地球上的深空站时，深空站无法直接与航天器建立信号联系；与地球公转、形状、大小无关。故选 B。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "14"
+        type: 单项选择题
+        score: 3
+        material_ref: M5
+        stem: 为了实现全天 24 小时 360° 对航天器的连续跟踪，需要建立的深空站个数至少是（ ）
+        options: ["A. 2", "B. 3", "C. 4", "D. 5"]
+        answer: B
+        analysis: |
+          每个深空站覆盖范围在经度上约间隔 120°，为克服地球自转影响实现全天 24 小时 360° 连续跟踪，至少需要 3 个深空站。故选 B。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "15"
+        type: 单项选择题
+        score: 3
+        material_ref: M5
+        note: 网络解析版答案作 C，官方答案作 A，本库采用官方答案，详见 verification.discrepancies。
+        stem: 为进一步优化我国深空站的全球布局，图 6 中①～④可选为站址的是（ ）
+        options: ["A. ①②", "B. ①③", "C. ②④", "D. ③④"]
+        answer: A
+        analysis: |
+          官方答案思路：深空站宜布局在天气晴朗、大气透明度高的地区。①②地处非洲气候干燥区，降水稀少、大气透明度高，且与我国现有深空站东西方向距离适中，利于连续跟踪；④位于赤道雨林地区，大气观测条件不佳。故选 A。
+        answer_note: 官方答案 A；网络解析版多作 C，存在分歧。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: false
+
+  - name: 非选择题
+    note: 本题共 3 小题，共 55 分。第 16 题 18 分、第 17 题 15 分、第 18 题 22 分；分值据微信公众号据官方《湖北省学考选择考试题精析》整理的卷面补出。
+    questions:
+      - id: "16"
+        type: 综合题
+        score: 18
+        material: |
+          "养耕共生"模式是利用养耕共生系统技术建立起来的一种新型都市农业生产形式，适用于城市屋顶、阳台、地面庭院等地方，产品自给或在邻里市场销售。以色列国土大部分是荒漠，水资源奇缺，城市人口比重大。近些年来，以色列在城市推广"养耕共生"模式，促进了绿色科技型都市农业的发展。图 7 示意养耕共生系统运作原理。
+        stem: 阅读图文材料，完成下列要求。
+        answer_note: 参考答案为网络整理版（非考试院原件）；采分说明见 xuebawang.net，但无官方评分细则原文。
+        sub_questions:
+          - id: "16(1)"
+            type: 简答题
+            score: 6
+            stem: 结合图 7，描述"养耕共生"模式的农业生产过程。
+            answer: |
+              在城市屋顶、阳台、地面庭院等地方建设鱼池，通过增氧泵增氧、投放鱼食，池中养鱼；含营养物质的水通过水泵进入苗床，供果蔬生长；剩余的营养物被微生物分解，通过虹吸罩将净化后的水送回鱼池，形成一个水产养殖和水耕栽培相结合的良性循环农业生态系统。
+            analysis: |
+              按图中箭头顺序描述：养鱼→含营养水进入苗床种植果蔬→微生物分解净化→水回鱼池，形成良性循环。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索 yeyulingfeng、cooco、xuebawang 及各微信公众号整理版，仅见参考答案与逐点采分说明，未见考试院官方评分细则原件。
+            verified: false
+          - id: "16(2)"
+            type: 简答题
+            score: 8
+            stem: 分析以色列在城市采用"养耕共生"模式的原因。
+            answer: |
+              气候干旱，降水稀少，水资源短缺；国土大部分是荒漠，耕地资源少；城市人口比重大，农产品需求大；科技发达，农业生产技术水平高。
+            analysis: |
+              从水资源短缺、耕地有限、城市农产品需求大、科技水平高四方面分析。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索多源，仅见网络整理版参考答案，未见官方评分细则。
+            verified: false
+          - id: "16(3)"
+            type: 简答题
+            score: 4
+            stem: 在我国西北地区城市大力推广"养耕共生"模式是否可行，请说明理由。
+            answer: |
+              可行。理由：西北地区自然条件（气候干旱、水资源缺乏）与以色列相似；可提供新鲜蔬菜等农产品，丰富城市农副产品供给；有利于美化、改善城市生态环境；可缓解西北地区水资源供需矛盾。
+              或不可行。理由：经济较落后，而该模式建设和维护费用高；农业生产技术水平较低，而该模式技术要求较高。
+            analysis: |
+              开放性试题，可行与不可行均可，需理由与观点对应；采分说明为"答出其中两点得 4 分，其他答案合理酌情给分"。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 开放性问题，无官方评分细则原文；所录为网络整理版参考答案。
+            verified: false
+
+      - id: "17"
+        type: 综合题
+        score: 15
+        material: |
+          冬虫夏草对气候有强烈的依赖性，气温、降水、日照、冻土和植被等的微小变化，会导致其生存微环境发生相应改变。西藏冬虫夏草产区分布在海拔 3 000 m 以上至雪线附近的高山灌丛和高山草甸带，该区域气温低，昼夜温差大，日照较为充足，利于冬虫夏草的生长。雨季是冬虫夏草生长发育的主要季节。图 8、图 9 分别示意西藏冬虫夏草产区内各气象站点 1981～2015 年期间雨季的平均气温和降水量变化。
+        stem: 阅读图文材料，完成下列要求。
+        answer_note: 参考答案为网络整理版（非考试院原件）。
+        sub_questions:
+          - id: "17(1)"
+            type: 简答题
+            score: 6
+            stem: 说明 1981～2015 年西藏冬虫夏草产区雨季的气候变化趋势及其判断依据。
+            answer: |
+              气候变化趋势表现为气温升高、降水增多的暖湿化发展趋势。判断依据：平均气温变化均为正数，降水量变化大多数站点为正数、少部分为负数，整个区域降水增加趋势明显。
+            analysis: |
+              读图 8、图 9：各站点平均气温变化均为正值，故气温升高；大部分站点降水量变化为正值，故降水增多，总体暖湿化。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索多源，仅见网络整理版参考答案，未见官方评分细则。
+            verified: false
+          - id: "17(2)"
+            type: 简答题
+            score: 9
+            stem: 分析 1981～2015 年西藏冬虫夏草产区雨季的气候变化对产区位置和面积产生的影响。
+            answer: |
+              冬虫夏草繁殖生长所需环境条件的变化，必将导致产区位置和面积的变化。产区在 1981—2015 年期间雨季气温升高、降水增加、日照减少，原有海拔高度内适合冬虫夏草生长的微环境发生改变，导致产区位置向 3 000 米以上更高海拔方向移动（海拔下限直接抬升），产区面积相应缩小。
+            analysis: |
+              冬虫夏草喜低温、喜光、喜昼夜温差大；气候暖湿化使原海拔微环境改变，适宜下限抬升，适宜区范围缩小。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索多源，仅见网络整理版参考答案，未见官方评分细则。
+            verified: false
+
+      - id: "18"
+        type: 综合题
+        score: 22
+        material: |
+          芦林湖是江西庐山风景名胜区内一处著名景点和重要水源地，它是利用原有河谷地形筑坝形成的人工湖，湖水清澈，湖畔浓荫馥郁。某研学小组实地调查发现，在该湖东北不远处的谷地里建有一座小型溢流坝，坝体由就地取材的沙、砾石浇筑而成。图 10、图 11 分别示意芦林湖及溢流坝周边地形。
+        stem: 阅读图文材料，完成下列要求。
+        answer_note: 参考答案为网络整理版（非考试院原件）。
+        sub_questions:
+          - id: "18(1)"
+            type: 简答题
+            score: 8
+            stem: 拦沙是该溢流坝的主要功能，请说明理由。
+            answer: |
+              该地降水丰富，上游河段洪水期水流速度快，携带了大量砾石和泥沙；修建溢流坝可有效减缓流速，河流侵蚀和搬运作用减弱、沉积作用增强，河水挟带的泥沙大量在坝内淤积，入湖泥沙减少；清澈的河水可从溢流坝上方流至芦林湖，保证芦林湖具有良好水质和较大蓄水量（库容）。
+            analysis: |
+              从产沙（上游来沙多）、拦沙（坝内淤积、入湖泥沙减少）、沉沙与溢水（清水入湖、保持水质与库容）三个环节说明。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索多源，仅见网络整理版参考答案与采分说明，未见官方评分细则。
+            verified: false
+          - id: "18(2)"
+            type: 简答题
+            score: 6
+            stem: 结合图 11，分析建设该溢流坝的有利条件。
+            answer: |
+              该处地形平缓开阔，流速较缓，储存空间大，利于泥沙淤积；离湖较近，能有效减少泥沙入湖；河道附近多沙、砾石，建坝原材料丰富；距公路较近，交通便利，便于及时清淤。
+            analysis: |
+              从地形（平缓开阔、流速缓、库容大）、位置（近湖）、原料（就地取材）、交通（近公路）四方面分析。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索多源，仅见网络整理版参考答案与采分说明，未见官方评分细则。
+            verified: false
+          - id: "18(3)"
+            type: 简答题
+            score: 8
+            stem: |
+              "绿水青山就是金山银山"。要想保持芦林湖一湖清水永续利用，你认为可采取哪些措施，请谈谈你的看法。
+            answer: |
+              在入湖河道内修建溢流坝等拦沙工程（减少泥沙直接入库，保证湖泊蓄水库容并延长其使用寿命）；封山育林，加强水源地的植被保护（涵养水源、保持水土，增强水源持续供给能力）；加强大坝变形监测和大坝防渗处理（减少湖水渗漏）；节约集约用水；禁止（限制）湖区周边建设活动，建立完备的污水处理系统（防止水源污染，保证饮用水水质优良）；加强管理和宣传，实行湖长负责制，设置水源地保护牌，不乱丢垃圾，倡导游客文明绿色旅游。
+            analysis: |
+              开放性试题，从拦沙、植被保护、坝体监测防渗、节约用水、污水治理、管理宣传等方面作答，答出其中四点即可。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 开放性试题，无官方评分细则原文；所录为网络整理版参考答案。
+            verified: false

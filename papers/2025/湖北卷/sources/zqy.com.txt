@@ -1,0 +1,1251 @@
+https://tiku.zqy.com/shiti/659796.html
+访问日期：2026-11-29
+
+<head>
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=Edge,chrome=1" />
+    <meta http-equiv="Content-Security-Policy" content="upgrade-insecure-requests">
+    <meta name="renderer" content="webkit" />
+
+    <title>湖北省2025年高考真题地理试卷 - 正确云题库</title>
+    <meta name="keywords" content="湖北省2025年高考真题地理试卷" />
+    <meta name="description" content="正确云题库提供湖北省2025年高考真题地理试卷帮您出题组卷" />
+    <meta name="format-detection" content="email=no" />
+    <meta name="format-detection" content="telephone=no" />
+	<link rel="stylesheet" type="text/css" href="/css/public.css?v=20260035002900100035">
+	<link rel="stylesheet" type="text/css" href="/css/previewTable.css?v=20260035002900100035">
+	<link rel="stylesheet" type="text/css" href="/css/zujuan.css?v=20260035002900100035">
+	<link rel="stylesheet" type="text/css" href="/css/preview.css?v=20260035002900100035">
+	<link rel="stylesheet" type="text/css" href="/js/testaudio/wx-audio.css?v=20260035002900100035">
+	<link rel="stylesheet" type="text/css" href="/css/globle.css?v=20260035002900100035">
+	<link rel="stylesheet" type="text/css" href="/css/wxAuthor.css?v=20260035002900100035">
+	<link rel="stylesheet" type="text/css" href="/css/dialog/dialog.css?v=20260035002900100035">
+	<link rel="stylesheet" type="text/css" href="/css/jquery-ui.css?v=20260035002900100035">
+	<link rel="stylesheet" type="text/css" href="/css/careMode.css?v=20260035002900100035">
+	<link rel="stylesheet" type="text/css" href="/css/root.css?v=20260035002900100035">
+	<link rel="stylesheet" type="text/css" href="/css/choice.css?v=20260035002900100035">
+    <link rel="stylesheet" type="text/css" href="/css/dialog/dialog.css?v=20260035002900100035">
+</head>
+<script src="//at.alicdn.com/t/c/font_1309781_h4dch5jlfu.js"></script>
+<style type="text/css">
+    .logstyle {
+        background: #fff url(/images/log2.png) no-repeat center top;
+    }
+
+    .logstyle .layui-layer-content {
+        padding-top: 70px;
+    }
+
+    .logstyle .dialogtit {
+        width: 160px;
+        height: 150px;
+        background: url(/images/log1.png) center top no-repeat;
+        position: absolute;
+        top: -70px;
+        left: 50%;
+        margin-left: -80px
+    }
+
+    .logstyle .layui-layer-content, .logstyle.layui-layer {
+        overflow: inherit !important;
+    }
+
+    .logstyle h2 {
+        font-size: 22px;
+        text-align: center;
+        line-height: 32px;
+        color: #333;
+        font-weight: 700;
+        color: #27ae61
+    }
+
+    .logstyle p {
+        padding: 10px 20px;
+        line-height: 28px;
+        color: #454545;
+        font-size: 14px;
+        text-indent: 2em
+    }
+
+    .logstyle span {
+        color: #27ae61;
+        margin: 0 3px
+    }
+
+    .logstyle a {
+        color: #f60;
+        word-break: keep-all;
+        margin: 0 3px
+    }
+
+    #realmesg li {
+        margin-top: 10px;
+        line-height: 32px;
+        font-size: 12px
+    }
+
+    #realmesg li input {
+        height: 32px;
+        font-size: 12px
+    }
+
+    #realmesg .base-messg li label {
+        font-size: 12px
+    }
+
+    #realmesg .base-messg li button.proving {
+        height: 32px;
+        font-size: 12px;
+        line-height: 32px
+    }
+
+    #realmesg .ui-selectmenu-button.ui-button {
+        line-height: 24px
+    }
+
+    #realmesg .titmesg {
+        line-height: 24px;
+        font-size: 14px;
+        color: #666;
+        padding-bottom: 10px;
+        text-indent: 2em
+    }
+
+    #realmesg .titmesg span {
+        color: #107b3e
+    }
+
+    .dialog {
+        padding: 0px !important;
+    }
+
+    .ui-menu .ui-menu-item-wrapper {
+        line-height: 20px !important;
+        font-size: 15px;
+    !important;
+    }
+
+    .layui-layer {
+        overflow: inherit !important;
+    }
+    .paper_right .addbtn {text-align: center;padding: 1px 1px;border-radius: 4px;width: 45%;height: 30px;font-size: 14px;font-family: "微软雅黑";background-color: #169956;}
+    .paper_right .choose-btn:hover{color:#00AE66; background-image: none;border: none}
+
+    .paper_right .sort a:hover {border: 1px solid #00AE66;}
+    .paper_right .choose-btn {    width: 78px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        margin: 0;
+        text-align: center;
+        color: #666;
+        font-size: 12px;
+        border: none;
+        height: auto;
+        line-height: 18px;}
+    .paper_right .choose-btn svg {width: 26px;height: 26px;}
+    .paper_right .addbtn a{height: 30px;line-height: 30px;}
+
+</style>
+<div id="careMode" style="display: none">
+    <span id="option1" class="option" style='cursor:pointer;'><i class="iconfont">&#xe7dd;</i>放大</span>
+    <span id="option2" class="option" style='cursor:pointer;'><i class="iconfont">&#xe7db;</i> 缩小</span>
+    <span id="option3" class="option" style='cursor:pointer;'><i class="iconfont">&#xe7de;</i> 护眼</span>
+    <span id="option4" class="option" style='cursor:pointer;'><i class="iconfont">&#xe7e0;</i> 大字幕</span>
+    <span id="option7" class="option" style='cursor:pointer;'><i class="iconfont">&#xe7dc;</i> 大鼠标</span>
+    <span id="option8" class="option" style='cursor:pointer;'><i class="iconfont">&#xe7df;</i> 关闭</span>
+    <div id="mask_create" style=" background: rgba(255, 147, 41, 0.15); display: none"></div>
+    <div id="subtitle" style="display: none;">
+        <div id="inner" class=""></div>
+        <span id="close">x<span></span></span>
+    </div>
+</div><!--top begin-->
+<div class="wraper bg-grey topFirstDiv">
+    <div class="top-all wrap text-666 font-12 clearfix topSecondDiv">
+        <span class="fl"><i class="iconfont text-999">&#xe759;</i>正确云题库首页—精品教学资源题库系统</span>
+        <div class="fr brand"><span class="">正确旗下品牌 <i class="iconfont un  text-999"></i></span>
+            <div class="brandbox shadow text-center none">
+                <a class="text-666" href="https://www.zqy.com/" target="_blank">正确云</a>
+                <a class="text-666" href="https://tiku.zqy.com/" target="_blank">正确云题库</a>
+                <a class="text-666" href="https://www.zhike.com/" target="_blank">指课网</a>
+                <a class="text-666" href="https://www.yuejuan.com/" target="_blank">正确阅卷</a>
+                <a class="text-666" href="https://www.ziyuan.com/" target="_blank">云资源</a>
+                <a class="text-666" href="http://www.xiaozhang.com.cn/" target="_blank">校长网</a>
+                <a class="text-666" href="https://xianjie.zhike.com/" target="_blank">衔接教材</a>
+
+            </div>
+        </div>
+        <b class="fr mx-10"></b>
+        <a class="text-666 fr " href="http://xuexiao.xiangpi.com/">校长控制台</a>
+        <a class="text-666 fr mr-15" target="_blank" href="/about/help">帮助中心</a>
+        <b class="fr mx-10"></b>
+            <a class="fr login" href="javascript:;" onclick="masterLogin();" id="loginBtn"
+               style="">登录</a>
+
+
+        <b class="fr mx-10 user_name_box" style="display: none"></b>
+
+
+
+    </div>
+</div>
+
+
+
+
+    <!--nav begin-->
+    <div class="wraper bg-white logo-box">
+        <div class="wrap">
+            <div class="tiku-logo pt-30 pb-30 px-10 clearfix" id="menutop">
+                <a href="/" class="logo d-block fl" title="正确云题库" target="_blank">
+                    <img id="logo" src="/images/new_logo.svg" alt="正确云题库" width="180px"/>
+                    <img class="logo-right" src="/images/newIndex/logo-right.png" alt="正确云题库" />
+                </a>
+                    <div class="fl" style="margin-left: 70px;">
+                        <div class="search-all relative">
+                            <div class="shadow">
+                                <i class="iconfont text-primary">&#xe647;</i>
+                                <input type="text" name="query" value="" maxlength="200" id="HeadtxtKeyWord"
+                                       placeholder="请输入你想搜索的题目" onkeydown='searchResulsTitle(event,this);'
+                                       autocomplete="off">
+                                <span class="iconfont iconfont-keybord absolute" onclick="formulaEditorClick();"></span>
+                                <button id="IndexSearch" onclick="IndexSearchCheck();" onsubmit="IndexSearchCheck();">搜索
+                                </button>
+                            </div>
+                            <div class="absolute keyword line-height-35">
+                                <span class="text-999 mr-25">去重化题库总量：<em
+                                class="text-oranger">2106</em>万题</span>
+                                <span class="text-999">24h更新：<em class="text-oranger">10874</em>题</span>
+                            </div>
+                        </div>
+                    </div>
+                <ul class="clearfix mt-5 right-btn clearfix fr">
+                    <li class="mr-20 daily fl">
+                        <a href="/answerSheet/myTemplateList" target="_blank" clearfix="clearfix">
+                            <img class="festival-2 fl" src="/images/menu/datika.svg">
+                            <p class="text-666  fl">我的答题卡</p>
+                        </a>
+                    </li>
+                    <li class="fl">
+                        <a href="/question/test" target="_blank" class="clearfix">
+                            <img class="festival-3 fl" src="/images/menu/meiriyiti.svg">
+                            <p class="text-666 fl">我的题库</p>
+                        </a>
+                    </li>
+                </ul>
+
+            </div>
+        </div>
+    </div>
+
+    <div class="wraper bg-white nav-all menuFirstDiv">
+        <div class="wrap nav-box clearfix menuSecondDiv">
+                <div class="fl relative nav-left mr-10">
+
+                    <div class="tip-menu" style="display: none;z-index: 10000">
+                        <p>点击这里，在这里可以切换学段学科哦。</p>
+                        <a href="javascript:;" style="top: 0;right: -120px; " onclick="closeMask()">我知道了</a>
+                    </div>
+
+                    <a class="text-center home-a" id="eduSubject" data-edulevel="1"
+                       data-subjectid="1">高中语文<i class="iconfont">&#xe6aa;</i></a>
+
+                    <div class="subject-box absolute bg-white border-box shadow none">
+                        <dl class="clearfix selHighSchoolBox">
+                            <dt class="text-444 fl">高中 <i class="iconfont">&#xe632;</i></dt>
+                            <dd class="fl"><a href="javascript:;" data-el="1" data-id="1" data-name="语文"
+                                              class="active">语文</a></dd>
+                            <dd class="fl"><a href="javascript:;" data-el="1" data-id="2" data-name="数学"
+                                              class="">数学</a></dd>
+                            <dd class="fl"><a href="javascript:;" data-el="1" data-id="3" data-name="英语"
+                                              class="">英语</a></dd>
+                            <dd class="fl"><a href="javascript:;" data-el="1" data-id="4" data-name="物理"
+                                              class="">物理</a></dd>
+                            <dd class="fl"><a href="javascript:;" data-el="1" data-id="5" data-name="化学"
+                                              class="">化学</a></dd>
+                            <dd class="fl"><a href="javascript:;" data-el="1" data-id="9" data-name="生物"
+                                              class="">生物</a></dd>
+                            <dd class="fl"><a href="javascript:;" data-el="1" data-id="8" data-name="政治"
+                                              class="">政治</a></dd>
+                            <dd class="fl"><a href="javascript:;" data-el="1" data-id="7" data-name="历史"
+                                              class="">历史</a></dd>
+                            <dd class="fl"><a href="javascript:;" data-el="1" data-id="6" data-name="地理"
+                                              class="">地理</a></dd>
+                            <dd class="fl ">
+                                <a href="javascript:;" data-el="1" data-id="20" data-name="信息技术"
+                                   class="">信息技术</a>
+                            </dd>
+                            <dd class="fl ">
+                                <a href="javascript:;" data-el="1" data-id="30" data-name="通用技术"
+                                   class="">通用技术</a>
+                            </dd>
+                            <dd class="fl ">
+                                <a href="javascript:;" data-el="1" data-id="27" data-name="日语"
+                                   class="">日语</a></dd>
+                        </dl>
+                        <!-- 其他页显示 -->
+                        <dl class="clearfix border-dashed-top pt-10">
+                            <dt class="text-444 fl">初中 <i class="iconfont">&#xe632;</i></dt>
+                            <dd class="fl"><a href="javascript:;" data-el="2" data-id="1" data-name="语文"
+                                              class="">语文</a></dd>
+                            <dd class="fl"><a href="javascript:;" data-el="2" data-id="2" data-name="数学"
+                                              class="">数学</a></dd>
+                            <dd class="fl"><a href="javascript:;" data-el="2" data-id="3" data-name="英语"
+                                              class="">英语</a></dd>
+                            <dd class="fl"><a href="javascript:;" data-el="2" data-id="4" data-name="物理"
+                                              class="">物理</a></dd>
+                            <dd class="fl"><a href="javascript:;" data-el="2" data-id="5" data-name="化学"
+                                              class="">化学</a></dd>
+                            <dd class="fl"><a href="javascript:;" data-el="2" data-id="9" data-name="生物"
+                                              class="">生物</a></dd>
+                            <dd class="fl"><a href="javascript:;" data-el="2" data-id="7" data-name="历史"
+                                              class="">历史</a></dd>
+                            <dd class="fl"><a href="javascript:;" data-el="2" data-id="6" data-name="地理"
+                                              class="">地理</a></dd>
+                            <dd class="fl"><a href="javascript:;" data-el="2" data-id="8" data-name="道德与法治"
+                                              class="">道德与法治</a>
+                            </dd>
+
+                        </dl>
+                        <dl class="clearfix border-dashed-top pt-10 ">
+                            <dt class="text-444 fl">小学 <i class="iconfont">&#xe632;</i></dt>
+                            <dd class="fl"><a href="javascript:;" data-el="3" data-id="1" data-name="语文"
+                                              class="">语文</a></dd>
+                            <dd class="fl"><a href="javascript:;" data-el="3" data-id="2" data-name="数学"
+                                              class="">数学</a></dd>
+                            <dd class="fl"><a href="javascript:;" data-el="3" data-id="3" data-name="英语"
+                                              class="">英语</a></dd>
+                        </dl>
+                    </div>
+                </div>
+
+                <ul class="clearfix fl nav-link relative">
+                    <li class="fl"><a class="text-333 " href="/"
+                                      target="">首页</a></li>
+                    <li class="fl"><a class="text-333 " href="/chuti/zhangjie"
+                                      target="">章节</a></li>
+                    <li class="fl"><a class="text-333 " href="/chuti/zsd"
+                                      target="">知识点</a></li>
+                    <li class="fl"><a class="text-333 active" href="/chuti/shijuan"
+                                      target="">名校试卷</a></li>
+                    <li class="fl"><a class="text-333 "
+                                      href="/chuti/zhineng/chapterOneKey"
+                                      target="">智能选题</a></li>
+                    <li class="fl"><a class="text-333 " href="/chuti/ximubiao"
+                                      target="">细目表选题</a></li>
+
+                        <li class="fl im"><a class="text-333 font-17 "
+                                             href="/zt"
+                                             target="">专题</a></li>
+                        <li class="fl"><i class="link-space"></i></li>
+                        <li class="fl im">
+                            <a class="text-333 font-17" href="https://zuoye.zqy.com/" target="" style="padding: 0 0 0 7px;">分层作业<img class="hot" src="/images/new.svg" width="32" style="right: -18px;"></a>
+                        </li>
+                        <li class="fl" style="margin-left: 10px;position: relative;">
+                            <a class="text-333 " href="/haoti"
+                               target="">每周好题</a>
+                            <img class="hot" src="/images/hot.svg" width="37" style="position: absolute;right: -5px;top: -1px;">
+                        </li>
+                    <li class="fr"><a href="https://www.zhike.com" target="_blank" class="fr text-333"><i class="iconfont iconfont-learn text-primary"></i> 指课网</a></li>
+                    <li class="fr"><a href="https://www.zqy.com" target="_blank" class="fr text-333"><i class="iconfont iconfont-ziyuan text-primary"></i>正确云</a></li>
+
+                </ul>
+
+        </div>
+    </div>
+
+<div class="location wrap color_6 bor_none">
+    <span>位置：</span>
+    <a href="/" title="正确云题库" class="color_6">首页</a>
+    <i class="iconfont font_12 color_9">&#xe6ce;</i><span>试卷预览</span>
+</div>
+
+<div class="wrap clearfix paper relative mb-30" id="content">
+    <div class="fl paper-preview">
+        <div class="preview_tit">
+            <h3 id="paperMainTitle">湖北省2025年高考真题地理试卷</h3>
+            <ul class="clearfix">
+                <li class="fl font_12">
+                    <i class="iconfont color_d4"></i>湖北
+                    <i class="iconfont color_d4 divis"></i>
+                </li>
+                <li class="fl font_12">
+                    <i class="iconfont color_d4"></i>2025-06-18
+                    <i class="iconfont color_d4 divis"></i>
+                </li>
+                    <li class="fl font_12"><i class="iconfont color_d4"></i>高三<i
+                                class="iconfont color_d4 divis"></i></li>
+                    <li class="fl font_12"><i class="iconfont color_d4"></i>真题<i
+                                class="iconfont color_d4 divis"></i></li>
+
+                <li class="fl font_12">
+                    <i class="iconfont color_d4"></i>757次<i class="iconfont color_d4 divis"></i>
+                </li>
+                <li class="fl font_12">
+                        <i class="iconfont color_d4"></i>12题
+                </li>
+            </ul>
+        </div>
+        <div class="preview-items" id="testCombinList"></div>
+
+    </div>
+    <div class="fr" style="width: 270px;">
+        <div class="paper_right radius-8">
+            <div class="radius-8 p-10 bg-white">
+                <div style="display: flex; align-items: center">
+                    <div class="addbtn clearfix radius-4">
+                            <a href="javascript:void(0);" title="" class="d-block radius-4"
+                               data-paperid="659796" data-isstu="0"
+                               onclick="conllectAll(this);">全部加入试题篮</a>
+
+                    </div>
+                    <div class="clearfix">
+                        <input type="checkbox" value="" id="cbShowAnswer">
+                        <label class="ml-20" for="cbShowAnswer" style="margin-top: 1px"><i></i></label>
+                        <span class="checkbox-lable text-666" onclick="document.getElementById('cbShowAnswer').click()" style="cursor: pointer;">显示答案解析</span>
+                    </div>
+                </div>
+                <div class="my-10" style="display: flex;gap: 10px;flex-wrap: wrap">
+                        <a href="javascript:void(0);" title="湖北省2025年高考真题地理试卷" onclick="addTestBoxByPaper(this);"
+                           class="text-666 choose-btn fl" data-sub="6" data-edu="1"
+                           data-id="659796" style="">
+                            <svg class="icon" aria-hidden="true">
+                                <use xlink:href="#icona-04-xiazai"></use>
+                            </svg>
+                            <div>下载试卷</div>
+                        </a>
+                    <a href="javascript:void(0);" title="" class="text-666 choose-btn fl"
+                       onclick="paperAnalysis('湖北省2025年高考真题地理试卷','14317760,14317770,14317779,14317793,',2);">
+
+                        <svg class="icon" aria-hidden="true">
+                            <use xlink:href="#icona-06-shijuanfenxi"></use>
+                        </svg>
+                        <div>试卷分析</div>
+                    </a>
+                        <a href="javascript:void(0);"
+                           title="湖北省2025年高考真题地理试卷"
+                           class="text-666 choose-btn fl "
+                           onclick="collectPaperClick(659796,this,1,6)"
+                           data-name="0">
+                            <svg class="icon" aria-hidden="true">
+                                <use xlink:href="#icona-05-shoucang"></use>
+                            </svg>
+                            <div>
+                                收藏试卷
+                            </div>
+                        </a>
+                        <a href="javascript:void(0);" title="下载答题卡" class="text-666 choose-btn fl"
+                           onclick="downPaperAnswerSheet()">
+                            <svg class="icon" aria-hidden="true">
+                                <use xlink:href="#icona-02-zaixiandati"></use>
+                            </svg>
+                            <div>在线答题卡</div>
+                        </a>
+                    <a href="javascript:void(0);" title="" data-hw="0" class="text-666 choose-btn fl"
+                       onclick="ParallelPaper(1,6);" style="display: none;"
+                       id="parallelPaperBtn">
+                        <svg class="icon" aria-hidden="true">
+                            <use xlink:href="#icona-01-pinghangzujuan"></use>
+                        </svg>
+                        <div>平行组卷</div>
+                    </a>
+                    <a href="javascript:void(0);" title="" class="text-666 choose-btn fl" onclick="share()">
+                        <svg class="icon" aria-hidden="true">
+                            <use xlink:href="#icona-03-fenxiang"></use>
+                        </svg>
+                        <div>分享试卷</div>
+                    </a>
+                </div>
+
+            </div>
+            <div class="radius-8 p-15 mt-10 bg-white test_count">
+                <div class="clearfix">
+                    <b class="font-17 text-333">试题统计</b>
+                    <span class="fr font-12" style="margin-top: 3px">知识点统计：<em class="text-oranger" id="knowCount">0</em></span>
+                </div>
+                <div class="flex border-dashed-bottom font-12">
+                        <span>题数：<em class="text-oranger">12</em></span>
+                    <span>难度：<em class="text-oranger" id="avgDifftyLevel"></em></span>
+                </div>
+                        <div class="clearfix mt-5 test_right_stat"
+                             data-testids="14317760,14317770,14317779,14317793"
+                             data-tid="14317760"
+                             onclick="clickTestNum(this)" 
+                             style="cursor: pointer;">
+                            <div class="test-item">
+                                <b class="font-14 mr-5 text-333 right_stat_type_name font-weight-0"
+                                   data-name="单选题">单选题</b>
+                                <span class="mr-5">题数
+                                    <em class="text-oranger">
+                                        12
+                                    </em>
+                                </span>
+                            </div>
+                        </div>
+
+            </div>
+        </div>
+    </div>
+</div>
+<div class="share-test" style="display: none;" id="testPaperShare">
+    <div class="share-title">
+        <h2>分享试卷</h2>
+        <a class="closePop" href="javascript:;"><i class="iconfont">&#xe893;</i></a>
+    </div>
+    <div class="share-content">
+        <div class="test-name"><i class="iconfont">&#xe6b9;</i>湖北省2025年高考真题地理试卷</div>
+        <div class="test-link"><span>https://tiku.zqy.com/shiti/659796.html</span> <button id="copy" style="cursor: pointer;">复制链接</button></div>
+        <div class="warm-tip">温馨提示：可以通过复制此链接将试卷分享给其他用户</div>
+    </div>
+</div>
+
+
+<!-- 应用于学校用户下载超限后提示 -->
+<div class="dialog" style="display: none" id="schoolDownOut">
+    <div class="dialogtit"></div>
+    <h2>温馨提示</h2>
+    <p>很抱歉，当前账号的下载次数已经超出最大限制，您可以立即进行<a href="" target="_blank">实名认证</a>并使用认证账号登录获取更多下载次数，若您已实名认证，请使用实名账号<a
+                href="" target="_blank">登录</a></p>
+</div>
+<!-- 应用于实名认证用户下载超限后提示 -->
+<div class="dialog" style="display: none" id="realDownOut">
+    <div class="dialogtit"></div>
+    <h2>温馨提示</h2>
+    <p>很抱歉，当前账号的下载次数已经超出最大限制，请明日再尝试下载。</p>
+</div>
+<!-- 应用于试用用户下载超限后提示 -->
+<div class="dialog" style="display: none" id="tryDownOut">
+    <div class="dialogtit"></div>
+    <h2>温馨提示</h2>
+    <p>很抱歉，当前账号为试用账号，账号下载次数已经超出最大限制，请联系网校专员或者致电客服热线<span>400-0711-222</span>
+    </p>
+</div>
+
+<div class="all none" id="weChatAuthentication" style="margin-top: 15px;margin-bottom: 5px">
+    <img class="logo" src="/images/xiangpi_logo.svg" width="126px"/>
+    <p class="tip"><img class="warning" src="/images/weChat/warning.png">系统检测到您的账户存在异常风险，</br>
+        为了保证您的账号安全，请进行微信验证</p>
+    <div class="code">
+        <div id="qrCode" style="padding: 8px 5px 0"></div>
+        <div id="refresh" class="defeat" style="display: none">
+            <img class="error" src="/images/weChat/error.svg">
+            <p>二维码已过期</p>
+            <a href="javascript:void(0)" onclick="getVerificationQrCode()"><img class="refresh"
+                                                                                src="/images/weChat/refresh.svg"> 点击刷新</a>
+        </div>
+        <div id="scanSuccess" class="defeat" style="display: none">
+            <img class="success" src="/images/weChat/success.svg">
+            <p style="margin-top: 0;">扫码成功</p>
+        </div>
+    </div>
+</div>
+
+<div style="display: none">
+    <input id="answerSheetKey" value="b1904811812219889155b61c83365eb9" type="hidden">
+</div>
+
+<input type="hidden" id="showVersion" value="0">
+
+<div class="wraper">
+    <div class="foot pb-20 pt-30 footer">
+        <div class="wrap clearfix border-box px-5 text-white pt-10 pb-30 border-solid-bottom"
+             style="border-color: #33343d ;">
+            <div class="fl bot-left">
+                <img class="mb-10" src="/images/new_logo_footer.svg" width="116">
+                <p class="font-14">正确云题库 —— 国内标准的K12题库系统</p>
+                <div class="line-x1 my-20"></div>
+                <p class="font-20 font-bold mb-5"><img class="relative" src="/images/phone.png" style="top: 4px;"> 400-0711-222</p>
+                <p class="line-height-30">咨询电话（09:00-18:00）</p>
+                <p class="line-height-30 mt-15">座机：010-60259653</p>
+                <p class="line-height-30">地址：北京市大兴区欣雅街16号院4号楼11层</p>
+            </div>
+            <div class="line-y fl mt-5 mr-30 pr-20"></div>
+            <dl class="fl">
+                <dt>
+                    <h3 class="font-20">公司介绍</h3>
+                    <div class="line-x my-20"></div>
+                </dt>
+                <dd><a class="text-white" href="https://www.010.cn/enter.html" target="_blank">关于我们</a></dd>
+                <dd><a class="text-white" href="https://www.010.cn/product.html" target="_blank">产品介绍</a></dd>
+                <dd><a class="text-white" href="https://www.010.cn/news.html" target="_blank">行业动态</a></dd>
+                <dd><a class="text-white" href="https://www.010.cn/news.html" target="_blank">新闻资讯</a></dd>
+            </dl>
+            <dl class="fl">
+                <dt>
+                    <h3 class="font-20">交流合作</h3>
+                    <div class="line-x my-20"></div>
+                </dt>
+                <dd><a class="text-white" href="https://www.010.cn/case.html" target="_blank">合作名校</a></dd>
+                <dd><a class="text-white" href="https://www.010.cn/recruit.html" target="_blank">人才招聘</a></dd>
+                <dd><a class="text-white" href="/about/feedback" target="_blank">意见反馈</a></dd>
+                <dd><a class="text-white" href="https://www.010.cn/" target="_blank">联系我们</a></dd>
+            </dl>
+            <dl class="fl">
+                <dt>
+                    <h3 class="font-20">使用帮助</h3>
+                    <div class="line-x my-20"></div>
+                </dt>
+                <dd><a class="text-white" href="/help/getInfo/71" target="_blank">章节出题</a></dd>
+                <dd><a class="text-white" href="/help/getInfo/72" target="_blank">知识点出题</a></dd>
+                <dd><a class="text-white" href="/help/getInfo/69" target="_blank">试卷出题</a></dd>
+                <dd><a class="text-white" href="/help/getInfo/73" target="_blank">智能出题</a></dd>
+                <dd><a class="text-white" href="/help/getInfo/74" target="_blank">双向细目表出题</a></dd>
+            </dl>
+            <dl class="fl">
+                <dt>
+                    <h3 class="font-20">友情链接</h3>
+                    <div class="line-x my-20"></div>
+                </dt>
+                <dd><a class="text-white" href="https://www.zqy.com/" target="_blank">正确云</a></dd>
+                <dd><a class="text-white" href="https://www.zhike.com/" target="_blank">指课网</a></dd>
+                <dd><a class="text-white" href="https://www.yuejuan.com/" target="_blank">正确阅卷</a></dd>
+                <dd><a class="text-white" href="http://xianjie.zhike.com/" target="_blank">衔接教材</a></dd>
+                <dd><a class="text-white" href="https://www.ziyuan.com/" target="_blank">云资源</a></dd>
+            </dl>
+            <div class="line-y fl mt-5 mr-30 pr-20"></div>
+            <div class="fl" id="follow">
+                <h3 class="font-20">关注正确云题库</h3>
+                <div class="line-x3 my-20"></div>
+                <div class="emw clearfix">
+                    <div class="fl text-center">
+                        <img class="d-block mb-10" src="/images/footer/gzh.png" width="125">
+                        <p>正确教育官方<br/>微信公众号</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="wrap mt-30">
+            <p class="law clearfix">
+                <a href="http://www.12377.cn/" target="_blank"><img src="/images/footer/jubao.png"> </a>
+                <a href="/about/icp" target="_blank"><img src="/images/footer/beian.gif"> </a>
+                <a href="javascript:;"><img src="/images/footer/hy_124x47.png"> </a>
+                <a href="https://ss.knet.cn/verifyseal.dll?sn=e19122011011580462yujp000000&amp;userid=8IeOInNbj43dec5E&amp;time=1646203030305&amp;stoken=d2f9840f4bd2212f73498e061902fbe8&amp;pa=03030"
+                   target="_blank"><img src="/images/footer/cnnic.png"> </a>
+                <a href="http://www.cyberpolice.cn/wfjb/" target="_blank"><img src="/images/footer/cnnic_06.jpg">
+                </a>
+                <a href="javascript:;"><img src="/images/footer/cnnic_04.png"> </a>
+            </p>
+            <p class="law-txt"> 北京正确教育 增值电信业务经营许可证：京ICP证160358号 ICP互联网备案：<a href="https://beian.miit.gov.cn" target="_blank" style="color: #999999;">京ICP备14032768号</a>
+            <p class="law-txt">出版物经营许可证：新出发京批字第直16122号 Copyright ©2009-2026 正确云题库 tiku.zqy.com 版权所有.
+                All Rights
+                Reserved.</p>
+            <p class="law-txt">本站常年法律顾问：北京科仪律师事务所 北京兴展律师事务所</p>
+            <p class="no-hand">专注基础教育领域试题试卷深度挖掘</p>
+
+        </div>
+    </div>
+</div>
+
+<div class="phone-dialog clearfix wraper" style="display: none;" id="freePhoneDiv">
+    <div class="wrap clearfix">
+        <img class="fw" src="/images/fw.png">
+        <div class="fl other">
+            <h2>我们将尽快给您回电</h2>
+            <span>工作时间：8:30-18:30</span>
+        </div>
+        <div class="fr forms">
+            <input type="text" class="fost01" name="" placeholder="您所在的学校" id="schoolNamePhone">
+            <input class="fost02" type="text" name="" placeholder="您的称呼" id="namePhone">
+            <input class="fost03" type="text" name="" placeholder="您的联系电话" id="freePhone">
+            <input class="fost04" type="button" name="" value="给我回电" id="dialFreeInput">
+            <a class="out" href="javascript:void(0);"></a>
+        </div>
+    </div>
+</div>
+
+<div style="display: none">
+    <input id="testBoxKey" value="" type="hidden">
+    <input id="paperBoxKey" value="" type="hidden">
+</div>
+
+
+<script type="text/javascript" src="/js/jquery-1.12.4.min.js"></script>
+<script type="text/javascript" src="/js/jquery.cookie.js"></script>
+<script type="text/javascript" src="/js/jquery-ui.min.js"></script>
+<script type="text/javascript" src="/js/layer/layer.js"></script>
+<script type="text/javascript" src="/js/mappingurl.js?v=20260035002900100035"></script>
+<script type="text/javascript" src="/js/common.js?v=20260035002900100035"></script>
+<script type="text/javascript" src="/js/public.js?v=20260035002900100035"  ></script>
+<script type="text/javascript" src="/js/careMode.js?v=20260035002900100035" async></script>
+<script type="text/javascript" src="/js/arale-qrcode.js?v=20260035002900100035"></script>
+<script>
+    var _hmt = _hmt || [];
+    (function() {
+        var hm = document.createElement("script");
+        hm.src = "https://hm.baidu.com/hm.js?3b4eb5586e2a4101c93ce34a67064834";
+        var s = document.getElementsByTagName("script")[0];
+        s.parentNode.insertBefore(hm, s);
+    })();
+</script>
+
+
+<!--右侧滑动试题篮-->
+<div id="toolbarBox" class="toolbar-box">
+    <div class="toolbar stack18" id="tooltesttype">
+        <div class="tool-content bg-greyf5">
+            <div class="tooltab list_3 color_f open_box basket-active" style="cursor: pointer;">
+                <div class="tip-box" id="boxTip" style="display: none">鼠标点击打开试题篮<a href="javascript:;"
+                                                                                            onclick="boxTip()">不再提示</a>
+                </div>
+                <i class="iconfont"></i><br>试<br>题<br>篮
+                <div class="slide"><i class="iconfont d-block" style=""></i>展开</div>
+                <p class="color-f un" style="display:none" id="toolTestCount"></p></div>
+            <div class="py-5 pl-15">共<span class="color_or" id="testBoxCount"></span>道题</div>
+            <div class="tool-content bg-white" id="box_content"></div>
+        </div>
+    </div>
+</div>
+<!--右侧滑动试题篮-->
+<div class="plus" id="slidetool">
+    <ul>
+        <li onclick="videoHelp();"><i class="iconfont icon-shipin"></i>
+            <div>视频帮助</div>
+        </li>
+        <li onclick="freePhone();"><i class="iconfont icon-apply"></i>
+            <div>使用申请</div>
+        </li>
+        <li onclick="javascript:addFavorite('https://tiku.zqy.com/', '正确云题库');"><i
+                    class="iconfont icon-shoucang"></i>
+            <div>收藏本站</div>
+        </li>
+        <li onclick="careModeInit();"><i class="iconfont">&#xe7da;</i><div>关怀模式</div></li>
+        <li onclick="goFeedback();"><i class="iconfont icon-yijian"></i>
+            <div>意见反馈</div>
+        </li>
+        <li onclick="goTop(0.3, 20)"><i class="iconfont icon-gotop" style="font-size: 20px;"></i></li>
+    </ul>
+</div>
+
+<!--下载-->
+<div class="pager_down_s none dialog" id="down">
+    <ul class="pager_down_popup">
+        <li class="clearfix pager_line">
+            <span class="fl color_5">文件格式：</span>
+            <div class="radio fl" id="radio1">
+                <input type="hidden" name="FileType" class="radio-value" value="doc">
+                <ul class="options clear-float">
+                    <li class="fl">
+                        <input type="radio" name="FileType" id="doc" checked="checked" value="doc">
+                        <label for="doc">Word版</label>
+                    </li>
+                    <li class="fl">
+                        <input type="radio" name="FileType" id="pdf" value="pdf">
+                        <label for="pdf">PDF版</label>
+                    </li>
+                </ul>
+            </div>
+
+        </li>
+        <li class="clearfix pager_line" id="Template">
+            <span class="fl color_5">试卷模板：</span>
+            <div class="radio fl" id="radio2">
+                <input type="hidden" name="PaperSize" class="radio-value" value="A4">
+                <ul class="options clear-float clearfix">
+                    <li class="fl" data-value="A4">
+                        <input type="radio" name="version" id="a4" checked="checked" value="A4">
+                        <label for="a4">A4竖</label>
+                    </li>
+                    <li class="fl" data-value="A4H">
+                        <input type="radio" name="version" id="a4h" value="A4H">
+                        <label for="a4h">A4横（双栏）</label>
+                    </li>
+                    <li class="fl" data-value="A3H">
+                        <input type="radio" name="version" id="a3h" value="A3H">
+                        <label for="a3h">A3横（双栏）</label>
+                    </li>
+                    <li class="fl" data-value="B4H">
+                        <input type="radio" name="version" id="b4h" value="B4H">
+                        <label for="b4h">B4横（双栏）</label>
+                    </li>
+                    <!--<li data-value="2" class="fl"><i></i>8K横（双栏）</li>-->
+                </ul>
+            </div>
+        </li>
+        <li class="clearfix pager_line" id="paperSources">
+            <span class="fl color_5">试题来源：</span>
+            <div class="radio fl" id="radio4">
+                <input type="hidden" name="paperSource" class="radio-value" value="0">
+                <ul class="options clear-float clearfix">
+                    <li class="fl">
+                        <input type="radio" name="testSource" id="noShowSource" checked="checked" value="0">
+                        <label for="noShowSource">不显示</label>
+                    </li>
+                    <li class="fl">
+                        <input type="radio" name="testSource" id="testTitleFront" value="1">
+                        <label for="testTitleFront">题目前<em class="color_or"></em></label>
+                    </li>
+                    <li class="fl">
+                        <input type="radio" name="testSource" id="testAnswerFront" value="2">
+                        <label for="testAnswerFront">答案处<em class="color_or"></em></label>
+                    </li>
+                </ul>
+            </div>
+        </li>
+        <li class="clearfix pager_line" id="formulaFormatBox">
+            <span class="fl color_5">公式格式：</span>
+            <div class="radio fl" id="radio5">
+                <input type="hidden" name="formulaFormatInp" class="radio-value" value="2">
+                <ul class="options clear-float clearfix">
+                    <li class="fl">
+                        <input type="radio" name="formulaFormatLi" id="mathTypeFormula" checked="checked" value="2">
+                        <label for="mathTypeFormula">MathType公式<em class="color_or"></em></label>
+                    </li>
+                    <li class="fl">
+                        <input type="radio" name="formulaFormatLi" id="officeFormula" value="3">
+                        <label for="officeFormula">微软公式<em class="color_or"></em></label>
+                    </li>
+                    <li class="fl">
+                        <input type="radio" name="formulaFormatLi" id="imageFormula"  value="1">
+                        <label for="imageFormula">图片</label>
+                    </li>
+                </ul>
+            </div>
+        </li>
+        <li class="clearfix pager_line" id="paperTypes">
+            <span class="fl color_5">答案位置：</span>
+            <div class="radio fl" id="radio3">
+                <input type="hidden" name="Answerono" class="radio-value" value="1">
+                <ul class="options clear-float clearfix">
+                    <li class="fl">
+                        <input type="radio" name="paperType" id="ptPaper" checked="checked" value="1">
+                        <label for="ptPaper">卷尾</label>
+                    </li>
+                    <li class="fl">
+                        <input type="radio" name="paperType" id="jsPaper" value="2">
+                        <label for="jsPaper">题后</label>
+                    </li>
+                    <li class="fl">
+                        <input type="radio" name="paperType" id="xsPaper" value="3">
+                        <label for="xsPaper">不显示</label>
+                    </li>
+                    <!--<li data-value="2" class="fl"><i></i>8K横（双栏）</li>-->
+                </ul>
+            </div>
+        </li>
+        <li class="clearfix pager_line listen" style="display: none" id="mp3DownType">
+            <span class="fl color_5">听力音频：</span>
+            <div class="radio fl">
+                <input type="hidden" name="Hearing" class="radio-value" value="1">
+                <ul class="options clear-float clearfix">
+                    <li class="fl">
+                        <input type="radio" id="rbHearingType1" name="hearingType" checked="checked" value="1"/>
+                        <label for="rbHearingType1">合成一个文件</label>
+                    </li>
+                    <li class="fl">
+                        <input type="radio" id="rbHearingType2" name="hearingType" value="2"/>
+                        <label for="rbHearingType2">每题一个文件</label>
+                    </li>
+                    <li class="fl">
+                        <input type="radio" id="rbHearingType3" name="hearingType" value="3"/>
+                        <label for="rbHearingType3">不下载音频</label>
+                    </li>
+                </ul>
+            </div>
+            <span class="fr color_5">
+            </span>
+        </li>
+
+        <li class="clearfix pager_line" id="downLoadTimeOut" style="display: none;">
+            <span class="fl color_5">等待时间：</span>
+            <div class="fl time_limit">
+                <p class="fl">
+                    <em style="width:0%;"></em>
+                </p>
+                <span class="fl color_9">0秒</span>
+            </div>
+        </li>
+    </ul>
+</div>
+
+
+<div class="mask none" id="replenishBox">
+    <div class="dialog">
+        <h3 class="text-center bg-grey text-dark">完善学科信息</h3>
+        <form class="px-20">
+            <label class="d-block my-15"><span class="text-danger mr-5">*</span>您还未完善学科信息，请完善学科信息后使用</label>
+            <div>
+                <label>手机号码：</label>
+                <input type="text" readonly="readonly"  id="phoneBox">
+            </div>
+            <div>
+                <label>真实姓名：</label>
+                <input  id="realNameBox" class="mt-15" type="text" placeholder="请输入您的真实姓名">
+            </div>
+            <label class="d-block my-15"><span class="text-danger mr-5">*</span>所属学科</label>
+            <ul class="clearfix border-dashed-bottom pb-15 edu">
+            </ul>
+            <div class="sub mt-15 pb-15 mb-15">
+                <ul class="clearfix">
+                </ul>
+            </div>
+        </form>
+        <div class="btn border-solid-top mt-5">
+            <a class="border-solid-right" href="javascript:void(0)" onclick="closeBox()" style="margin-right: -4px;color: #000">取消</a>
+            <a href="javascript:void(0)"style="color: #000" onclick="replenishInformation()">确认</a>
+        </div>
+    </div>
+</div><style>
+    .testAnalysis h2 span {
+        border-bottom: 2px solid #27ae61;
+        height: 28px;
+    }
+
+    .testAnalysis ul li span {
+        width: 10px;
+        height: 10px;
+    }
+
+    .testAnalysis ul li:nth-child(1) span {
+        background-color: #326fd9;
+    }
+    .testAnalysis ul li:nth-child(2) span {
+        background-color: #3ea69c;
+    }
+
+    .testAnalysis ul li:nth-child(3) span {
+        background-color: #f9bf00;
+    }
+
+    .testAnalysis ul li:nth-child(4) span {
+        background-color: #da3249;
+    }
+
+    .testAnalysis ul li:nth-child(5) span {
+        background-color: #af3bd9;
+    }
+
+    .calc {
+        height: 100px;
+        width: 330px;
+        display: flex;
+        justify-content: space-around;
+        align-items: flex-end;
+    }
+
+    .calc div {
+        width: 50px;
+    }
+
+    .calc1 span {
+        background-color: #3ea69c;
+    }
+
+    .calc1 p {
+        color: #3ea69c;
+    }
+
+    .calc2 span {
+        background-color: #f9bf00;
+    }
+
+    .calc2 p {
+        color: #f9bf00;
+    }
+
+    .calc3 span {
+        background-color: #da3249;
+    }
+
+    .calc3 p {
+        color: #da3249;
+    }
+
+    .calc4 span {
+        background-color: #326fd9;
+    }
+
+    .calc4 p {
+        color: #326fd9;
+    }
+
+    .calc5 span {
+        background-color: #af3bd9;
+    }
+
+    .calc5 p {
+        color: #af3bd9;
+    }
+
+
+
+    .testAnalysis .table {
+        height: 131px;
+        overflow-y: auto;
+        padding: 2px 2px 2px 5px;
+    }
+
+    .testAnalysis .table thead {
+        position: sticky;
+        position: -webkit-sticky;
+        top: -3px;
+    }
+
+    .testAnalysis .table::-webkit-scrollbar {
+        /*width: 4px;*/
+        /*height: 10px;*/
+        /*background-color: rgb(197 182 182 / 10%);*/
+        /*border-radius: 3px;*/
+    }
+
+    .testAnalysis .table::-webkit-scrollbar:hover {
+        background-color: rgb(197 182 182 / 10%);
+    }
+
+    .testAnalysis .table::-webkit-scrollbar-thumb {
+        /*background-color: #e3e3e3;*/
+        height: 11px;
+        border-radius: 3px;
+    }
+
+    .testAnalysis .table::-webkit-scrollbar-thumb:hover {
+        background-color: #e3e3e3;
+    }
+
+    .testAnalysis .table::-webkit-scrollbar-thumb:active {
+        background-color: #e3e3e3;
+    }
+
+    .testAnalysis table {
+        font-size: 14px;
+        line-height: 30px;
+    }
+
+    .testAnalysis table td {
+        text-align: center;
+    }
+
+    .testAnalysis table thead {
+        background-color: #e8f6f1;
+    }
+
+    #jiaoyi{
+        background-color: #ffffff;!important;
+    }
+
+    #zhongdeng{
+        background-color: #ffffff;!important;
+    }
+
+    #jiaonan{
+        background-color: #ffffff;!important;
+    }
+
+    #rongyi{
+        background-color: #ffffff;!important;
+    }
+
+    #kunnan{
+        background-color: #ffffff;!important;
+    }
+</style>
+<div class="py-10 px-20 none clearfix testAnalysis" id="testAnalysis">
+    <div class="clearfix">
+        <div class="fl mr-20">
+            <h2 class="border-solid-bottom line-height-30"><span class="d-inblock">试卷总体分析</span></h2>
+            <ul class="clearfix mt-10">
+                <li class="mr-20 fl"><span class="d-inblock mr-5 radius-4"></span>容易</li>
+                <li class="mr-20 fl"><span class="d-inblock mr-5 radius-4"></span>较易</li>
+                <li class="mr-20 fl"><span class="d-inblock mr-5 radius-4"></span>中等</li>
+                <li class="mr-20 fl"><span class="d-inblock mr-5 radius-4"></span>较难</li>
+                <li class="mr-20 fl"><span class="d-inblock mr-5 radius-4"></span>困难</li>
+            </ul>
+            <div class="calc border-solid-bottom relative">
+                <div class="calc4">
+                    <span class="d-block" style="height: 30%;"></span>
+                    <p class="absolute">容易<span id="rongyi"></span></p>
+                </div>
+                <div class="calc1">
+                    <span class="d-block" style="height: 30%;"></span>
+                    <p class="absolute">较易<span id="jiaoyi"></span></p>
+                </div>
+                <div class="calc2">
+                    <span class="d-block" style="height: 60%;"></span>
+                    <p class="absolute">中等<span id="zhongdeng"></span></p>
+                </div>
+                <div class="calc3"><span class="d-block" style="height: 10%;"></span>
+                    <p class="absolute">较难<span id="jiaonan"></span></p>
+                </div>
+                <div class="calc5"><span class="d-block" style="height: 10%;"></span>
+                    <p class="absolute">困难<span id="kunnan"></span></p>
+                </div>
+            </div>
+        </div>
+        <div class="fl">
+            <h2 class="border-solid-bottom line-height-30"><span class="d-inblock">试卷题型统计</span></h2>
+            <div class="table mt-10">
+                <table style="width: 265px;">
+                    <thead>
+                    <tr>
+                        <th class="font-bold">题型</th>
+                        <th class="font-bold">数量</th>
+                        <th class="font-bold">占比</th>
+                    </tr>
+                    </thead>
+                    <tbody id="analysisList">
+
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+    <div class="mt-20">
+        <h2 class="border-solid-bottom line-height-30"><span class="d-inblock">试卷知识点统计</span></h2>
+        <div class="table mt-10">
+            <table class="w-100">
+                <thead>
+                <tr>
+                    <th class="font-bold">知识点</th>
+                    <th class="font-bold">数量</th>
+                    <th class="font-bold">占比</th>
+                </tr>
+                </thead>
+                <tbody id="viewPointList">
+
+                </tbody>
+            </table>
+        </div>
+    </div>
+</div>
+
+
+<script type="text/javascript" src="/js/lazyload.js"></script>
+<script type="text/javascript" src="/js/crypto-js/crypto-js.js"></script>
+<script type="text/javascript" src="/js/crypto-js/aes.js"></script>
+<script type="text/javascript" src="/js/testbox.js?v=20260035002900100035"></script>
+<script type="text/javascript" src="/js/testaudio/wx-audio.js"></script>
+<script type="text/javascript" src="/js/test.js?v=20260035002900100035"></script>
+<script type="text/javascript" src="/js/paper/preview.js?v=20260035002900100035"></script>
+<script type="text/javascript" src="/js/quickDown.js?v=20260035002900100035"></script>
+<script type="text/javascript" src="/js/paper/paperDown.js?v=20260035002900100035"></script>
+<script type="text/javascript" src="/js/answerSheet/initSheet.js?v=20260035002900100035"></script>
+
+<script type="text/javascript">
+    var testCount = 12;
+    var quickDownEdu = 1, quickDownSub = 6;
+    var curFilterEdu = '1';
+    var curFilterSubj = '6';
+    var previewType = 0;
+    var userAuth = false;
+    var userLogin = false;
+    var paperTitle = "湖北省2025年高考真题地理试卷";
+    var testIds = [];
+    var userType = 0
+    testIds.push(14317760);
+testIds.push(14317770);
+testIds.push(14317779);
+testIds.push(14317793);
+    var finalHeight = 0;
+    var testBoxData = 0;
+    var knowledgePointsJson = '[{"eduLevel":1,"id":6273,"isHaveChild":true,"isTagVisible":false,"isVisible":true,"level":2,"name":"实用类文本阅读","orderNo":-1,"parentId":2747,"subject":1},{"eduLevel":1,"id":6274,"isHaveChild":true,"isTagVisible":false,"isVisible":true,"level":2,"name":"文学类文本阅读","orderNo":-1,"parentId":2747,"subject":1},{"eduLevel":1,"id":26112,"isHaveChild":true,"isTagVisible":true,"isVisible":true,"level":3,"name":"文言基础知识","orderNo":0,"parentId":26071,"subject":1},{"eduLevel":1,"id":26113,"isHaveChild":true,"isTagVisible":true,"isVisible":true,"level":3,"name":"常见考点","orderNo":0,"parentId":26071,"subject":1},{"eduLevel":1,"id":26114,"isHaveChild":true,"isTagVisible":true,"isVisible":true,"level":3,"name":"常考篇目","orderNo":0,"parentId":26071,"subject":1},{"eduLevel":1,"id":26115,"isHaveChild":false,"isTagVisible":true,"isVisible":true,"level":4,"name":"《史记》选篇","orderNo":0,"parentId":26114,"subject":1},{"eduLevel":1,"id":13060,"isHaveChild":true,"isTagVisible":true,"isVisible":true,"level":2,"name":"图文转换","orderNo":0,"parentId":2752,"subject":1},{"eduLevel":1,"id":26140,"isHaveChild":false,"isTagVisible":true,"isVisible":true,"level":4,"name":"分析信息，归纳要点","orderNo":0,"parentId":26113,"subject":1},{"eduLevel":1,"id":26141,"isHaveChild":false,"isTagVisible":true,"isVisible":true,"level":4,"name":"概括、分析人物形象","orderNo":0,"parentId":26113,"subject":1},{"eduLevel":1,"id":26142,"isHaveChild":false,"isTagVisible":true,"isVisible":true,"level":4,"name":"分析理解文章内容","orderNo":0,"parentId":26113,"subject":1},{"eduLevel":1,"id":26143,"isHaveChild":false,"isTagVisible":true,"isVisible":true,"level":4,"name":"评价探究文中思想观点","orderNo":0,"parentId":26113,"subject":1},{"eduLevel":1,"id":26144,"isHaveChild":false,"isTagVisible":true,"isVisible":true,"level":4,"name":"文言断句","orderNo":0,"parentId":26112,"subject":1},{"eduLevel":1,"id":26145,"isHaveChild":false,"isTagVisible":true,"isVisible":true,"level":4,"name":"古代文化常识","orderNo":0,"parentId":26112,"subject":1},{"eduLevel":1,"id":26146,"isHaveChild":false,"isTagVisible":true,"isVisible":true,"level":4,"name":"翻译句子","orderNo":0,"parentId":26112,"subject":1},{"eduLevel":1,"id":26147,"isHaveChild":true,"isTagVisible":true,"isVisible":true,"level":4,"name":"文言句式","orderNo":0,"parentId":26112,"subject":1},{"eduLevel":1,"id":26148,"isHaveChild":false,"isTagVisible":true,"isVisible":true,"level":5,"name":"倒装句","orderNo":0,"parentId":26147,"subject":1},{"eduLevel":1,"id":26149,"isHaveChild":false,"isTagVisible":true,"isVisible":true,"level":5,"name":"判断句","orderNo":0,"parentId":26147,"subject":1},{"eduLevel":1,"id":26150,"isHaveChild":false,"isTagVisible":true,"isVisible":true,"level":5,"name":"省略句","orderNo":0,"parentId":26147,"subject":1},{"eduLevel":1,"id":26151,"isHaveChild":false,"isTagVisible":true,"isVisible":true,"level":5,"name":"被动句","orderNo":0,"parentId":26147,"subject":1},{"eduLevel":1,"id":26152,"isHaveChild":false,"isTagVisible":true,"isVisible":true,"level":5,"name":"固定句式","orderNo":0,"parentId":26147,"subject":1},{"eduLevel":1,"id":26153,"isHaveChild":false,"isTagVisible":true,"isVisible":true,"level":4,"name":"一词多义","orderNo":0,"parentId":26112,"subject":1},{"eduLevel":1,"id":26154,"isHaveChild":false,"isTagVisible":true,"isVisible":true,"level":4,"name":"通假字","orderNo":0,"parentId":26112,"subject":1},{"eduLevel":1,"id":26155,"isHaveChild":false,"isTagVisible":true,"isVisible":true,"level":4,"name":"古今异义","orderNo":0,"parentId":26112,"subject":1},{"eduLevel":1,"id":26156,"isHaveChild":false,"isTagVisible":true,"isVisible":true,"level":4,"name":"词类活用","orderNo":0,"parentId":26112,"subject":1},{"eduLevel":1,"id":26157,"isHaveChild":false,"isTagVisible":true,"isVisible":true,"level":4,"name":"偏义复词","orderNo":0,"parentId":26112,"subject":1},{"eduLevel":1,"id":26158,"isHaveChild":false,"isTagVisible":true,"isVisible":true,"level":4,"name":"文言虚词","orderNo":0,"parentId":26112,"subject":1},{"eduLevel":1,"id":26159,"isHaveChild":false,"isTagVisible":true,"isVisible":true,"level":4,"name":"文言实词","orderNo":0,"parentId":26112,"subject":1},{"eduLevel":1,"id":26160,"isHaveChild":true,"isTagVisible":true,"isVisible":true,"level":3,"name":"文学类文本体裁","orderNo":0,"parentId":26070,"subject":1},{"eduLevel":1,"id":26161,"isHaveChild":true,"isTagVisible":true,"isVisible":true,"level":3,"name":"文学类文本常设考点","orderNo":0,"parentId":26070,"subject":1},{"eduLevel":1,"id":26162,"isHaveChild":false,"isTagVisible":true,"isVisible":true,"level":4,"name":"分析文章相关内容（选择题）","orderNo":0,"parentId":26161,"subject":1},{"eduLevel":1,"id":26163,"isHaveChild":false,"isTagVisible":true,"isVisible":true,"level":4,"name":"鉴赏文章的艺术特色（选择题）","orderNo":0,"parentId":26161,"subject":1},{"eduLevel":1,"id":26164,"isHaveChild":false,"isTagVisible":true,"isVisible":true,"level":4,"name":"理解重要词语、句子含义","orderNo":0,"parentId":26161,"subject":1},{"eduLevel":1,"id":26165,"isHaveChild":false,"isTagVisible":true,"isVisible":true,"level":4,"name":"文章的表达技巧","orderNo":0,"parentId":26161,"subject":1},{"eduLevel":1,"id":26166,"isHaveChild":false,"isTagVisible":true,"isVisible":true,"level":4,"name":"概括情节及分析情节、语段的作用","orderNo":0,"parentId":26161,"subject":1},{"eduLevel":1,"id":26167,"isHaveChild":false,"isTagVisible":true,"isVisible":true,"level":4,"name":"鉴赏艺术形象","orderNo":0,"parentId":26161,"subject":1},{"eduLevel":1,"id":26168,"isHaveChild":false,"isTagVisible":true,"isVisible":true,"level":4,"name":"环境描写及作用","orderNo":0,"parentId":26161,"subject":1},{"eduLevel":1,"id":26169,"isHaveChild":false,"isTagVisible":true,"isVisible":true,"level":4,"name":"标题的含义和作用","orderNo":0,"parentId":26161,"subject":1},{"eduLevel":1,"id":26174,"isHaveChild":false,"isTagVisible":true,"isVisible":true,"level":4,"name":"品味语言艺术","orderNo":0,"parentId":26161,"subject":1},{"eduLevel":1,"id":26175,"isHaveChild":false,"isTagVisible":true,"isVisible":true,"level":4,"name":"文章的叙述技巧","orderNo":0,"parentId":26161,"subject":1},{"eduLevel":1,"id":26176,"isHaveChild":false,"isTagVisible":true,"isVisible":true,"level":4,"name":"分析结构、概括主题","orderNo":0,"parentId":26161,"subject":1},{"eduLevel":1,"id":26177,"isHaveChild":false,"isTagVisible":true,"isVisible":true,"level":4,"name":"探究作品意蕴","orderNo":0,"parentId":26161,"subject":1},{"eduLevel":1,"id":26178,"isHaveChild":true,"isTagVisible":true,"isVisible":true,"level":4,"name":"小说","orderNo":0,"parentId":26160,"subject":1},{"eduLevel":1,"id":26179,"isHaveChild":false,"isTagVisible":true,"isVisible":true,"level":4,"name":"散文","orderNo":0,"parentId":26160,"subject":1},{"eduLevel":1,"id":26180,"isHaveChild":false,"isTagVisible":true,"isVisible":true,"level":4,"name":"戏剧","orderNo":0,"parentId":26160,"subject":1},{"eduLevel":1,"id":26181,"isHaveChild":false,"isTagVisible":true,"isVisible":true,"level":4,"name":"现代诗歌","orderNo":0,"parentId":26160,"subject":1},{"eduLevel":1,"id":26182,"isHaveChild":false,"isTagVisible":true,"isVisible":true,"level":5,"name":"中国小说","orderNo":0,"parentId":26178,"subject":1},{"eduLevel":1,"id":26183,"isHaveChild":false,"isTagVisible":true,"isVisible":true,"level":5,"name":"外国小说","orderNo":0,"parentId":26178,"subject":1},{"eduLevel":1,"id":26184,"isHaveChild":true,"isTagVisible":true,"isVisible":true,"level":3,"name":"实用类文本常见类型","orderNo":0,"parentId":26069,"subject":1},{"eduLevel":1,"id":26185,"isHaveChild":true,"isTagVisible":true,"isVisible":true,"level":3,"name":"实用类文本常设考点","orderNo":0,"parentId":26069,"subject":1},{"eduLevel":1,"id":26186,"isHaveChild":false,"isTagVisible":true,"isVisible":true,"level":4,"name":"理解重要概念的含义","orderNo":0,"parentId":26185,"subject":1},{"eduLevel":1,"id":26187,"isHaveChild":false,"isTagVisible":true,"isVisible":true,"level":4,"name":"理解重要句、段的含义和作用","orderNo":0,"parentId":26185,"subject":1},{"eduLevel":1,"id":26188,"isHaveChild":false,"isTagVisible":true,"isVisible":true,"level":4,"name":"筛选并整合文中信息","orderNo":0,"parentId":26185,"subject":1},{"eduLevel":1,"id":26189,"isHaveChild":false,"isTagVisible":true,"isVisible":true,"level":4,"name":"分析、理解文章内容","orderNo":0,"parentId":26185,"subject":1},{"eduLevel":1,"id":26190,"isHaveChild":false,"isTagVisible":true,"isVisible":true,"level":4,"name":"对多个信息进行比较、辨析","orderNo":0,"parentId":26185,"subject":1},{"eduLevel":1,"id":26191,"isHaveChild":false,"isTagVisible":true,"isVisible":true,"level":4,"name":"分析概括作者的观点态度","orderNo":0,"parentId":26185,"subject":1},{"eduLevel":1,"id":26192,"isHaveChild":false,"isTagVisible":true,"isVisible":true,"level":4,"name":"归纳概括要点","orderNo":0,"parentId":26185,"subject":1},{"eduLevel":1,"id":26193,"isHaveChild":false,"isTagVisible":true,"isVisible":true,"level":4,"name":"探究内容，提出见解","orderNo":0,"parentId":26185,"subject":1},{"eduLevel":1,"id":26194,"isHaveChild":false,"isTagVisible":true,"isVisible":true,"level":4,"name":"评价社会价值和影响","orderNo":0,"parentId":26185,"subject":1},{"eduLevel":1,"id":26195,"isHaveChild":false,"isTagVisible":true,"isVisible":true,"level":4,"name":"传记","orderNo":0,"parentId":26184,"subject":1},{"eduLevel":1,"id":26196,"isHaveChild":false,"isTagVisible":true,"isVisible":true,"level":4,"name":"新闻","orderNo":0,"parentId":26184,"subject":1},{"eduLevel":1,"id":26197,"isHaveChild":false,"isTagVisible":true,"isVisible":true,"level":4,"name":"报告","orderNo":0,"parentId":26184,"subject":1},{"eduLevel":1,"id":26198,"isHaveChild":false,"isTagVisible":true,"isVisible":true,"level":4,"name":"科普","orderNo":0,"parentId":26184,"subject":1},{"eduLevel":1,"id":26199,"isHaveChild":false,"isTagVisible":true,"isVisible":true,"level":4,"name":"访谈","orderNo":0,"parentId":26184,"subject":1},{"eduLevel":1,"id":26200,"isHaveChild":false,"isTagVisible":true,"isVisible":true,"level":4,"name":"非连续性文本阅读","orderNo":0,"parentId":26184,"subject":1},{"eduLevel":1,"id":26201,"isHaveChild":false,"isTagVisible":true,"isVisible":true,"level":2,"name":"记忆型默写","orderNo":0,"parentId":26053,"subject":1},{"eduLevel":1,"id":26202,"isHaveChild":false,"isTagVisible":true,"isVisible":true,"level":2,"name":"情境型默写","orderNo":0,"parentId":26053,"subject":1},{"eduLevel":1,"id":26203,"isHaveChild":false,"isTagVisible":true,"isVisible":true,"level":2,"name":"组合型默写","orderNo":0,"parentId":26053,"subject":1},{"eduLevel":1,"id":26204,"isHaveChild":true,"isTagVisible":true,"isVisible":true,"level":2,"name":"汉字","orderNo":0,"parentId":26052,"subject":1},{"eduLevel":1,"id":26205,"isHaveChild":true,"isTagVisible":true,"isVisible":true,"level":2,"name":"词汇","orderNo":0,"parentId":26052,"subject":1},{"eduLevel":1,"id":26206,"isHaveChild":true,"isTagVisible":true,"isVisible":true,"level":2,"name":"句子","orderNo":0,"parentId":26052,"subject":1},{"eduLevel":1,"id":26207,"isHaveChild":true,"isTagVisible":true,"isVisible":true,"level":2,"name":"语段","orderNo":0,"parentId":26052,"subject":1},{"eduLevel":1,"id":26208,"isHaveChild":false,"isTagVisible":true,"isVisible":true,"level":2,"name":"文学常识","orderNo":0,"parentId":26052,"subject":1},{"eduLevel":1,"id":26209,"isHaveChild":false,"isTagVisible":true,"isVisible":true,"level":3,"name":"字音","orderNo":0,"parentId":26204,"subject":1},{"eduLevel":1,"id":26210,"isHaveChild":false,"isTagVisible":true,"isVisible":true,"level":3,"name":"字形","orderNo":0,"parentId":26204,"subject":1},{"eduLevel":1,"id":26211,"isHaveChild":false,"isTagVisible":true,"isVisible":true,"level":3,"name":"词性","orderNo":0,"parentId":26205,"subject":1},{"eduLevel":1,"id":26212,"isHaveChild":false,"isTagVisible":true,"isVisible":true,"level":3,"name":"词语的感情色彩","orderNo":0,"parentId":26205,"subject":1},{"eduLevel":1,"id":26213,"isHaveChild":false,"isTagVisible":true,"isVisible":true,"level":3,"name":"词义","orderNo":0,"parentId":26205,"subject":1},{"eduLevel":1,"id":26214,"isHaveChild":false,"isTagVisible":true,"isVisible":true,"level":3,"name":"词的语境义","orderNo":0,"parentId":26205,"subject":1},{"eduLevel":1,"id":26215,"isHaveChild":false,"isTagVisible":true,"isVisible":true,"level":3,"name":"一般词语","orderNo":0,"parentId":26205,"subject":1},{"eduLevel":1,"id":26216,"isHaveChild":false,"isTagVisible":true,"isVisible":true,"level":3,"name":"关联词语","orderNo":0,"parentId":26205,"subject":1},{"eduLevel":1,"id":26217,"isHaveChild":false,"isTagVisible":true,"isVisible":true,"level":3,"name":"成语","orderNo":0,"parentId":26205,"subject":1},{"eduLevel":1,"id":26218,"isHaveChild":false,"isTagVisible":true,"isVisible":true,"level":3,"name":"短语","orderNo":0,"parentId":26205,"subject":1},{"eduLevel":1,"id":26219,"isHaveChild":false,"isTagVisible":true,"isVisible":true,"level":3,"name":"歇后语、谚语、熟语","orderNo":0,"parentId":26205,"subject":1},{"eduLevel":1,"id":26220,"isHaveChild":false,"isTagVisible":true,"isVisible":true,"level":3,"name":"句义","orderNo":0,"parentId":26206,"subject":1},{"eduLevel":1,"id":26221,"isHaveChild":false,"isTagVisible":true,"isVisible":true,"level":3,"name":"句法","orderNo":0,"parentId":26206,"subject":1},{"eduLevel":1,"id":26222,"isHaveChild":false,"isTagVisible":true,"isVisible":true,"level":3,"name":"标点符号","orderNo":0,"parentId":26206,"subject":1},{"eduLevel":1,"id":26223,"isHaveChild":false,"isTagVisible":true,"isVisible":true,"level":3,"name":"语句停顿","orderNo":0,"parentId":26206,"subject":1},{"eduLevel":1,"id":26224,"isHaveChild":false,"isTagVisible":true,"isVisible":true,"level":3,"name":"修辞手法","orderNo":0,"parentId":26206,"subject":1},{"eduLevel":1,"id":26225,"isHaveChild":true,"isTagVisible":true,"isVisible":true,"level":3,"name":"辨析并修改病句","orderNo":0,"parentId":26206,"subject":1},{"eduLevel":1,"id":26226,"isHaveChild":false,"isTagVisible":true,"isVisible":true,"level":3,"name":"排列句子顺序","orderNo":0,"parentId":26206,"subject":1},{"eduLevel":1,"id":26227,"isHaveChild":false,"isTagVisible":true,"isVisible":true,"level":3,"name":"补充句子","orderNo":0,"parentId":26206,"subject":1},{"eduLevel":1,"id":26228,"isHaveChild":false,"isTagVisible":true,"isVisible":true,"level":3,"name":"仿用句式","orderNo":0,"parentId":26206,"subject":1},{"eduLevel":1,"id":26229,"isHaveChild":false,"isTagVisible":true,"isVisible":true,"level":3,"name":"变换句式","orderNo":0,"parentId":26206,"subject":1},{"eduLevel":1,"id":26230,"isHaveChild":false,"isTagVisible":true,"isVisible":true,"level":3,"name":"语段综合","orderNo":0,"parentId":26207,"subject":1},{"eduLevel":1,"id":26231,"isHaveChild":true,"isTagVisible":true,"isVisible":true,"level":3,"name":"表达简明、连贯、得体","orderNo":0,"parentId":26207,"subject":1},{"eduLevel":1,"id":26232,"isHaveChild":true,"isTagVisible":true,"isVisible":true,"level":3,"name":"表达准确、鲜明、生动","orderNo":0,"parentId":26207,"subject":1},{"eduLevel":1,"id":26233,"isHaveChild":true,"isTagVisible":true,"isVisible":true,"level":3,"name":"压缩语段","orderNo":0,"parentId":26207,"subject":1},{"eduLevel":1,"id":26234,"isHaveChild":true,"isTagVisible":true,"isVisible":true,"level":3,"name":"扩展语句","orderNo":0,"parentId":26207,"subject":1},{"eduLevel":1,"id":26235,"isHaveChild":true,"isTagVisible":true,"isVisible":true,"level":3,"name":"图文转换","orderNo":0,"parentId":26207,"subject":1},{"eduLevel":1,"id":26236,"isHaveChild":true,"isTagVisible":true,"isVisible":true,"level":3,"name":"语言应用场景","orderNo":0,"parentId":26207,"subject":1},{"eduLevel":1,"id":26237,"isHaveChild":false,"isTagVisible":true,"isVisible":true,"level":3,"name":"综合读写","orderNo":0,"parentId":26207,"subject":1},{"eduLevel":1,"id":26238,"isHaveChild":false,"isTagVisible":true,"isVisible":true,"level":4,"name":"搭配不当","orderNo":0,"parentId":26225,"subject":1},{"eduLevel":1,"id":26239,"isHaveChild":false,"isTagVisible":true,"isVisible":true,"level":4,"name":"语序不当","orderNo":0,"parentId":26225,"subject":1},{"eduLevel":1,"id":26240,"isHaveChild":false,"isTagVisible":true,"isVisible":true,"level":4,"name":"成分残缺或赘余","orderNo":0,"parentId":26225,"subject":1},{"eduLevel":1,"id":26241,"isHaveChild":false,"isTagVisible":true,"isVisible":true,"level":4,"name":"不合逻辑","orderNo":0,"parentId":26225,"subject":1},{"eduLevel":1,"id":26242,"isHaveChild":false,"isTagVisible":true,"isVisible":true,"level":4,"name":"结构混乱","orderNo":0,"parentId":26225,"subject":1},{"eduLevel":1,"id":26243,"isHaveChild":false,"isTagVisible":true,"isVisible":true,"level":4,"name":"表意不明","orderNo":0,"parentId":26225,"subject":1},{"eduLevel":1,"id":26244,"isHaveChild":false,"isTagVisible":true,"isVisible":true,"level":4,"name":"表达简明","orderNo":0,"parentId":26231,"subject":1},{"eduLevel":1,"id":26245,"isHaveChild":false,"isTagVisible":true,"isVisible":true,"level":4,"name":"情境补写","orderNo":0,"parentId":26231,"subject":1},{"eduLevel":1,"id":26246,"isHaveChild":false,"isTagVisible":true,"isVisible":true,"level":4,"name":"语句复位","orderNo":0,"parentId":26231,"subject":1},{"eduLevel":1,"id":26247,"isHaveChild":false,"isTagVisible":true,"isVisible":true,"level":4,"name":"表达得体","orderNo":0,"parentId":26231,"subject":1},{"eduLevel":1,"id":26248,"isHaveChild":false,"isTagVisible":true,"isVisible":true,"level":4,"name":"表达准确","orderNo":0,"parentId":26232,"subject":1},{"eduLevel":1,"id":26249,"isHaveChild":false,"isTagVisible":true,"isVisible":true,"level":4,"name":"句段的表达效果","orderNo":0,"parentId":26232,"subject":1},{"eduLevel":1,"id":26250,"isHaveChild":false,"isTagVisible":true,"isVisible":true,"level":4,"name":"逻辑问题","orderNo":0,"parentId":26232,"subject":1},{"eduLevel":1,"id":26251,"isHaveChild":false,"isTagVisible":true,"isVisible":true,"level":4,"name":"探讨问题，表达观点","orderNo":0,"parentId":26232,"subject":1},{"eduLevel":1,"id":26252,"isHaveChild":false,"isTagVisible":true,"isVisible":true,"level":4,"name":"表达鲜明、生动","orderNo":0,"parentId":26232,"subject":1},{"eduLevel":1,"id":26253,"isHaveChild":false,"isTagVisible":true,"isVisible":true,"level":4,"name":"下定义","orderNo":0,"parentId":26233,"subject":1},{"eduLevel":1,"id":26254,"isHaveChild":false,"isTagVisible":true,"isVisible":true,"level":4,"name":"概括要点","orderNo":0,"parentId":26233,"subject":1},{"eduLevel":1,"id":26256,"isHaveChild":false,"isTagVisible":true,"isVisible":true,"level":4,"name":"拟写新闻标题、一句话新闻","orderNo":0,"parentId":26233,"subject":1},{"eduLevel":1,"id":26258,"isHaveChild":false,"isTagVisible":true,"isVisible":true,"level":4,"name":"语句扩展","orderNo":0,"parentId":26234,"subject":1},{"eduLevel":1,"id":26259,"isHaveChild":false,"isTagVisible":true,"isVisible":true,"level":4,"name":"话题扩展","orderNo":0,"parentId":26234,"subject":1},{"eduLevel":1,"id":26260,"isHaveChild":false,"isTagVisible":true,"isVisible":true,"level":4,"name":"情景扩展","orderNo":0,"parentId":26234,"subject":1},{"eduLevel":1,"id":2709,"isHaveChild":true,"isTagVisible":false,"isVisible":true,"level":2,"name":"词汇","orderNo":0,"parentId":2708,"subject":1},{"eduLevel":1,"id":26261,"isHaveChild":false,"isTagVisible":true,"isVisible":true,"level":4,"name":"图表、表格","orderNo":0,"parentId":26235,"subject":1},{"eduLevel":1,"id":26262,"isHaveChild":false,"isTagVisible":true,"isVisible":true,"level":4,"name":"徽标","orderNo":0,"parentId":26235,"subject":1},{"eduLevel":1,"id":26263,"isHaveChild":false,"isTagVisible":true,"isVisible":true,"level":4,"name":"漫画","orderNo":0,"parentId":26235,"subject":1},{"eduLevel":1,"id":26266,"isHaveChild":false,"isTagVisible":true,"isVisible":true,"level":4,"name":"流程图、结构图","orderNo":0,"parentId":26235,"subject":1},{"eduLevel":1,"id":26267,"isHaveChild":false,"isTagVisible":true,"isVisible":true,"level":4,"name":"思维导图","orderNo":0,"parentId":26235,"subject":1},{"eduLevel":1,"id":26268,"isHaveChild":false,"isTagVisible":true,"isVisible":true,"level":4,"name":"照片","orderNo":0,"parentId":26235,"subject":1},{"eduLevel":1,"id":26269,"isHaveChild":false,"isTagVisible":true,"isVisible":true,"level":4,"name":"其他","orderNo":0,"parentId":26235,"subject":1},{"eduLevel":1,"id":2718,"isHaveChild":true,"isTagVisible":true,"isVisible":true,"level":3,"name":"正确使用词语（包括熟语）","orderNo":0,"parentId":2709,"subject":1},{"eduLevel":1,"id":26270,"isHaveChild":false,"isTagVisible":true,"isVisible":true,"level":4,"name":"对联","orderNo":0,"parentId":26236,"subject":1},{"eduLevel":1,"id":26271,"isHaveChild":false,"isTagVisible":true,"isVisible":true,"level":4,"name":"宣传语","orderNo":0,"parentId":26236,"subject":1},{"eduLevel":1,"id":26272,"isHaveChild":false,"isTagVisible":true,"isVisible":true,"level":4,"name":"劝说词","orderNo":0,"parentId":26236,"subject":1},{"eduLevel":1,"id":2721,"isHaveChild":true,"isTagVisible":false,"isVisible":true,"level":2,"name":"句子","orderNo":0,"parentId":2708,"subject":1},{"eduLevel":1,"id":26273,"isHaveChild":false,"isTagVisible":true,"isVisible":true,"level":4,"name":"短评","orderNo":0,"parentId":26236,"subject":1},{"eduLevel":1,"id":26274,"isHaveChild":false,"isTagVisible":true,"isVisible":true,"level":4,"name":"论文提纲","orderNo":0,"parentId":26236,"subject":1},{"eduLevel":1,"id":26275,"isHaveChild":false,"isTagVisible":true,"isVisible":true,"level":4,"name":"主持采访","orderNo":0,"parentId":26236,"subject":1},{"eduLevel":1,"id":26276,"isHaveChild":false,"isTagVisible":true,"isVisible":true,"level":4,"name":"其他","orderNo":0,"parentId":26236,"subject":1},{"eduLevel":1,"id":2733,"isHaveChild":false,"isTagVisible":false,"isVisible":true,"level":3,"name":"句式","orderNo":0,"parentId":2721,"subject":1},{"eduLevel":1,"id":2735,"isHaveChild":true,"isTagVisible":false,"isVisible":true,"level":2,"name":"古代汉语知识","orderNo":0,"parentId":2708,"subject":1},{"eduLevel":1,"id":2744,"isHaveChild":true,"isTagVisible":false,"isVisible":true,"level":2,"name":"识记","orderNo":0,"parentId":2708,"subject":1},{"eduLevel":1,"id":2746,"isHaveChild":true,"isTagVisible":true,"isVisible":true,"level":3,"name":"诗文默写","orderNo":0,"parentId":2744,"subject":1},{"eduLevel":1,"id":2749,"isHaveChild":true,"isTagVisible":false,"isVisible":true,"level":2,"name":"古诗词阅读","orderNo":0,"parentId":2747,"subject":1},{"eduLevel":1,"id":2750,"isHaveChild":true,"isTagVisible":false,"isVisible":true,"level":2,"name":"论述类文本阅读","orderNo":0,"parentId":2747,"subject":1},{"eduLevel":1,"id":26052,"isHaveChild":true,"isTagVisible":true,"isVisible":true,"level":1,"name":"语言文字运用","orderNo":0,"subject":1},{"eduLevel":1,"id":26053,"isHaveChild":true,"isTagVisible":true,"isVisible":true,"level":1,"name":"名篇名句默写","orderNo":0,"subject":1},{"eduLevel":1,"id":26054,"isHaveChild":true,"isTagVisible":true,"isVisible":true,"level":1,"name":"阅读与鉴赏","orderNo":0,"subject":1},{"eduLevel":1,"id":26055,"isHaveChild":true,"isTagVisible":true,"isVisible":true,"level":1,"name":"写作","orderNo":0,"subject":1},{"eduLevel":1,"id":2760,"isHaveChild":true,"isTagVisible":false,"isVisible":true,"level":2,"name":"材料作文","orderNo":0,"parentId":2759,"subject":1},{"eduLevel":1,"id":26056,"isHaveChild":true,"isTagVisible":true,"isVisible":true,"level":2,"name":"材料作文","orderNo":0,"parentId":26055,"subject":1},{"eduLevel":1,"id":2761,"isHaveChild":false,"isTagVisible":false,"isVisible":true,"level":2,"name":"话题作文","orderNo":0,"parentId":2759,"subject":1},{"eduLevel":1,"id":26057,"isHaveChild":false,"isTagVisible":true,"isVisible":true,"level":2,"name":"话题作文 ","orderNo":0,"parentId":26055,"subject":1},{"eduLevel":1,"id":2762,"isHaveChild":false,"isTagVisible":false,"isVisible":true,"level":2,"name":"命题作文、半命题作文","orderNo":0,"parentId":2759,"subject":1},{"eduLevel":1,"id":2763,"isHaveChild":false,"isTagVisible":false,"isVisible":true,"level":2,"name":"其他作文","orderNo":0,"parentId":2759,"subject":1},{"eduLevel":1,"id":26069,"isHaveChild":true,"isTagVisible":true,"isVisible":true,"level":2,"name":"实用类文本阅读","orderNo":0,"parentId":26054,"subject":1},{"eduLevel":1,"id":26076,"isHaveChild":false,"isTagVisible":true,"isVisible":true,"level":3,"name":"《红楼梦》","orderNo":0,"parentId":26074,"subject":1},{"eduLevel":1,"id":26077,"isHaveChild":false,"isTagVisible":true,"isVisible":true,"level":3,"name":"《乡土中国》","orderNo":0,"parentId":26074,"subject":1},{"eduLevel":1,"id":26078,"isHaveChild":true,"isTagVisible":true,"isVisible":true,"level":3,"name":"论述类文本常见类型","orderNo":0,"parentId":26073,"subject":1},{"eduLevel":1,"id":26079,"isHaveChild":true,"isTagVisible":true,"isVisible":true,"level":3,"name":"论述类文本常设考点","orderNo":0,"parentId":26073,"subject":1},{"eduLevel":1,"id":26080,"isHaveChild":false,"isTagVisible":true,"isVisible":true,"level":4,"name":"学术论文","orderNo":0,"parentId":26078,"subject":1},{"eduLevel":1,"id":26081,"isHaveChild":false,"isTagVisible":true,"isVisible":true,"level":4,"name":"政论文","orderNo":0,"parentId":26078,"subject":1},{"eduLevel":1,"id":26082,"isHaveChild":false,"isTagVisible":true,"isVisible":true,"level":4,"name":"时评","orderNo":0,"parentId":26078,"subject":1},{"eduLevel":1,"id":26083,"isHaveChild":false,"isTagVisible":true,"isVisible":true,"level":4,"name":"书评","orderNo":0,"parentId":26078,"subject":1},{"eduLevel":1,"id":26084,"isHaveChild":false,"isTagVisible":true,"isVisible":true,"level":4,"name":"其他","orderNo":0,"parentId":26078,"subject":1},{"eduLevel":1,"id":26085,"isHaveChild":false,"isTagVisible":true,"isVisible":true,"level":4,"name":"理解重要概念的含义","orderNo":0,"parentId":26079,"subject":1},{"eduLevel":1,"id":26086,"isHaveChild":false,"isTagVisible":true,"isVisible":true,"level":4,"name":"理解重要句、段的含义和作用","orderNo":0,"parentId":26079,"subject":1},{"eduLevel":1,"id":26087,"isHaveChild":false,"isTagVisible":true,"isVisible":true,"level":4,"name":"筛选并整合文中信息","orderNo":0,"parentId":26079,"subject":1},{"eduLevel":1,"id":26088,"isHaveChild":false,"isTagVisible":true,"isVisible":true,"level":4,"name":"分析文章结构和思路","orderNo":0,"parentId":26079,"subject":1},{"eduLevel":1,"id":26089,"isHaveChild":false,"isTagVisible":true,"isVisible":true,"level":4,"name":"分析概括作者的观点态度","orderNo":0,"parentId":26079,"subject":1},{"eduLevel":1,"id":26090,"isHaveChild":false,"isTagVisible":true,"isVisible":true,"level":4,"name":"归纳概括要点","orderNo":0,"parentId":26079,"subject":1},{"eduLevel":1,"id":26091,"isHaveChild":false,"isTagVisible":true,"isVisible":true,"level":4,"name":"分析论点、论据、论证方法","orderNo":0,"parentId":26079,"subject":1},{"eduLevel":1,"id":26092,"isHaveChild":false,"isTagVisible":true,"isVisible":true,"level":4,"name":"对多个信息进行比较、辨析","orderNo":0,"parentId":26079,"subject":1},{"eduLevel":1,"id":26093,"isHaveChild":false,"isTagVisible":true,"isVisible":true,"level":4,"name":"根据文本内容进行推理判断","orderNo":0,"parentId":26079,"subject":1},{"eduLevel":1,"id":26094,"isHaveChild":true,"isTagVisible":true,"isVisible":true,"level":3,"name":"古代诗歌体裁","orderNo":0,"parentId":26072,"subject":1},{"eduLevel":1,"id":26095,"isHaveChild":true,"isTagVisible":true,"isVisible":true,"level":3,"name":"古代诗歌常设考点","orderNo":0,"parentId":26072,"subject":1},{"eduLevel":1,"id":26096,"isHaveChild":true,"isTagVisible":true,"isVisible":true,"level":3,"name":"古代诗歌常见题材","orderNo":0,"parentId":26072,"subject":1},{"eduLevel":1,"id":26097,"isHaveChild":false,"isTagVisible":true,"isVisible":true,"level":4,"name":"咏史怀古","orderNo":0,"parentId":26096,"subject":1},{"eduLevel":1,"id":26098,"isHaveChild":false,"isTagVisible":true,"isVisible":true,"level":4,"name":"羁旅思乡","orderNo":0,"parentId":26096,"subject":1},{"eduLevel":1,"id":26099,"isHaveChild":false,"isTagVisible":true,"isVisible":true,"level":4,"name":"边塞征战","orderNo":0,"parentId":26096,"subject":1},{"eduLevel":1,"id":26100,"isHaveChild":false,"isTagVisible":true,"isVisible":true,"level":4,"name":"山水田园","orderNo":0,"parentId":26096,"subject":1},{"eduLevel":1,"id":26101,"isHaveChild":false,"isTagVisible":true,"isVisible":true,"level":4,"name":"写景咏物","orderNo":0,"parentId":26096,"subject":1},{"eduLevel":1,"id":26102,"isHaveChild":false,"isTagVisible":true,"isVisible":true,"level":4,"name":"思妇闺怨","orderNo":0,"parentId":26096,"subject":1},{"eduLevel":1,"id":26103,"isHaveChild":false,"isTagVisible":true,"isVisible":true,"level":4,"name":"送别抒情","orderNo":0,"parentId":26096,"subject":1},{"eduLevel":1,"id":26104,"isHaveChild":false,"isTagVisible":true,"isVisible":true,"level":4,"name":"理解分析古诗词内容","orderNo":0,"parentId":26095,"subject":1},{"eduLevel":1,"id":26105,"isHaveChild":false,"isTagVisible":true,"isVisible":true,"level":4,"name":"鉴赏古诗词形象","orderNo":0,"parentId":26095,"subject":1},{"eduLevel":1,"id":26106,"isHaveChild":false,"isTagVisible":true,"isVisible":true,"level":4,"name":"鉴赏古诗词表达技巧","orderNo":0,"parentId":26095,"subject":1},{"eduLevel":1,"id":26107,"isHaveChild":false,"isTagVisible":true,"isVisible":true,"level":4,"name":"鉴赏古诗词语言","orderNo":0,"parentId":26095,"subject":1},{"eduLevel":1,"id":26108,"isHaveChild":false,"isTagVisible":true,"isVisible":true,"level":4,"name":"分析古诗词思想内容、观点态度","orderNo":0,"parentId":26095,"subject":1},{"eduLevel":1,"id":26109,"isHaveChild":false,"isTagVisible":true,"isVisible":true,"level":4,"name":"诗","orderNo":0,"parentId":26094,"subject":1},{"eduLevel":1,"id":26110,"isHaveChild":false,"isTagVisible":true,"isVisible":true,"level":4,"name":"词","orderNo":0,"parentId":26094,"subject":1},{"eduLevel":1,"id":26111,"isHaveChild":false,"isTagVisible":true,"isVisible":true,"level":4,"name":"曲","orderNo":0,"parentId":26094,"subject":1},{"eduLevel":1,"id":13079,"isHaveChild":false,"isTagVisible":false,"isVisible":true,"level":3,"name":"文言断句","orderNo":1,"parentId":2735,"subject":1},{"eduLevel":1,"id":13097,"isHaveChild":false,"isTagVisible":false,"isVisible":true,"level":3,"name":"叙事类（材料作文）","orderNo":1,"parentId":2760,"subject":1},{"eduLevel":1,"id":20350,"isHaveChild":true,"isTagVisible":true,"isVisible":true,"level":3,"name":"实用类文本常见类型","orderNo":1,"parentId":6273,"subject":1},{"eduLevel":1,"id":20363,"isHaveChild":true,"isTagVisible":true,"isVisible":true,"level":3,"name":"文学类文本体裁","orderNo":1,"parentId":6274,"subject":1},{"eduLevel":1,"id":20365,"isHaveChild":false,"isTagVisible":false,"isVisible":true,"level":4,"name":"小说（文学类文本阅读）","orderNo":1,"parentId":20363,"subject":1},{"eduLevel":1,"id":20380,"isHaveChild":true,"isTagVisible":true,"isVisible":true,"level":3,"name":"古诗词阅读体裁","orderNo":1,"parentId":2749,"subject":1},{"eduLevel":1,"id":26278,"isHaveChild":false,"isTagVisible":true,"isVisible":true,"level":4,"name":"《汉书》选篇","orderNo":1,"parentId":26114,"subject":1},{"eduLevel":1,"id":20391,"isHaveChild":true,"isTagVisible":true,"isVisible":true,"level":3,"name":"论述类文本常见类型","orderNo":1,"parentId":2750,"subject":1},{"eduLevel":1,"id":26060,"isHaveChild":false,"isTagVisible":true,"isVisible":true,"level":3,"name":"叙事类","orderNo":1,"parentId":26056,"subject":1},{"eduLevel":1,"id":26073,"isHaveChild":true,"isTagVisible":true,"isVisible":true,"level":2,"name":"论述类文本阅读","orderNo":1,"parentId":26054,"subject":1},{"eduLevel":1,"id":26116,"isHaveChild":false,"isTagVisible":true,"isVisible":true,"level":4,"name":"《后汉书》选篇","orderNo":2,"parentId":26114,"subject":1},{"eduLevel":1,"id":20351,"isHaveChild":true,"isTagVisible":true,"isVisible":true,"level":3,"name":"实用类文本常设考点","orderNo":2,"parentId":6273,"subject":1},{"eduLevel":1,"id":6279,"isHaveChild":false,"isTagVisible":false,"isVisible":true,"level":3,"name":"文言文文化常识","orderNo":2,"parentId":2735,"subject":1},{"eduLevel":1,"id":20364,"isHaveChild":true,"isTagVisible":true,"isVisible":true,"level":3,"name":"文学类文本常设考点","orderNo":2,"parentId":6274,"subject":1},{"eduLevel":1,"id":20381,"isHaveChild":true,"isTagVisible":true,"isVisible":true,"level":3,"name":"古诗词阅读常设考点","orderNo":2,"parentId":2749,"subject":1},{"eduLevel":1,"id":20392,"isHaveChild":true,"isTagVisible":true,"isVisible":true,"level":3,"name":"论述类文本常设考点","orderNo":2,"parentId":2750,"subject":1},{"eduLevel":1,"id":26061,"isHaveChild":false,"isTagVisible":true,"isVisible":true,"level":3,"name":"寓言类","orderNo":2,"parentId":26056,"subject":1},{"eduLevel":1,"id":26070,"isHaveChild":true,"isTagVisible":true,"isVisible":true,"level":2,"name":"文学类文本阅读","orderNo":2,"parentId":26054,"subject":1},{"eduLevel":1,"id":26117,"isHaveChild":false,"isTagVisible":true,"isVisible":true,"level":4,"name":"《三国志》选篇","orderNo":3,"parentId":26114,"subject":1},{"eduLevel":1,"id":13070,"isHaveChild":true,"isTagVisible":true,"isVisible":true,"level":2,"name":"语言表达简明、连贯、得体、准确、鲜明、生动","orderNo":3,"parentId":2752,"subject":1},{"eduLevel":1,"id":20354,"isHaveChild":false,"isTagVisible":false,"isVisible":true,"level":4,"name":"其他（实用类文本阅读）","orderNo":3,"parentId":20350,"subject":1},{"eduLevel":1,"id":20367,"isHaveChild":false,"isTagVisible":false,"isVisible":true,"level":4,"name":"其他（文学类文本阅读）","orderNo":3,"parentId":20363,"subject":1},{"eduLevel":1,"id":26058,"isHaveChild":false,"isTagVisible":true,"isVisible":true,"level":2,"name":"命题作文、半命题作文","orderNo":3,"parentId":26055,"subject":1},{"eduLevel":1,"id":26062,"isHaveChild":false,"isTagVisible":true,"isVisible":true,"level":3,"name":"哲理类","orderNo":3,"parentId":26056,"subject":1},{"eduLevel":1,"id":26071,"isHaveChild":true,"isTagVisible":true,"isVisible":true,"level":2,"name":"文言文阅读","orderNo":3,"parentId":26054,"subject":1},{"eduLevel":1,"id":26118,"isHaveChild":false,"isTagVisible":true,"isVisible":true,"level":4,"name":"《晋书》选篇","orderNo":4,"parentId":26114,"subject":1},{"eduLevel":1,"id":13100,"isHaveChild":false,"isTagVisible":false,"isVisible":true,"level":3,"name":"议论类（材料作文）","orderNo":4,"parentId":2760,"subject":1},{"eduLevel":1,"id":20385,"isHaveChild":false,"isTagVisible":false,"isVisible":true,"level":4,"name":"其他（古诗词阅读）","orderNo":4,"parentId":20380,"subject":1},{"eduLevel":1,"id":2742,"isHaveChild":false,"isTagVisible":false,"isVisible":true,"level":3,"name":"文言句式","orderNo":4,"parentId":2735,"subject":1},{"eduLevel":1,"id":26059,"isHaveChild":false,"isTagVisible":true,"isVisible":true,"level":2,"name":"其他作文","orderNo":4,"parentId":26055,"subject":1},{"eduLevel":1,"id":26063,"isHaveChild":false,"isTagVisible":true,"isVisible":true,"level":3,"name":"议论类","orderNo":4,"parentId":26056,"subject":1},{"eduLevel":1,"id":26072,"isHaveChild":true,"isTagVisible":true,"isVisible":true,"level":2,"name":"古代诗歌阅读","orderNo":4,"parentId":26054,"subject":1},{"eduLevel":1,"id":26119,"isHaveChild":false,"isTagVisible":true,"isVisible":true,"level":4,"name":"《宋书》选篇","orderNo":5,"parentId":26114,"subject":1},{"eduLevel":1,"id":2741,"isHaveChild":false,"isTagVisible":false,"isVisible":true,"level":3,"name":"一词多义","orderNo":5,"parentId":2735,"subject":1},{"eduLevel":1,"id":2754,"isHaveChild":false,"isTagVisible":true,"isVisible":true,"level":2,"name":"口语交际","orderNo":5,"parentId":2752,"subject":1},{"eduLevel":1,"id":26064,"isHaveChild":false,"isTagVisible":true,"isVisible":true,"level":3,"name":"漫画类","orderNo":5,"parentId":26056,"subject":1},{"eduLevel":1,"id":26074,"isHaveChild":true,"isTagVisible":true,"isVisible":true,"level":2,"name":"整本书阅读","orderNo":5,"parentId":26054,"subject":1},{"eduLevel":1,"id":26120,"isHaveChild":false,"isTagVisible":true,"isVisible":true,"level":4,"name":"《南齐书》选篇","orderNo":6,"parentId":26114,"subject":1},{"eduLevel":1,"id":2755,"isHaveChild":false,"isTagVisible":true,"isVisible":true,"level":2,"name":"扩展语句","orderNo":6,"parentId":2752,"subject":1},{"eduLevel":1,"id":26065,"isHaveChild":false,"isTagVisible":true,"isVisible":true,"level":3,"name":"诗歌类","orderNo":6,"parentId":26056,"subject":1},{"eduLevel":1,"id":26075,"isHaveChild":false,"isTagVisible":true,"isVisible":true,"level":2,"name":"课文分析理解","orderNo":6,"parentId":26054,"subject":1},{"eduLevel":1,"id":26121,"isHaveChild":false,"isTagVisible":true,"isVisible":true,"level":4,"name":"《梁书》选篇","orderNo":7,"parentId":26114,"subject":1},{"eduLevel":1,"id":13103,"isHaveChild":false,"isTagVisible":false,"isVisible":true,"level":3,"name":"多材料类（材料作文）","orderNo":7,"parentId":2760,"subject":1},{"eduLevel":1,"id":2728,"isHaveChild":false,"isTagVisible":false,"isVisible":true,"level":3,"name":"病句辨析","orderNo":7,"parentId":2721,"subject":1},{"eduLevel":1,"id":2739,"isHaveChild":false,"isTagVisible":false,"isVisible":true,"level":3,"name":"古今异义","orderNo":7,"parentId":2735,"subject":1},{"eduLevel":1,"id":2756,"isHaveChild":false,"isTagVisible":true,"isVisible":true,"level":2,"name":"压缩语段","orderNo":7,"parentId":2752,"subject":1},{"eduLevel":1,"id":26066,"isHaveChild":false,"isTagVisible":true,"isVisible":true,"level":3,"name":"多材料类","orderNo":7,"parentId":26056,"subject":1},{"eduLevel":1,"id":26122,"isHaveChild":false,"isTagVisible":true,"isVisible":true,"level":4,"name":"《陈书》选篇","orderNo":8,"parentId":26114,"subject":1},{"eduLevel":1,"id":13078,"isHaveChild":false,"isTagVisible":false,"isVisible":true,"level":3,"name":"病句修改","orderNo":8,"parentId":2721,"subject":1},{"eduLevel":1,"id":13104,"isHaveChild":false,"isTagVisible":false,"isVisible":true,"level":3,"name":"时事热点类（材料作文）","orderNo":8,"parentId":2760,"subject":1},{"eduLevel":1,"id":26067,"isHaveChild":false,"isTagVisible":true,"isVisible":true,"level":3,"name":"时事热点类","orderNo":8,"parentId":26056,"subject":1},{"eduLevel":1,"id":26123,"isHaveChild":false,"isTagVisible":true,"isVisible":true,"level":4,"name":"《魏书》选篇","orderNo":9,"parentId":26114,"subject":1},{"eduLevel":1,"id":13105,"isHaveChild":false,"isTagVisible":false,"isVisible":true,"level":3,"name":"其他（材料作文）","orderNo":9,"parentId":2760,"subject":1},{"eduLevel":1,"id":26068,"isHaveChild":false,"isTagVisible":true,"isVisible":true,"level":3,"name":"其他","orderNo":9,"parentId":26056,"subject":1},{"eduLevel":1,"id":26124,"isHaveChild":false,"isTagVisible":true,"isVisible":true,"level":4,"name":"《北齐书》选篇","orderNo":10,"parentId":26114,"subject":1},{"eduLevel":1,"id":26125,"isHaveChild":false,"isTagVisible":true,"isVisible":true,"level":4,"name":"《周书》选篇","orderNo":11,"parentId":26114,"subject":1},{"eduLevel":1,"id":13121,"isHaveChild":false,"isTagVisible":false,"isVisible":true,"level":3,"name":"《北齐书》选篇","orderNo":11,"parentId":2748,"subject":1},{"eduLevel":1,"id":26126,"isHaveChild":false,"isTagVisible":true,"isVisible":true,"level":4,"name":"《南史》选篇","orderNo":12,"parentId":26114,"subject":1},{"eduLevel":1,"id":26127,"isHaveChild":false,"isTagVisible":true,"isVisible":true,"level":4,"name":"《北史》选篇","orderNo":13,"parentId":26114,"subject":1},{"eduLevel":1,"id":26128,"isHaveChild":false,"isTagVisible":true,"isVisible":true,"level":4,"name":"《隋书》选篇","orderNo":14,"parentId":26114,"subject":1},{"eduLevel":1,"id":2734,"isHaveChild":false,"isTagVisible":false,"isVisible":true,"level":3,"name":"说明方法","orderNo":14,"parentId":2721,"subject":1},{"eduLevel":1,"id":26129,"isHaveChild":false,"isTagVisible":true,"isVisible":true,"level":4,"name":"《旧唐书》选篇","orderNo":15,"parentId":26114,"subject":1},{"eduLevel":1,"id":26130,"isHaveChild":false,"isTagVisible":true,"isVisible":true,"level":4,"name":"《新唐书》选篇","orderNo":16,"parentId":26114,"subject":1},{"eduLevel":1,"id":26131,"isHaveChild":false,"isTagVisible":true,"isVisible":true,"level":4,"name":"《旧五代史》选篇","orderNo":17,"parentId":26114,"subject":1},{"eduLevel":1,"id":13127,"isHaveChild":false,"isTagVisible":false,"isVisible":true,"level":3,"name":"《新唐书》选篇","orderNo":17,"parentId":2748,"subject":1},{"eduLevel":1,"id":26132,"isHaveChild":false,"isTagVisible":true,"isVisible":true,"level":4,"name":"《新五代史》选篇","orderNo":18,"parentId":26114,"subject":1},{"eduLevel":1,"id":26133,"isHaveChild":false,"isTagVisible":true,"isVisible":true,"level":4,"name":"《宋史》选篇","orderNo":19,"parentId":26114,"subject":1},{"eduLevel":1,"id":26134,"isHaveChild":false,"isTagVisible":true,"isVisible":true,"level":4,"name":"《辽史》选篇","orderNo":20,"parentId":26114,"subject":1},{"eduLevel":1,"id":13130,"isHaveChild":false,"isTagVisible":false,"isVisible":true,"level":3,"name":"《宋史》选篇","orderNo":20,"parentId":2748,"subject":1},{"eduLevel":1,"id":26135,"isHaveChild":false,"isTagVisible":true,"isVisible":true,"level":4,"name":"《金史》选篇","orderNo":21,"parentId":26114,"subject":1},{"eduLevel":1,"id":26136,"isHaveChild":false,"isTagVisible":true,"isVisible":true,"level":4,"name":"《元史》选篇","orderNo":22,"parentId":26114,"subject":1},{"eduLevel":1,"id":26137,"isHaveChild":false,"isTagVisible":true,"isVisible":true,"level":4,"name":"《明史》选篇","orderNo":23,"parentId":26114,"subject":1},{"eduLevel":1,"id":26138,"isHaveChild":false,"isTagVisible":true,"isVisible":true,"level":4,"name":"《清史稿》选篇","orderNo":24,"parentId":26114,"subject":1},{"eduLevel":1,"id":26139,"isHaveChild":false,"isTagVisible":true,"isVisible":true,"level":4,"name":"其他（文言文阅读）","orderNo":25,"parentId":26114,"subject":1}]';
+    var isShowVersion = $("#showVersion").val();
+
+
+    changeSubject(curFilterEdu, curFilterSubj);
+
+
+    $(document).ready(function () {
+        if (userAuth == 0) {
+            $("#content").find("a").unbind('click');
+            $(".addstackbtn").click(function () {
+                layer.confirm("很抱歉，您当前的用户等级受限，该功能仅限网校VIP用户使用，请联系网校专员或者拨打客服热线 400-0711-222", {
+                    btn: ["确定", "取消"],
+                    title: "提示"
+                }, function () {
+                    layer.closeAll();
+                })
+            })
+        }
+        InitPaperDetailJs();
+
+        var sideOffsetTop = 0;
+        var timeOut = null;
+        $(window).bind("scroll", function () {
+            // 防止窗口抖动
+            if (timeOut) {
+                clearTimeout(timeOut);
+            }
+            timeOut = setTimeout(function () {
+                var scrollHt = $(document).scrollTop();
+                scrollLeft(sideOffsetTop, scrollHt);
+            }, 10);
+
+        });
+
+        if (quickDownSub == 3 || quickDownSub == 27) {
+            $("#engRadio").attr("style", "display: block")
+        } else {
+            $("#engRadio").attr("style", "display: none")
+        }
+
+    });
+
+    //右侧导航的固定位置并且随滚动条变化
+    function scrollLeft(sideOffsetTop, scrollHt) {
+        var nav_right_height = $(".paper_right").height();
+        var bottonTop = $(".footer").offset().top - (nav_right_height + 40);
+        var testHeight = $(".test_count").height();
+        if (nav_right_height > finalHeight) {
+            finalHeight = nav_right_height;
+        }
+
+        if (scrollHt > sideOffsetTop) {
+            if ($(".paper-preview").html != "") {
+
+
+                if (scrollHt > 252) {
+                    $('.paper_right').addClass('fixed');
+
+                    //底部展示在网页上的高度
+                    var showBottonHeight = scrollHt - bottonTop;
+                    if (showBottonHeight > 0) {
+                        $(".test_count").css("overflow-y", "scroll");
+                        $(".test_count").css("max-height", (testHeight - showBottonHeight) + "px");
+                    } else {
+                        var windowHeight = $(window).height();
+                        if (windowHeight > nav_right_height) {
+                            if ((finalHeight - 40) <= nav_right_height) {
+                                $(".test_count").css("overflow-y", "hidden");
+                                $(".test_count").css("max-height", (testHeight - showBottonHeight) + "px");
+                            } else {
+                                $(".test_count").css("overflow-y", "scroll");
+                                $(".test_count").css("max-height", (testHeight - showBottonHeight) + "px");
+                            }
+
+                        } else {
+                            $(".test_count").css("overflow-y", "scroll");
+                            //$(".test_count").css("max-height", "auto");
+                            $(".test_count").css("max-height", (windowHeight - 230) + "px");
+                        }
+                    }
+
+                } else {
+                    $('.paper_right').removeClass('fixed');
+                }
+            }
+        } else {
+            if ($(".paper_right").css("display") != 'none') {
+                $(".paper_right").removeAttr("style");
+            }
+            $('.paper_right').removeClass('fixed_d');
+        }
+    }
+
+    //滚动条滚动到指定位置
+    function scrollToLocation(isScroll) {
+        var mainContainer = $('.test_count');
+        var scrollToContainer = mainContainer.find('.active');
+        if (scrollToContainer.length > 0) {
+            if (isScroll == 0) {
+                mainContainer.animate({scrollTop: 0}, 500);
+            } else {
+                mainContainer.scrollTop(
+                    scrollToContainer.offset().top - mainContainer.offset().top + mainContainer.scrollTop()
+                );
+            }
+        }
+    }
+
+
+</script>
+</body>
+</html>

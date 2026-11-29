@@ -1,0 +1,456 @@
+meta:
+  year: 2025
+  paper: 湖南卷
+  region: 湖南
+  province: [湖南]
+  subject: 地理
+  exam_type: 新高考
+  source:
+    name: 掌上高考（中国教育在线）
+    url: https://static-gkcx.gaokao.cn/upload/zhenti/20260416/1776308368_5289.pdf
+    accessed: 2026-11-29
+  completeness: full
+  notes: |
+    2025 年湖南省普通高中学业水平选择性考试地理卷。
+    卷面结构：选择题 16 小题×3 分＝48 分；非选择题 3 小题共 52 分（17 题 16 分、18 题 18 分、19 题 18 分），满分 100 分，考试用时 75 分钟。
+    题干、题号、选项经 gaokao.cn 原卷 PDF 与 gaokaozhitongche.com 逐题核对一致；小问分值据 mp.weixin.qq.com「官方答案」版。
+    参考答案为网络整理版（非官方发布）。第 11 题、18(3) 题存在来源分歧，按多源与材料逻辑裁定，见 verification.discrepancies。
+    原卷含多幅图，本目录未归档可引用的原始图片文件，故不写 figures；表 2 数据以文字保留。
+verification:
+  method: dual_domain
+  status: verified
+  checked_at: 2026-11-29
+  rule: 两个不同域名来源的同名试卷，题干、题号、选项与分值逐题一致，即判定试卷真实；答案另行多源比对。
+  sources:
+    - domain: gaokao.cn
+      title: 2025年普通高中学业水平选择性考试（湖南卷）地理
+      url: https://static-gkcx.gaokao.cn/upload/zhenti/20260416/1776308368_5289.pdf
+      format: PDF 文字版
+      used_for: 题干、选项、答案
+    - domain: gaokaozhitongche.com
+      title: 2025湖南高考（新高考Ⅰ卷）地理真题及参考答案
+      url: https://app.gaokaozhitongche.com/newsexam/pc/ZgPZ1oaM
+      format: 网页文字版
+      used_for: 题干、选项、答案核对
+    - domain: mp.weixin.qq.com
+      title: 2025年高考地理湖南卷及官方答案
+      url: http://mp.weixin.qq.com/s?__biz=MzE5MTgwOTQ5NA==&mid=2247486279&idx=1&sn=fd61eac0acb5bfec98becc27a03c01a6
+      format: 网页文字版
+      used_for: 小问分值、答案核对
+  question_text: 逐题一致（gaokao.cn 原卷 PDF 与 gaokaozhitongche.com 的 1～16 题题干与选项、17～19 题材料与设问一致；小问分值以 mp.weixin.qq.com 官方答案版为准）
+  answer_key: 1 C、2 B、3 C、4 D、5 A、6 C、7 B、8 A、9 C、10 B、11 B、12 A、13 A、14 D、15 D、16 B；网络整理版参考答案，非官方发布
+  discrepancies: |
+    第 11 题：21cnjy.com 网络参考版给出 D，而 gaokao.cn 原卷答案 PDF、gaokaozhitongche.com、mp.weixin.qq.com 官方答案均给出 B（②④：甲河段冲淤排沙、丙河段人工补沙），采用 B。
+    第 18(3) 题：21cnjy.com 网络参考版给出“夏季”及相应理由；gaokao.cn 原卷答案 PDF 与 mp.weixin.qq.com 官方答案给出“冬季和早春/冬季/冬半年”。材料强调“沿岸波短期性显著加强”“冬季风”，故采用冬季版本，并在该题 answer_note 记录分歧。
+    17～19 题答案存在不同网络版本措辞差异，本库采用 gaokao.cn 原卷答案 PDF 的通行版。
+  rubric_note: |
+    已检索 gaokao.cn、gaokaozhitongche.com、mp.weixin.qq.com、21cnjy.com、cdn.gaokzx.com、jinchutou.com、book118.com，均只提供参考答案与解析（个别含小问分值），未见官方评分细则原文；
+    17～19 题各小问一律 rubric_status: not_found，不以解析或答案要点冒充评分细则。
+
+sections:
+  - name: 选择题
+    note: 本题共 16 小题，每小题 3 分，共 48 分。在每小题给出的四个选项中，只有一项符合题目要求。
+    materials:
+      M1: |
+        20 世纪 90 年代至 21 世纪初，爱尔兰从欧盟经济落后国家发展成为富裕的成员国，其经济增长的很大一部分得益于金融服务业的发展。银行、保险等大量金融机构集中在首都都柏林。有些银行将集中服务中心（呼叫中心、信用卡中心等）分散到都柏林地区的小城镇。据此完成 1～3 题。
+      M2: |
+        近年来，广州市南沙区的法人单位数量占全市比重位次上升。预测广州市未来人口分布将从主城区向南沙区扩张。图 1 示意广州市各区间人口规模占比。据此完成 4～5 题。
+      M3: |
+        浙江省楠溪江流域的屿北村坐落在山麓河谷地带。在由南向北发展的过程中，该传统村落逐渐形成了“小型房屋—中型院落—房族大院—族群单元”4 个层级的院落空间形态。宗祠具有同族人共同祭祀祖先的功能，通常坐落在村落中心位置。图 2 示意屿北村空间形态。据此完成 6～8 题。
+      M4: |
+        塞尔韦拉河是西班牙东部的季节性河流，全长 44 千米，中下游流经三个地质构造单元。下游河道因过去开采砂砾破坏严重，后来政府对开采行为进行了限制，河道缓慢恢复。图 3 示意该河流中下游甲、乙、丙三个河段的河道形态。据此完成 9～11 题。
+      M5: |
+        高寒荒漠是祁连山垂直带谱的组成部分，对气温变化响应敏感。祁连山冷龙岭海拔 3300～4400 米为高山草甸与高寒荒漠的交错地带。图 4 示意 1990—2010 年祁连山冷龙岭不同海拔高寒荒漠的变化情况。据此完成 12～14 题。
+      M6: |
+        中欧地区城市夏季常出现热浪天气，街道两侧建筑物和树木的阴影可缓解行人的热感，行人热感可用生理等效温度（P）衡量。图 5 示意中欧地区某市（48°N，8°E）一条东西向街道行道树布置，图 6 示意该街道某年夏至日（天气晴朗、风力微弱）当地时间 9—15 时 P 平均值的分布。tan65.5°≈2.19。据此完成 15～16 题。
+    questions:
+      - id: "1"
+        type: 单项选择题
+        score: 3
+        material_ref: M1
+        stem: 与伦敦相比，都柏林发展国际金融服务业的优势是（ ）
+        options: ["A. 雄厚的经济基础", "B. 发达的科学技术", "C. 较低的行业薪酬", "D. 高素质专业人才"]
+        answer: C
+        analysis: |
+          伦敦经济基础、科技与人才储备均优于都柏林；都柏林经济水平较低，行业薪酬低，是其发展金融服务业的成本优势。故选 C。
+        answer_note: 网络整理版参考答案（非官方发布）。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "2"
+        type: 单项选择题
+        score: 3
+        material_ref: M1
+        stem: 集中服务中心的分散主要依赖（ ）
+        options: ["A. 客户需求", "B. 信息和通讯技术", "C. 产业基础", "D. 办公和居住环境"]
+        answer: B
+        analysis: |
+          呼叫中心、信用卡中心等分散至小城镇并远程服务，主要依赖现代信息和通讯技术。故选 B。
+        answer_note: 网络整理版参考答案（非官方发布）。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "3"
+        type: 单项选择题
+        score: 3
+        material_ref: M1
+        stem: 该时期金融服务业对爱尔兰经济发展的影响有（ ）①提升其在欧盟的经济地位 ②导致都柏林办公场地租金整体下降 ③促进国内经济的均衡发展 ④扩大都柏林与国内其他地区的差距
+        options: ["A. ①③", "B. ②④", "C. ①④", "D. ②③"]
+        answer: C
+        analysis: |
+          金融服务业促进爱尔兰经济崛起，提升其在欧盟地位（①）；但服务中心仅分散到都柏林周边部分小城镇，未覆盖全国，且都柏林租金上升、与国内其他地区差距扩大（④）。故选 C。
+        answer_note: 网络整理版参考答案（非官方发布）。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "4"
+        type: 单项选择题
+        score: 3
+        material_ref: M2
+        stem: 有关广州市人口分布说法正确的是（ ）
+        options: ["A. Ⅱ区间比Ⅳ区间人口规模大", "B. Ⅳ区间的人口数量最多", "C. Ⅵ区间人口数量比重约 9%", "D. Ⅶ区间比Ⅴ区间人口规模大"]
+        answer: D
+        analysis: |
+          据图，Ⅶ区间人口规模占比大于Ⅴ区间，D 正确；Ⅱ区间占比小于Ⅳ区间，Ⅷ区间占比最大，Ⅵ区间占比大于 10%。故选 D。
+        answer_note: 网络整理版参考答案（非官方发布）。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "5"
+        type: 单项选择题
+        score: 3
+        material_ref: M2
+        stem: 影响广州市未来人口分布向南沙区扩张的主要因素是（ ）
+        options: ["A. 就业承载", "B. 通勤时间", "C. 医疗卫生", "D. 文化教育"]
+        answer: A
+        analysis: |
+          南沙区法人单位数量占全市比重上升，企业增多、就业机会增加，就业承载力提高，吸引人口向南沙扩张。故选 A。
+        answer_note: 网络整理版参考答案（非官方发布）。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "6"
+        type: 单项选择题
+        score: 3
+        material_ref: M3
+        stem: 与该村落空间形态特征最符合的是（ ）
+        options: ["A. ①", "B. ②", "C. ③", "D. ④"]
+        answer: C
+        analysis: |
+          屿北村坐落于山麓河谷地带，由南向北发展，居住区靠河流、耕地位于居住区与林地之间，③图符合。故选 C。
+        answer_note: 网络整理版参考答案（非官方发布）。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "7"
+        type: 单项选择题
+        score: 3
+        material_ref: M3
+        stem: 该村院落空间形态层级形成的主要原因是（ ）
+        options: ["A. 适应地理环境", "B. 家族繁衍发展", "C. 道路交通演变", "D. 居住条件改善"]
+        answer: B
+        analysis: |
+          村落由南向北发展，院落层级由“小型房屋—中型院落—房族大院—族群单元”逐级扩大，主要由家族繁衍、人口增加所致。故选 B。
+        answer_note: 网络整理版参考答案（非官方发布）。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "8"
+        type: 单项选择题
+        score: 3
+        material_ref: M3
+        stem: 该村宗祠未处于村落中心的主要原因是（ ）
+        options: ["A. 村落发展", "B. 聚落布局", "C. 街巷格局", "D. 风俗习惯"]
+        answer: A
+        analysis: |
+          宗祠建立后家族繁衍、村落不断由南向北扩张，原有宗祠不再处于村落中心。故选 A。
+        answer_note: 网络整理版参考答案（非官方发布）。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "9"
+        type: 单项选择题
+        score: 3
+        material_ref: M4
+        stem: 大量开采砂砾会导致丙河段（ ）
+        options: ["A. 河道拓宽", "B. 流量增大", "C. 河床下降", "D. 水位上升"]
+        answer: C
+        analysis: |
+          开采砂砾直接挖低河床，使河床下降、水位随之降低；流量取决于上游补给，不会因采砂增大。故选 C。
+        answer_note: 网络整理版参考答案（非官方发布）。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "10"
+        type: 单项选择题
+        score: 3
+        material_ref: M4
+        stem: 该河流水动力最弱、沉积恢复最慢的季节是（ ）
+        options: ["A. 春季", "B. 夏季", "C. 秋季", "D. 冬季"]
+        answer: B
+        analysis: |
+          该河为西班牙东部的季节性河流，夏季炎热干燥、降水少，河流流量最小，水动力最弱，沉积恢复最慢。故选 B。
+        answer_note: 网络整理版参考答案（非官方发布）。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "11"
+        type: 单项选择题
+        score: 3
+        material_ref: M4
+        stem: 为了促进丙河段的河道沉积恢复，下列措施合理的是（ ）①甲河段—植树造林 ②甲河段—冲淤排沙 ③乙河段—裁弯取直 ④丙河段—人工补沙
+        options: ["A. ①③", "B. ②④", "C. ①④", "D. ②③"]
+        answer: B
+        analysis: |
+          甲河段冲淤排沙可增加下游沙源供给（②）；丙河段人工补沙可直接补充沉积物（④）。故选 B。
+        answer_note: 21cnjy.com 网络参考版给 D；按 gaokao.cn 原卷答案 PDF、gaokaozhitongche.com、mp.weixin.qq.com 官方答案一致版本采用 B。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "12"
+        type: 单项选择题
+        score: 3
+        material_ref: M5
+        stem: 与 1990—2000 年相比，2000—2010 年高寒荒漠总面积变化趋势和可能原因是（ ）
+        options: ["A. 萎缩变缓 气温上升幅度减小", "B. 萎缩变缓 气温上升幅度增大", "C. 扩张加剧 气温上升幅度减小", "D. 扩张加剧 气温下降幅度增大"]
+        answer: A
+        analysis: |
+          据图，2000—2010 年高寒荒漠萎缩面积较前一时期减小，说明萎缩变缓，与气温上升幅度减小有关。故选 A。
+        answer_note: 网络整理版参考答案（非官方发布）。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "13"
+        type: 单项选择题
+        score: 3
+        material_ref: M5
+        stem: 与 3700—3800 米相比，3600—3700 米在 1990—2000 年高寒荒漠萎缩面积小，这主要是该地带（ ）
+        options: ["A. 高寒荒漠分布面积小", "B. 高山草甸生长条件差", "C. 高寒荒漠分布面积大", "D. 高山草甸分布面积小"]
+        answer: A
+        analysis: |
+          3600—3700 米海拔较低，高山草甸生长条件较好，高寒荒漠分布面积本身较小，故萎缩面积也小。故选 A。
+        answer_note: 网络整理版参考答案（非官方发布）。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "14"
+        type: 单项选择题
+        score: 3
+        material_ref: M5
+        stem: 下列特征中，最有可能导致 1990—2010 年高寒荒漠扩张区呈零星分布状态的是（ ）
+        options: ["A. 海拔高，热量条件差", "B. 风力大，水分条件差", "C. 气温低，土壤养分少", "D. 坡度大，土壤不稳定"]
+        answer: D
+        analysis: |
+          坡度大、土壤不稳定的地段难以形成连片稳定的高寒荒漠，扩张区易呈零星分布。故选 D。
+        answer_note: 网络整理版参考答案（非官方发布）。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "15"
+        type: 单项选择题
+        score: 3
+        material_ref: M6
+        stem: 甲、乙两处 P 平均值的差异主要源于（ ）
+        options: ["A. 全时段两侧建筑物的遮阴", "B. 上午西侧行道树的遮阴", "C. 全时段东侧行道树的遮阴", "D. 下午西侧行道树的遮阴"]
+        answer: D
+        analysis: |
+          夏至日太阳东升西落，下午太阳位于西南方，西侧行道树与建筑物遮阴使甲处 P 平均值低于乙处，差异主要来自下午西侧行道树的遮阴。故选 D。
+        answer_note: 网络整理版参考答案（非官方发布）。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "16"
+        type: 单项选择题
+        score: 3
+        material_ref: M6
+        stem: 同样情境下，若降低两侧建筑物高度至 10 米，乙、丙两处 P 平均值的差异将（ ）
+        options: ["A. 变小", "B. 变大", "C. 不变", "D. 不确定"]
+        answer: B
+        analysis: |
+          建筑物降至 10 米后遮阴范围大幅减小，乙、丙两处受遮阴差异放大，P 平均值差异变大。故选 B。
+        answer_note: 网络整理版参考答案（非官方发布）。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+  - name: 非选择题
+    note: 本题共 3 小题，共 52 分。第 17 题 16 分，第 18、19 题各 18 分。
+    questions:
+      - id: "17"
+        type: 综合题
+        score: 16
+        material: |
+          哥伦比亚首都波哥大市位于安第斯山北部山间盆地，旱雨季分明，暴雨和洪水多发，洪泛平原广布。1492 年以前，当地居民就开始在洪泛平原修建脊田，并利用脊田的不同形态对地表径流进行调控，发展农业生产。其中，垂直脊田和平行脊田临近河流，棋盘脊田距离河流较远。后来，随着社会经济的发展，脊田逐渐从人们的生活中消失。进入 21 世纪，城市向洪泛平原快速扩张，面临严重的雨洪危机。近年来，城市规划者尝试将历史脊田与现代城市功能相结合，如居住区规划设计中，在现有建筑之间建造雨水花园，并将停车场改造为下沉式的雨水储存场所。图示三种不同形态的脊田（垂直脊田、平行脊田、棋盘脊田）。
+        stem: 阅读图文材料，完成下列要求。
+        sub_questions:
+          - id: "17(1)"
+            type: 简答题
+            score: 6
+            stem: 分别推测三种脊田对雨洪的主要调控作用。
+            answer: |
+              垂直脊田：快速排水，减轻雨洪的危害；平行脊田：减缓洪水的冲击作用/拦截洪水；棋盘脊田：储存雨水，减小洪水流量。
+            analysis: |
+              依据三种脊田的形态与距河流远近，分别推断其排水、减缓洪峰冲击与蓄滞雨水的功能。
+            answer_note: 网络整理版参考答案（非官方发布）。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索 gaokao.cn、gaokaozhitongche.com、mp.weixin.qq.com、21cnjy.com、cdn.gaokzx.com，未见官方评分细则。
+            verified: true
+          - id: "17(2)"
+            type: 简答题
+            score: 4
+            stem: 简述脊田在现代商品农业中难以存续的原因。
+            answer: |
+              现代商品农业通过工程建设提高了抗洪能力和排水能力；脊田难以适应大规模、机械化生产的需要；脊田生产效率低/经济效益低。
+            analysis: |
+              从现代水利设施替代脊田调蓄功能、脊田不利于机械化规模经营、生产效率与效益低三方面说明。
+            answer_note: 网络整理版参考答案（非官方发布）。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索上述来源，未见官方评分细则。
+            verified: true
+          - id: "17(3)"
+            type: 简答题
+            score: 6
+            stem: 城市规划者将历史脊田的形态融入到洪泛平原的居住区规划设计中。指出这种设计的主要目的。
+            answer: |
+              减轻城市内涝；传承历史文化，彰显城市特色；塑造生态景观，产生生态效益。
+            analysis: |
+              从海绵城市调蓄雨洪、历史文化传承与城市特色、生态景观与生态效益三个方面作答。
+            answer_note: 网络整理版参考答案（非官方发布）。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索上述来源，未见官方评分细则。
+            verified: true
+      - id: "18"
+        type: 综合题
+        score: 18
+        material: |
+          海洋温度锋是指海水温度呈极大水平梯度的现象，全年广泛分布在大陆架海域。它的存在会阻挡海岸陆源物质向外陆架海域输送。研究表明，山东半岛附近海域沿岸波短期性显著加强时，局地的海洋温度锋会被破坏，这是海岸陆源物质输送到外陆架海域的主要时期。图 7 示意我国部分海域冬季海水表层温度水平梯度的空间分布，图 8 示意 2019 年冬季某日甲区域海水悬浮物浓度的空间分布。
+        stem: 阅读图文材料，完成下列要求。
+        sub_questions:
+          - id: "18(1)"
+            type: 简答题
+            score: 6
+            stem: 简述图 7 中甲区域冬季海洋温度锋的空间分布，并分析该季节海洋温度锋显著的原因。
+            answer: |
+              空间分布：靠近海岸，沿海岸分布（延伸方向大致与海岸线一致）。原因：冬季温度低，海岸水域受陆地影响，冷却速度更快；远海域受海洋影响温度高，形成较大的温度梯度。
+            analysis: |
+              从图中海洋温度锋的带状、近岸分布特征入手；冬季陆地降温快、近岸水温低，远海受海洋调节温度高，水平温度梯度大。
+            answer_note: 网络整理版参考答案（非官方发布）。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索上述来源，未见官方评分细则。
+            verified: true
+          - id: "18(2)"
+            type: 简答题
+            score: 6
+            stem: 分析图 8 中 A、B 海域悬浮物浓度存在显著差异的原因。
+            answer: |
+              悬浮物主要来自海岸陆源物质输入，海域 A（B）离海岸近（远），悬浮物浓度高（低）；受海洋温度锋的阻挡，海域 A 的悬浮物难以输送到海域 B。
+            analysis: |
+              近岸陆源物质输入多、浓度高；海洋温度锋阻挡悬浮物向陆架外输送，使锋面两侧浓度差异显著。
+            answer_note: 网络整理版参考答案（非官方发布）。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索上述来源，未见官方评分细则。
+            verified: true
+          - id: "18(3)"
+            type: 简答题
+            score: 6
+            stem: 判断山东半岛附近海域陆源物质向外陆架海域输送的主要季节，并说明理由。
+            answer: |
+              在冬季和早春/冬季/冬半年。受西北方向的强劲冬季风（冬春季大风）的影响，沿岸流显著增强，易引发海洋温度锋结构不稳定，海岸陆源物质输送到外陆架。
+            analysis: |
+              冬季风强劲使沿岸波短期性显著加强、海洋温度锋被破坏，陆源物质得以穿越锋面向外陆架输送。
+            answer_note: 本答案取自 gaokao.cn 原卷答案 PDF 与 mp.weixin.qq.com 官方答案版；21cnjy.com 网络参考版另给“夏季”及相应理由，已记录于 verification.discrepancies。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索上述来源，未见官方评分细则。
+            verified: true
+      - id: "19"
+        type: 综合题
+        score: 18
+        material: |
+          我国西部某沙漠年降水量 70—150 mm，冬季有一定厚度的稳定积雪。某些短期生植物在该沙漠广泛分布，其生长期在 4—6 月，根系深约 30 cm。某中学地理小组为了研究沙垄不同地貌部位表层土壤水分与植被生长的关系，制定了如下调查方案：在一条典型沙垄上选定 A、B、C 三个采样地，合理设置样方，通过目测获取植被覆盖度，在样方中采集 20 cm 深度的土壤样品，密封后送实验室测量样品土壤含水量。在 4—7 月分 7 次按同样的方法进行采样调查。
+          调查数据：4 月 6 日 A/B/C 覆盖度(%) 0/0/2、含水量(%) 3.5/5.0/5.2；4 月 13 日 0/5/5、4.5/5.3/5.6；4 月 25 日 1/15/21、2.0/4.5/4.6；5 月 15 日 4/30/52、2.6/4.0/1.5；5 月 27 日 4/30/38、2.5/1.5/1.0；6 月 13 日 2/20/30、0.7/0.5/1.0；7 月 14 日 0/0/0、0.5/0.4/0.7。
+        stem: 阅读图文材料，完成下列要求。
+        sub_questions:
+          - id: "19(1)"
+            type: 简答题
+            score: 4
+            stem: 某同学准备在同一坐标图中绘制 A、B、C 三个样地覆盖度与含水量折线图，在绘制了 A 样地折线图后，发现其中一条折线存在错误。请指出错误之处。
+            answer: |
+              植被覆盖度折线错误：部分描点和连线错误（4 月 25 日、5 月 15 日、5 月 27 日、6 月 13 日的植被覆盖度描点错误）。
+            analysis: |
+              原图中 A 样地上述四个日期的覆盖度描点约为真实值的 10 倍，与表中数据不符。
+            answer_note: 网络整理版参考答案（非官方发布）。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索上述来源，未见官方评分细则。
+            verified: true
+          - id: "19(2)"
+            type: 简答题
+            score: 4
+            stem: 描述沙垄植被覆盖度时空总体变化特征。
+            answer: |
+              时间变化特征：三个样地的植被覆盖度均先升高后降低；空间变化特征：植被覆盖度从垄顶向垄间呈递增趋势/植被覆盖度从垄间向垄顶呈递减趋势。
+            analysis: |
+              时间上 4—7 月先升后降，5 月前后最大；空间上由垄顶经垄坡到垄间逐渐增大。
+            answer_note: 网络整理版参考答案（非官方发布）。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索上述来源，未见官方评分细则。
+            verified: true
+          - id: "19(3)"
+            type: 简答题
+            score: 6
+            stem: 分析 C 样地土壤含水量变化趋势的原因。
+            answer: |
+              4 月积雪融化，土壤含水量大；之后受植被生长的吸收、土壤蒸发等影响，土壤含水量迅速降低；此后，沙垄植被枯萎，土壤含水量降低趋势减缓。
+            analysis: |
+              积雪融水补给使初期含水量高；随气温回升蒸发增强与植被耗水增加，含水量快速下降；植被枯萎后耗水减少，下降趋缓。
+            answer_note: 网络整理版参考答案（非官方发布）。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索上述来源，未见官方评分细则。
+            verified: true
+          - id: "19(4)"
+            type: 简答题
+            score: 4
+            stem: 请对上述调查方案提出优化措施。
+            answer: |
+              增加并合理布置采样地；在样方内均匀布置多个采样点采集土壤样品；土壤采样深度与根系深度相配套；增加采样次数；针对目测的不精确性利用相关技术设备精确测量等。
+            analysis: |
+              从增加样地与采样点、采样深度匹配根系、增加采样频次与采用精确测量技术等方面优化。
+            answer_note: 网络整理版参考答案（非官方发布）。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索上述来源，未见官方评分细则。
+            verified: true

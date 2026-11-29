@@ -1,0 +1,437 @@
+meta:
+  year: 2026
+  paper: 湖北卷
+  region: 湖北
+  province: [湖北]
+  subject: 地理
+  exam_type: 新高考
+  total_score: 100
+  source:
+    name: 教习网（2026年高考真题 地理 湖北卷 含解析）
+    url: https://m.51jiaoxi.com/doc-18531080.html
+    accessed: 2026-11-29
+  completeness: full
+  notes: |
+    2026 年湖北省普通高中学业水平选择性考试地理。选择题 15 题×3 分=45 分，非选择题 3 题共 55 分，满分 100 分，考试用时 75 分钟。
+    非选择题各题分值据微信公众号"2026 年高考地理湖北卷及官方解析"简洁版补出（16 题 16 分、17 题 18 分、18 题 21 分）；另一网络收集版给出不同分值（19/20/16），分歧已记录。
+    选择题答案以标注"官方参考答案"的 cgzdl.com 为准，教习网第 12、15 题与之不符；参考答案为网络整理版，非考试院原件；未找到官方评分细则，综合题各小问一律 rubric_status: not_found。
+
+verification:
+  method: dual_domain
+  status: verified
+  checked_at: 2026-11-29
+  rule: 两个不同域名来源的同名试卷，题干、题号、选项、分值逐题一致即判定试卷真实；答案另行多源比对。
+  sources:
+    - domain: 51jiaoxi.com
+      title: 2026年高考真题——地理（湖北卷）含解析
+      url: https://m.51jiaoxi.com/doc-18531080.html
+      format: 网页文字版
+      used_for: 题干、题号、选项、参考答案、解析
+    - domain: sjds.net
+      title: 【高考真题】2026年高考地理试题湖北卷
+      url: https://sjds.net/787335.html
+      format: 网页文字版
+      used_for: 题干核对、答案
+    - domain: cgzdl.com
+      title: 2026年高考地理真题--湖北卷答案解析
+      url: http://m.cgzdl.com/jiaoxue/gaokao/29596.html
+      format: 网页文字版
+      used_for: 官方答案键、分值
+  question_text: 逐题一致（51jiaoxi.com、sjds.net 的选择题 1—15 与非选择题 16—18 题干、题号、选项相符）
+  answer_key: 1 C、2 A、3 B、4 C、5 B、6 D、7 B、8 A、9 C、10 A、11 B、12 D、13 A、14 D、15 C
+  discrepancies: |
+    第 12 题：51jiaoxi.com 答案作 C（②③），但 cgzdl.com"官方参考答案"、微信公众号两版及 sjds.net 均作 D（②④），采用 D。
+    第 15 题：51jiaoxi.com 答案作 A（甲），但 cgzdl.com"官方参考答案"、微信公众号两版及 sjds.net 均作 C（丙），采用 C。
+    非选择题分值存在两个网络版本：微信公众号"官方解析"简洁版为 16 题 16 分（6/6/4）、17 题 18 分（6/6/6）、18 题 21 分（8/7/6）；另一"网络收集版"为 19 分（7/6/6）、20 分（8/6/6）、16 分（4/6/6）。本库采用前者（标注官方解析），并如实记录分歧。
+    18(1) 答案另有一版详述"连岛坝"形成过程（波影区—沙坝—连岛坝—涨没落露），本库采用教习网/四季读书网版本，详见各题 answer_note。
+  rubric_note: |
+    已检索 51jiaoxi.com、sjds.net、cgzdl.com、21cnjy.com 及多个微信公众号整理版，仅见参考答案与解析，未找到湖北省教育考试院官方评分细则原文，故 16—18 题各小问一律 rubric_status: not_found。
+
+sections:
+  - name: 选择题
+    note: 本题共 15 小题，每小题 3 分，共 45 分。在每小题给出的四个选项中，只有一项是符合题目要求的。
+    materials:
+      M1: |
+        东北黑土地被誉为"耕地中的大熊猫"，是我国粮食安全的"压舱石"。受大规模、高强度开发利用及气候变化等影响，东北黑土地呈现不同形式退化。为推进黑土可持续利用和精准保护，全国首个人工智能大模型驱动的"黑土智保"平台上线运行。图示意东北黑土主要分布区自然状况。据此完成 1～3 题。
+      M2: |
+        创新街区具有多样化主体、多元化功能、高品质空间等特征。图示意北京市两类创新街区的内部空间结构。据此完成 4～6 题。
+      M3: |
+        图 1 示意新疆地区水汽循环。图 2 示意新疆地区不同土地利用类型蒸散发（蒸发+蒸腾）水汽输出在我国北方产生的降水量。据此完成 7～9 题。
+      M4: |
+        天山山脉和昆仑山脉在帕米尔高原东缘交汇。站在两山交汇观景点，极目远眺，世界级山系风貌尽收眼底：群山高耸入云，山顶白雪皑皑；山坡岩石七彩斑斓，勾勒出沧海桑田的历史巨变；山麓堆积着大量从谷口冲出的沙、砾石等松散沉积物，像一串串珍珠镶嵌在盆地边缘。据此完成 10～12 题。
+      M5: |
+        月球是地球的天然卫星。太阳直射点在地球南、北纬 23°26′之间往返，在月球南、北纬 1°32′之间往返。近年来，许多国家和地区陆续公布了月球探测计划，探测区域主要集中于月球南极区。图 1 示意月球自转与公转，图 2 示意月球南极点附近情况。据此完成 13～15 题。
+    questions:
+      - id: "1"
+        type: 单项选择题
+        score: 3
+        material_ref: M1
+        stem: 东北黑土地被誉为"耕地中的大熊猫"，源于黑土稀缺且（ ）
+        options: ["A. 分布广泛", "B. 耐旱防涝", "C. 深厚肥沃", "D. 蓄水保温"]
+        answer: C
+        analysis: |
+          黑土是冷湿环境下长期有机质积累形成的优质土壤，土层深厚、有机质丰富、肥力极高，因稀缺且肥力价值高被称为"耕地中的大熊猫"。故选 C。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "2"
+        type: 单项选择题
+        score: 3
+        material_ref: M1
+        stem: 该区黑土侵蚀（ ）
+        options:
+          - "A. 东部以水蚀为主，西部以风蚀为主"
+          - "B. 均为风蚀"
+          - "C. 东部以风蚀为主，西部以水蚀为主"
+          - "D. 均为水蚀"
+        answer: A
+        analysis: |
+          区域东部降水量 600～700 mm，降水充沛、流水冲刷强，以水蚀为主；西部降水量不足 400 mm，气候偏干旱、春季多大风，以风蚀为主。故选 A。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "3"
+        type: 单项选择题
+        score: 3
+        material_ref: M1
+        stem: 在黑土精准保护工作中，该平台可以（ ）①实时监测黑土肥力变化，评估土壤质量 ②实时记录耕作措施，预估作物产量 ③连续跟踪作物生长状况，防治病虫危害 ④诊断黑土退化原因，推荐修复方案
+        options: ["A. ①③", "B. ①④", "C. ②③", "D. ②④"]
+        answer: B
+        analysis: |
+          平台依托遥感、土壤监测数据动态追踪有机质、养分变化，属黑土保护核心功能，①正确；整合气候、耕作、侵蚀数据可诊断退化原因并推荐修复方案，④正确；预估产量与病虫害防治偏离"黑土精准保护"定位，②③错误。故选 B。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "4"
+        type: 单项选择题
+        score: 3
+        material_ref: M2
+        stem: 与乙类街区相比，甲类街区（ ）①居住用地占比更大 ②以企业为创新主体 ③空间功能更为多元 ④人才培养优势明显
+        options: ["A. ①③", "B. ①④", "C. ②③", "D. ②④"]
+        answer: C
+        analysis: |
+          甲类街区以产业园区、研发孵化器用地为主，创新主体是企业，②正确；涵盖生产、研发、居住、休闲全链条，空间功能更多元，③正确；居住用地占比小于乙类，人才培养是乙类（高校密集）优势，①④错误。故选 C。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "5"
+        type: 单项选择题
+        score: 3
+        material_ref: M2
+        stem: 在甲类街区的产业园区中，适宜布局的产业是（ ）①生物医药 ②能源化工 ③食品加工 ④人工智能
+        options: ["A. ①③", "B. ①④", "C. ②③", "D. ②④"]
+        answer: B
+        analysis: |
+          甲类街区以研发、高新技术产业园区为主，适宜布局生物医药、人工智能等高新技术创新产业，①④正确；能源化工为重污染工业、食品加工为传统低附加值轻工业，不适宜。故选 B。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "6"
+        type: 单项选择题
+        score: 3
+        material_ref: M2
+        stem: 为强化科技创新和产业创新深度融合，加快成果转化，乙类街区应（ ）
+        options:
+          - "A. 增加办公用地，优化街区空间结构"
+          - "B. 完善交通网络，提升街区空间品质"
+          - "C. 拓展共享空间，引育留用青年人才"
+          - "D. 加强校企合作，推进创新链条延伸"
+        answer: D
+        analysis: |
+          乙类街区高校、科研院所密集，但产业转化环节薄弱；加强校企合作可打通高校科研与产业生产链条，加速成果转化。故选 D。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "7"
+        type: 单项选择题
+        score: 3
+        material_ref: M3
+        stem: 对新疆地区大气中水汽输入、输出起主导作用的是（ ）
+        options: ["A. 植物蒸腾", "B. 大气环流", "C. 土地利用", "D. 地表蒸发"]
+        answer: B
+        analysis: |
+          新疆水汽的输入、输出属大尺度水汽输送过程，起主导作用的是大气环流（西风带输入外来水汽并带动水汽输出）；植物蒸腾、地表蒸发、土地利用均为局地小尺度过程。故选 B。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "8"
+        type: 单项选择题
+        score: 3
+        material_ref: M3
+        stem: 该区裸地蒸散发水汽输出在我国北方产生的降水最多，是因为其（ ）
+        options: ["A. 面积大", "B. 单位面积蒸散发量大", "C. 分布广", "D. 含水率高"]
+        answer: A
+        analysis: |
+          总蒸散发水汽量＝单位面积蒸散发量×总面积。新疆裸地（荒漠、戈壁等）面积占比最大，虽单位面积蒸散发量较低，但总面积大，总输出水汽量最多，产生降水最多。故选 A。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "9"
+        type: 单项选择题
+        score: 3
+        material_ref: M3
+        stem: 该区部分水汽通过再循环降水重新"回家"，其主要降水类型及落回区是（ ）
+        options: ["A. 锋面雨 山地", "B. 对流雨 盆地", "C. 地形雨 山地", "D. 气旋雨 盆地"]
+        answer: C
+        analysis: |
+          本地蒸散发水汽随气流移动，遇天山、昆仑山等山地阻挡被迫抬升，冷却凝结形成地形雨，落回山地；盆地地形封闭、水汽难抬升，降水稀少。故选 C。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "10"
+        type: 单项选择题
+        score: 3
+        material_ref: M4
+        stem: 推测天山山脉和昆仑山脉两山交汇的主要驱动力是（ ）
+        options:
+          - "A. 印度洋板块碰撞挤压亚欧板块"
+          - "B. 地壳抬升"
+          - "C. 太平洋板块俯冲挤压亚欧板块"
+          - "D. 断裂活动"
+        answer: A
+        analysis: |
+          印度洋板块向北碰撞挤压亚欧板块，使地表褶皱隆起，推动天山、昆仑山在帕米尔高原交汇；地壳抬升是板块挤压的结果而非根本驱动力；太平洋板块影响我国东部。故选 A。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "11"
+        type: 单项选择题
+        score: 3
+        material_ref: M4
+        stem: 山麓堆积着大量沙、砾石沉积物，推测其形成的外力作用是（ ）
+        options: ["A. 重力作用", "B. 流水作用", "C. 冰川作用", "D. 风力作用"]
+        answer: B
+        analysis: |
+          沉积物"从谷口冲出"、在山麓盆地边缘呈串珠状分布，是典型的山麓冲（洪）积扇，由山区流水（多为高山冰雪融水形成的洪水）出山口后流速降低、搬运能力减弱沉积形成。故选 B。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "12"
+        type: 单项选择题
+        score: 3
+        material_ref: M4
+        note: 教习网答案键作 C，cgzdl.com 官方参考答案、微信公众号两版及 sjds.net 均作 D，本库采用官方答案 D。
+        stem: 关于两山交汇观景点附近自然带的描述，合理的是（ ）①夏热冬寒，水汽较多，山麓为温带草原带 ②深处内陆，气候干旱，山麓为温带荒漠带 ③山体高度大，水热条件差异大，垂直带数目较多 ④距海较远，位于西风带背风坡，垂直带数目较少
+        options: ["A. ①③", "B. ①④", "C. ②③", "D. ②④"]
+        answer: D
+        analysis: |
+          该地紧邻塔里木盆地，深居亚欧大陆内部，气候极端干旱、水汽稀少，山麓基带为温带荒漠带，②正确、①错误；虽山体高大，但距海遥远且位于西风带背风坡，气候干旱、整体水热条件差，垂直自然带数目较少，④正确、③错误。故选 D。
+        answer_note: 官方答案 D（②④）；教习网作 C（②③），存在分歧。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: false
+
+      - id: "13"
+        type: 单项选择题
+        score: 3
+        material_ref: M5
+        stem: 图 1 表明，月球（ ）①自转与公转方向相同 ②自转与公转方向相反 ③自转与公转周期相同 ④自转与公转周期不同
+        options: ["A. ①③", "B. ①④", "C. ②③", "D. ②④"]
+        answer: A
+        analysis: |
+          图中月球公转与自转箭头转向一致，方向相同，①正确；月球始终同一面朝向地球，说明自转周期等于公转周期（同步自转），③正确。故选 A。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "14"
+        type: 单项选择题
+        score: 3
+        material_ref: M5
+        stem: 月球南极区表面存在许多永久阴影区，可能是由于（ ）①月球自转周期长 ②全年太阳高度角小 ③太阳辐射削弱少 ④陨石坑深且数量多
+        options: ["A. ①③", "B. ①④", "C. ②③", "D. ②④"]
+        answer: D
+        analysis: |
+          月球太阳直射范围仅南北纬 1°32′，南极区全年太阳高度角极低，低洼陨石坑侧壁与坑底长期无法被阳光照射，②正确；南极陨石坑密集且深，坑内低洼区常年背光，④正确。自转周期长短与永久阴影无直接关联，月球无大气、辐射削弱始终很少，①③错误。故选 D。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "15"
+        type: 单项选择题
+        score: 3
+        material_ref: M5
+        note: 教习网答案键作 A，cgzdl.com 官方参考答案、微信公众号两版及 sjds.net 均作 C，本库采用官方答案 C。
+        stem: 月球极区特定区域可获得长时间连续光照，科学家拟利用该特性在月球南极区建立天文台以持续观测太阳。图 2 所示天文台选址中位置最佳的是（ ）
+        options: ["A. 甲", "B. 乙", "C. 丙", "D. 丁"]
+        answer: C
+        analysis: |
+          天文台需长时间连续光照：直射某半球时纬度越高昼越长，可排除纬度较低的甲和丁；太阳直射点在月球南北纬 1°32′之间往返，极地太阳高度极低，海拔越高光照越好；乙位于深坑多永久阴影，丙海拔高、光照条件好。故选 C。
+        answer_note: 官方答案 C（丙）；教习网作 A（甲），存在分歧。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: false
+
+  - name: 非选择题
+    note: 本题共 3 小题，共 55 分。分值据微信公众号"2026 年高考地理湖北卷及官方解析"简洁版补出（16 题 16 分、17 题 18 分、18 题 21 分），另一网络收集版分值不同，详见 verification.discrepancies。
+    questions:
+      - id: "16"
+        type: 综合题
+        score: 16
+        material: |
+          橄榄喜光、耐旱、怕涝，是地中海气候区的典型经济作物。意大利中部城市阿西西和斯波莱托之间，丘陵坡地连绵，白天光照充足，夜晚散热好。当地利用特殊的地形和小气候，分区种植不同品种的橄榄，林下种植其他作物，开创了独特的橄榄梯田耕作系统。该地橄榄油生产管理严格，产品竞争力强。
+        stem: 阅读图文材料，完成下列要求。
+        answer_note: 参考答案为网络整理版（非考试院原件）。
+        sub_questions:
+          - id: "16(1)"
+            type: 简答题
+            score: 6
+            stem: 从地形和气候角度，分析该地种植橄榄的有利条件。
+            answer: |
+              地形：以丘陵坡地为主，坡度适宜，排水通畅，避免积水涝害；坡地无遮挡，光照充足，范围广。气候：地中海气候，夏季受副高控制，晴天多，光照充足，热量丰富；丘陵夜间散热快，昼夜温差大，利于有机质积累；冬季受西风影响，降水增多。
+            analysis: |
+              结合橄榄喜光、耐旱、怕涝的习性，从丘陵坡地（排水、光照）与地中海气候（光热、昼夜温差、冬季降水）两方面分析。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索多源，仅见网络整理版参考答案，未见官方评分细则。
+            verified: false
+          - id: "16(2)"
+            type: 简答题
+            score: 6
+            stem: 说明该地梯田耕作系统对橄榄生产的好处。
+            answer: |
+              梯田减缓坡面径流，保持水土，减少土壤肥力流失；梯田改变局部坡度，分区利用不同坡向、海拔，形成小气候，适合不同橄榄品种生长；林下套种作物，提高土地利用率，增加农户收入；林下植被涵养水分、抑制杂草；梯田降低坡面风速，减轻大风对橄榄树的损伤。
+            analysis: |
+              从水土保持、小气候与品种分区、林下套种综合效益、防风四方面说明梯田耕作系统的优势。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索多源，仅见网络整理版参考答案，未见官方评分细则。
+            verified: false
+          - id: "16(3)"
+            type: 简答题
+            score: 4
+            stem: 分析该地生产的橄榄油市场竞争力强的原因。
+            answer: |
+              光热充足、昼夜温差大，利于有机质积累；因地制宜分区培育不同优质橄榄，原料种类丰富，品质优良；橄榄油生产管理规范，加工工艺标准高，成品品质好；独特梯田复合耕作系统，农业文化特色突出，品牌附加值高；意大利是地中海橄榄油传统产区，产业基础完善，市场认可度高。
+            analysis: |
+              从原料品质、生产加工、品牌附加值、产业基础四层逻辑分析市场竞争力。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索多源，仅见网络整理版参考答案，未见官方评分细则。
+            verified: false
+
+      - id: "17"
+        type: 综合题
+        score: 18
+        material: |
+          传统村落作为农耕文明的活态载体，具有历史、文化、经济等多重价值。近年来，地处武陵山区腹地的湖南湘西某传统村落，直面自然条件限制、经济发展滞后、自身发展动力不足等问题，寻求传统村落保护与发展之路。在政府、企业和村民的共同参与下，以旅游开发为抓手，对村落空间进行优化重构，带来人口、生产方式、空间格局和功能等一系列变化。重构后，核心区、缓冲区和协调区分工明确，村落生产、生活和生态空间布局更加合理。图示意该传统村落空间重构后功能区分布，表反映该传统村落空间重构前后用地变化。
+        stem: 阅读图文材料，完成下列要求。
+        answer_note: 参考答案为网络整理版（非考试院原件）。
+        sub_questions:
+          - id: "17(1)"
+            type: 简答题
+            score: 6
+            stem: 分析该传统村落保护与发展面临的主要困难。
+            answer: |
+              地处山区，交通不便；经济滞后，资金短缺、产业单一；发展动力不足，劳动力外流，资源开发受限；保护与发展存在矛盾。
+            analysis: |
+              从自然条件限制（山区交通不便）、经济发展滞后（资金、产业）、自身动力不足（劳动力外流、开发受限）、保护与发展矛盾四方面分析。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索多源，仅见网络整理版参考答案，未见官方评分细则。
+            verified: false
+          - id: "17(2)"
+            type: 简答题
+            score: 6
+            stem: 分析旅游开发给该传统村落人口带来的变化。
+            answer: |
+              数量结构：吸引人员返乡与外来人口进入，数量增加、结构多元；分布：旅游集中区密度增大，偏远区域人口减少；素质：居民服务意识与技能提升，受外来文化观念影响。
+            analysis: |
+              从人口数量与结构、空间分布、素质三方面分析旅游开发带来的人口变化。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索多源，仅见网络整理版参考答案，未见官方评分细则。
+            verified: false
+          - id: "17(3)"
+            type: 简答题
+            score: 6
+            stem: 说明该传统村落空间重构后核心区、缓冲区、协调区的主要功能。
+            answer: |
+              核心区：保护展示历史文化遗产；缓冲区：发展旅游配套与特色农业；协调区：安置居民，发展生态休闲产业。
+            analysis: |
+              依据重构前后用地变化，分别说明核心区（文化遗产保护展示）、缓冲区（旅游配套与特色农业）、协调区（居民安置与生态休闲）的功能。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索多源，仅见网络整理版参考答案，未见官方评分细则。
+            verified: false
+
+      - id: "18"
+        type: 综合题
+        score: 21
+        material: |
+          某研学小组赴福建东山岛开展区域地理研学活动。调查发现，该岛自然环境独特，资源禀赋优越，尤其是岛屿东侧，风动石、双面海（仅在落潮时出现，此时海面一分为二）等地貌奇观众多，铜山古城、关帝庙等人文景观荟萃，马銮湾、金銮湾等多个月牙形海湾首尾相连，碧水银滩，金沙如绵，海面上养殖浮排星罗棋布，渔帆点点，风景如画，令人心旷神怡；但岛上淡水资源缺乏，气象灾害频繁，土地利用矛盾突出，面临区域发展与生态保护双重挑战。图 1 示意东山岛基本情况，图 2 示意双面海地貌景观。
+        stem: 阅读图文材料，完成下列要求。
+        answer_note: 参考答案为网络整理版（非考试院原件）；18(1) 另有一版详述"连岛坝"形成过程，见 verification.discrepancies。
+        sub_questions:
+          - id: "18(1)"
+            type: 简答题
+            score: 8
+            stem: 简述双面海地貌景观的形成过程。
+            answer: |
+              长期的海水运动使波浪携带的泥沙在岛屿附近沉积，形成沙坝等堆积地貌；落潮时沙坝露出水面将海面一分为二，形成双面海。
+            analysis: |
+              从波浪搬运泥沙沉积形成沙坝、落潮沙坝出露分割海面两个阶段简述形成过程。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索多源，仅见网络整理版参考答案，未见官方评分细则。
+            verified: false
+          - id: "18(2)"
+            type: 简答题
+            score: 7
+            stem: 分析该岛淡水资源短缺的自然原因。
+            answer: |
+              岛屿面积小，地表径流短小，汇水区域有限；蒸发量大于降水量，水资源损耗多；地形简单，缺乏大型储水空间，降水难以有效储存。
+            analysis: |
+              从岛屿面积与汇水条件、蒸发与降水关系、地形与储水空间三方面分析。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索多源，仅见网络整理版参考答案，未见官方评分细则。
+            verified: false
+          - id: "18(3)"
+            type: 简答题
+            score: 6
+            stem: 围绕东山岛东侧海岸带利用问题，研学小组讨论非常热烈。一部分同学主张发展旅游，着力打造生态旅游岛；另一部分同学主张发展海水养殖，做大做强海洋经济。请你选择其中一种观点并说明理由。
+            answer: |
+              选择发展旅游，理由：旅游资源丰富多样，游览价值高；利于生态保护；可带动相关产业发展，促进经济增长。
+              选择发展海水养殖，理由：自然条件适宜；有产业基础且市场需求大；可形成规模化产业，推动海洋经济发展。
+            analysis: |
+              开放性试题，两种观点任选其一，需理由与观点对应。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 开放性试题，无官方评分细则原文；所录为网络整理版参考答案。
+            verified: false

@@ -1,0 +1,449 @@
+meta:
+  year: 2024
+  paper: 湖北卷
+  region: 湖北
+  province: [湖北]
+  subject: 地理
+  exam_type: 新高考
+  total_score: 100
+  source:
+    name: 高考直通车（2024湖北高考地理真题及参考答案）
+    url: https://app.gaokaozhitongche.com/newsexam/pc/6gxrnvzM
+    accessed: 2026-11-29
+  completeness: full
+  notes: |
+    2024 年湖北省普通高中学业水平选择性考试地理。选择题 15 题×3 分=45 分，非选择题 3 题共 55 分（16 题 19 分、17 题 16 分、18 题 20 分），满分 100 分，考试用时 75 分钟。
+    题干、题号、选项、答案以 gaokaozhitongche.com 与 985ks.com 两源逐题核对一致；小问分值据微信公众号"老王说地理"整理的卷面补出。
+    参考答案为网络整理版，非考试院原件；未找到官方评分细则，综合题各小问一律 rubric_status: not_found。
+
+verification:
+  method: dual_domain
+  status: verified
+  checked_at: 2026-11-29
+  rule: 两个不同域名来源的同名试卷，题干、题号、选项、分值逐题一致即判定试卷真实；答案另行多源比对。
+  sources:
+    - domain: gaokaozhitongche.com
+      title: 2024湖北高考（新高考Ⅰ卷）地理真题及参考答案
+      url: https://app.gaokaozhitongche.com/newsexam/pc/6gxrnvzM
+      format: 网页文字版
+      used_for: 题干、题号、答案
+    - domain: 985ks.com
+      title: 2024年湖北高考地理试题及答案
+      url: http://www.985ks.com/show/173012.html
+      format: 网页文字版（GBK 编码，已转 UTF-8 归档）
+      used_for: 题干核对、答案
+    - domain: mp.weixin.qq.com
+      title: 真题‖2024年高考地理(湖北卷)试题及答案详解
+      url: http://mp.weixin.qq.com/s?__biz=MzI2ODUzNTAzNQ==&mid=2247485458&idx=1&sn=1538ae5aa5436ec9b51478428fc15bfb
+      format: 网页文字版（经搜索引擎索引读取，原页反爬未成功归档）
+      used_for: 分值
+  question_text: 逐题一致（gaokaozhitongche.com 与 985ks.com 的选择题 1—15、非选择题 16—18 题干、题号、选项相符）
+  answer_key: 1 B、2 A、3 C、4 A、5 D、6 B、7 B、8 C、9 C、10 A、11 A、12 D、13 D、14 B、15 C
+  discrepancies: |
+    第 6 题 option③，gaokaozhitongche.com 误排为"②减少水果、蔬菜和禽肉的消费"，按 985ks.com 与微信版更正为"③"。
+    非选择题各小问分值（16 题 6/7/6、17 题 6/4/6、18 题 6/6/8）仅见于微信公众号整理版，gaokaozhitongche.com 与 985ks.com 未标小问分值。
+    综合题参考答案存在多个网络整理版本，措辞不同（如 16(1)、17(1)、18(1)），本库采用 gaokaozhitongche.com 版本，微信版另作旁证，均非官方发布。
+  rubric_note: |
+    已检索 gaokaozhitongche.com、985ks.com、21cnjy.com、zxxk.com 及多个微信公众号整理版，仅见参考答案与解析，未找到湖北省教育考试院官方评分细则原文，故 16—18 题各小问一律 rubric_status: not_found。
+
+sections:
+  - name: 选择题
+    note: 本题共 15 小题，每小题 3 分，共 45 分。在每小题给出的四个选项中，只有一项是符合题目要求的。
+    materials:
+      M1: |
+        "看樱花，到武大"。每年三月，成千上万游客的浪漫约定，就是到樱顶赏珞樱。樱花盛开时节，樱花大道洁白如雪，灿若云霞，珞樱缤纷，美不胜收。根据物候学理论，气候条件对植物开花早晚有重要影响。表反映 1947～2022 年武汉大学樱花花期的变化情况，图示意武汉大学樱花景观。据此完成 1～3 题。
+        表：1947～1956 年平均十年开花日期 3 月 22 日、落花日期 4 月 2 日；1957～1966 年 3 月 21 日、4 月 2 日；1967～1976 年 3 月 23 日、4 月 5 日；1977～1986 年 3 月 18 日、4 月 1 日；1987～1996 年 3 月 13 日、4 月 1 日；1997～2006 年 3 月 13 日、3 月 31 日；2007～2016 年 3 月 12 日、3 月 28 日；2017～2022 年 3 月 9 日、3 月 25 日。
+      M2: |
+        不同类型食物的碳足迹差异显著。图 1 示意某市 1978～2015 年食物消费结构变化，图 2 示意该市同期消费的食物产生的碳足迹结构变化。据此完成 4～6 题。
+      M3: |
+        图为四个大城市的街道方向玫瑰图。不同方向的长度，代表该方向街道出现的相对频率。据此完成 7～9 题。
+      M4: |
+        四川盆地西南缘严重缺水区地下水多咸水。该区砂岩与泥岩（含盐多）交替分布，具有"丘坡补给、谷地排泄"的特点。研究发现，地下水排泄条件好，盐分不易积累，发育淡水；反之则发育咸水。图示意不同丘坡地下水排泄条件。据此完成 10～12 题。
+      M5: |
+        某科研小组利用多套测风系统，观测记录了敦煌绿洲边缘某年沙漠风和绿洲风的风速、风向与频次，并对表层沙粒采样分析。结果发现，当地冬季白天以沙漠风为主，晚上沙漠风和绿洲风频次相当；自沙漠向绿洲方向风速呈减小趋势，绿洲风风速衰减幅度比沙漠风小。图示意采样点及其沙粒分选系数。据此完成 13～15 题。
+    questions:
+      - id: "1"
+        type: 单项选择题
+        score: 3
+        material_ref: M1
+        stem: 据上表数据分析可知，武汉大学樱花绽放日期总体上（ ）
+        options:
+          - "A. 显著提前，但花期更短"
+          - "B. 显著提前，但花期更长"
+          - "C. 明显推迟，但花期更短"
+          - "D. 明显推迟，但花期更长"
+        answer: B
+        analysis: |
+          樱花开花日期由 3 月 22 日提前至 3 月 9 日，落花日期由 4 月 2 日提前至 3 月 25 日，绽放日期显著提前；各年平均十年花期总体变长，故花期更长。故选 B。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "2"
+        type: 单项选择题
+        score: 3
+        material_ref: M1
+        stem: 推测影响武汉大学樱花开花早晚的主要气象因素是（ ）
+        options: ["A. 气温", "B. 气压", "C. 降水", "D. 日照"]
+        answer: A
+        analysis: |
+          生长期长短影响开花早晚，积温达到一定温度即可开花，气温是主要因素；气压影响小，降水可通过灌溉调节，日照时间与开花提前趋势不一致。故选 A。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "3"
+        type: 单项选择题
+        score: 3
+        material_ref: M1
+        stem: 武汉大学作为全国知名度极高的赏樱地，其独特魅力在于（ ）
+        options: ["A. 自然环境优美", "B. 基础设施完善", "C. 人文底蕴深厚", "D. 学术大师云集"]
+        answer: C
+        analysis: |
+          武汉大学的独特魅力在于深厚的人文底蕴与樱花的结合；优美的自然环境、完善的基础设施利于观赏但非独特魅力，学术大师云集与赏樱关系不大。故选 C。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "4"
+        type: 单项选择题
+        score: 3
+        material_ref: M2
+        stem: 该市 1978～2015 年食物消费结构变化特点主要表现为（ ）
+        options:
+          - "A. 植物源食物占比逐渐下降，动物源食物占比逐渐上升"
+          - "B. 植物源食物占比逐渐下降，动物源食物占比同步下降"
+          - "C. 植物源食物占比逐渐上升，动物源食物占比同步上升"
+          - "D. 植物源食物占比逐渐上升，动物源食物占比逐渐下降"
+        answer: A
+        analysis: |
+          读图 1，植物源食物（水果、蔬菜、粮食）占比由约 92% 降至约 74%，动物源食物占比由约 8% 升至约 26%，故植物源下降、动物源上升。故选 A。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "5"
+        type: 单项选择题
+        score: 3
+        material_ref: M2
+        stem: 碳足迹系数为某类食物产生的碳足迹与该类食物的消费量之比。下列食物中碳足迹系数最大的是（ ）
+        options: ["A. 粮食", "B. 蔬菜", "C. 禽肉", "D. 畜肉"]
+        answer: D
+        analysis: |
+          读图 2，1978～2015 年碳足迹结构占比最大的是畜肉，说明畜肉碳足迹系数最大。故选 D。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "6"
+        type: 单项选择题
+        score: 3
+        material_ref: M2
+        note: gaokaozhitongche.com 将第③项误排为"②"，按 985ks.com 与微信版更正为"③"。
+        stem: 倡导绿色低碳生活，可行的饮食方式有（ ）①保证营养需求的同时，将动物源食物消费保持在合理范围 ②保持动物源食物占比，由水产品消费大幅度转向畜肉消费 ③减少水果、蔬菜和禽肉的消费，增加畜肉消费 ④增加水果、蔬菜和禽肉的消费，减少畜肉消费
+        options: ["A. ①③", "B. ①④", "C. ②③", "D. ②④"]
+        answer: B
+        analysis: |
+          畜肉碳足迹系数最大，应减少畜肉消费，排除②③；应在保证营养需求的同时将动物源食物消费保持在合理范围，并增加水果、蔬菜和禽肉消费，①④正确。故选 B。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "7"
+        type: 单项选择题
+        score: 3
+        material_ref: M3
+        stem: 推测图中最容易迷路的城市是（ ）
+        options: ["A. 上海", "B. 夏洛特", "C. 温哥华", "D. 迪拜"]
+        answer: B
+        analysis: |
+          温哥华街道多为南北和东西走向，最不易迷路；上海和迪拜街道多为西北—东南、东北—西南走向；夏洛特街道各方向均有分布，最容易迷路。故选 B。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "8"
+        type: 单项选择题
+        score: 3
+        material_ref: M3
+        stem: 由图可知，以下描述合理的是（ ）
+        options:
+          - "A. 上海街道密度和平均宽度最大"
+          - "B. 夏洛特街道面积最大"
+          - "C. 温哥华街道网络大致呈“棋盘状”"
+          - "D. 迪拜街道总长度最长"
+        answer: C
+        analysis: |
+          街道方向玫瑰图只反映各方向街道出现频率，无法判断街道密度、宽度、面积与总长度；温哥华街道多为南北和东西走向，网络大致呈棋盘状。故选 C。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "9"
+        type: 单项选择题
+        score: 3
+        material_ref: M3
+        stem: 影响上海街道主要方向形成的关键自然因素是（ ）
+        options: ["A. 地形", "B. 气候", "C. 河流", "D. 植被"]
+        answer: C
+        analysis: |
+          上海街道走向受黄浦江影响较大；上海地形平坦，地形影响小；街道走向与季风方向有偏差；植被影响小。故选 C。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "10"
+        type: 单项选择题
+        score: 3
+        material_ref: M4
+        stem: 据图分析，下列情况中，地下水排泄条件最好的是（ ）
+        options:
+          - "A. 顺向坡，岩层倾角小于坡度角，有地下水出露地表"
+          - "B. 顺向坡，岩层倾角大于坡度角，无地下水出露地表"
+          - "C. 逆向坡，岩层倾角小于坡度角，有地下水出露地表"
+          - "D. 逆向坡，岩层倾角大于坡度角，无地下水出露地表"
+        answer: A
+        analysis: |
+          顺向坡岩层倾向与坡向一致，利于地下水排泄；岩层倾角小于坡度角、地下水出露地表，排泄条件最好。故选 A。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "11"
+        type: 单项选择题
+        score: 3
+        material_ref: M4
+        stem: 图中所示的四个钻孔中可打出淡水的是（ ）
+        options: ["A. 甲", "B. 乙", "C. 丙", "D. 丁"]
+        answer: A
+        analysis: |
+          乙、丙、丁钻孔底部位于咸淡水界线以下，为咸水；甲钻孔全部位于咸淡水界线以上，应为淡水。故选 A。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "12"
+        type: 单项选择题
+        score: 3
+        material_ref: M4
+        stem: 为保证水质优良、水量充足，该区地下水开采的最优策略是（ ）
+        options:
+          - "A. 在断裂带附近开采"
+          - "B. 在不同岩性区域均匀开采"
+          - "C. 在含泥岩地层开采"
+          - "D. 在井深较浅处分散式开采"
+        answer: D
+        analysis: |
+          断裂带位于逆向坡，排泄较差为咸水；泥岩含盐多，不宜均匀开采或在泥岩地层开采；井深较浅处为淡水，分散式开采可保证水质与水量。故选 D。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "13"
+        type: 单项选择题
+        score: 3
+        material_ref: M5
+        stem: 沿采样点 1 至 9 方向，沙粒（ ）
+        options: ["A. 分选性由好变差", "B. 平均粒径由细到粗", "C. 分选性由差变好", "D. 平均粒径由粗到细"]
+        answer: D
+        analysis: |
+          自沙漠向绿洲方向风速减小，风力搬运能力减弱，沙粒平均粒径由粗到细；分选系数先变大后变小，分选性先变差再变好。故选 D。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "14"
+        type: 单项选择题
+        score: 3
+        material_ref: M5
+        stem: 关于当地冬季昼夜主要风向成因的说法，合理的是（ ）
+        options:
+          - "A. 冬季白天，绿洲“冷岛效应”显著"
+          - "B. 冬季白天，绿洲“热岛效应”显著"
+          - "C. 冬季夜晚，绿洲“冷岛效应”显著"
+          - "D. 冬季夜晚，绿洲“热岛效应”显著"
+        answer: B
+        analysis: |
+          冬季白天以沙漠风为主，说明沙漠气压高于绿洲、沙漠温度低于绿洲，即白天绿洲热岛效应显著、气压低；夜晚两种风频次相当，冷热岛效应均不显著。故选 B。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "15"
+        type: 单项选择题
+        score: 3
+        material_ref: M5
+        stem: 绿洲风对当地绿洲生态环境改善明显，是因为绿洲风有利于（ ）
+        options:
+          - "A. 降低绿洲居住区噪音污染"
+          - "B. 给绿洲地区带来丰富的降水"
+          - "C. 沙物质从绿洲运移回沙漠"
+          - "D. 增加绿洲地区阳光照射强度"
+        answer: C
+        analysis: |
+          绿洲风由绿洲吹向沙漠，且风速衰减幅度比沙漠风小，风力较大，有利于将部分沙物质运移回沙漠；对噪音、降水、光照影响不大。故选 C。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+  - name: 非选择题
+    note: 本题共 3 小题，共 55 分。16 题 19 分（6+7+6）、17 题 16 分（6+4+6）、18 题 20 分（6+6+8）。
+    questions:
+      - id: "16"
+        type: 综合题
+        score: 19
+        material: |
+          云南省昭通市平均海拔 1950 米，有汉、彝、回、苗等 25 个民族 630 万人，是一个集"山区、革命老区、民族散杂区"为一体的农业大市，辖 9 县 1 市 1 区。当地充分利用得天独厚的原生态自然条件，创新发展模式，精心打造县域特色产业基地，大力发展苹果、竹、马铃薯、天麻、花椒、特色养殖等六大高原特色农业。近年来，昭通市积极发展乡村新业态，着力打造"云中苗寨""坝上花海"等致富示范工程。图示意昭通市不同县域特色产业分布。
+        stem: 阅读图文材料，完成下列要求。
+        answer_note: 参考答案为网络整理版（非考试院原件），另有一版本措辞不同，详见 verification.discrepancies。
+        sub_questions:
+          - id: "16(1)"
+            type: 简答题
+            score: 6
+            stem: 说明昭通市发展高原特色农业的有利自然条件。
+            answer: |
+              该地纬度低，水热资源充足；山高谷深，水热垂直差异大，农产品品种丰富；生态环境优良，无污染，农产品品质好。
+            analysis: |
+              从纬度与海拔带来的水热条件、垂直差异导致的农产品多样性、生态环境优良等方面说明。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索多源，仅见网络整理版参考答案，未见官方评分细则。
+            verified: false
+          - id: "16(2)"
+            type: 简答题
+            score: 7
+            stem: 归纳昭通市特色产业发展模式，并简述采用该模式发展高原特色农业的好处。
+            answer: |
+              以每县的某一农产品为特色，发展一县一品的产业模式。好处：因地制宜地利用本地自然环境优势，发展特色农业，提高农产品品质；促进农业规模化、专业化、标准化生产，提升产业竞争力；有利于保护该地的生态环境；利用各自禀赋资源，区域分工明确，有利于区域协调发展，增强农业抵御市场风险的能力，增加农民收入。
+            analysis: |
+              先归纳"一县一品"模式，再从资源利用、品质与竞争力、生态、区域协调与收入四方面说明好处。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索多源，仅见网络整理版参考答案，未见官方评分细则。
+            verified: false
+          - id: "16(3)"
+            type: 简答题
+            score: 6
+            stem: 请你为昭通市基于资源和区位优势发展乡村新业态提出合理化建议。
+            answer: |
+              因地制宜地组织农业生产，将经济发展与环境保护有效结合起来；利用该地的生态气候资源和独特的人文环境，可大力发展乡村旅游业，促进农旅融合一体化发展，带动相关产业发展和增加劳动力就业；该地农产品品质好、种类丰富，可对农产品进行深加工，提高附加值，促进经济发展；利用该地文化和地域特色加大宣传，打造品牌，提高知名度，提高产品竞争力。
+            analysis: |
+              从生态农业、农旅融合、农产品深加工、品牌宣传四方面提出建议。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索多源，仅见网络整理版参考答案，未见官方评分细则。
+            verified: false
+
+      - id: "17"
+        type: 综合题
+        score: 16
+        material: |
+          宁夏古灌溉工程遗产拥有庞大完整的灌溉渠系，为黄河灌区内的农业发展提供了完善的水利保障。宁夏古渠在两千多年的发展历程中，兴废靡繁，延用至今，展示了古人治水修渠的高超智慧，衍生出独特的灌溉文化，成就了"天下黄河富宁夏"的引黄灌溉传奇。图示意宁夏古渠时空格局演变。
+        stem: 阅读图文材料，完成下列要求。
+        answer_note: 参考答案为网络整理版（非考试院原件），另有一版本措辞不同，详见 verification.discrepancies。
+        sub_questions:
+          - id: "17(1)"
+            type: 简答题
+            score: 6
+            stem: 简述宁夏古渠时空演变特征。
+            answer: |
+              时间演变特征：秦汉时期数量少，直渠为主；唐时期数量增多，渠道略显弯曲；明时期渠网交错，覆盖范围有所扩大；清时期渠网体系更加完善，影响范围更大、更全面。空间演变特征：范围逐步扩大，数量逐步增多，功能逐步完善，影响范围更加广泛。
+            analysis: |
+              分时间（秦汉—唐—明—清）与空间（范围、数量、功能、影响）两方面概括演变特征。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索多源，仅见网络整理版参考答案，未见官方评分细则。
+            verified: false
+          - id: "17(2)"
+            type: 简答题
+            score: 4
+            stem: 说明宁夏古渠演变对灌区城镇分布与发展的影响。
+            answer: |
+              随宁夏古渠演变，城镇分布范围扩大，数量增多，服务范围扩大，用地面积逐步拓展，城镇等级也随之提升。
+            analysis: |
+              从城镇分布范围、数量、服务范围、用地规模与等级五方面说明影响。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索多源，仅见网络整理版参考答案，未见官方评分细则。
+            verified: false
+          - id: "17(3)"
+            type: 简答题
+            score: 6
+            stem: 从宁夏古渠引黄灌溉视角，谈谈你对"天下黄河富宁夏"这句话的理解。
+            answer: |
+              宁夏古渠引黄灌溉使当地土质有所改善，提高土壤墒情；防止风沙；灌溉农田，使粮食增产，发展特色农业；有利于形成沉积平原、扩大土地利用面积，有助于区域发展；改善生态，有利于增加生物多样性，有利于改善人居环境；提高环境承载力，利于农耕区向游牧区枢纽地位的提升。
+            analysis: |
+              从土壤改良、防沙、灌溉增产、土地拓展、生态改善、环境承载力六方面理解引黄灌溉的作用。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索多源，仅见网络整理版参考答案，未见官方评分细则。
+            verified: false
+
+      - id: "18"
+        type: 综合题
+        score: 20
+        material: |
+          在全球变暖的今天，北极正上演着"放大器"的戏法，其变化往往是全球平均水平的数倍。升温促使北极地区水汽含量增加，并带来降水增多，水循环过程深受影响。育空河是北极地区的主要河流之一，该河流域 96% 被冻土覆盖，冬季降水常以积雪形式存在。观测数据表明，育空河流域多年冻土退化深度与降雨量显著相关，降雨量每增加 1 厘米，多年冻土退化深度增加约 0.7 厘米。这些变化，使流域径流过程变化显著。1980～2019 年，育空河年均径流量呈增加趋势，且冬季增幅最大，达 16%。图示意育空河流域径流过程变化的主要途径。
+        stem: 阅读图文材料，完成下列要求。
+        answer_note: 参考答案为网络整理版（非考试院原件），另有一版本措辞不同，详见 verification.discrepancies。
+        sub_questions:
+          - id: "18(1)"
+            type: 简答题
+            score: 6
+            stem: 说明全球变暖背景下育空河流域不同冻土层的变化特点。
+            answer: |
+              夏季，冻土融化更多，季节性冻土层变厚，多年冻土活动层变厚；多年冻土层部分转化为多年冻土活动层，多年冻土层变薄。
+            analysis: |
+              区分季节性冻土层、多年冻土活动层与多年冻土层，分别说明其增厚或变薄的变化。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索多源，仅见网络整理版参考答案，未见官方评分细则。
+            verified: false
+          - id: "18(2)"
+            type: 简答题
+            score: 6
+            stem: 简述全球变暖背景下育空河径流量增加的途径。
+            answer: |
+              积雪融化，补给河流；全球变暖，雨水增加，补给河流；冻土融化，热融湖水外泄，补给河流；冻土融化，地表水下渗增加，地下水补给河流。
+            analysis: |
+              从积雪融水、雨水、热融湖水外泄、地下水补给四条途径说明。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索多源，仅见网络整理版参考答案，未见官方评分细则。
+            verified: false
+          - id: "18(3)"
+            type: 简答题
+            score: 8
+            stem: 分析 1980～2019 年育空河径流量冬季增幅最大的原因。
+            answer: |
+              冬季河流补给较少；1980～2019 年气候变暖，冬季部分积雪融化和雨水补给河流；夏季地表水下渗增加，地下水增加，冬季地下水补给河流增多；导致育空河径流量冬季增幅最大。
+            analysis: |
+              从冬季原补给量基数小、冬季积雪融化与雨水补给增加、夏季下渗转化为冬季地下水补给三方面分析。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索多源，仅见网络整理版参考答案，未见官方评分细则。
+            verified: false

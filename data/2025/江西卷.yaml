@@ -1,0 +1,405 @@
+meta:
+  year: 2025
+  paper: 江西卷
+  region: 江西
+  subject: 地理
+  exam_type: 新高考
+  source:
+    name: 高考直通车（2025江西高考地理真题及参考答案）
+    url: https://app.gaokaozhitongche.com/newsexam/h/aDBv4OWD
+    accessed: 2026-11-29
+  completeness: partial
+  notes: |
+    2025 年江西省普通高中学业水平选择性考试地理卷。原卷选择题 16 小题×3 分=48 分，综合题 3 大题共 52 分（17 题 17 分、18 题 16 分、19 题 19 分），满分 100 分。
+    重要缺口：原卷第 8～10 题（南美洲W山脉题组）的题干、选项与答案在本次检索到的全部来源中均缺失，微信公众号「2025年高考地理江西卷及官方答案」明确注明“网络上未能找到江西卷8-10题的资源”。本库遵循“找不到就留空”，不收录该三题，故 completeness 为 partial，且不声明 meta.total_score。
+    题号冲突：renrendoc.com 与 gaokaozhitongche.com 网页文字版把 M 集团题组标为 8～10、北美锋面题组标为 11～13、综合题标为 14～16；而 gaokaozhitongche.com 的原卷 PDF 与两个微信公众号版本（含官方答案）标为 M 集团 11～13、北美锋面 14～16、综合题 17～19。本库采用后者（原卷 PDF + 官方答案），并在 verification.discrepancies 中记录。
+    参考答案为网络整理/官方答案解析版，非江西省教育考试院正式发布文件。
+    图片（H山地形与土壤剖面图、古村聚落图、M集团布局表、北美锋面图、地质剖面图、木斯塘地形图、柑橘园径流过程图）未取得可归档的独立图片文件，故不写 figures。
+
+verification:
+  method: dual_domain
+  status: partial
+  checked_at: 2026-11-29
+  rule: 两个不同注册域名来源的同名试卷逐题核对；题号冲突或试题缺失时降级 partial。
+  sources:
+    - domain: renrendoc.com
+      title: 2025年江西省高考地理试卷（含答案与解析）.pdf
+      url: https://www.renrendoc.com/paper/487111784.html
+      format: 网页文字版（PDF OCR，33 页）
+      used_for: 题干、选项、答案、解析（题号有偏差）
+    - domain: gaokaozhitongche.com
+      title: 2025江西高考(新高考Ⅰ卷)地理真题及参考答案
+      url: https://app.gaokaozhitongche.com/newsexam/h/aDBv4OWD
+      format: 网页文字版
+      used_for: 题干、选项、答案（题号有偏差）
+    - domain: gaokaozhitongche.com
+      title: 2025年江西省高考地理真题
+      url: https://img.gaokaozhitongche.com/resource/pdf/paper/202509/20250924024311_VYrQFl.pdf
+      format: PDF 图片版（6 页）
+      used_for: 原卷题号与结构核对
+    - domain: mp.weixin.qq.com
+      title: 2025年高考地理江西卷及官方答案
+      url: http://mp.weixin.qq.com/s?__biz=MzE5MTgwOTQ5NA==&mid=2247487185&idx=1&sn=c317f69d738ac1c3a34259af45bb5fbf
+      format: 网页文字版（原文摘录，含官方答案解析版 PDF 文字）
+      used_for: 原卷题号、参考答案、综合题分值
+    - domain: mp.weixin.qq.com
+      title: 2025年江西省普通高中学业水平选择性考试地理真题(整理版)
+      url: http://mp.weixin.qq.com/s?__biz=Mzk4ODE0MzY4NQ==&mid=2247487074&idx=1&sn=f5dff7ac558f748d4de9e37396ab4dc0
+      format: 网页文字版
+      used_for: 题干、答案交叉核对
+    - domain: zizzs.com
+      title: 2025年江西省高考地理试题(考生回忆版)
+      url: https://www.zizzs.com/gk/gaokao/201501.html
+      format: 网页文字版
+      used_for: 综合题各小问分值
+  question_text: |
+    题干与选项：蓝印花布题组（1～2）、H山沙尘暴题组（3～4）、古村题组（5～7）、M集团题组（11～13）、北美锋面题组（14～16）在 renrendoc.com 与 gaokaozhitongche.com 文字版逐字一致；
+    与微信公众号整理版、原卷 PDF 的文本亦一致，差异仅在题号（见 discrepancies）。
+  answer_key: |
+    1 C、2 B、3 A、4 C、5 D、6 D、7 A、8～10 缺失、11 B、12 D、13 C、14 A、15 B、16 A。
+    renrendoc.com 与 gaokaozhitongche.com 文字版把 M 集团题组答案标为 8 B、9 D、10 C，北美锋面题组标为 11 A、12 B、13 A，与官方答案版（11 B、12 D、13 C、14 A、15 B、16 A）仅为题号偏移，答案内容一致。
+  discrepancies: |
+    题号冲突：两份网页文字版（renrendoc.com、gaokaozhitongche.com）因缺失第 8～10 题，将 M 集团题组提前编号为 8～10、北美锋面题组为 11～13、综合题为 14～16；
+    gaokaozhitongche.com 原卷 PDF、微信公众号「2025年高考地理江西卷及官方答案」与「饶地研理整理版」均按原卷编号：M 集团 11～13、北美锋面 14～16、综合题 17～19。本库采用原卷编号。
+    第 8～10 题（南美洲W山脉题组）在所有来源中均无题干、选项与答案；微信公众号评析仅提到“第8题，某科研人员在南美洲W山脉科考时发现，太阳从正北方向照射雪峰”“第9~10题，以南美洲W山脉为载体，聚焦山体出露地层的年龄与降水、冰川等外力侵蚀因素之间的时空关联和差异性”，据此不足以还原原题，故留空。
+  rubric_note: |
+    已检索 gaokaozhitongche.com、renrendoc.com、微信公众号官方答案解析版、zizzs.com 及江西省试题分析文章，未取得 2025 江西卷地理的官方评分细则原文。
+    微信公众号官方答案解析版仅给出各大题与部分小题分值（17题17分、18题16分、19题19分；17(1)7分、17(2)4分、17(3)6分、18(1)4分、19(1)10分、19(2)9分），未逐得分点给出分值，不作为评分细则。
+    17～19 题各小问一律 rubric_status: not_found，rubric: null。
+
+sections:
+  - name: 选择题
+    note: 本题共 16 小题，每小题 3 分，共 48 分。本库仅收录可核实的 13 题（1～7、11～16），第 8～10 题原卷试题暂缺。
+    materials:
+      M1: |
+        蓝印花布是在白色布料上用靛蓝染成蓝白相间图案的中国传统纺织品。资水河畔的邵阳县传承了源自唐代的“豆浆防染”技艺，至明清时期成为中南地区主要的蓝印花布生产基地。2008年，邵阳蓝印花布印染技艺入选国家级非物质文化遗产名录。现今，邵阳县打造了集工坊、民宿、研学于一体的蓝印花布特色小镇，产品从传统布料延伸至布鞋、玩具等文创领域，远销海内外。据此完成下面小题。
+      M2: |
+        H山及其以北的内蒙古高原气候干旱，沙尘暴多发。图（a）示意H山北侧的地形。图（b）示意H山北侧广阔的高原面（平均海拔1300米）和山腰平缓区（平均海拔1800米）的土壤剖面（多个重复采样的平均值）。据此完成下面小题。
+      M3: |
+        始建于宋代的湖南省某传统特色古村，经过不同时期的发展，最终形成了“中心+组团”的聚落分布格局（如图）。近年来，该村利用古村特色资源，积极发展乡村旅游。据此完成下面小题。
+      M4: |
+        总部位于甘肃金昌的M集团是集有色金属开采、冶炼、加工为一体的国有企业。20世纪80年代，该企业开始海外投资与生产，逐步成为中国西部规模最大的资源型企业之一。近年来，M集团在广西防城港建成大型加工中心。下表示意M集团的全球化投资与生产布局情况。据此完成下面小题。
+      M5: |
+        下图示意某年11月10日0时、9时和18时的北美洲局部区域海平面气压和锋面位置。据此完成下面小题。
+    questions:
+      - id: "1"
+        type: 单项选择题
+        score: 3
+        material_ref: M1
+        stem: 邵阳县蓝印花布产品远销海内外的主要原因是（ ）
+        options: ["A. 交通便利", "B. 款式多样", "C. 文化独特", "D. 工艺先进"]
+        answer: C
+        analysis: |
+          随着社会经济发展，各地交通条件整体改善，交通已非决定性因素；款式多样可增加吸引力但产品可替代性强；蓝印花布是国家级非遗，文化独特性不易被替代，是远销海内外的主要卖点；材料未体现工艺的现代化改造与创新。故选C。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "2"
+        type: 单项选择题
+        score: 3
+        material_ref: M1
+        stem: 邵阳县建设蓝印花布特色小镇的主要目的是（ ）
+        options: ["A. ①②", "B. ①③", "C. ②④", "D. ③④"]
+        answer: B
+        analysis: |
+          组合项：①促进产品创新、②缓解用地紧张、③加强产业融合、④扩大本地市场。特色小镇集工坊、民宿、研学于一体，促进传统手工业与现代服务业深度融合、相关产业集聚，利于产品创新和产业融合，①③正确；建设小镇仍需占地，不能显著缓解用地紧张；产品远销海内外，主要目的不是扩大本地市场。故选B。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "3"
+        type: 单项选择题
+        score: 3
+        material_ref: M2
+        stem: H山北侧沙尘暴发生频率最高的季节是（ ）
+        options: ["A. 春季", "B. 夏季", "C. 秋季", "D. 冬季"]
+        answer: A
+        analysis: |
+          H山北麓属干旱半干旱区，北风、西北风为主要风向，风季集中在11月至次年5月。春季冷空气活动频繁、气压梯度大、风速显著增强；地表解冻后土壤水分蒸发快、表层松散干燥，植被尚未完全返青，沙源丰富，沙尘暴发生频率最高，A正确。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "4"
+        type: 单项选择题
+        score: 3
+        material_ref: M2
+        stem: 与乙剖面土壤层相比，甲剖面土壤层（ ）
+        options: ["A. 砂粒比例高、黏粒比例低", "B. 砂粒、黏粒比例都高", "C. 砂粒比例低、黏粒比例高", "D. 砂粒、黏粒比例都低"]
+        answer: C
+        analysis: |
+          由剖面厚度判断：乙位于高原面，风力强劲、风蚀显著，细颗粒黏粒被吹离搬运，砂粒比例高、黏粒比例低；甲位于山腰平缓区，风力减弱、细颗粒沉降积累，且地形抬升使降水稍多，促进化学风化与黏粒形成，故甲剖面砂粒比例低、黏粒比例高，C正确。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "5"
+        type: 单项选择题
+        score: 3
+        material_ref: M3
+        stem: 该村宋代先民选择在山麓而非河边平地定居，主要考虑的因素是（ ）
+        options: ["A. 农业生产", "B. 家族观念", "C. 交通条件", "D. 自然灾害"]
+        answer: D
+        analysis: |
+          该村地处亚热带季风气候区丘陵地形，降水季节变化大，易发生洪水；宋代人口少、村寨规模小，改造自然能力有限，河边平地易受洪涝灾害影响。聚落选址在距河流稍远、地势稍高的山麓地带可减轻洪涝威胁，D正确。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "6"
+        type: 单项选择题
+        score: 3
+        material_ref: M3
+        stem: 该村呈现“中心+组团”的聚落分布格局的主要原因是（ ）
+        options: ["A. 便于获取薪柴物资", "B. 减少邻里生活干扰", "C. 追求更好自然环境", "D. 避免过多占用耕地"]
+        answer: D
+        analysis: |
+          村落尺度上自然环境差异不大；薪柴来自周边林地，各组团获取条件差异不大。该村耕地资源有限，中心聚落周边多为耕地，20世纪80年代后聚落向周边山麓组团式扩张，主要是避免人口增长带来的耕地过多占用，D正确。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "7"
+        type: 单项选择题
+        score: 3
+        material_ref: M3
+        stem: 该村正规划一个景区游客集散中心，其选址最适宜的是（ ）
+        options: ["A. 甲地", "B. 乙地", "C. 丙地", "D. 丁地"]
+        answer: A
+        analysis: |
+          游客集散中心占地较大且需良好交通条件。甲地地势相对平坦、周边未利用土地较多、靠近公路且离县城客源地较近，可减少耕地占用、降低建设成本并利于疏导内外交通，A正确。乙地为耕地；丙地靠近中心村落，未利用土地少且有河流相隔；丁地距公路和景点较远。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "11"
+        type: 单项选择题
+        score: 3
+        material_ref: M4
+        stem: M集团进行海外投资与生产的主要目的是（ ）
+        options: ["A. 降低生产成本", "B. 获取生产原料", "C. 提高生产技术", "D. 拓展海外市场"]
+        answer: B
+        analysis: |
+          M集团是集有色金属开采、冶炼、加工为一体的资源型企业，有色金属开采依赖矿产资源。在多个国家开展开采业务，主要目的是获取生产所需的有色金属原料，以保障生产持续进行，B正确。降低生产成本不是最主要目的；题干未体现海外生产能显著提高技术；加工环节仍集中在中国，并非为拓展市场。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "12"
+        type: 单项选择题
+        score: 3
+        material_ref: M4
+        stem: M集团将开采环节分散在全球多个国家，主要考虑的是（ ）
+        options: ["A. 产品规模", "B. 运输成本", "C. 原料品质", "D. 资源安全"]
+        answer: D
+        analysis: |
+          有色金属矿产资源分布具有地域性且资源有限。开采环节分散在多个国家，可从多国获取资源，避免过度依赖某一国家或地区，保障资源供应稳定性，考虑的是资源安全，D正确。分散开采与产品规模关系不大，且可能增加运输成本；主要目的不是追求原料品质。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "13"
+        type: 单项选择题
+        score: 3
+        material_ref: M4
+        stem: 与金昌相比，防城港作为M集团加工中心所在地的优势是（ ）
+        options: ["A. 技术", "B. 政策", "C. 交通", "D. 劳动力"]
+        answer: C
+        analysis: |
+          防城港是沿海城市，金昌位于内陆。沿海防城港交通便利，利于原材料输入和加工产品输出，是其作为加工中心的突出优势，C正确。金昌作为总部所在地技术可能更有优势；材料未体现防城港有特殊政策优势；劳动力差异不明显。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "14"
+        type: 单项选择题
+        score: 3
+        material_ref: M5
+        stem: T1时，与①地相比，②地（ ）
+        options: ["A. 风速小、气温低", "B. 风速小、气温高", "C. 风速大、气温低", "D. 风速大、气温高"]
+        answer: A
+        analysis: |
+          ①地位于冷锋前受暖气团控制，气温较高；②地位于暖锋前受冷气团控制，气温较低。由等压线疏密可知②地等压线较稀疏，风速较小，A正确。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "15"
+        type: 单项选择题
+        score: 3
+        material_ref: M5
+        stem: ①地0～9时气压变化过程为（ ）
+        options: ["A. 降低—升高—降低", "B. 降低—升高—降低—升高", "C. 升高—降低—升高", "D. 升高—降低—升高—降低"]
+        answer: B
+        analysis: |
+          锋面气旋南部冷锋与暖锋之间暖空气控制区面积随气旋发展逐渐减小，据此判断T1、T3、T2分别为0时、9时、18时。冷锋过境时气压降低、过境后升高；从T1到T3，①地经历两条冷锋过境，气压变化为降低—升高—降低—升高，B正确。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "16"
+        type: 单项选择题
+        score: 3
+        material_ref: M5
+        stem: ③地0～18时的天气现象表现为（ ）
+        options: ["A. 水面风浪增大，降水概率增大", "B. 水面风浪增大，降水概率减小", "C. 水面风浪减小，降水概率增大", "D. 水面风浪减小，降水概率减小"]
+        answer: A
+        analysis: |
+          ③地等压线随时间逐渐密集，水平气压梯度力增大，风速增大，水面风浪增大；随时间推移锋面逐渐向③地靠近，降水概率增大，A正确。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+  - name: 综合题
+    note: 第17～19题为综合题，共52分（17题17分、18题16分、19题19分）。评分细则未取得官方原文，全部标注 not_found。
+    questions:
+      - id: "17"
+        type: 综合题
+        score: 17
+        stem: 阅读图文材料，完成下列要求。
+        material: |
+          花岗伟晶岩是一种侵入岩，主要是岩浆在冷凝出花岗岩后，剩余岩浆向上迁移到裂隙处产出的脉状岩石。四川西部某地的花岗伟晶岩型锂矿探明储量位居亚洲前列。我国正加速构建“开采—加工—制造—回收”锂产业链，布局川西—成都的锂产业带。下图为四川西部某地区的地质剖面图。
+        sub_questions:
+          - id: "17(1)"
+            type: 简答题
+            score: 7
+            stem: 图中向斜的数量共有几个；从内、外力角度说明①地地貌的形成过程。
+            answer: |
+              向斜数量：7个。
+              形成过程：在沉积环境下形成沉积岩；在内力作用下沉积岩成为变质岩（或变质砂岩和泥质变质岩），岩层被挤压成褶皱；地表抬升，向斜槽部岩石致密不易被侵蚀，形成山岭；张力作用下形成断层，山岭滑落成谷地，谷地继续被风化、侵蚀。
+            analysis: |
+              褶皱中向下凹陷的部分为向斜，据剖面图中岩层弯曲方向可数出7个向斜。①地地貌是内外力共同作用结果：沉积作用形成沉积岩，经变质作用形成变质岩并受挤压成褶皱；向斜槽部岩性坚硬抗侵蚀，抬升后形成山岭；后经张力形成断层，山岭沿破碎带滑落成谷地，再受风化侵蚀塑造。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索多个来源，未见逐得分点并注明分值的官方评分细则原文。
+            verified: true
+
+          - id: "17(2)"
+            type: 简答题
+            score: 4
+            stem: 指出图中甲、乙、丙、丁中最可能产出锂矿的地方，并说明理由。
+            answer: |
+              乙地。川西的锂矿主要产自花岗伟晶岩，而花岗伟晶岩主要是岩浆在冷凝出花岗岩后，剩余岩浆向上迁移到裂隙处产出的脉状岩石。只有乙地通过断层的裂隙与花岗岩相连。
+            analysis: |
+              锂矿赋存于花岗伟晶岩脉，其关键条件是裂隙与地下花岗岩体相连。甲位于向斜槽部、丁为花岗岩体本身、丙的断层未明确沟通深部花岗岩体，只有乙地断层向下延伸并沟通深部花岗岩体，为含锂岩浆上移提供通道。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索多个来源，未见官方评分细则原文。
+            verified: true
+
+          - id: "17(3)"
+            type: 简答题
+            score: 6
+            stem: 与长江三角洲地区相比，分析在川西—成都布局锂产业带的区位优势。
+            answer: |
+              川西锂矿储量大，原材料丰富；四川的水电、油气等资源丰富，能源动力丰富；经济发展水平相对较低，劳动力（或土地）成本低。
+            analysis: |
+              产业布局需考虑原料、动力、土地、劳动力等因素。川西锂矿储量大，靠近原料产地；四川水电、油气丰富，能源保障条件优越；与长三角相比，经济发展水平相对较低，劳动力和土地成本具备优势。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索多个来源，未见官方评分细则原文。
+            verified: true
+
+      - id: "18"
+        type: 综合题
+        score: 16
+        stem: 阅读图文材料，完成下列要求。
+        material: |
+          木斯塘地区（如下图）是尼泊尔主要的苹果产地之一。该地苹果种植方式传统，单产较低。近年来，木斯塘地区引进苹果高密度种植技术，加之全球变暖，苹果产量增加。随着游客日益增多，苹果产业的经济效益显著提升，更多当地农民种植苹果。
+        sub_questions:
+          - id: "18(1)"
+            type: 简答题
+            score: 4
+            stem: 从土地和光照资源利用角度分析该地区引进苹果高密度种植技术的作用。
+            answer: |
+              山地多、适合种植苹果的土地少，高密度种植可提高土地集约利用度、增加苹果产量；海拔高、太阳辐射强，高密度种植可提高光照资源利用量、增加苹果产量。
+            analysis: |
+              该地山地多、宜农土地少，高密度种植提高土地集约利用度；海拔高、太阳辐射强，高密度种植提高光照资源利用量，两者均有利于增加苹果产量。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索多个来源，未见官方评分细则原文。
+            verified: true
+
+          - id: "18(2)"
+            type: 简答题
+            score: 6
+            stem: 分析全球变暖对该地区苹果种植的有利影响。
+            answer: |
+              苹果适宜种植区域向高海拔地区扩展，适宜种植的土地面积增加；冰雪融水增多，灌溉水源增多；有效积温增加，适宜生长时间延长；二氧化碳浓度增加，光合作用增强。
+            analysis: |
+              全球变暖使高海拔地区热量条件改善，适宜种植区扩展、土地面积增加；冰雪融水和有效积温增加，灌溉水源增多、生长时间延长；二氧化碳浓度增加使光合作用增强，有利于苹果增产。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索多个来源，未见官方评分细则原文。
+            verified: true
+
+          - id: "18(3)"
+            type: 简答题
+            score: 6
+            stem: 从农业和旅游业融合的角度，提出该地区苹果产业发展可采取的策略。
+            answer: |
+              开发苹果旅游采摘园，完善旅游基础设施，提高旅游服务质量；建立苹果加工基地，开发与旅游相关的苹果产品，延伸苹果产业链条；发展苹果主题民宿，开发以苹果为原材料的特色美食；挖掘当地苹果文化，设立苹果赏花、采摘、丰收等节庆日，加大宣传力度，提升当地苹果品牌价值。
+            analysis: |
+              围绕农业与旅游业融合，可从采摘体验、旅游设施与服务、苹果加工与旅游商品、主题民宿与特色美食、苹果文化与节庆宣传等方面提出策略，提升品牌价值和产业效益。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索多个来源，未见官方评分细则原文。
+            verified: true
+
+      - id: "19"
+        type: 综合题
+        score: 19
+        stem: 阅读图文材料，完成下列要求。
+        material: |
+          华南某丘陵坡地柑橘园在降雨后常出现水土流失。地理小组基于已有的3个试验小区（每个大小：5m×20m）监测了一次降雨过程中的降雨量、植物截留量、地表径流量和下渗量（如图）。分析数据后，地理小组初步建议在柑橘林间种植大豆，在防治水土流失的同时可以提高果农收入。为评估不同降雨强度下柑橘林间种植大豆的水土流失防治效果，地理小组计划对原有3个试验小区进行改造，并增建3个，共6个试验小区。
+        sub_questions:
+          - id: "19(1)"
+            type: 简答题
+            score: 10
+            stem: 推断该次降雨产生的地表径流量和下渗量的过程图分别是①和②（从图中的A、B、C、D中选择）。从径流形成角度分析林间种植大豆可以防治水土流失的原因。
+            answer: |
+              ①B、②C。
+              增加地表植被覆盖（枯枝落叶覆盖/冠层保护/增加降雨截留），减少降雨对土壤的冲蚀（击溅冲刷），减少地表径流量，降低地表径流流速，降低地表径流对土壤的侵蚀量；增加地表土层根系（增加土壤有机质/增加土壤肥力/改良土壤结构），促进下渗，降低地表径流量及其土壤侵蚀量。
+            analysis: |
+              降雨量是植物截留量、地表径流量与下渗量之和，对应A；植物截留量出现早且只在降雨早期，对应D；下渗量出现早于地表径流量且过程较平缓，对应C；地表径流量较集中，对应B。地上角度：植被覆盖增加截留、减弱径流对土壤的冲蚀和侵蚀；地下角度：根系与有机质改良土壤结构、增大下渗，减少地表径流和侵蚀。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索多个来源，未见官方评分细则原文。
+            verified: true
+
+          - id: "19(2)"
+            type: 简答题
+            score: 9
+            stem: 为评估不同降雨强度下柑橘林间种植大豆的水土流失防治效果，从试验小区设计、监测指标选择（限3个）以及结果分析等方面给出研究方案。
+            answer: |
+              小区设计：分2组，柑橘试验小区（对照组试验小区）3个，柑橘+大豆试验小区（实验组试验小区）3个；2组小区（或6个小区）除作物差异外，其他因素（包括坡度、朝向、高程、土壤性质、土层深度等）都保持一致（或与柑橘园平均状况接近）。
+              监测指标：降雨量、地表径流量、产沙量（或土壤侵蚀量，或含沙量）。
+              结果分析：将降雨分成不同的强度（或特大暴雨、大暴雨、暴雨、大雨、中雨、小雨），对比某一降雨强度下，柑橘+大豆试验小区（实验组试验小区）的地表径流量和产沙量平均值相对于柑橘试验小区（对照组试验小区）的下降程度（或下降比例），如果下降程度（或下降比例）越大，说明该降雨强度时林间种植大豆的水土流失防治效果越好。
+            analysis: |
+              设置对照组与实验组各3个重复小区以减小随机误差，并控制坡度、朝向、高程、土壤性质、土层深度等变量；监测指标需包含降雨量、地表径流量、产沙量3项；按降雨强度分组比较实验组相对对照组的下降程度，据此评价防治效果。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索多个来源，未见官方评分细则原文。
+            verified: true
