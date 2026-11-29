@@ -42,11 +42,17 @@ verification:
       url: https://static-gkcx.gaokao.cn/upload/zhenti/20250605/1749090039_6355.pdf
       format: PDF
       used_for: 答案核对
-  question_text: 逐题一致（gk100 与 book118）
-  answer_key: 1 A、2 C、3 A、4 B、5 D、6 C、7 B、8 A、9 D、10 A、11 C；book118、docin、gaokao.cn 三源一致
+    - domain: zxxk.com
+      title: 精品解析：2024年高考全国甲卷文综地理高考真题解析（参考版）
+      url: https://www.zxxk.com/soft/45850201.html
+      format: 网页文字版（含答案、解析）
+      used_for: 第 3 题原卷选项与答案裁定、解析
+  question_text: 逐题一致（gk100 图片版、book118 文字版、学科网文字版）
+  answer_key: 1 A、2 C、3 B、4 B、5 D、6 C、7 B、8 A、9 D、10 A、11 C
   discrepancies: |
-    gk100 答案页给出 3 D、5 C、6 A、7 D、10 C，与其余三个域名及解析逻辑不符，判定为错误版本，未采用。
-    gk100 与 book118 的第 3 题选项均印作 A.①③ B.①④ C.②③ D.①④（B、D 重复），保留原样并在题目 note 中注明，不做臆改。
+    gk100 答案页给出 3 D、5 C、6 A、7 D、10 C，与学科网解析版、book118、docin、gaokao.cn 均不符，判定为错误版本，未采用。
+    book118、docin 的第 3 题选项表把 D 项误印为“①④”（与 B 重复），据此标注答案 A；学科网解析版显示原卷 D 项为“②④”，
+    解析以“①轴向发展、④地租递减”为正确组合，故第 3 题答案应为 B。本库以学科网原卷选项为准，修正了选项 D 与答案。
   rubric_note: |
     已检索 gk100、book118、docin、学科网、中国教育报及教育部试题分析，未找到 2024 全国甲卷地理的官方评分细则原文。
     因此 36、37、43、44 题一律标记 rubric_status: not_found，不以解析或答案冒充评分细则。
@@ -108,16 +114,18 @@ sections:
         type: 单项选择题
         score: 4
         material_ref: M1
-        note: 原始来源中 B、D 选项均印作“①④”，疑似原卷排版或转录重影，此处保留原样。
+        note: book118、docin 的选项表误将 D 项印作“①④”；此处按学科网解析版的原卷选项修正为“②④”。
         stem: 从苏州老城主干道向东延伸串联中新合作区各功能区，体现的布局思路是（ ）
         options:
           - "A. ①③"
           - "B. ①④"
           - "C. ②③"
-          - "D. ①④"
-        answer: A
+          - "D. ②④"
+        answer: B
         analysis: |
-          功能分区沿主干道向东延伸，体现轴向发展，①正确；串联各功能区可促进新区发展、平衡老城与新城，③正确；材料未体现职住平衡与地租递减，②④错误。故选 A。
+          商业区、住宅区、工业区沿城市主干道向东依次布局，体现轴向发展，①正确；功能分区明确，并未均衡发展，③错误；
+          老城区与工业区居住人员相距较远，未体现职住平衡，②错误；由老城向外依次为商业区、住宅区、工业区，
+          符合各类用地租金随距离递减的规律，④正确。故选 B。
         rubric: null
         rubric_source: null
         rubric_status: not_applicable
