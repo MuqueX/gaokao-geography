@@ -1,0 +1,552 @@
+meta:
+  year: 2018
+  paper: 浙江卷（4月）
+  region: 浙江
+  subject: 地理
+  exam_type: 新高考
+  total_score: 100
+  source:
+    name: 二一教育（zy.21cnjy.com）Word版含答案；博档网（bodocs.net）试题及答案
+    url: https://zy.21cnjy.com/4423262
+    accessed: 2026-11-30
+  completeness: full
+  notes: |
+    试卷为 2018 年 4 月浙江省普通高校招生选考科目考试地理卷（旧制 4 月/11 月场次）。
+    卷头（据 bodocs.net 原卷影印文本）：本试题卷分选择题和非选择题两部分，共8页，满分100分，
+    考试时间90分钟，其中加试题部分30分，用【加试题】标出。
+    选择题 25×2＝50 分；非选择题 4 题共 50 分（26、27 各 10 分，28、29 加试题各 15 分）。
+    题干以二一教育 Word 版与博档网原卷文本互校，25 道选择题题干与选项一致；答案键以二一教育
+    为准，博档网非选择题答案互校一致。
+    原卷配图（美国农业带、锋面气旋、四个中心城市、生活用能结构、荒漠化因素、GIS 图层、
+    气压带风带、清洁生产、岩石标本、太阳系行星位置、亚洲/东北/东南亚/黄河三角洲略图等）
+    未取得可用图件，figures 留空，材料中保留图示提示。
+    两源均只有参考答案，未给出逐点分值的评分细则，26—29 各小问按 not_found + rubric: null 处理。
+
+verification:
+  method: dual_domain
+  status: verified
+  checked_at: 2026-11-30
+  rule: 两个不同注册域名的同名同场次试卷，题干、题号、选项与分值逐题一致，即判定试卷真实；答案另行多源比对。
+  sources:
+    - domain: zy.21cnjy.com
+      title: 浙江省普通高校招生2018届高三4月选考科目考试地理试题 Word版含答案
+      url: https://zy.21cnjy.com/4423262
+      format: 网页文本（Word版全文＋参考答案）
+      used_for: 题干、题号、选项、分值、答案键
+    - domain: bodocs.net
+      title: 2018年4月浙江省普通高校招生选考科目考试地理试题及答案
+      url: http://www.bodocs.net/doc/1010070278.html
+      format: 网页文本（原卷影印 OCR）
+      used_for: 卷头、题干核对、非选择题答案
+  question_text: |
+    两源指向同一场“2018年4月浙江省普通高校招生选考科目考试 地理”。
+    第 1—25 题题干与四个选项逐题一致（“摩托大军”返乡方式、美国农业带、锋面气旋浓雾、
+    土壤有机质、中心城市发展水平、农户生活用能、西北荒漠化、多层厂房、GIS 图层叠加、
+    气压带风带、酒精企业清洁生产、岩石标本、流星雨与行星位置）。
+    第 26—29 题材料、设问与小问分值一致。
+  answer_key: 1 A、2 D、3 C、4 A、5 B、6 C、7 B、8 B、9 D、10 C、11 D、12 B、13 A、14 C、15 A、16 C、17 D、18 D、19 B、20 A、21 B、22 D、23 D、24 C、25 A
+  discrepancies: |
+    未发现实质性题干或答案冲突。21cnjy 文本有“荒漢化/代瞽”等 OCR 讹字，
+    按博档网原卷文本更正为“荒漠化/代替”；第 17、25 题选项为图形，文本源未逐项转录，
+    仅保留 A—D 标号，答案键两源一致。
+  rubric_note: |
+    检索 zy.21cnjy.com、bodocs.net、zizzs.com 及 diyifanwen.net，所得为参考答案与图片版，
+    未发现标注得分点的评分细则原文，故 26—29 全部小问 not_found、rubric 为 null。
+
+sections:
+  - name: 选择题
+    note: 本大题共25小题，每小题2分，共50分。每小题给出的四个备选项中只有一个符合题目要求，不选、多选、错选均不得分。
+    materials:
+      M1: 近年来，春运期间民工从珠三角地区返回到中西部的“摩托大军”规模显著缩小，驾驶私家车返乡数量大幅增加。完成1、2题。
+      M3: 20世纪中叶，美国乙地区出现新的棉花种植区。下图为美国部分农业专门化地区分布图。完成3、4题。
+      M5: 下图为北半球锋面气旋系统示意图（单位：百帕）。完成5、6题。
+      M7: 土壤是各种自然地理要素共同作用的产物，土壤有机质含量高低反映了当地自然环境特征。完成7、8题。
+      M9: 城市是一定地域的社会、经济、文化中心。衡量城市发展水平可以用人口与经济规模、交通枢纽等级、创新带动能力、文化辐射能力四个指标来测量，指数越高相应的实力越强。下图为我国四个中心城市发展水平图。完成9、10题。
+      M11: 下图为2016年我国农户生活用能结构图，其中电力构成中火电占78%。完成11、12题。
+      M13: 下图为我国西北地区土地荒漠化的主要人为因素构成图。完成13、14题。
+      M15: 近年来，浙江省鼓励建设多层厂房代替单层厂房。完成15、16题。
+      M17: 某地理课外活动小组制作专题地图，运用GIS技术打开河流、城镇两个图层，图层中十字星的经纬度相同。完成第17题。
+      M18: 假定各个气压带的宽度为10个纬度，下图为某日气压带和风带分布示意图。完成18、19题。
+      M20: 下图为我国某酒精企业清洁生产工艺流程示意图，其中虚线部分为传统生产工艺。完成20、21题。
+      M22: 某中学背山面河。该校组织学生开展野外采集岩石标本的实践活动。经地理老师鉴定有砂砾岩、页岩、石灰岩和花岗岩。完成22、23题。
+      M24: 2018年2月8日，南天区出现流星雨。下图为当天从北极上空看到的太阳系部分行星位置示意图。完成24、25题。
+    questions:
+      - id: "1"
+        type: 单项选择题
+        score: 2
+        material_ref: M1
+        stem: 影响民工返乡交通方式变化的主要因素是（ ）
+        options: ["A. 收入水平", "B. 舒适程度", "C. 交通条件", "D. 区域差距"]
+        answer: A
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "2"
+        type: 单项选择题
+        score: 2
+        material_ref: M1
+        stem: 春运期间，这种交通出行方式变化的主要影响是（ ）
+        options: ["A. 缓解珠三角地区城市空城化", "B. 制约珠三角地区产业向外转移", "C. 加快中西部农村劳动力流出", "D. 增加中西部地区农村交通压力"]
+        answer: D
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "3"
+        type: 单项选择题
+        score: 2
+        material_ref: M3
+        stem: 甲地农业地域类型属于（ ）
+        options: ["A. 乳畜业", "B. 混合型农业", "C. 商品谷物农业", "D. 大牧场放牧业"]
+        answer: C
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "4"
+        type: 单项选择题
+        score: 2
+        material_ref: M3
+        stem: 乙地棉花种植区与原棉花带相比，单产高的主要原因是（ ）
+        options: ["A. 光照充足", "B. 降水丰富", "C. 技术先进", "D. 市场广阔"]
+        answer: A
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "5"
+        type: 单项选择题
+        score: 2
+        material_ref: M5
+        stem: 雨过天晴后，若图中甲地清晨出现浓雾天气，原因是（ ）
+        options: ["A. 大气吸收强", "B. 大气逆辐射弱", "C. 大气反射强", "D. 地面反射减弱"]
+        answer: B
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "6"
+        type: 单项选择题
+        score: 2
+        material_ref: M5
+        stem: 图中乙、丙两地比较，气流状况（ ）①乙近地面风力较小 ②乙上升气流较强 ③丙近地面风力较小 ④丙上升气流较强
+        options: ["A. ①②", "B. ①④", "C. ①③", "D. ③④"]
+        answer: C
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "7"
+        type: 单项选择题
+        score: 2
+        material_ref: M7
+        stem: 下列地区土壤有机质含量最高的是（ ）
+        options: ["A. 山东半岛温带森林", "B. 大兴安岭西侧草原", "C. 西双版纳热带森林", "D. 内蒙古高原西部荒漠"]
+        answer: B
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "8"
+        type: 单项选择题
+        score: 2
+        material_ref: M7
+        stem: 从我国内蒙古东部到西部的天然植被变化体现了地理环境的（ ）
+        options: ["A. 纬度地带分异规律", "B. 干湿度地带分异规律", "C. 垂直分异规律", "D. 地方性分异规律"]
+        answer: B
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "9"
+        type: 单项选择题
+        score: 2
+        material_ref: M9
+        stem: 综合衡量，城市发展水平最高的是（ ）
+        options: ["A. ①", "B. ②", "C. ③", "D. ④"]
+        answer: D
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "10"
+        type: 单项选择题
+        score: 2
+        material_ref: M9
+        stem: 在高新科技发展方面，更具优势的城市是（ ）
+        options: ["A. ①②", "B. ②③", "C. ③④", "D. ①④"]
+        answer: C
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "11"
+        type: 单项选择题
+        score: 2
+        material_ref: M11
+        stem: 可再生能源使用比例最高的是（ ）
+        options: ["A. 东部地区", "B. 中部地区", "C. 西部地区", "D. 东北地区"]
+        answer: D
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "12"
+        type: 单项选择题
+        score: 2
+        material_ref: M11
+        stem: 根据我国农户生活用能状况，判断正确的是（ ）①东部地区薪柴使用比例最低，利于保护植被 ②中部地区煤炭使用比例最低，煤炭资源缺乏 ③西部地区电力使用比例最高，工业化水平高 ④东北地区新能源使用比例低，常规能源丰富
+        options: ["A. ①③", "B. ①④", "C. ②③", "D. ②④"]
+        answer: B
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "13"
+        type: 单项选择题
+        score: 2
+        material_ref: M13
+        stem: 引起我国西北地区土地荒漠化的主要人类活动是（ ）
+        options: ["A. 农业生产", "B. 工业生产", "C. 交通建设", "D. 居民生活"]
+        answer: A
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "14"
+        type: 单项选择题
+        score: 2
+        material_ref: M13
+        stem: 我国新疆治理土地荒漠化，宜采取的措施是（ ）①天山建设高海拔人工草场 ②环境脆弱区进行生态移民 ③塔里木河中上游合理控制用水 ④塔里木盆地中部废弃油田复垦
+        options: ["A. ①③", "B. ①④", "C. ②③", "D. ②④"]
+        answer: C
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "15"
+        type: 单项选择题
+        score: 2
+        material_ref: M15
+        stem: 用多层厂房代替单层厂房土地利用变化最显著的是（ ）
+        options: ["A. 用地规模", "B. 用地类型", "C. 功能分区", "D. 自然属性"]
+        answer: A
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "16"
+        type: 单项选择题
+        score: 2
+        material_ref: M15
+        stem: 浙江省鼓励建设多层厂房代替单层厂房的主要理由有（ ）①环保标准提高 ②土地供应紧张 ③工业集聚发展 ④重化工业发展
+        options: ["A. ①②", "B. ①④", "C. ②③", "D. ③④"]
+        answer: C
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "17"
+        type: 单项选择题
+        score: 2
+        material_ref: M17
+        note: 四个选项为 GIS 图层叠加示意图，文本源未逐项转录。
+        stem: 如果将两个图层叠加，所得地图为（ ）
+        options: ["A", "B", "C", "D"]
+        answer: D
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "18"
+        type: 单项选择题
+        score: 2
+        material_ref: M18
+        stem: 该日为（ ）
+        options: ["A. 春分日", "B. 夏至日", "C. 秋分日", "D. 冬至日"]
+        answer: D
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "19"
+        type: 单项选择题
+        score: 2
+        material_ref: M18
+        stem: 图中甲地（纬度50°）表层海水大规模运动的方向为（ ）
+        options: ["A. 自西南向东北", "B. 自西向东", "C. 自东北向西南", "D. 自东向西"]
+        answer: B
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "20"
+        type: 单项选择题
+        score: 2
+        material_ref: M20
+        stem: 该清洁生产方式的益处是（ ）①提高土壤肥力 ②提高资源利用效率 ③减少产品种类 ④缩短生产工艺流程
+        options: ["A. ①②", "B. ①③", "C. ②④", "D. ③④"]
+        answer: A
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "21"
+        type: 单项选择题
+        score: 2
+        material_ref: M20
+        stem: 从接近原料产地考虑，该企业最可能布局在我国粮食主产区（ ）
+        options: ["A. 青海省", "B. 河南省", "C. 湖南省", "D. 广东省"]
+        answer: B
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "22"
+        type: 单项选择题
+        score: 2
+        material_ref: M22
+        stem: 4块岩石标本，属于岩浆岩的是（ ）
+        options: ["A. ①", "B. ②", "C. ③", "D. ④"]
+        answer: D
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "23"
+        type: 单项选择题
+        score: 2
+        material_ref: M22
+        stem: 从基岩上打来的岩石标本，成因是（ ）
+        options: ["A. 岩浆侵入", "B. 海洋中溶解物化学沉积", "C. 岩浆喷出", "D. 碎屑物沉积并固结成岩"]
+        answer: D
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "24"
+        type: 单项选择题
+        score: 2
+        material_ref: M24
+        stem: 流星发亮的原因是流星体（ ）
+        options: ["A. 吸收地面长波辐射", "B. 捕获太阳带电粒子", "C. 摩擦地球稠密大气", "D. 反射太阳短波辐射"]
+        answer: C
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "25"
+        type: 单项选择题
+        score: 2
+        material_ref: M24
+        note: 四个选项为太阳系行星位置示意图，文本源未逐项转录。
+        stem: 当天晚上，地球上能够观察到火星、木星、土星位置关系正确的是（ ）
+        options: ["A", "B", "C", "D"]
+        answer: A
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+  - name: 非选择题
+    note: 本大题共4小题，共50分；其中28、29为加试题，各15分。
+    materials:
+      M26: |
+        材料一：下图为亚洲部分地区略图。
+        材料二：霍尔木兹海峡是世界重要的石油运输通道，输油量约占全球30%，80%以上的石油输往亚洲。
+      M27: |
+        材料一：下图为我国东北地区略图。
+        材料二：某家具企业在甲地生产家具组件，在沿海大城市设立研发中心，在消费地组装销售，取得了较好的经济效益。
+      M28: |
+        材料一：图1为东南亚部分区域略图。该区域火山众多，火山活动频繁，火山喷发往往会将大量的气体和火山灰喷入大气。图2是正午太阳光线与直立杆子位置关系示意图，某经线上①、②两地秋分日测得：α为5°，β为7°。
+        材料二：20世纪60年代以来，乙地工业园区大力发展炼油工业，出口石油制品。当前，其每天的原油加工能力相当于东南亚地区总量的40%，是世界第三大炼油中心。
+        材料三：图3为图1中甲、丙两地不同月份降水量占全年比重图。
+      M29: |
+        材料一：图1为黄河三角洲略图。
+        材料二：传统盐碱化治理措施是在地表开挖明渠，引水漫灌，以降低土壤盐碱含量。2000年以来，该地区引进暗管排盐碱技术，即在土壤中铺设渗水管收集盐碱水，再通过排水管将盐碱水排出。目前，这一技术已成为黄河三角洲盐碱地治理的有效措施。图2为暗管排盐碱示意图。
+    questions:
+      - id: "26"
+        type: 综合题
+        score: 10
+        material_ref: M26
+        stem: 阅读材料，完成下列问题。（10分）
+        sub_questions:
+          - id: "26(1)"
+            type: 简答题
+            score: 2
+            stem: 图中甲地为亚洲与非洲的分界线____运河。图中乙地夏季受____压（填“高”或“低”）控制。（2分）
+            answer: 苏伊士；低。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 两源仅给参考答案，无逐点分值的评分细则。
+            verified: true
+          - id: "26(2)"
+            type: 简答题
+            score: 2
+            stem: 红海位于板块的____边界（填“生长”或“消亡”）。沙特阿拉伯的古城主要分布在中西部地区，因为其地势比东部地区____（填“高”或“低”）。（2分）
+            answer: 生长；高。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 同上。
+            verified: true
+          - id: "26(3)"
+            type: 简答题
+            score: 3
+            stem: 为降低对石油产业的高度依赖，沙特阿拉伯充分利用本国的____优势，积极发展钢铁、____等高耗能工业，促进产业结构____化。（3分）
+            answer: 资本（或资金）；炼铝（或炼铜、有色冶金）；多元。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 同上。
+            verified: true
+          - id: "26(4)"
+            type: 简答题
+            score: 3
+            stem: 与管道运输相比，简述波斯湾地区海运输油量较大的主要原因。（3分）
+            answer: 海运成本低；海运灵活；亚洲市场需求量大。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 同上。
+            verified: true
+      - id: "27"
+        type: 综合题
+        score: 10
+        material_ref: M27
+        stem: 阅读材料，完成下列问题。（10分）
+        sub_questions:
+          - id: "27(1)"
+            type: 简答题
+            score: 2
+            stem: 图示地区冬季寒冷，主要因____高，白昼时间____（填“长”或“短”），且受冬季风影响大等。（2分）
+            answer: 纬度；短。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 两源仅给参考答案，无逐点分值的评分细则。
+            verified: true
+          - id: "27(2)"
+            type: 简答题
+            score: 2
+            stem: 形成乙平原的主要外力作用是____作用，丙河流一年中有____次汛期。（2分）
+            answer: 流水沉积；两。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 同上。
+            verified: true
+          - id: "27(3)"
+            type: 简答题
+            score: 3
+            stem: 该家具企业在甲地布局属于____指向型。将研发中心设立在沿海大城市便于获得高素质劳动力和市场____，在消费地组装家具可降低____成本。（3分）
+            answer: 原料；信息；运输。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 同上。
+            verified: true
+          - id: "27(4)"
+            type: 简答题
+            score: 3
+            stem: 与图中同纬度地区相比，说明丁地生物种类丰富的原因。（3分）
+            answer: 降水较多，植物种类丰富；相对高度大，山地垂直自然带多；人类活动破坏小。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 同上。
+            verified: true
+      - id: "28"
+        type: 综合题
+        score: 15
+        material_ref: M28
+        stem: 【加试题】阅读材料，完成下列问题。（15分）
+        sub_questions:
+          - id: "28(1)"
+            type: 简答题
+            score: 4
+            stem: 分析甲、丙两地降雨较多三个月降水成因的异同。（4分）
+            answer: 同：地处迎风坡，受赤道低气压带控制。异：甲地受东北风影响，丙地受西北风（或北风）影响。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 两源仅给参考答案，无逐点分值的评分细则。
+            verified: true
+          - id: "28(2)"
+            type: 简答题
+            score: 4
+            stem: 从原料和市场角度，分析乙地所在国成为世界重要的石油加工贸易国的有利条件。（4分）
+            answer: 原料：距东南亚石油产区近，处在世界重要的原油运输航线上。市场：销往东南亚国家市场距离近，销往东亚国家市场需求量大。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 同上。
+            verified: true
+          - id: "28(3)"
+            type: 简答题
+            score: 4
+            stem: 说明火山喷发对该区域农业生产的影响。（4分）
+            answer: 利：增加土壤矿物养分。弊：增加大气中SO2等有害气体，影响农作物生长；掩埋、毁坏农作物；减少太阳辐射，影响农作物生长等。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 同上。
+            verified: true
+          - id: "28(4)"
+            type: 简答题
+            score: 3
+            stem: 计算①、②两地间经线长度。若测量在北京时间12时40分进行，计算两地的地理坐标，并判定两地是否在图示区域内。（3分）
+            answer: 1332千米；①地（110°E，7°S），位于图示区域；②地（110°E，5°N），不在图示区域。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 同上。
+            verified: true
+      - id: "29"
+        type: 综合题
+        score: 15
+        material_ref: M29
+        stem: 【加试题】阅读材料，完成下列问题。（15分）
+        sub_questions:
+          - id: "29(1)"
+            type: 简答题
+            score: 4
+            stem: 21世纪以来黄河三角洲河道未发生摆动，说明主要原因。（4分）
+            answer: 中上游生态环境改善，水土流失减轻；水土保持工程发挥效益，泥沙减少；流域用水量增加，河口径流减少；河道疏浚，加固堤岸，不易泛滥。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 两源仅给参考答案，无逐点分值的评分细则。
+            verified: true
+          - id: "29(2)"
+            type: 简答题
+            score: 4
+            stem: 从水循环角度，说明黄河三角洲土壤盐碱化的成因。（4分）
+            answer: 地势低平，径流缓慢；海水倒灌；地下水位高；蒸发量较大。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 同上。
+            verified: true
+          - id: "29(3)"
+            type: 简答题
+            score: 4
+            stem: 简述利用暗管技术排盐碱的主要优点。（4分）
+            answer: 节约用水；节约用地；降低地下水位；排盐碱快。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 同上。
+            verified: true
+          - id: "29(4)"
+            type: 简答题
+            score: 3
+            stem: 有专家认为，与商品谷物农业相比，该地更适宜发展大牧场放牧业。你认为专家提出该观点的理由有哪些？（3分）
+            answer: 灌溉水源紧张，缓解水资源压力；土壤盐碱化较重，相对适宜牧草生长；畜牧产品市场扩大，牧业经济效益更高。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 同上。
+            verified: true

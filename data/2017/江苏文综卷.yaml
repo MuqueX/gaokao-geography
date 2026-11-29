@@ -1,0 +1,174 @@
+meta:
+  year: 2017
+  paper: 江苏文综卷
+  region: 江苏
+  subject: 地理
+  exam_type: 普通高考
+  source:
+    name: 新浪教育（江苏卷真题及答案）
+    url: https://edu.sina.cn/gaokao/qsbk/2017-06-10/detail-ifyfzhac1058667.d.html
+    accessed: 2026-11-30
+  completeness: full
+  notes: |
+    江苏卷为地理单科自主命题卷：选择题 60 分（单项 18×2、双项 8×3），综合题 60 分（必做 27～29 共 40 分、
+    选做 30 题 A/B/C/D 四选二共 20 分），卷面满分 120 分，按卷头录入；因选做四选二，meta 不声明 total_score。
+    双源为 sina.cn 与 newdu.com（GB18030 转 UTF-8），题干、题号、选项、答案逐题一致。
+    两源第 15、16 题均误排为“5、6”，按原卷连续题号订正为 15、16；第 17 题 D 项“深海潜”订正为“深海港”，均已留痕。
+    配图（图 1～图 24）未取得可用图片文件，材料中标“图见来源”。无官方评分细则。
+
+verification:
+  method: dual_domain
+  status: verified
+  checked_at: 2026-11-30
+  rule: 两个不同域名来源的同一份试卷，逐题核对题干、题号、选项、分值一致；答案另行核对。
+  sources:
+    - domain: sina.cn
+      title: 2017年高考地理真题及参考答案（江苏卷）
+      url: https://edu.sina.cn/gaokao/qsbk/2017-06-10/detail-ifyfzhac1058667.d.html
+      format: 网页文字版（含答案）
+      used_for: 题干、题号、选项、分值、答案
+    - domain: newdu.com
+      title: 2017江苏高考地理试题及答案（word精校版）
+      url: http://edu.newdu.com/NECE/Print.asp?ArticleID=434568
+      format: 网页文字版（GB18030，含答案）
+      used_for: 题干、题号、选项核对
+  question_text: 单项选择题第 1～4 题、双项选择题第 19～20 题、综合题第 27～30 题两源逐题一致。
+  answer_key: |
+    单项选择：1 D、2 C、3 C、4 A、5 B、6 B、7 A、8 C、9 A、10 B、11 D、12 B、13 A、14 B、15 D、16 A、17 D、18 C。
+    双项选择：19 AC、20 BD、21 AD、22 BC、23 CD、24 BC、25 BD、26 AB。
+  discrepancies: |
+    两源均将第 15、16 题题号误排为“5、6”，按原卷题号顺序订正为 15、16。
+    第 17 题 D 项 sina.cn 作“深海潜”，newdu 作“深海港”，按语义订正为“深海港”。
+    sina.cn 答案页个别标点为逗号（如 28 题第（1）问），按语义整理为分号，未改变要点内容。
+  rubric_note: 已检索两源，仅得参考答案与解析，未见含得分点与分值的官方评分细则；综合题各小问一律 not_found。
+
+sections:
+  - name: 选择题（单项选择题）
+    note: 本大题共 18 小题，每小题 2 分，共计 36 分。在每小题给出的四个选项中，只有一项是符合题目要求的。
+    materials:
+      S1: 据微信大数据分析，2017 年春节期间，全国微信红包收发总量突破 460 亿个。图 1 为“省际间红包单向流量前五位省份分布图”。读图回答 1～2 题。（图见来源）
+      S2: 某乘客乘航班从悉尼起飞，约 9 小时后抵达广州。图 2 为“航班起飞时的全球昼夜状况图”。读图回答 3～4 题。（图见来源）
+      S3: 图 3 为“某地区的地质剖面示意图”。读图回答 5～6 题。（图见来源）
+      S4: 2017 年 5 月 5—6 日，我国东北部分地区在立夏之后罕降暴雪。图 4 为“5 月 6 日 0 时亚洲部分地区海平面气压形势图”。读图回答 7～8 题。（图见来源）
+      S5: 我国东南沿海某地拟修建一座水位 60 米的水库。图 5 为“拟建水库附近地形示意图”。读图回答 9～10 题。（图见来源）
+      S6: “绿色出行”新理念已为我国许多城市市民所接受。图 6 为“1986—2015 年某城市市民主要出行方式变化图”。读图回答 11～12 题。（图见来源）
+      S7: 图 7 为“某年我国部分省市城乡 65 岁及其以上人口占各自总人口比重图”。读图回答 13～14 题。（图见来源）
+      S8: 河南淅川是我国南橘北种的最后一站，因其个大、质优、早熟，深受消费者喜爱。图 8 为“汉中、淅川位置示意图”。读图回答 15～16 题。（图见来源）
+      S9: 图 9 为“上海港口迁移过程示意图”。读图回答 17～18 题。（图见来源）
+    questions:
+      - {id: "1", type: 单项选择题, score: 2, material_ref: S1, stem: 省际间红包单向流量最大的是, options: ["A. 京—冀", "B. 闽—川", "C. 桂—黔", "D. 粤—湘"], answer: D, rubric: null, rubric_source: null, rubric_status: not_applicable, verified: true}
+      - {id: "2", type: 单项选择题, score: 2, material_ref: S1, stem: 省际间红包单向流量分布状况反映了地理, options: ["A. 要素综合性", "B. 环境复杂性", "C. 空间邻近性", "D. 条件相似性"], answer: C, rubric: null, rubric_source: null, rubric_status: not_applicable, verified: true}
+      - {id: "3", type: 单项选择题, score: 2, material_ref: S2, stem: 乘客抵达广州时的北京时间大约是, options: ["A. 12点", "B. 15点", "C. 18点", "D. 21点"], answer: C, rubric: null, rubric_source: null, rubric_status: not_applicable, verified: true}
+      - {id: "4", type: 单项选择题, score: 2, material_ref: S2, stem: 该日悉尼和广州, options: ["A. 日出同为东南方向", "B. 正午树影朝向相同", "C. 正午太阳高度相同", "D. 昼夜长短状况相同"], answer: A, rubric: null, rubric_source: null, rubric_status: not_applicable, verified: true}
+      - {id: "5", type: 单项选择题, score: 2, material_ref: S3, stem: 地质构造和岩层形成的先后顺序是, options: ["A. 甲乙丙", "B. 乙丙甲", "C. 丙乙甲", "D. 丙甲乙"], answer: B, rubric: null, rubric_source: null, rubric_status: not_applicable, verified: true}
+      - {id: "6", type: 单项选择题, score: 2, material_ref: S3, stem: 在地质演化过程中，形成褶皱的次数是, options: ["A. 1", "B. 2", "C. 3", "D. 4"], answer: B, rubric: null, rubric_source: null, rubric_status: not_applicable, verified: true}
+      - {id: "7", type: 单项选择题, score: 2, material_ref: S4, stem: 最可能降暴雪的地点是, options: ["A. 甲", "B. 乙", "C. 丙", "D. 丁"], answer: A, rubric: null, rubric_source: null, rubric_status: not_applicable, verified: true}
+      - {id: "8", type: 单项选择题, score: 2, material_ref: S4, stem: 此时，远在我国南方戊地的天气状况为, options: ["A. 晴，西南风", "B. 阴，西北风", "C. 晴，东南风", "D. 阴，东北风"], answer: C, rubric: null, rubric_source: null, rubric_status: not_applicable, verified: true}
+      - {id: "9", type: 单项选择题, score: 2, material_ref: S5, stem: 建设成本最低的水库大坝宜建在, options: ["A. 甲", "B. 乙", "C. 丙", "D. 丁"], answer: A, rubric: null, rubric_source: null, rubric_status: not_applicable, verified: true}
+      - {id: "10", type: 单项选择题, score: 2, material_ref: S5, stem: 水库建成后能够, options: ["A. 改善航运条件", "B. 开发河流水能", "C. 增加径流总量", "D. 消除地质灾害"], answer: B, rubric: null, rubric_source: null, rubric_status: not_applicable, verified: true}
+      - {id: "11", type: 单项选择题, score: 2, material_ref: S6, stem: 新理念对市民出行方式产生明显影响的年份开始于, options: ["A. 2000年", "B. 2005年", "C. 2007年", "D. 2011年"], answer: D, rubric: null, rubric_source: null, rubric_status: not_applicable, verified: true}
+      - {id: "12", type: 单项选择题, score: 2, material_ref: S6, stem: 市民出行方式变化对该城市产生的主要影响是, options: ["A. 优化城市空间结构", "B. 改善城市交通状况", "C. 改变城市服务功能", "D. 扩大城市地域范围"], answer: B, rubric: null, rubric_source: null, rubric_status: not_applicable, verified: true}
+      - {id: "13", type: 单项选择题, score: 2, material_ref: S7, stem: 城乡 65 岁及其以上老年人口的分布反映了, options: ["A. 东部超大城市的城镇老年人口占比高", "B. 中西部地区的城乡老年人口占比均高", "C. 经济发达的省市均已进入老龄化阶段", "D. 东北地区农村老龄化现象比城市明显"], answer: A, rubric: null, rubric_source: null, rubric_status: not_applicable, verified: true}
+      - {id: "14", type: 单项选择题, score: 2, material_ref: S7, stem: 影响贵州、湖南等中西部省份农村老年人口占比高的主要因素是, options: ["A. 人口出生率", "B. 人口迁移", "C. 人口死亡率", "D. 人口密度"], answer: B, rubric: null, rubric_source: null, rubric_status: not_applicable, verified: true}
+      - {id: "15", type: 单项选择题, score: 2, material_ref: S8, stem: 与同纬度汉中相比，淅川柑橘上市较早的优越自然条件是, options: ["A. 北部山地阻挡南下冷空气，冬季气温高", "B. 地处山间谷地，云雾多，气温日较差小", "C. 位置偏东，受东南季风影响大，降水多", "D. 临近水库，水体对当地气候调节作用强"], answer: D, note: 两源均误排为第 5 题，按原卷连续题号订正为 15。, rubric: null, rubric_source: null, rubric_status: not_applicable, verified: true}
+      - {id: "16", type: 单项选择题, score: 2, material_ref: S8, stem: 最适宜种植柑橘的地区是, options: ["A. ①", "B. ②", "C. ③", "D. ④"], answer: A, note: 两源均误排为第 6 题，按原卷连续题号订正为 16；选项 C 原题扫描为“⑧”，订正为“③”。, rubric: null, rubric_source: null, rubric_status: not_applicable, verified: true}
+      - {id: "17", type: 单项选择题, score: 2, material_ref: S9, stem: 港口区位迁移形成的拓建模式是, options: ["A. 门户港—支流港—深海港—干流港", "B. 深海港—门户港—干流港—支流港", "C. 干流港—门户港—支流港—深海港", "D. 支流港—干流港—门户港—深海港"], answer: D, rubric: null, rubric_source: null, rubric_status: not_applicable, verified: true}
+      - {id: "18", type: 单项选择题, score: 2, material_ref: S9, stem: 洋山港建设对上海发展最重要的意义是, options: ["A. 促进城市内部功能的变迁", "B. 加速临港工业的快速发展", "C. 提升国际航运中心的地位", "D. 推动产业的全面转型升级"], answer: C, rubric: null, rubric_source: null, rubric_status: not_applicable, verified: true}
+
+  - name: 选择题（双项选择题）
+    note: 本大题共 8 小题，每小题 3 分，共计 24 分。每小题有两个选项符合要求；全选对得 3 分，选错、少选或不选均不得分。
+    materials:
+      D1: 中央气象台 2017 年 5 月 5 日 6 时发布沙尘暴蓝色预警。图 10 为运用 3S 技术生成的“5 月 5 日 8 时至 6 日 8 时全国沙尘落区预报图”。读图回答 19～20 题。（图见来源）
+      D2: 图 11 为“我国某城市制造业企业数量及其空间分布变化图”。读图回答 21～22 题。（图见来源）
+      D3: 图 12 为“2012 年山东半岛部分城市可持续发展水平的三角形统计图”。读图回答 23～24 题。（图见来源）
+      D4: 图 13 为“改革开放以来我国不同时期人均 GDP 年均增长率变化图”。读图回答 25～26 题。（图见来源）
+    questions:
+      - {id: "19", type: 双项选择题, score: 3, material_ref: D1, stem: 本次沙尘暴的沙源主要为, options: ["A. 甲", "B. 乙", "C. 丙", "D. 丁"], answer: AC, rubric: null, rubric_source: null, rubric_status: not_applicable, verified: true}
+      - {id: "20", type: 双项选择题, score: 3, material_ref: D1, stem: 扬尘、沙尘暴天气造成的影响主要有, options: ["A. 传播流感病毒，诱发呼吸道疾病", "B. 增加 PM10 含量，加重大气污染", "C. 加重大气的酸性，腐蚀文物古迹", "D. 影响大气能见度，引发交通事故"], answer: BD, rubric: null, rubric_source: null, rubric_status: not_applicable, verified: true}
+      - {id: "21", type: 双项选择题, score: 3, material_ref: D2, stem: 该城市 0—6 km 的中心城区企业数量, options: ["A. 1985—2004 年增多", "B. 1985—2004 年减少", "C. 2004—2013 年增多", "D. 2004—2013 年减少"], answer: AD, rubric: null, rubric_source: null, rubric_status: not_applicable, verified: true}
+      - {id: "22", type: 双项选择题, score: 3, material_ref: D2, stem: 2004 年之后，该城市已进入, options: ["A. 工业化初期阶段", "B. 工业化中期阶段", "C. 郊区化阶段", "D. 逆城市化阶段"], answer: BC, rubric: null, rubric_source: null, rubric_status: not_applicable, verified: true}
+      - {id: "23", type: 双项选择题, score: 3, material_ref: D3, stem: 可持续发展水平较好的两个城市为, options: ["A. 日照市", "B. 潍坊市", "C. 青岛市", "D. 威海市"], answer: CD, rubric: null, rubric_source: null, rubric_status: not_applicable, verified: true}
+      - {id: "24", type: 双项选择题, score: 3, material_ref: D3, stem: 与 N 类城市相比，M 类城市可持续发展状况表现为, options: ["A. 单位 GDP 消耗大", "B. 城市调控能力好", "C. 单位 GDP 污染小", "D. 城市发展水平低"], answer: BC, rubric: null, rubric_source: null, rubric_status: not_applicable, verified: true}
+      - {id: "25", type: 双项选择题, score: 3, material_ref: D4, stem: 改革开放以来我国三大地区人均 GDP 年均增速的特征有, options: ["A. 东部地区人均 GDP 年均增速一直领先全国", "B. 中部地区人均 GDP 年均增速呈加快的态势", "C. 1978—1990 年，东中西三大地区人均 GDP 年均增速相同", "D. 1978—1990 年，西部地区与全国的人均 GDP 年均增速最接近"], answer: BD, rubric: null, rubric_source: null, rubric_status: not_applicable, verified: true}
+      - {id: "26", type: 双项选择题, score: 3, material_ref: D4, stem: 1978—2015 年我国人均 GDP 年均增速变化反映了, options: ["A. 改革开放对东中西部的影响呈现区域差异性", "B. 基础设施的改善促进西部地区的发展不断加快", "C. 全国人均 GDP 年均增速主要取决于中西部增速", "D. 21 世纪以来，三大地区经济发展水平的格局发生了变化"], answer: AB, rubric: null, rubric_source: null, rubric_status: not_applicable, verified: true}
+
+  - name: 综合题（必做题）
+    note: 本大题共 3 题（第 27～29 题），共 40 分。
+    questions:
+      - id: "27"
+        type: 综合题
+        score: 14
+        material: |
+          材料一 2017 年是加拿大建国 150 周年，国家公园免费开放一年。加拿大落基山南段的众多国家公园，自然风光美丽壮观，吸引了世界各地游客。
+          材料二 图 14 为“加拿大 50°N 附近温哥华—温尼伯地形剖面示意图及部分城市气候资料图”。（图见来源）
+        stem: 27．阅读材料，回答下列问题。（14 分）
+        sub_questions:
+          - {id: "27(1)", type: 简答题, score: 3, stem: 2017 年 3 月，中国某旅游团从温尼伯乘车前往落基山前的莱斯布里奇，发现沿途的景观带由森林带依次过渡为______。这种景观带的变化体现了地理环境的______分异规律。 , answer: "森林草原、草原、干草原（荒漠草原）；干湿度（经度，从沿海到内陆）", rubric: null, rubric_source: null, rubric_status: not_found, rubric_note: 未见官方评分细则。, verified: true}
+          - {id: "27(2)", type: 简答题, score: 4, stem: 游客感觉到莱斯布里奇与温尼伯气温不同。试比较同属温带大陆性气候的两地气候特征的差异，并分析其冬季气温差异的主要原因。 , answer: "莱斯布里奇冬季气温相对较高，气温年较差相对较小，年降水量较少（温尼伯冬季气温低，气温年较差相对较大，年降水量较多）；落基山东麓地区频繁受到下沉暖气流的影响（焚风效应）。", rubric: null, rubric_source: null, rubric_status: not_found, rubric_note: 未见官方评分细则。, verified: true}
+          - {id: "27(3)", type: 简答题, score: 3, stem: 游客自莱斯布里奇西行，攀登落基山，可能看到的山地垂直自然带有______。 , answer: 山地针叶林带；灌丛草甸（草甸）带；冰雪带, rubric: null, rubric_source: null, rubric_status: not_found, rubric_note: 未见官方评分细则。, verified: true}
+          - {id: "27(4)", type: 简答题, score: 4, stem: 游客继续西行至“加拿大雨都”温哥华，发现这里与落基山以东的气候不同。温哥华属______气候，这里降水较多的原因有______。 , answer: "温带海洋性；常年盛行西风；暖流增湿；地形抬升", rubric: null, rubric_source: null, rubric_status: not_found, rubric_note: 未见官方评分细则。, verified: true}
+      - id: "28"
+        type: 综合题
+        score: 13
+        material: |
+          材料一 我国粮食供需存在明显的区域差异。图 15 为“2012 年中国粮食供需空间分布示意图”。
+          材料二 区域粮食供需状况随着经济社会的发展不断变化。图 16 为“2005—2013 年江苏省人口变化与粮食增产关系图”。（图表见来源）
+        stem: 28．阅读材料，回答下列问题。（13 分）
+        sub_questions:
+          - {id: "28(1)", type: 简答题, score: 6, stem: 与全国高余粮区相比，简述高缺粮省市的主要分布区域及其形成原因。保障高缺粮地区粮食供给的主要措施有______。 , answer: "长江以南沿海地区、京津地区；人均耕地少，农业种植结构的调整。粮食的跨区域调配；发展农业科技，提高单产。", rubric: null, rubric_source: null, rubric_status: not_found, rubric_note: 未见官方评分细则。, verified: true}
+          - {id: "28(2)", type: 简答题, score: 4, stem: 据图 16，简述江苏省人口变化—粮食增产关系的主要区域差异。 , answer: 苏南人口增长快，粮食增产慢；苏北人口负增长，粮食增产快, rubric: null, rubric_source: null, rubric_status: not_found, rubric_note: 未见官方评分细则。, verified: true}
+          - {id: "28(3)", type: 简答题, score: 3, stem: 随着生活水平的提高，人们越来越关注粮食的品质。江苏不少农业示范区推广种植有机大米，试分析种植有机大米的有利条件。 , answer: 市场需求大；技术水平高；生态环境好；政策支持（任答三点）, rubric: null, rubric_source: null, rubric_status: not_found, rubric_note: 未见官方评分细则。, verified: true}
+      - id: "29"
+        type: 综合题
+        score: 13
+        material: |
+          材料一 2017 年 4 月 1 日国家决定设立雄安新区（距北京 100 多千米），它是我国继深圳经济特区和上海浦东新区之后又一具有全国意义的新区。
+          材料二 图 17 为“深圳、浦东和雄安区位示意图”。
+          材料三 图 18 为“我国 1980 年三次产业构成图”。（图见来源）
+        stem: 29．阅读材料，回答下列问题。（13 分）
+        sub_questions:
+          - {id: "29(1)", type: 简答题, score: 4, stem: 改革开放后，1980 年国家首先选择深圳建立经济特区。简述我国当时的产业状况及深圳经济特区最主要的区位特点。 , answer: 以第二产业为主，第一产业大于第三产业；邻近香港, rubric: null, rubric_source: null, rubric_status: not_found, rubric_note: 未见官方评分细则。, verified: true}
+          - {id: "29(2)", type: 简答题, score: 4, stem: 为积极参与全球分工，1992 年国家选择浦东设立新区，旨在将浦东新区建成国际经济、金融、贸易、航运中心的核心区。与深圳特区相比，浦东新区的区位优势有______。 , answer: 滨江临海；水陆空交通发达；依托全国最大的经济中心；经济腹地大, rubric: null, rubric_source: null, rubric_status: not_found, rubric_note: 未见官方评分细则。, verified: true}
+          - {id: "29(3)", type: 简答题, score: 4, stem: 目前，我国已成为世界第二大经济体，并积极推进“一带一路”建设和“京津冀协同发展”。相比深圳、浦东的区位，分析雄安新区的空间位置特征及凭借的基础设施条件。 , answer: 离北京、港口有一定距离；快速交通的发展；信息网络技术的进步, rubric: null, rubric_source: null, rubric_status: not_found, rubric_note: 未见官方评分细则。, verified: true}
+          - {id: "29(4)", type: 简答题, score: 1, stem: 雄安新区的设立与深圳、浦东的成功经验，充分体现的地理科学重要思想是______。 , answer: 因地制宜, rubric: null, rubric_source: null, rubric_status: not_found, rubric_note: 未见官方评分细则。, verified: true}
+
+  - name: 综合题（选做题）
+    note: 本题包括 A、B、C、D 四小题，请选定其中两题作答；若多做，按作答的前两题评分。每题 10 分（本库不声明选考题合计满分）。
+    questions:
+      - id: "30A"
+        type: 选考题（海洋地理）
+        score: 10
+        material: 2017 年 4 月 20 日，一座巨型冰山搁浅于纽芬兰岛东南部小镇费里兰，小镇突然成了拥挤的旅游景点。图 19 为“搁浅冰山照片”，图 20 为“北大西洋中高纬度洋面年平均水温图”。（图见来源）
+        stem: 30.A [海洋地理] 回答下列问题。（10 分）
+        sub_questions:
+          - {id: "30A(1)", type: 简答题, score: 3, stem: 每年春季纽芬兰岛附近会出现大量冰山，这些冰山源自______，其对附近海水性质可能产生的影响有______。 , answer: 极地地区（格陵兰岛冰川、北冰洋冰川）；水温降低、盐度降低, rubric: null, rubric_source: null, rubric_status: not_found, rubric_note: 未见官方评分细则。, verified: true}
+          - {id: "30A(2)", type: 简答题, score: 5, stem: 冰山分布范围与大洋表层水温状况有关。北大西洋中高纬地区水温分布特点有______，主要影响因素有______。 , answer: 同纬度西低东高；随纬度增加水温降低；西部温差大，东部温差小。洋流（西部寒流，东部暖流）；纬度, rubric: null, rubric_source: null, rubric_status: not_found, rubric_note: 未见官方评分细则。, verified: true}
+          - {id: "30A(3)", type: 简答题, score: 2, stem: 此外，冰山出现的时间、数量还受气温变化影响。随全球气温转暖，北大西洋中冰山出现的变化趋势有______。 , answer: 时间提前；数量增多, rubric: null, rubric_source: null, rubric_status: not_found, rubric_note: 未见官方评分细则。, verified: true}
+      - id: "30B"
+        type: 选考题（城乡规划）
+        score: 10
+        material: 图 21 为“我国某城镇发展现状和规划示意图”。（图见来源）
+        stem: 30.B [城乡规划] 回答下列问题。（10 分）
+        sub_questions:
+          - {id: "30B(1)", type: 简答题, score: 3, stem: 该城镇规划的空间形态由集中式向组团式发展，其优点有______。 , answer: 功能相对独立，互相影响少；发展空间大；有利于居住环境改善, rubric: null, rubric_source: null, rubric_status: not_found, rubric_note: 未见官方评分细则。, verified: true}
+          - {id: "30B(2)", type: 简答题, score: 5, stem: 为发展工业，该城镇将工业用地集中布局在西南方，考虑的自然条件主要有______。W 处规划为工业仓储用地的理由有______。 , answer: "地形平坦；城镇盛行风下风向；城镇河流下游。靠近工业区；靠近高速公路，交通便利。", rubric: null, rubric_source: null, rubric_status: not_found, rubric_note: 未见官方评分细则；来源答案未逐空分配要点，按原文顺序录入。, verified: false}
+          - {id: "30B(3)", type: 简答题, score: 2, stem: 为使城镇五个组团紧密联系，形成有机整体，规划采取的主要措施有______。 , answer: 加强各组团联系的道路和桥梁建设；优化城市结构；合理布局各类城市用地（任答两点）, rubric: null, rubric_source: null, rubric_status: not_found, rubric_note: 未见官方评分细则。, verified: true}
+      - id: "30C"
+        type: 选考题（旅游地理）
+        score: 10
+        material: 张家界市的武陵源风景名胜区是世界自然遗产之一。图 22 为“武陵源景观图”，图 23 为“湖南省 A 级景区空间分布示意图”。（图见来源）
+        stem: 30.C [旅游地理] 回答下列问题。（10 分）
+        sub_questions:
+          - {id: "30C(1)", type: 简答题, score: 2, stem: 湖南 A 级景区空间分布的主要特征有______。 , answer: 地域分布不均（东北多，西南少）；沿交通线分布, rubric: null, rubric_source: null, rubric_status: not_found, rubric_note: 未见官方评分细则。, verified: true}
+          - {id: "30C(2)", type: 简答题, score: 3, stem: 湘北长沙—张家界—凤凰古城沿线的旅游资源深受游客喜爱的主要原因有______。 , answer: 旅游资源品位高；类型多样；组合好, rubric: null, rubric_source: null, rubric_status: not_found, rubric_note: 未见官方评分细则。, verified: true}
+          - {id: "30C(3)", type: 简答题, score: 2, stem: 武陵源景区孤峰林立，欣赏这类景观采取的主要方法有______。 , answer: 选择观赏位置；把握观赏时机, rubric: null, rubric_source: null, rubric_status: not_found, rubric_note: 未见官方评分细则。, verified: true}
+          - {id: "30C(4)", type: 简答题, score: 3, stem: 开发湘北旅游线路，对湖南省旅游业产生的积极影响有______。 , answer: 提升旅游业的产业地位；促进旅游资源开发；拓展旅游市场；提高旅游资源的知名度；增加旅游从业人数（任答三点）, rubric: null, rubric_source: null, rubric_status: not_found, rubric_note: 未见官方评分细则。, verified: true}
+      - id: "30D"
+        type: 选考题（环境保护）
+        score: 10
+        material: 渤海湾湿地资源丰富，是候鸟红腹滨鹬迁徙途中最重要的营养补给站，21 世纪以来，其全球数量不断减少，平均寿命不断缩短。图 24 为“渤海湾海岸线长度变化及空间分布示意图”。（图见来源）
+        stem: 30.D [环境保护] 回答下列问题。（10 分）
+        sub_questions:
+          - {id: "30D(1)", type: 简答题, score: 2, stem: 滨海湿地的生态环境功能主要有______。 , answer: 维持生物多样性；净化水质, rubric: null, rubric_source: null, rubric_status: not_found, rubric_note: 未见官方评分细则。, verified: true}
+          - {id: "30D(2)", type: 简答题, score: 6, stem: 2000—2010 年渤海湾岸线长度变化的主要特征有______，其原因有______。渤海湾岸线变化对红腹滨鹬生存环境的影响有______。 , answer: "人工岸线总体增加，自然岸线变化不大；围海养殖、填海造地。栖息地减少，食物来源减少；环境污染加重。", rubric: null, rubric_source: null, rubric_status: not_found, rubric_note: 未见官方评分细则。, verified: true}
+          - {id: "30D(3)", type: 简答题, score: 2, stem: 为改善红腹滨鹬的生存环境，保护渤海湾湿地的措施有______。 , answer: 建立自然保护区；加强依法管理；提高湿地保护意识等（任答一点）, rubric: null, rubric_source: null, rubric_status: not_found, rubric_note: 未见官方评分细则。, verified: true}

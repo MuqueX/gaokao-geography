@@ -11,3 +11,6 @@
 | 2026-11-29 | 985ks.com | 2023年山东高考地理试题及答案 | 答案键旁证 | [985ks.com.txt](985ks.com.txt) | http://www.985ks.com/show/144283.html |
 | 2026-11-29 | qq.com | 【高考真题】2023年高考地理山东卷（附官方答案） | 小问分值、答案分歧旁证 | [qq.com.txt](qq.com.txt) | http://mp.weixin.qq.com/s?__biz=MzU4OTcyMjA3MA==&mid=2247553645&idx=1&sn=b4a21bf0d4e2bc164cf58349ce6e8cd2&chksm=fcd4bb6f8f605d20c6fd23adc6a45ec5df8d28d07878a0157c6cd139b3cc3821821868063cb8#rd |
 | 2026-11-29 | qq.com | 【高考真题】2023年高考地理山东卷（附官方答案） | 小问分值、答案分歧旁证 | [qq.com.txt](qq.com.txt) | http://mp.weixin.qq.com/s?__biz=MzU4OTcyMjA3MA==&mid=2247553645&idx=1&sn=b4a21bf0d4e2bc164cf58349ce6e8cd2&chksm=fcd4bb6f8f605d20c6fd23adc6a45ec5df8d28d07878a0157c6cd139b3cc3821821868063cb8#rd |
+| 2026-11-30 | cgzdl.com | 2023年高考地理山东卷新西兰焚风深度解析 | 评分细则（二手逐点标分，17题） | [cgzdl.com.txt](cgzdl.com.txt) | http://m.cgzdl.com/jiaoxue/gaokao/23704.html |
+| 2026-11-30 | mp.weixin.qq.com | 【高考真题赏析与评分标准】之2：2023年山东卷18题 | 评分细则（二手逐点标分，18(2)(3)） | [mp.weixin.qq.com.txt](mp.weixin.qq.com.txt) | http://mp.weixin.qq.com/s?__biz=MzIwNzEzNzY1OA==&mid=2247489109&idx=1&sn=b9be7f260467edd9970b9fae0ebec8a4 |
+| 2026-11-30 | docin.com | 2023年高考地理试题参考答案 | 评分细则（二手逐点标分，16题） | [docin.com.txt](docin.com.txt) | https://www.docin.com/p-4511534974.html |

@@ -1,0 +1,185 @@
+meta:
+  year: 2016
+  paper: 江苏文综卷
+  region: 江苏
+  subject: 地理
+  exam_type: 普通高考
+  source:
+    name: 人人文库（试卷文字版含答案）
+    url: https://m.renrendoc.com/paper/252869906.html
+    accessed: 2026-11-30
+  completeness: full
+  notes: |
+    江苏卷为地理单科自主命题卷：选择题 60 分（单项 18×2、双项 8×3），综合题 60 分（必做 27～29 共 40 分、
+    选做 30 题 A/B/C/D 四选二共 20 分），卷面满分 120 分，按卷头录入，未套用全国卷 100 分结构；
+    因选做四选二，meta 不声明 total_score。配图（图 1～图 22）未取得可用图片文件，材料中标“图见来源”。
+    双源为 renrendoc.com 与 bodocs.net，题干、题号、选项、答案一致；无官方评分细则。
+
+verification:
+  method: dual_domain
+  status: verified
+  checked_at: 2026-11-30
+  rule: 两个不同域名来源的同一份试卷，逐题核对题干、题号、选项、分值一致；答案另行核对。
+  sources:
+    - domain: renrendoc.com
+      title: 2016年江苏高考地理试题（含答案）
+      url: https://m.renrendoc.com/paper/252869906.html
+      format: 网页文字版（含答案）
+      used_for: 题干、题号、选项、分值、答案
+    - domain: bodocs.net
+      title: 2016年高考真题——地理（江苏卷）答案考点解析
+      url: http://www.bodocs.net/doc/0510786467.html
+      format: 网页文字版（含答案）
+      used_for: 题干、答案核对
+  question_text: 单项选择题第 1～3 题、双项选择题第 19～20 题、综合题第 27～30 题题干与答案两源逐题一致。
+  answer_key: |
+    单项选择：1 D、2 C、3 B、4 D、5 D、6 A、7 D、8 B、9 C、10 D、11 B、12 C、13 A、14 C、15 A、16 C、17 B、18 D。
+    双项选择：19 BC、20 BD、21 AD、22 AC、23 BD、24 CD、25 AC、26 AD。
+  rubric_note: 已检索 renrendoc、bodocs，仅得参考答案与解析，未见含得分点与分值的官方评分细则；综合题各小问一律 not_found。
+
+sections:
+  - name: 选择题（单项选择题）
+    note: 本大题共 18 小题，每小题 2 分，共计 36 分。在每小题给出的四个选项中，只有一项是符合题目要求的。
+    materials:
+      S1: 中国山水画家多师法自然，其作品往往具有明显的地域特征。图 1 为我国四幅山水画作品。读图回答 1～2 题。（图见来源）
+      S2: 5 月初，几位“驴友”到我国东南部某山区旅游。图 2 为该山区地形示意图，图中①—⑥处为露营和观景的备选地点。读图回答 3～4 题。（图见来源）
+      S3: 2016 年 1 月 24 日，一股强大的寒潮影响我国。图 3 为该日 8 时亚洲部分地区海平面气压形势图。读图回答 5～6 题。（图见来源）
+      S4: 图 4 为某流域森林火灾后第 1 年、第 6 年两次相同降雨条件下河流流量过程线图。读图回答 7～8 题。（图见来源）
+      S5: 住宅的环境设计特别关注树种的选择与布局，不同树种对光照与风有不同影响。图 5 为华北某低碳社区（40°N）住宅景观设计示意图。读图回答 9～10 题。（图见来源）
+      S6: 图 6 为某主题公园所在城市分布图。读图回答 11～12 题。（图见来源）
+      S7: 图 7 为某城市功能分区示意图。读图回答 13～14 题。（图见来源）
+      S8: 图 8 为某地区地理信息系统数据库示意图。读图回答 15～16 题。（图见来源）
+      S9: 某教授参加了新疆阿尔泰山科学考察，他在日记中写到：“身后的森林戛然而止，眼前簇簇花草相映，再往上看，花开始变得星星点点，路旁出现了积雪，远处已经能够看到冰川的边缘，此时飘起了大雪……”据此回答 17～18 题。
+    questions:
+      - {id: "1", type: 单项选择题, score: 2, material_ref: S1, stem: 画中描绘江南丘陵景观的是, options: ["A. ①", "B. ②", "C. ③", "D. ④"], answer: D, rubric: null, rubric_source: null, rubric_status: not_applicable, verified: true}
+      - {id: "2", type: 单项选择题, score: 2, material_ref: S1, stem: 画③中描绘的地貌类型形成原因是, options: ["A. 冰川作用、风力作用", "B. 流水作用、冰川作用", "C. 风力作用、流水作用", "D. 生物作用、流水作用"], answer: C, rubric: null, rubric_source: null, rubric_status: not_applicable, verified: true}
+      - {id: "3", type: 单项选择题, score: 2, material_ref: S2, stem: 最适宜作为露营地的是, options: ["A. ①", "B. ②", "C. ③", "D. ④"], answer: B, rubric: null, rubric_source: null, rubric_status: not_applicable, verified: true}
+      - {id: "4", type: 单项选择题, score: 2, material_ref: S2, stem: 最适宜观日出的地点是, options: ["A. ③", "B. ④", "C. ⑤", "D. ⑥"], answer: D, rubric: null, rubric_source: null, rubric_status: not_applicable, verified: true}
+      - {id: "5", type: 单项选择题, score: 2, material_ref: S3, stem: 此时我国, options: ["A. 各地均受强大高压脊控制", "B. 北方普遍降温降雪", "C. 三亚风力大于昆明", "D. 北京、上海风向基本相同"], answer: D, rubric: null, rubric_source: null, rubric_status: not_applicable, verified: true}
+      - {id: "6", type: 单项选择题, score: 2, material_ref: S3, stem: 该日上海气温比成都低的原因是, options: ["A. 无高大山脉阻挡，受寒潮影响大", "B. 濒临海洋，受到海洋影响", "C. 纬度更高，正午太阳高度小", "D. 冷锋过境，降温明显"], answer: A, rubric: null, rubric_source: null, rubric_status: not_applicable, verified: true}
+      - {id: "7", type: 单项选择题, score: 2, material_ref: S4, stem: 关于两次径流过程，说法正确的是, options: ["A. 第 6 年的流量峰值大", "B. 第 1 年的流速峰值小", "C. 第 6 年的河流含沙量大", "D. 第 1 年的河流径流量大"], answer: D, rubric: null, rubric_source: null, rubric_status: not_applicable, verified: true}
+      - {id: "8", type: 单项选择题, score: 2, material_ref: S4, stem: 导致图示径流差异的关键环节是, options: ["A. 蒸发", "B. 下渗", "C. 蒸腾", "D. 地下径流"], answer: B, rubric: null, rubric_source: null, rubric_status: not_applicable, verified: true}
+      - {id: "9", type: 单项选择题, score: 2, material_ref: S5, stem: 仅考虑阳光与风两种因素，树种与房屋组合最好的设计是, options: ["A. ①", "B. ②", "C. ③", "D. ④"], answer: C, rubric: null, rubric_source: null, rubric_status: not_applicable, verified: true}
+      - {id: "10", type: 单项选择题, score: 2, material_ref: S5, stem: 为保证冬季太阳能最佳利用效果，图中热水器安装角度合理的是, options: ["A. ①", "B. ②", "C. ③", "D. ④"], answer: D, rubric: null, rubric_source: null, rubric_status: not_applicable, verified: true}
+      - {id: "11", type: 单项选择题, score: 2, material_ref: S6, stem: 下列时间点中至少有 4 个城市该主题公园都在开放的是, options: ["A. 北京时间 8 点", "B. 北京时间 11 点", "C. 北京时间 14 点", "D. 北京时间 17 点"], answer: C, rubric: null, rubric_source: null, rubric_status: not_applicable, verified: true}
+      - {id: "12", type: 单项选择题, score: 2, material_ref: S6, stem: 图示 5 个城市中, options: ["A. 有 4 个城市受季风的影响明显", "B. 有 4 个城市受台风（飓风）影响", "C. 巴黎和洛杉矶冬季降水的成因相同", "D. 有 3 个城市属于温带气候"], answer: A, rubric: null, rubric_source: null, rubric_status: not_applicable, verified: true}
+      - {id: "13", type: 单项选择题, score: 2, material_ref: S7, stem: 图 7 中最有可能是住宅区的是, options: ["A. ①", "B. ②", "C. ③", "D. ④"], answer: A, rubric: null, rubric_source: null, rubric_status: not_applicable, verified: true}
+      - id: "14"
+        type: 单项选择题
+        score: 2
+        material_ref: S7
+        stem: 沿甲—乙方向，气温、地租变化趋势曲线最有可能的是（选项为曲线图，见图 7 所在页）
+        options: ["A. 图 A", "B. 图 B", "C. 图 C", "D. 图 D"]
+        answer: C
+        note: 选项为图形，文字无法可靠还原，仅保留 A—D 标号，原图见来源链接。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - {id: "15", type: 单项选择题, score: 2, material_ref: S8, stem: 以下图层组合最适合用遥感（RS）技术获取信息的是, options: ["A. ①②④", "B. ①③⑤", "C. ③④⑥", "D. ②③⑥"], answer: A, rubric: null, rubric_source: null, rubric_status: not_applicable, verified: true}
+      - {id: "16", type: 单项选择题, score: 2, material_ref: S8, stem: 进行农业适宜性评价可以利用的图层组合是, options: ["A. ①②④⑤", "B. ②③④⑤", "C. ②③④⑥", "D. ①③⑤⑥"], answer: C, rubric: null, rubric_source: null, rubric_status: not_applicable, verified: true}
+      - {id: "17", type: 单项选择题, score: 2, material_ref: S9, stem: 此时教授正站在阿尔泰山的, options: ["A. 山地针叶林带", "B. 高山草甸带", "C. 高山苔原带", "D. 冰川带"], answer: B, rubric: null, rubric_source: null, rubric_status: not_applicable, verified: true}
+      - {id: "18", type: 单项选择题, score: 2, material_ref: S9, stem: 阿尔泰山南坡, options: ["A. 森林大多为落叶阔叶林", "B. 草场仅分布在山麓地带", "C. 此时季节为冬季", "D. 降水水汽主要来自大西洋"], answer: D, rubric: null, rubric_source: null, rubric_status: not_applicable, verified: true}
+
+  - name: 选择题（双项选择题）
+    note: 本大题共 8 小题，每小题 3 分，共计 24 分。每小题有两个选项符合要求；全选对得 3 分，选错、少选或不选均不得分。
+    materials:
+      D1: 图 9 为世界某区域示意图。读图回答 19～20 题。（图见来源）
+      D2: 图 10 为地球系统物质循环示意图。读图回答 21～22 题。（图见来源）
+      D3: 图 11、图 12 为我国南方某山区立体农业系统示意图。读图回答 23～24 题。（图见来源）
+      D4: 图 13 为华北某城市 2003 年和 2013 年供水、用水对比图。读图回答 25～26 题。（图见来源）
+    questions:
+      - {id: "19", type: 双项选择题, score: 3, material_ref: D1, stem: 图 9 中洋流甲, options: ["A. 自南向北流", "B. 导致流经海域海水等温线向南凸出", "C. 使沿岸增温增湿", "D. 利于海洋渔场的形成"], answer: BC, rubric: null, rubric_source: null, rubric_status: not_applicable, verified: true}
+      - {id: "20", type: 双项选择题, score: 3, material_ref: D1, stem: 图中①②③④位于河流两岸，冲刷作用强烈的是, options: ["A. ①", "B. ②", "C. ③", "D. ④"], answer: BD, rubric: null, rubric_source: null, rubric_status: not_applicable, verified: true}
+      - {id: "21", type: 双项选择题, score: 3, material_ref: D2, stem: 关于图中①、②、③、④所示箭头代表的地质作用，正确的是, options: ["A. ①指化学沉积作用", "B. ②指搬运作用", "C. ③指成岩作用", "D. ④指火山喷发作用"], answer: AD, rubric: null, rubric_source: null, rubric_status: not_applicable, verified: true}
+      - {id: "22", type: 双项选择题, score: 3, material_ref: D2, stem: 地球内部圈层与大气圈的关系是, options: ["A. 生物圈是大气中的碳进入内部圈层的纽带", "B. 地球内部能量的释放导致全球气候变暖", "C. 火山活动使地球内部的碳释放到大气圈", "D. 大气圈吸收太阳能使地球内部不断增温"], answer: AC, rubric: null, rubric_source: null, rubric_status: not_applicable, verified: true}
+      - {id: "23", type: 双项选择题, score: 3, material_ref: D3, stem: 关于该山区立体农业系统叙述正确的是, options: ["A. 山上河谷养种鱼，便于捕捞", "B. 村寨秧田育鱼苗，便于管理", "C. 山腰梯田种水稻，适宜机械化耕种", "D. 稻田蓄水养成鱼，可以获得更多饵料"], answer: BD, rubric: null, rubric_source: null, rubric_status: not_applicable, verified: true}
+      - {id: "24", type: 双项选择题, score: 3, material_ref: D3, stem: 该农业生产系统的特点是, options: ["A. 商品率高，受市场影响显著", "B. 专业化程度高，利于安排农事活动", "C. 注重资源循环利用，降低生产成本", "D. 减少农药使用，农产品绿色无污染"], answer: CD, rubric: null, rubric_source: null, rubric_status: not_applicable, verified: true}
+      - {id: "25", type: 双项选择题, score: 3, material_ref: D4, stem: 与 2003 年相比，2013 年, options: ["A. 水资源循环利用率提高", "B. 供水总量增大", "C. 用水结构发生了明显变化", "D. 生活用水增幅最大"], answer: AC, rubric: null, rubric_source: null, rubric_status: not_applicable, verified: true}
+      - {id: "26", type: 双项选择题, score: 3, material_ref: D4, stem: 南水北调对该市的影响有, options: ["A. 利于改善生态环境", "B. 水资源短缺得到解决", "C. 降低用水的使用成本", "D. 利于减少地下水的开采"], answer: AD, rubric: null, rubric_source: null, rubric_status: not_applicable, verified: true}
+
+  - name: 综合题（必做题）
+    note: 本大题共 3 题（第 27～29 题），共 40 分。
+    questions:
+      - id: "27"
+        type: 综合题
+        score: 14
+        material: |
+          材料一 湄公河发源于中国青海省，注入南海，在中国境内称澜沧江，出境后称湄公河。澜沧江—湄公河流域资源丰富，人口众多，但经济社会发展水平并不高。
+          材料二 受强厄尔尼诺的影响，2015 年底以来，澜沧江—湄公河流域遭受异常严重旱灾。中国于 2016 年 3 月 15 日开始经景洪水电站对下游实施应急补水，以帮助缓解旱情。为致力于区域经济社会的可持续发展，该流域各国在不同领域开展了广泛的合作。
+          材料三 图 14 为澜沧江—湄公河示意图，图 15 为流域内三城市的气候资料图。（图见来源）
+        stem: 27．阅读材料，回答下列问题。（14 分）
+        sub_questions:
+          - {id: "27(1)", type: 简答题, score: 3, stem: 图 15 中气候资料②与图 14 中所示城市对应的是______，其气温年变化的特点是______，这主要是因为______。 , answer: 昌都；冬冷夏凉；海拔高（地处高原）, rubric: null, rubric_source: null, rubric_status: not_found, rubric_note: 未见官方评分细则。, verified: true}
+          - {id: "27(2)", type: 简答题, score: 3, stem: 湄公河的补给水源主要依赖______，其径流变化的最显著特征是______，其中下游的最低水位通常出现在______月份。 , answer: "降水（雨水）；水位季节变化大；4（或 3～4）", rubric: null, rubric_source: null, rubric_status: not_found, rubric_note: 未见官方评分细则。, verified: true}
+          - {id: "27(3)", type: 简答题, score: 4, stem: 澜沧江—湄公河流域各地每年都要经历一次强度不等和历时不同的干旱，这是因为______、______。严重的干旱可能对湄公河河口三角洲地区产生的影响有______、______。 , answer: "冬半年盛行东北季风，降水少；气温高，蒸发旺盛。河口受海浪侵蚀作用，三角洲后退；工、农业生产缺水，生活用水困难；海水倒灌，生态环境恶化。", rubric: null, rubric_source: null, rubric_status: not_found, rubric_note: 未见官方评分细则。, verified: true}
+          - {id: "27(4)", type: 简答题, score: 4, stem: 澜沧江—湄公河流域国家和地区在______、______等领域具有广阔的合作前景。为了实现流域的可持续发展，应采取的措施有______、______。 , answer: "旅游、航运、资源开发利用、安全、环境保护（任答 2 点）；合理规划流域开发方案，促进开发水能与保护环境协调统一，做好流域的植被保护工作。", rubric: null, rubric_source: null, rubric_status: not_found, rubric_note: 未见官方评分细则。, verified: true}
+      - id: "28"
+        type: 综合题
+        score: 13
+        material: |
+          材料一 “候鸟式”养老是当今兴起的一种新型养老模式。不少北方老年人选择冬季到南方的城市居住、旅游，北方天暖后再回到原地居住。
+          材料二 近年来老钢铁工业城市攀枝花已成为我国冬季养老的热点城市之一。2015 年来此过冬养老人数近 10 万，攀枝花正在实现由“钢城”向“阳光花城”的转型。
+          材料三 图 16 为四川省攀枝花市区位示意图，表 1 为攀枝花气温、降水资料。（图表见来源）
+        stem: 28．阅读材料，回答下列问题。（13 分）
+        sub_questions:
+          - {id: "28(1)", type: 简答题, score: 4, stem: 攀枝花发展成为“钢城”的有利条件是______、______；作为老工业基地，其可持续发展面临的问题主要有______、______。 , answer: "煤铁资源丰富、交通便利（水源充足）；经济增长乏力、产业结构单一、环境污染严重。", rubric: null, rubric_source: null, rubric_status: not_found, rubric_note: 未见官方评分细则。, verified: true}
+          - {id: "28(2)", type: 简答题, score: 5, stem: 攀枝花成为“候鸟式”养老目的地的有利气候条件是______、______；此外，其他地理原因有______、______、______。 , answer: "冬季气温较高、晴天多、光照充足；交通便利、环境优美、旅游资源丰富。", rubric: null, rubric_source: null, rubric_status: not_found, rubric_note: 未见官方评分细则。, verified: true}
+          - {id: "28(3)", type: 简答题, score: 4, stem: 大量外来人口对攀枝花“阳光花城”兴起有哪些积极影响？ , answer: 促进房地产、旅游、养老服务等产业发展；促进产业结构转型升级；带动当地的消费，促进经济发展；促进生态环境改善；促进多元文化交流。, rubric: null, rubric_source: null, rubric_status: not_found, rubric_note: 未见官方评分细则。, verified: true}
+      - id: "29"
+        type: 综合题
+        score: 13
+        material: |
+          材料一 为深入实施区域协调发展战略，加快苏北振兴步伐，2016 年 5 月，江苏省出台了《关于加快苏北振兴推进全面建成小康社会的若干政策意见》。
+          材料二 随着江苏省沿海高铁（①）、连淮扬镇高铁（②）、徐宿淮盐高铁（③）等开工建设，各省辖市将全面进入高铁时代。图 17 为江苏已有铁路与规划在建铁路的空间分布示意图。（图见来源）
+        stem: 29．阅读材料，回答下列问题。（13 分）
+        sub_questions:
+          - {id: "29(1)", type: 简答题, score: 4, stem: 与规划建成后的铁路网相比，江苏省现有铁路网存在的明显不足是______、______，这种不足对江苏省经济社会产生的影响是______。 , answer: 部分铁路标准低；布局不合理；制约江苏经济的协调和均衡发展, rubric: null, rubric_source: null, rubric_status: not_found, rubric_note: 未见官方评分细则。, verified: true}
+          - {id: "29(2)", type: 简答题, score: 3, stem: 规划在建铁路中部分路段沿京杭大运河延伸的有______（填序号）。淮安—盐城段和淮安—扬州段高铁工程建设需要克服的不利条件有______、______。 , answer: "②；地势低洼、河网密布、路基地质条件较差。", rubric: null, rubric_source: null, rubric_status: not_found, rubric_note: 未见官方评分细则；来源答案含排版乱码，按语义订正序号为②。, verified: true}
+          - {id: "29(3)", type: 简答题, score: 2, stem: 规划在建的高速铁路网建成之后，淮安交通区位和经济区位发生的变化分别是______、______。 , answer: 多条铁路交汇，将成为江苏中部新的交通枢纽；密切了与长三角经济区的联系, rubric: null, rubric_source: null, rubric_status: not_found, rubric_note: 未见官方评分细则。, verified: true}
+          - {id: "29(4)", type: 简答题, score: 4, stem: 新的铁路网对苏北振兴有哪些积极意义？ , answer: 促进苏北基础设施建设发展；提高苏北产业发展水平；促进苏北与苏中、苏南生产要素的交流；促进南北产业转移；促进区域经济均衡发展。, rubric: null, rubric_source: null, rubric_status: not_found, rubric_note: 未见官方评分细则。, verified: true}
+
+  - name: 综合题（选做题）
+    note: 本题包括 A、B、C、D 四小题，请选定其中两题作答；若多做，按作答的前两题评分。每题 10 分（本库不声明选考题合计满分）。
+    questions:
+      - id: "30A"
+        type: 选考题（海洋地理）
+        score: 10
+        material: 图 18 为世界某区域图。读图回答下列问题。（图见来源）
+        stem: 30.A [海洋地理] 读图回答下列问题。（10 分）
+        sub_questions:
+          - {id: "30A(1)", type: 简答题, score: 3, stem: ①海峡成为世界著名航运通道的有利条件是______、______。该海峡南侧海岸类型以______为主。 , answer: 地理位置优越；航道条件好（风浪小）；淤泥质海岸, rubric: null, rubric_source: null, rubric_status: not_found, rubric_note: 未见官方评分细则。, verified: true}
+          - {id: "30A(2)", type: 简答题, score: 2, stem: ①海域和②海域相比，海水盐度更低的是______，其主要原因是______。 , answer: "①；①处海域淡水注入多。", rubric: null, rubric_source: null, rubric_status: not_found, rubric_note: 未见官方评分细则。, verified: true}
+          - {id: "30A(3)", type: 简答题, score: 3, stem: 海域②的海底地形是______，形成的原因是______，附近海域可能发生破坏性巨大的海洋自然灾害是______。 , answer: 海沟；大洋板块俯冲（挤压）至大陆板块之下；海啸, rubric: null, rubric_source: null, rubric_status: not_found, rubric_note: 未见官方评分细则。, verified: true}
+          - {id: "30A(4)", type: 简答题, score: 2, stem: 图示海域海—气相互作用的特点是______、______。 , answer: 海洋水温高，向大气输送热量多；海—气间水分交换活跃，蒸发量大，海洋向大气输送水汽多；上升气流强烈，大气降水丰富（任答 2 点）, rubric: null, rubric_source: null, rubric_status: not_found, rubric_note: 未见官方评分细则。, verified: true}
+      - id: "30B"
+        type: 选考题（城乡规划）
+        score: 10
+        material: 陕西西咸新区将规划建设成为生态文明、环境友好、设施现代、社会和谐、开放包容、彰显历史文化、产业有序集聚的主城功能新区和生态田园新城。图 19 为西咸新区规划示意图。（图见来源）
+        stem: 30.B [城乡规划] 回答下列问题。（10 分）
+        sub_questions:
+          - {id: "30B(1)", type: 简答题, score: 3, stem: 为实现西咸新区的规划目标，在城市建设中必须保护______、______、______。 , answer: 农林用地；文化古迹；生态用地（环境）, rubric: null, rubric_source: null, rubric_status: not_found, rubric_note: 未见官方评分细则。, verified: true}
+          - {id: "30B(2)", type: 简答题, score: 4, stem: 规划区生态用地的分布特点是______，它的主要生态作用是______、______。规划区内农林生产的发展方向是______。 , answer: 沿河分布；保护环境、减轻洪水威胁（涵养水源），调节气候、净化空气、吸烟滞尘；都市型农业（观光农业、休闲农业）, rubric: null, rubric_source: null, rubric_status: not_found, rubric_note: 未见官方评分细则。, verified: true}
+          - {id: "30B(3)", type: 简答题, score: 3, stem: 西咸新区的空间形态是______，其优点是______、______。 , answer: 组团式；有利于亲近自然（有利于城市环境改善）；有利于城市空间结构优化（有利于城市功能分化）, rubric: null, rubric_source: null, rubric_status: not_found, rubric_note: 未见官方评分细则。, verified: true}
+      - id: "30C"
+        type: 选考题（旅游地理）
+        score: 10
+        material: 图 20 是我国厦—漳—泉（厦门、漳州、泉州）区域旅游景区与重要旅游资源分布示意图。现有旅游线路 L1（厦门—马洋漂流—温泉度假村—野山谷生态乐园—厦门）和旅游线路 L2（厦门—鼓浪屿—清源山—大地土楼群—厦门）。（图见来源）
+        stem: 30.C [旅游地理] 回答下列问题。（10 分）
+        sub_questions:
+          - {id: "30C(1)", type: 简答题, score: 2, stem: 该区域生态旅游景区总体空间分布特点是______、______。 , answer: 远离城市；比较分散（分布于河流中上游地区）, rubric: null, rubric_source: null, rubric_status: not_found, rubric_note: 未见官方评分细则。, verified: true}
+          - {id: "30C(2)", type: 简答题, score: 3, stem: 旅游线路 L1 的主题是______，线路 L2 旅游资源的主要特点是______、______。 , answer: 生态旅游；人文景点为主；景区知名度高；感受闽南文化（任答 2 点）, rubric: null, rubric_source: null, rubric_status: not_found, rubric_note: 未见官方评分细则。, verified: true}
+          - {id: "30C(3)", type: 简答题, score: 5, stem: 厦—漳—泉西部土楼群发展旅游的意义是______、______、______，开发利用过程中应注意的关键问题是______。 , answer: 改善这一地区的基础设施条件；促进地区的经济发展；弘扬传统民族文化；保护世界文化遗产（任答 3 点）。, answer_note: 来源答案页未区分“意义”与“关键问题”各自对应的要点，按原文整体录入，未自行拆分。, rubric: null, rubric_source: null, rubric_status: not_found, rubric_note: 未见官方评分细则；答案页未逐空分配要点，verified 置 false。, verified: false}
+      - id: "30D"
+        type: 选考题（环境保护）
+        score: 10
+        material: |
+          材料一 图 21 为库布齐沙漠和巴丹吉林沙漠位置示意图。
+          材料二 库布齐沙漠东北部分布着大面积的裸岩，这种岩石成岩程度低，沙粒较大，沙粒间胶结程度差，结构强度低，遇雨即溃，逢风即散。
+          材料三 在 2015 年巴黎气候大会上，内蒙古库布齐沙漠生态治沙模式引起了世界关注。图 22 为库布齐沙漠生态治沙模式示意图。（图见来源）
+        stem: 30.D [环境保护] 阅读材料，回答下列问题。（10 分）
+        sub_questions:
+          - {id: "30D(1)", type: 简答题, score: 2, stem: 裸岩对当地生态环境问题产生的影响有______、______。 , answer: 岩石容易风化侵蚀，成为沙漠形成的物质来源；易发沙尘暴；沿河地带易产生水土流失（任答 2 点）, rubric: null, rubric_source: null, rubric_status: not_found, rubric_note: 未见官方评分细则。, verified: true}
+          - {id: "30D(2)", type: 简答题, score: 2, stem: 与巴丹吉林沙漠相比，库布齐沙漠治理的有利条件有______、______。 , answer: 降水量略多，植被易成活；离黄河近，引水灌溉方便, rubric: null, rubric_source: null, rubric_status: not_found, rubric_note: 未见官方评分细则。, verified: true}
+          - {id: "30D(3)", type: 简答题, score: 4, stem: 库布齐沙漠生态治沙模式的核心环节是______，该模式在促进当地可持续发展中的作用有______、______、______。 , answer: 甘草种植；促进生态环境保护；促进当地经济（制药业、农牧业、旅游业）的发展；带动就业，消除贫困，促进社会和谐发展, rubric: null, rubric_source: null, rubric_status: not_found, rubric_note: 未见官方评分细则。, verified: true}
+          - {id: "30D(4)", type: 简答题, score: 2, stem: 适合当地开发利用的新能源是______、______。 , answer: 风能、太阳能, rubric: null, rubric_source: null, rubric_status: not_found, rubric_note: 未见官方评分细则。, verified: true}

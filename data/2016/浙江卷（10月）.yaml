@@ -1,0 +1,567 @@
+meta:
+  year: 2016
+  paper: 浙江卷（10月）
+  region: 浙江
+  subject: 地理
+  exam_type: 新高考
+  total_score: 100
+  source:
+    name: 童话地理（微信公众平台）转载原卷与答案；博档网转载试题及答案
+    url: http://mp.weixin.qq.com/s?__biz=MzIyMjI3NDc0Mw==&mid=2651688138&idx=1&sn=1e42049cb6d198df3d5f2196d56b6a5a
+    accessed: 2026-11-30
+  completeness: full
+  notes: |
+    试卷为 2016 年 10 月浙江省普通高校招生选考科目考试地理卷。
+    卷头：选择题 25×2＝50 分；非选择题（必考题）26、27 各 10 分；
+    加试题 28、29 各 15 分；满分 100 分。
+    题干以 mp.weixin.qq.com 转载的整页原卷文字为主，bodocs.net 转载同场试卷逐题互校，
+    题号、题干、选项、分值一致。两源均含非选择题答案且要点一致。
+    原卷配图（城市风向频率图、浙江铁路图、垃圾洲分布图、气温距平图、抚养比图、
+    河套灌区图、河谷剖面图、世界区域略图、京津冀区域图、欧洲西部图、青海湖图等）
+    未取得可用图件，figures 留空，材料文字中保留“下图/右图/下表”提示，不臆造图形内容。
+    分值差异：原卷卷头标第 28 题 15 分，但各小问自标分值为 3＋3＋5＋3＝14 分，
+    按来源如实保留，未作补正。
+    文字脱漏：微信来源第 27 题材料一作“下图为国局部区域略图”，疑脱“我”字，
+    材料按原文录入并在本注说明。
+    评分细则：两源答案标题均为“试题答案”，仅列答案要点、无逐点分值，
+    故全部非选择题小问按 not_found 处理，不据卷面小问分值反推采分点。
+
+verification:
+  method: dual_domain
+  status: verified
+  checked_at: 2026-11-30
+  rule: 两个不同注册域名的同名同场次试卷，题干、题号、选项与分值逐题一致，即判定试卷真实；答案另行多源比对。
+  sources:
+    - domain: mp.weixin.qq.com
+      title: 2016年10月浙江省普通高校招生选考科目试题（地理）
+      url: http://mp.weixin.qq.com/s?__biz=MzIyMjI3NDc0Mw==&mid=2651688138&idx=1&sn=1e42049cb6d198df3d5f2196d56b6a5a
+      format: 网页文本（整页原卷＋试题答案）
+      used_for: 题干、题号、选项、分值、选择题答案键、非选择题答案
+    - domain: bodocs.net
+      title: 2016年10月浙江普通高校招生选考科目地理试题及答案
+      url: http://www.bodocs.net/doc/0012339941.html
+      format: 网页文本（同页混有 2016 年 6 月全国卷浙江文综地理题）
+      used_for: 题干、题号、选项、分值、非选择题答案互校
+  question_text: |
+    两源同指“2016年10月浙江省普通高校招生选考科目（地理）”。
+    第 1 题“产业部门…软件开发”、第 2 题比邻星宜居行星、第 4—5 题建设用地指标跨区域占补平衡、
+    第 6 题浙江高速铁路选线、第 8—9 题北太平洋“垃圾洲”、第 14—15 题抚养比、
+    第 16—17 题三省社会经济数据、第 20—21 题四省农作物播种面积、
+    第 22—23 题河套灌区、第 24—25 题西北河谷，题干与 A—D 选项逐字一致；
+    非选择题 26（咸海/中哈输油管道）、27（京津冀/淮河）、28（鲁尔区/莱茵河）、
+    29（青海湖）材料与小问一致。
+  answer_key: 1 D、2 A、3 D、4 A、5 B、6 B、7 B、8 C、9 C、10 C、11 D、12 D、13 C、14 C、15 A、16 D、17 A、18 A、19 D、20 B、21 A、22 D、23 B、24 B、25 C
+  discrepancies: |
+    bodocs.net 同页后半混入 2016 年 6 月全国卷（浙江）文综地理试题（云杉、流动人口、
+    河谷阶地、探空气球等），该部分不属本卷，未作为依据。
+    bodocs.net 答案部分未载 25 道选择题答案键，故选择题答案键为 mp.weixin.qq.com 单源；
+    其非选择题答案要点与微信来源一致。ksft.cn 页面仅为试卷目录导航，无试题正文，未采用。
+  rubric_note: |
+    检索 mp.weixin.qq.com、bodocs.net 等来源，所得为“试题答案”，仅列答案要点，
+    无逐点分值或“评分参考/评分标准”原文，全部非选择题小问按 not_found 处理。
+
+sections:
+  - name: 选择题（必考题）
+    note: 本大题共25小题，每小题2分，共50分。每小题列出的四个备选项中只有一个符合题目要求，不选、多选、错选均不得分。
+    materials:
+      M2: 科学家最近发现，距太阳4.2光年的比邻星周围有一颗潜在的宜居行星。宜居行星与比邻星相距约700万千米，比邻星比太阳暗1000倍。完成第2题。
+      M3: 下图为城市风向频率与工业区、居住区的布局图。完成第3题。
+      M4: 近年来，我国某些区域的建设用地指标不能满足当地发展需要，需从其他区域购买建设用地指标（主要来自农村居民点整理后新增的耕地），这样可实现建设用地跨区域占补平衡。完成4、5题。
+      M6: 下图为浙江省铁路分布示意图。完成第6题。
+      M7: 某中学地理研究小组对本地水库分布现状开展调查研究，其工作步骤如下图。完成第7题。
+      M8: 下图为北太平洋主要“垃圾洲”（由大量塑料物品和碎屑物组成的漂浮物聚集区域）分布示意图。完成第8、9题。
+      M10: 右图中甲地森林茂密，有“林海雪原”之称，乙地草原丰美，可见“风吹草低现牛羊”的景观。完成10、11题。
+      M12: 下图为北半球和全球平均气温距平（相对于1971－2000年平均值）变化图。完成第12、13题。
+      M14: 总抚养比指总人口中非劳动年龄人口数与劳动年龄人口数之比。下图为我国2005－2014年抚养比变化图。完成14、15题。
+      M16: |
+        下表为2014年我国三省（市、区）社会经济相关数据。完成16、17题。
+        行政区：上海／辽宁／广西。
+        人口自然增长率（‰）：3.14／0.26／7.86。
+        城镇人口比重（％）：89.60／67.05／46.01。
+        人均GDP（万元）：9.7／6.5／3.3。
+        三次产业结构：0.5∶34.7∶64.8／8.0∶50.2∶41.8／15.4∶46.7∶37.9。
+      M18: 下图为近地面等压线和风向示意图。完成18、19题。
+      M20: |
+        下表为2014年全国及四省主要农作物播种面积（单位：万公顷）。完成20、21题。
+        稻谷／玉米／大豆／油菜籽：全国 3031.0／3712.3／917.9／758.8；
+        黑龙江 320.6／544.0／262.2／0；吉林 74.7／369.7／33.2／0；
+        河南 65.0／328.4／45.4／0.5；湖南 412.1／34.6／17.0／129.8。
+      M22: 河套灌区位于内蒙古自治区中部的河套平原，是引黄河水灌溉的自流灌溉区。下图为河套灌区局部略图。完成22、23题。
+      M24: 下图为我国西北干旱区某地河谷剖面图。该河谷两侧山坡植被景观截然不同，一侧植被茂盛，另一侧植被稀疏。完成24、25题。
+    questions:
+      - id: "1"
+        type: 单项选择题
+        score: 2
+        stem: 下列产业部门中，最需要选择科技发达、信息富集区位的是（ ）
+        options: ["A. 服装加工", "B. 有色冶金", "C. 汽车制造", "D. 软件开发"]
+        answer: D
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "2"
+        type: 单项选择题
+        score: 2
+        material_ref: M2
+        stem: 判断该行星宜居的主要依据是（ ）
+        options: ["A. 具有与地表相近的温度", "B. 具有地月系一样的天体系统", "C. 距比邻星接近日地距离", "D. 获得与地面上相似的可见光"]
+        answer: A
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "3"
+        type: 单项选择题
+        score: 2
+        material_ref: M3
+        stem: 图中布局合理的是（ ）
+        options: ["A. ①", "B. ②", "C. ③", "D. ④"]
+        answer: D
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "4"
+        type: 单项选择题
+        score: 2
+        material_ref: M4
+        stem: 设定区域建设用地指标的根本目的是（ ）
+        options: ["A. 保护有限的耕地资源", "B. 控制城市化增长速度", "C. 促进区域的协调发展", "D. 提高建设用地的成本"]
+        answer: A
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "5"
+        type: 单项选择题
+        score: 2
+        material_ref: M4
+        stem: 建设用地指标跨区域占补平衡可（ ）①改善城市的空间结构 ②优化土地资源的空间配置 ③提高农村土地利用率 ④促进土地资源区际流动
+        options: ["A. ①②", "B. ②③", "C. ③④", "D. ①④"]
+        answer: B
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "6"
+        type: 单项选择题
+        score: 2
+        material_ref: M6
+        stem: 影响浙江省高速铁路选线最主要的因素是（ ）
+        options: ["A. 农业发展水平", "B. 城镇分布", "C. 原有铁路走向", "D. 地形地貌"]
+        answer: B
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "7"
+        type: 单项选择题
+        score: 2
+        material_ref: M7
+        stem: 该研究小组工作过程中利用的地理信息技术是（ ）
+        options: ["A. 地理信息系统、遥感技术", "B. 全球定位系统、地理信息系统", "C. 全球定位系统、虚拟现实", "D. 遥感技术、虚拟现实"]
+        answer: B
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "8"
+        type: 单项选择题
+        score: 2
+        material_ref: M8
+        stem: “垃圾洲”的固体漂浮物主要来自（ ）①大气沉降 ②河流输入 ③海洋运输 ④海底上泛
+        options: ["A. ①②", "B. ③④", "C. ②③", "D. ①④"]
+        answer: C
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "9"
+        type: 单项选择题
+        score: 2
+        material_ref: M8
+        stem: 2011年日本发生“3.11”大地震，震中位于图中甲地，附近海域产生大量的固体漂浮物，这些漂浮物在洋流作用下主要漂向（ ）
+        options: ["A. 西北", "B. 东南", "C. 东北", "D. 西南"]
+        answer: C
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "10"
+        type: 单项选择题
+        score: 2
+        material_ref: M10
+        stem: 甲地所属的自然带是（ ）
+        options: ["A. 亚热带常绿阔叶林带", "B. 亚热带常绿硬叶林带", "C. 温带落叶阔叶林带", "D. 亚寒带针叶林带"]
+        answer: C
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "11"
+        type: 单项选择题
+        score: 2
+        material_ref: M10
+        stem: 形成甲、乙两地自然景观差异显著的主导因素是（ ）
+        options: ["A. 海拔", "B. 热量", "C. 土壤", "D. 水分"]
+        answer: D
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "12"
+        type: 单项选择题
+        score: 2
+        material_ref: M12
+        stem: 北半球气温上升幅度最大的时段是（ ）
+        options: ["A. 1900—1910年", "B. 1910－1940年", "C. 1940—1975年", "D. 1975－2010年"]
+        answer: D
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "13"
+        type: 单项选择题
+        score: 2
+        material_ref: M12
+        stem: 北半球气温变化显著大于全球，主要是因为北半球（ ）
+        options: ["A. 纬度较高", "B. 海拔较低", "C. 陆地面积比例较大", "D. 森林覆盖面积较大"]
+        answer: C
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "14"
+        type: 单项选择题
+        score: 2
+        material_ref: M14
+        stem: 图中信息反映了（ ）
+        options: ["A. 总抚养比呈持续下降", "B. 2010年前总抚养比变化趋势受人口老龄化的影响", "C. 人口老龄化不断加剧", "D. 2010年后总抚养比变化趋势受独生子女政策影响"]
+        answer: C
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "15"
+        type: 单项选择题
+        score: 2
+        material_ref: M14
+        stem: 我国于2015年开始实施“全面二孩”政策，预期2025年比2014年（ ）
+        options: ["A. 少儿抚养比明显上升", "B. 人口总抚养比明显下降", "C. 老年抚养比明显下降", "D. 劳动年龄人口明显增多"]
+        answer: A
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "16"
+        type: 单项选择题
+        score: 2
+        material_ref: M16
+        stem: 影响表中行政区城镇化水平差异的主要因素是（ ）
+        options: ["A. 农业发展水平", "B. 人口自然增长率", "C. 工业发展规模", "D. 社会经济发展水平"]
+        answer: D
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "17"
+        type: 单项选择题
+        score: 2
+        material_ref: M16
+        stem: 从区域发展阶段看，上海进一步发展的主导力量是（ ）
+        options: ["A. 高新科技", "B. 交通状况", "C. 自然资源", "D. 人口规模"]
+        answer: A
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "18"
+        type: 单项选择题
+        score: 2
+        material_ref: M18
+        stem: 在垂直方向上，中心气流呈上升运动的是（ ）
+        options: ["A. ①②", "B. ②③", "C. ③④", "D. ①④"]
+        answer: A
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "19"
+        type: 单项选择题
+        score: 2
+        material_ref: M18
+        stem: 7月，控制澳大利亚中南部的气压系统属于（ ）
+        options: ["A. ①", "B. ②", "C. ③", "D. ④"]
+        answer: D
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "20"
+        type: 单项选择题
+        score: 2
+        material_ref: M20
+        stem: 从全国来看，表中四种农作物播种面积集中程度最高的是（ ）
+        options: ["A. 油菜籽", "B. 大豆", "C. 玉米", "D. 稻谷"]
+        answer: B
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "21"
+        type: 单项选择题
+        score: 2
+        material_ref: M20
+        stem: 黑龙江和吉林油菜籽播种面积为0，其主要影响因素是（ ）
+        options: ["A. 热量", "B. 土壤", "C. 市场", "D. 交通"]
+        answer: A
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "22"
+        type: 单项选择题
+        score: 2
+        material_ref: M22
+        stem: 乌梁素海湿地的主要作用是（ ）
+        options: ["A. 为灌区提供灌溉水源", "B. 调蓄黄河洪水", "C. 发展航运和水产养殖", "D. 汇集灌溉余水"]
+        answer: D
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "23"
+        type: 单项选择题
+        score: 2
+        material_ref: M22
+        stem: 为防止河套灌区土壤盐渍化，宜采取的措施是（ ）
+        options: ["A. 推广耐盐作物", "B. 完善排水系统", "C. 增加灌溉水量", "D. 增施有机肥料"]
+        answer: B
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "24"
+        type: 单项选择题
+        score: 2
+        material_ref: M24
+        stem: 从成因看，该河谷为（ ）
+        options: ["A. 地堑谷", "B. 断层谷", "C. 背斜谷", "D. 向斜谷"]
+        answer: B
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "25"
+        type: 单项选择题
+        score: 2
+        material_ref: M24
+        stem: 该地河谷植被茂盛的一侧及其形成的主要原因是（ ）
+        options: ["A. ①侧，光照较强", "B. ②侧，热量较多", "C. ①侧，蒸发较弱", "D. ②侧，降水较多"]
+        answer: C
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+  - name: 非选择题（必考题）
+    note: 本大题共2小题，共20分。
+    materials:
+      M26: 下图为世界某区域略图。
+      M27: |
+        材料一  下图为国局部区域略图。2015年中央通过了京津冀协同发展规划，核心是有序疏解北京的非首都功能，在京津冀交通一体化、生态环境保护、产业升级转移等重点领域率先取得突破。
+        材料二  淮河中游许多河段，河道弯曲狭窄，泄水不畅。一旦上游及支流洪水迅猛地汇集在一起，极易在中下游地区造成洪涝灾害。
+    questions:
+      - id: "26"
+        type: 综合题
+        score: 10
+        material_ref: M26
+        stem: 下图为世界某区域略图。完成下列问题。（10分）
+        sub_questions:
+          - id: "26(1)"
+            type: 填空题
+            score: 2
+            stem: 图中________河是亚洲与欧洲的分界线，图示区域内年降水量少的主要原因是__________，水汽不易到达。（2分）
+            answer: 乌拉尔；深居内陆（距海较远）。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 来源仅为“试题答案”要点，无逐点分值。
+            verified: true
+          - id: "26(2)"
+            type: 填空题
+            score: 2
+            stem: 图示区域棉花种植的主导自然因素是_________；该地棉花品质优良的自然原因主要是光照强、__________。（2分）
+            answer: 水源；昼夜温差大。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 同上，仅答案要点。
+            verified: true
+          - id: "26(3)"
+            type: 填空题
+            score: 2
+            stem: 矿化度（单位湖水中矿物质含量）是衡量湖水咸淡的重要指标。图中咸海的矿化度较高，其主要原因是流域内降水量少，造成_______量小，而湖区_______量大。（2分）
+            answer: 入湖径流；蒸发。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 同上，仅答案要点。
+            verified: true
+          - id: "26(4)"
+            type: 简答题
+            score: 4
+            stem: “一带一路”建设中，中国与该区域相关国家在能源领域进行广泛的合作。简述“中哈输油管道”建成对中国能源安全和哈萨克斯坦社会经济发展的积极意义。（4分）
+            answer: 中国：增加能源供应量，实现能源供应地多元化；哈萨克斯坦：资源优势转变为经济优势，增加就业岗位。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 同上，仅答案要点。
+            verified: true
+      - id: "27"
+        type: 综合题
+        score: 10
+        material_ref: M27
+        stem: 阅读材料，完成下列问题。（10分）
+        sub_questions:
+          - id: "27(1)"
+            type: 填空题
+            score: 1
+            stem: 实施京津冀协同发展，将_______（填“提高”或“降低”）廊坊的城市功能等级。（1分）
+            answer: 提高。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 来源仅为“试题答案”要点，无逐点分值。
+            verified: true
+          - id: "27(2)"
+            type: 填空题
+            score: 2
+            stem: 图中资源调配工程的名称是_____工程，该工程能缓解华北地区的___问题。（2分）
+            answer: 南水北调；水资源短缺。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 同上，仅答案要点。
+            verified: true
+          - id: "27(3)"
+            type: 填空题
+            score: 2
+            stem: 秦岭－淮河一线是我国_____气候区的南界，该界线位于我国三大自然区中的___区。（2分）
+            answer: 温带季风；东部季风。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 同上，仅答案要点。
+            verified: true
+          - id: "27(4)"
+            type: 填空题
+            score: 2
+            stem: 防治淮河洪涝灾害的主要工程措施有：上游______，下游___________。（2分）
+            answer: 修筑水库（水利设施）；开挖（疏浚）入海河道。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 同上，仅答案要点。
+            verified: true
+          - id: "27(5)"
+            type: 简答题
+            score: 3
+            stem: 图中太行山东麓有一条古都密集的长廊，分析古都形成的有利自然条件。（3分）
+            answer: 位于山前冲积扇；地形平坦，水资源丰富，土壤肥沃等（任答两点）。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 同上，仅答案要点。
+            verified: true
+  - name: 加试题
+    note: 本大题共2小题，共30分。
+    materials:
+      M28: |
+        材料一  图1中欧洲西部局部略图。图中甲区域为欧洲西部著名的小麦产区。其典型土壤是棕色森林土，土层深厚，有机质含量较高。图2为图1中乙地春分日太阳在地平线以上的运动轨迹，黑点为春分日正午太阳位置。
+        材料二  在德国工业化时期，鲁尔区凭借优越的区位条件快速发展成为重要的工业基地，同时也造成莱茵河的严重污染。20世纪80年代以来，鲁尔区经历了综合治理，面貌焕然一新，昔日被称为“欧洲下水道”的莱茵河变得清澈。
+      M29: |
+        材料一  青海湖是我国第一大内陆湖，湖面海拔3196米。湖区全年风力较强，冬、春季节多大风，主导风向为西北风。图1为青海湖流域略图。图2为图1中甲区域沙地分布图。图3为湖区某地气候统计图。
+        材料二  下表为环青海湖区域1977~2010年部分土地利用类型面积变化（单位：平方千米）。
+    questions:
+      - id: "28"
+        type: 综合题
+        score: 15
+        material_ref: M28
+        stem: 【加试题】阅读材料，完成下列问题。（15分）
+        sub_questions:
+          - id: "28(1)"
+            type: 简答题
+            score: 3
+            stem: 从成土母质、气候和生物三个方面，分析甲区域土层深厚、有机质含量较高的原因。（3分）
+            answer: 河流冲积物，土层深厚；温带落叶阔叶林，为土壤提供丰富的有机物；气候湿润，有利于土壤有机质积累。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 来源仅为“试题答案”要点，无逐点分值。
+            verified: true
+          - id: "28(2)"
+            type: 简答题
+            score: 3
+            stem: 分析莱茵河航运价值高的自然条件，并说明鲁尔区治理后其水运地位相对下降的原因。（3分）
+            answer: 条件：降水丰富，季节变化小，径流量大且稳定；地势低平，水流平缓。原因：公路和航空运输发展，分流水运运量；产品附加值提高，宜采用公路和航空运输。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 同上，仅答案要点。
+            verified: true
+          - id: "28(3)"
+            type: 简答题
+            score: 5
+            stem: 指出鲁尔区治理后区位因素的主要变化，并分析其对莱茵河变清的影响。（5分）
+            answer: 原料和能源地位下降，技术和人才地位上升；产业结构升级，能源消费构成优化，技术工艺改进，污染物排放减少。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 同上，仅答案要点；bodocs.net 该小问答案缺失，以微信来源为准。
+            verified: true
+          - id: "28(4)"
+            type: 绘图题
+            score: 3
+            stem: 在图2中绘出乙地夏至日地平线以上太阳运动轨迹，并注明日出、日落的位置，用小黑点标明正午太阳位置。（3分）
+            answer: 太阳运动轨迹；日出、日落位置；正午太阳位置。（作图题，原卷需绘图作答）
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 同上，仅答案要点；作图题无图件，不臆造图形。小问自标3分，四小问合计14分，与卷头15分不符，按来源如实保留。
+            verified: true
+      - id: "29"
+        type: 综合题
+        score: 15
+        material_ref: M29
+        stem: 【加试题】阅读材料，完成下列问题。（15分）
+        sub_questions:
+          - id: "29(1)"
+            type: 简答题
+            score: 8
+            stem: 指出甲区域沙地的主要沙源地，分析甲区域沙地的成因。（8分）
+            answer: 沙源地：①河谷及三角洲；湖岸。成因：①河谷宽广，三角洲面积大；湖泊面积不断缩小，裸露的湖岸带变宽，沙源物质丰富；西北风经过湖面，尤其冬季湖面结冰，使风力增强，有利于风沙输送；受甲区域以东山地（日月山）阻挡，风速减小，有利于风沙堆积。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 来源仅为“试题答案”要点，无逐点分值。
+            verified: true
+          - id: "29(2)"
+            type: 简答题
+            score: 3
+            stem: 说出21世纪以来青海湖水面变化的特点，分析引起这种变化的主要原因。（3分）
+            answer: 特点：湖面扩大。原因：湖水补给主要来自发源于北部山地（祁连山）的河流；全球变暖使高山冰雪融水增加，河流补给量增大。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 同上，仅答案要点；bodocs.net 该小问答案缺失，以微信来源为准。
+            verified: true
+          - id: "29(3)"
+            type: 简答题
+            score: 4
+            stem: 近年来，环青海湖区域由生态破坏引起的自然灾害加重。说出该自然灾害的类型，并从土地利用变化的角度分析该自然灾害加重的原因。（4分）
+            answer: 风沙（沙尘暴），土地荒漠化（任答一点）。草地被开垦为耕地，草原遭到破坏；冬春季节裸露地表增多；建设用地增加，风力侵蚀增强。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 同上，仅答案要点；bodocs.net 该小问答案缺失，以微信来源为准。
+            verified: true

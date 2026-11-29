@@ -19,8 +19,9 @@ meta:
     （掌上高考）答案 PDF 为主并与 yeyulingfeng.com 解析、zizzs.com 评分标准互校。
     第18题答案存在来源分歧（C / B），按三源多数采用 C 并在 verification.discrepancies
     与该题 answer_note 留痕，该题 verified: false。
-    未检索到省级考试院评分细则原件；zizzs.com 虽名“参考答案和评分标准”且给出逐点分值，
-    属二手整理，按任务铁律一律 not_found + rubric: null。
+    deep-dive 阶段核实：zizzs.com“参考答案和评分标准”PDF 虽为图片版（pdftotext 无正文），
+    但逐字转录后确认含逐点分值（如“任答2点，得4分”“（2分）”），按检索协议以 found 收录，
+    rubric_source 标“二手：zizzs.com（自主选拔在线）”，非省考试院原件。
 
 verification:
   method: dual_domain
@@ -58,11 +59,13 @@ verification:
     整体向东移），并有解析论证；zizzs.com 评分标准与 21cnjy.com 答案页为 B（河西走廊以东农业生产模式
     更加多样），21cnjy.com 一份课件亦注明“答案存在争议”。按三源多数采用 C，该题 verified: false。
   rubric_note: |
-    检索 yeyulingfeng.com、21cnjy.com、gaokao.cn、zizzs.com 等来源，获得的均为参考答案、
-    解析或二手“评分标准”整理，未见省级考试院评分细则原件。按任务铁律，综合题各小问
-    一律 rubric_status: not_found、rubric: null，不以解析或二手细则反推。
-    第23、24题小问分值据 zizzs.com 二手评分标准录入；第25题小问分值（6/6/8）据该来源
-    给出的20分总分拆分，仅作结构标注，不作为官方细则采用。
+    检索 yeyulingfeng.com、21cnjy.com、gaokao.cn、zizzs.com。zizzs.com《江苏省2023年
+    普通高中学业水平选择性考试 地理试题参考答案和评分标准》PDF 含 23—25 题逐点分值
+    （“任答2点，得4分”“相对较低（2分）”“任答4点，得8分”等），属二手教研网站转载、
+    非省考试院原件；按协议以 found 收录并标二手来源。图片版转录见
+    papers/2023/江苏卷/sources/zizzs.com-rubric.txt。
+    注意：该评分标准第25题小问分值为 4/8/8，与本文件按 20 分总分拆分的 6/6/8 不同，
+    按“不改题目字段”边界不调整 score，仅在此留痕。
 
 sections:
   - name: 选择题
@@ -376,10 +379,11 @@ sections:
             score: 4
             stem: 在图中用给定图例符号标出陡崖位置，并写出判断理由。
             answer: 陡崖位于中间山峰北侧等高线重叠（重合）处；判断理由为等高线重叠。绘图见来源答案图。
-            rubric: null
-            rubric_source: null
-            rubric_status: not_found
-            rubric_note: 未检索到省级考试院评分细则原件，按铁律标 not_found。
+            rubric: |
+              作图略（绘图要求：位置正确，符号标准）（2分）等高线重叠（2分）
+            rubric_source: 二手：zizzs.com（自主选拔在线）
+            rubric_status: found
+            rubric_note: 二手《参考答案和评分标准》逐点分值原文，非省考试院原件。见 papers/2023/江苏卷/sources/zizzs.com-rubric.txt。
             verified: true
           - id: "23(2)"
             type: 简答题
@@ -390,20 +394,23 @@ sections:
               沉积物由扇顶到扇缘逐渐变细。
               形成条件：上游有丰富的碎屑物质，提供物质来源；河流出山口后流速变缓，泥沙大量堆积；
               扇面受流水侵蚀形成沟谷；存在较宽的地形平台，利于沉积物堆积。
-            rubric: null
-            rubric_source: null
-            rubric_status: not_found
-            rubric_note: 未检索到省级考试院评分细则原件，按铁律标 not_found。
+            rubric: |
+              呈扇状；扇顶高，扇缘低（中间高，两侧低）；扇面发育沟谷，地形起伏大；沉积物由扇顶到扇缘逐渐变细（任答2点，得4分）
+              上游有丰富的碎屑物质，提供物质来源；河流出山口后，流速变缓，泥沙大量堆积；扇面受流水侵蚀，形成沟谷；存在较宽的地形平台，利于沉积物堆积（任答2点，得4分）
+            rubric_source: 二手：zizzs.com（自主选拔在线）
+            rubric_status: found
+            rubric_note: 二手《参考答案和评分标准》逐点分值原文，非省考试院原件。见 papers/2023/江苏卷/sources/zizzs.com-rubric.txt。
             verified: true
           - id: "23(3)"
             type: 简答题
             score: 6
             stem: 从地貌角度，分析图中冲积扇区域建设铁路面临的不利条件。
             answer: 地形起伏大，不利于施工；存在山洪风险，威胁铁路安全；地基物质松散，不利于建设。
-            rubric: null
-            rubric_source: null
-            rubric_status: not_found
-            rubric_note: 未检索到省级考试院评分细则原件，按铁律标 not_found。
+            rubric: |
+              地形起伏大，不利于施工；存在山洪风险，威胁铁路安全；地基物质松散，不利于建设（6分）
+            rubric_source: 二手：zizzs.com（自主选拔在线）
+            rubric_status: found
+            rubric_note: 二手《参考答案和评分标准》逐点分值原文，非省考试院原件。见 papers/2023/江苏卷/sources/zizzs.com-rubric.txt。
             verified: true
       - id: "24"
         type: 综合题
@@ -416,30 +423,34 @@ sections:
             score: 6
             stem: 从产业发展的角度，简述4个县级市优势产业形成的相似条件。
             answer: 对外开放早，产业起步早（产业区位好）；产业基础好，产业发展快；专业化生产协作好，生产效率高；产业集聚强，产业创新环境好。
-            rubric: null
-            rubric_source: null
-            rubric_status: not_found
-            rubric_note: 未检索到省级考试院评分细则原件，按铁律标 not_found。
+            rubric: |
+              对外开放早，产业起步早（产业区位好）；产业基础好，产业发展快；专业化生产协作好，生产效率高；产业集聚强，产业创新环境好（任答3点，得6分）
+            rubric_source: 二手：zizzs.com（自主选拔在线）
+            rubric_status: found
+            rubric_note: 二手《参考答案和评分标准》逐点分值原文，非省考试院原件。见 papers/2023/江苏卷/sources/zizzs.com-rubric.txt。
             verified: true
           - id: "24(2)"
             type: 简答题
             score: 6
             stem: 依据晋江、慈溪和义乌的优势产业类型，分析其人均GDP较昆山存在的差异及其主要原因。
             answer: 相对较低。三市均以劳动密集型产业为主，技术含量低；产品附加值较小；企业规模相对较小，规模以上工业企业平均产值较低。
-            rubric: null
-            rubric_source: null
-            rubric_status: not_found
-            rubric_note: 未检索到省级考试院评分细则原件，按铁律标 not_found。
+            rubric: |
+              相对较低（2分）
+              三市均以劳动密集型产业为主，技术含量低；产品附加值较小；企业规模相对较小，规模以上工业企业平均产值较低（任答2点，得4分）
+            rubric_source: 二手：zizzs.com（自主选拔在线）
+            rubric_status: found
+            rubric_note: 二手《参考答案和评分标准》逐点分值原文，非省考试院原件。见 papers/2023/江苏卷/sources/zizzs.com-rubric.txt。
             verified: true
           - id: "24(3)"
             type: 简答题
             score: 6
             stem: 说明优势产业对4个县级市发展成为大城市的促进作用。
             answer: 产业规模大，产业集聚；对第三产业以及基础设施建设带动强，容纳劳动力多，城镇化进程快。
-            rubric: null
-            rubric_source: null
-            rubric_status: not_found
-            rubric_note: 未检索到省级考试院评分细则原件，按铁律标 not_found。
+            rubric: |
+              产业规模大，产业集聚；对第三产业以及基础设施建设带动强，容纳劳动力多，城镇化进程快（6分）
+            rubric_source: 二手：zizzs.com（自主选拔在线）
+            rubric_status: found
+            rubric_note: 二手《参考答案和评分标准》逐点分值原文，非省考试院原件。见 papers/2023/江苏卷/sources/zizzs.com-rubric.txt。
             verified: true
       - id: "25"
         type: 综合题
@@ -452,20 +463,22 @@ sections:
             score: 6
             stem: 简述萨索斯岛古镇和新镇的空间分布特征。
             answer: 古镇：多位于内部山区，沿河谷分布；新镇：多位于沿海。
-            rubric: null
-            rubric_source: null
-            rubric_status: not_found
-            rubric_note: 未检索到省级考试院评分细则原件，按铁律标 not_found。
+            rubric: |
+              古镇：多位于内部山区，沿河谷分布；新镇：多位于沿海（4分）
+            rubric_source: 二手：zizzs.com（自主选拔在线）
+            rubric_status: found
+            rubric_note: 二手《参考答案和评分标准》逐点分值原文（该来源本小问为4分，本文件 score 为6分，按边界不改 score）。见 papers/2023/江苏卷/sources/zizzs.com-rubric.txt。
             verified: true
           - id: "25(2)"
             type: 简答题
             score: 6
             stem: 分析萨索斯岛古镇传统建筑特点与当地自然环境的关系。
             answer: 建筑坐北朝南，利于采光；依山而建，利用山地地形；建筑排列紧密，节省土地；坡面屋顶，利于排水；石木建筑，就地取材。
-            rubric: null
-            rubric_source: null
-            rubric_status: not_found
-            rubric_note: 未检索到省级考试院评分细则原件，按铁律标 not_found。
+            rubric: |
+              建筑坐北朝南，利于采光；依山而建，利用山地地形；建筑排列紧密，节省土地；坡面屋顶，利于排水；石木建筑，就地取材（任答4点，得8分）
+            rubric_source: 二手：zizzs.com（自主选拔在线）
+            rubric_status: found
+            rubric_note: 二手《参考答案和评分标准》逐点分值原文（该来源本小问为8分，本文件 score 为6分，按边界不改 score）。见 papers/2023/江苏卷/sources/zizzs.com-rubric.txt。
             verified: true
           - id: "25(3)"
             type: 简答题
@@ -475,8 +488,9 @@ sections:
               有利：新镇与古镇并存，增加旅游资源多样性，吸引更多游客；新镇的生活设施相对完善，提高旅游舒适度；
               新镇基础设施相对完善，提高旅游环境质量；古镇保留传统建筑风貌，有利于保护旅游资源独特性。
               不利：古镇人口流失，不利于传统建筑的保护；不利于传统文化传承。
-            rubric: null
-            rubric_source: null
-            rubric_status: not_found
-            rubric_note: 未检索到省级考试院评分细则原件，按铁律标 not_found。
+            rubric: |
+              新镇与古镇并存，增加旅游资源多样性，吸引更多游客；新镇的生活设施相对完善，提高旅游舒适度；新镇基础设施相对完善，提高旅游环境质量；古镇保留传统建筑风貌，有利于保护旅游资源独特性；古镇人口流失，不利于传统建筑的保护；不利于传统文化传承（任答4点，得8分）
+            rubric_source: 二手：zizzs.com（自主选拔在线）
+            rubric_status: found
+            rubric_note: 二手《参考答案和评分标准》逐点分值原文，非省考试院原件。见 papers/2023/江苏卷/sources/zizzs.com-rubric.txt。
             verified: true

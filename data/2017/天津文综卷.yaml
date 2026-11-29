@@ -1,0 +1,135 @@
+meta:
+  year: 2017
+  paper: 天津文综卷
+  region: 天津
+  subject: 地理
+  exam_type: 普通高考
+  total_score: 100
+  source:
+    name: 掌上高考（天津卷文综地理 PDF）
+    url: https://static-gkcx.gaokao.cn/upload/zhenti/20230324/1679638349_4342.pdf
+    accessed: 2026-11-30
+  completeness: full
+  notes: |
+    仅收录 2017 年文科综合（天津卷）地理部分：选择题 1～11（每题 4 分，共 44 分），
+    综合题 12（21 分）、13（20 分）、14（15 分）共 56 分，满分 100 分。
+    双源为 gaokao.cn（掌上高考）PDF 与 cnr.cn（央广网）PDF，题干、题号、选项逐题一致；
+    答案据 bodocs.net 整理版核对，三源一致。无官方评分细则。
+
+verification:
+  method: dual_domain
+  status: verified
+  checked_at: 2026-11-30
+  rule: 两个不同域名来源的同一份试卷，逐题核对题干、题号、选项、分值一致；答案另行多源核对。
+  sources:
+    - domain: gaokao.cn
+      title: 2017年普通高等学校招生全国统一考试（天津卷）文科综合地理部分
+      url: https://static-gkcx.gaokao.cn/upload/zhenti/20230324/1679638349_4342.pdf
+      format: PDF 文字版
+      used_for: 题干、题号、分值、卷头
+    - domain: cnr.cn
+      title: 2017 年普通高等学校招生全国统一考试（天津卷）文科综合 地理部分
+      url: https://www.cnr.cn/tj/jrtj/20170609/W020170609384414125604.pdf
+      format: PDF 文字版
+      used_for: 题干、题号、选项核对
+    - domain: bodocs.net
+      title: 2017高考地理天津卷
+      url: https://www.bodocs.net/doc/5f21835959.html
+      format: 网页文字版（含答案）
+      used_for: 答案
+  question_text: 第 1～11 题题干与选项在 gaokao.cn 与 cnr.cn PDF 中逐题一致；综合题 12/13/14 各小问设问一致。
+  answer_key: 1 C、2 A、3 B、4 A、5 B、6 C、7 A、8 C、9 D、10 B、11 D
+  rubric_note: 已检索三源，仅得参考答案，未见含得分点与分值的官方评分细则；综合题小问一律 not_found。
+
+sections:
+  - name: 选择题
+    note: 本卷共 11 题，每题 4 分，共 44 分。在每题给出的四个选项中，只有一项是最符合题目要求的。
+    materials:
+      M1: 天津既有优美的盘山自然景观，又有海河沿岸的历史遗迹。读图回答 1～2 题。（图见来源 PDF）
+      M2: 读图 3（甘肃省张掖某地区地貌景观），回答第 3 题。（图见来源 PDF）
+      M3: |
+        随着全球化发展，中国纺织服装产品大量进入国际市场。图 4 显示了我国省级行政区 1987—2010 年纺织服装业总产值占全国该产业份额及 2010 年职工年平均工资。读图文材料，回答 4～5 题。
+      M4: 我国 A 市某中学（图 5 所示）的旗杆影子在北京时间 14:08 为一天中最短。冬至前后，师生们能在学校升国旗时（北京时间 10:00）看到日出。结合图文材料，回答 6～7 题。学生发现，日落时旗杆影子的指向随日期而移动。
+      M5: 读图文材料，回答 8～9 题。图 7 为乙地某次浮尘天气形成过程示意图；第 9 题选项为四幅天气图。（图见来源 PDF）
+      M6: 全球变暖导致的环境变化越来越引人关注。地理小组的学生将图 8 中近十几年来（阴影所示）相关数据的变化趋势与以前进行了比较。读图文材料，回答第 10 题。
+      M7: |
+        冻土是指温度在 0℃或 0℃以下，含有冰的土层或岩层，分为季节冻土和多年冻土。我国科学家考察了全球变暖对青藏高原多年冻土的影响及其产生的后果。图 9 为多年冻土结构示意图。读图文材料，回答第 11 题。
+    questions:
+      - {id: "1", type: 单项选择题, score: 4, material_ref: M1, stem: 盘山从山顶至山脚分上、中、下三盘，夏季常出现“三盘暮雨”。图 1 中受“三盘暮雨”影响最明显的自然景观是, options: ["A. a", "B. b", "C. c", "D. d"], answer: C, rubric: null, rubric_source: null, rubric_status: not_applicable, verified: true}
+      - {id: "2", type: 单项选择题, score: 4, material_ref: M1, stem: 目前，天津部分称“沽”的村落（图 2 所示）已难寻觅，主要原因是, options: ["A. 城市的扩展", "B. 河流的改道", "C. 人口的迁移", "D. 文化的融合"], answer: A, rubric: null, rubric_source: null, rubric_status: not_applicable, verified: true}
+      - {id: "3", type: 单项选择题, score: 4, material_ref: M2, stem: 图 3 地貌景观显示的岩石类型和主要的地质构造最可能是, options: ["A. 岩浆岩、褶皱", "B. 沉积岩、褶皱", "C. 岩浆岩、断层", "D. 沉积岩、断层"], answer: B, rubric: null, rubric_source: null, rubric_status: not_applicable, verified: true}
+      - {id: "4", type: 单项选择题, score: 4, material_ref: M3, stem: 据图 4 判断，下列省级行政区纺织服装业发展变化特征与原因的正确组合是, options: ["A. 京津沪产业份额下降——产业结构优化调整", "B. 福建产业份额增长快——原有工业基础雄厚", "C. 苏浙产业份额逐年递增——本地市场需求旺", "D. 新疆产业份额历年较低——纺织业原料短缺"], answer: A, rubric: null, rubric_source: null, rubric_status: not_applicable, verified: true}
+      - {id: "5", type: 单项选择题, score: 4, material_ref: M3, stem: 近年来，东部沿海地区的纺织服装业向河南、江西等地区转移，其最主要的影响因素是, options: ["A. 交通运输", "B. 劳动力成本", "C. 技术水平", "D. 距市场远近"], answer: B, rubric: null, rubric_source: null, rubric_status: not_applicable, verified: true}
+      - {id: "6", type: 单项选择题, score: 4, material_ref: M4, stem: A 市位于天津市（39°N，117°E）的, options: ["A. 东北", "B. 东南", "C. 西北", "D. 西南"], answer: C, rubric: null, rubric_source: null, rubric_status: not_applicable, verified: true}
+      - {id: "7", type: 单项选择题, score: 4, material_ref: M4, stem: 下列时段中，日落时杆影的指向由排球场逐渐移向篮球场的是, options: ["A. 惊蛰到立夏", "B. 立夏到小暑", "C. 白露到立冬", "D. 立冬到小寒"], answer: A, rubric: null, rubric_source: null, rubric_status: not_applicable, verified: true}
+      - {id: "8", type: 单项选择题, score: 4, material_ref: M5, stem: 下列描述中，不符合图 7 所示浮尘天气形成过程的是, options: ["A. 乙地气流下沉且低空风速小", "B. 高层气流带来的沙尘飘落乙地", "C. 上升气流将乙地的沙尘扬起", "D. 甲地沙源地的沙尘被大风扬起"], answer: C, rubric: null, rubric_source: null, rubric_status: not_applicable, verified: true}
+      - id: "9"
+        type: 单项选择题
+        score: 4
+        material_ref: M5
+        stem: 下列四幅天气图中的乙地，最可能出现图 7 所示浮尘天气的是（选项为天气图，见来源 PDF）
+        options: ["A. 图 A", "B. 图 B", "C. 图 C", "D. 图 D"]
+        answer: D
+        note: 选项为图形，文字无法可靠还原，仅保留 A—D 标号，原图见来源链接。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - {id: "10", type: 单项选择题, score: 4, material_ref: M6, stem: 学生经比较后得出的结论，与图 8 所示信息相符的是, options: ["A. 海洋表面增温趋缓，海平面减速上升", "B. 地球表面增温趋缓，海平面仍在上升", "C. 火山喷发频率增加，海平面加速上升", "D. 800 米以下海洋储热量增加，海平面减速上升"], answer: B, rubric: null, rubric_source: null, rubric_status: not_applicable, verified: true}
+      - {id: "11", type: 单项选择题, score: 4, material_ref: M7, stem: 据图文信息判断，下列说法符合事实的是, options: ["A. 活动层厚度变小，补给河流的水源增加", "B. 活动层厚度变大，春耕播种的时间推迟", "C. 永冻层上界上升，利于喜温植物的生长", "D. 永冻层上界下降，建筑基础稳定性变差"], answer: D, rubric: null, rubric_source: null, rubric_status: not_applicable, verified: true}
+
+  - name: 非选择题
+    note: 本卷共 3 题，共 56 分。
+    questions:
+      - id: "12"
+        type: 综合题
+        score: 21
+        material: |
+          义乌市是著名的国际商贸之都，目前外来人口约占常住人口的 37%。宁波—舟山港是义乌市对外贸易的便捷出海口。近年来，由优质咖啡加工的白咖啡深受中国青年喜爱。这种优质咖啡适宜生长在热量充足，光照适度，湿度大，土壤较肥沃的环境，由于易遭受虫害还需人工精心护理。（图 10 见来源 PDF）
+        stem: 12.（21 分）读图文材料，回答问题。
+        sub_questions:
+          - {id: "12(1)", type: 简答题, score: 4, stem: 说明义乌市吸引人口迁入的主要社会经济原因。请回答两项。 , answer: 商贸发达（商品集散地）；就业岗位多（收入高）；生活水平高（服务设施完善）。, rubric: null, rubric_source: null, rubric_status: not_found, rubric_note: 未见官方评分细则。, verified: true}
+          - id: "12(2)"
+            type: 简答题
+            score: 8
+            stem: 从宁波—舟山港出口到亚丁湾的商品，海运公司更愿意选择冬季运输。为什么？请按表格要求回答（冬季有利于海运的自然环境特点／对海运公司的好处，①②）。
+            answer: |
+              ① 盛行偏北风，洋流向西流——节约能源（节省运输时间）。
+              ② 海上台风（飓风、热带气旋、热带风暴）少——航行更加安全。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 未见官方评分细则。
+            verified: true
+          - {id: "12(3)", type: 简答题, score: 9, stem: 怡保地区具备哪些种植优质咖啡的有利区位条件？提取图 10 中信息并说明。 , answer: "地处赤道附近，属于热带雨林气候（全年高温多雨，云量较多）；地形坡度和缓，土层较深厚（位于低山丘陵地区，利于排水；临近河谷，土壤肥沃）；东南亚地区人口稠密，劳动力充足（该国为发展中国家，劳动力成本较低）。", rubric: null, rubric_source: null, rubric_status: not_found, rubric_note: 未见官方评分细则。, verified: true}
+      - id: "13"
+        type: 综合题
+        score: 20
+        material: |
+          图 11 为吉林省部分地区示意图，图 12 为白山市主要旅游景点分布示意图。2016 年吉林省内水运交通逐月累计旅客发送量统计表：月份 1—12 发送量（万人）依次为 0.0、0.0、0.0、0.0、15.6、42.5、72.8、110.8、135.1、156.3、156.3、156.3。（图表见来源 PDF）
+        stem: 13.（20 分）读图文材料，回答问题。
+        sub_questions:
+          - {id: "13(1)", type: 简答题, score: 2, stem: 据表中数据推测，该省境内河流结冰期约为______个月。 , answer: "6", rubric: null, rubric_source: null, rubric_status: not_found, rubric_note: 未见官方评分细则。, verified: true}
+          - {id: "13(2)", type: 简答题, score: 4, stem: 说明图 11 中 a 点上游河段的水文特征。请回答两项（结冰期长除外）。 , answer: 流量较大；含沙量较小；流速较快；流量和水位的季节变化较大。（任答两项）, rubric: null, rubric_source: null, rubric_status: not_found, rubric_note: 未见官方评分细则。, verified: true}
+          - id: "13(3)"
+            type: 简答题
+            score: 8
+            stem: 据下列表格要求，提取图 12 中信息，评价白山市发展旅游业的条件（表中“图中相关信息／旅游业发展条件的评价：有利／不利”）。
+            answer: |
+              有利：拥有 5A 旅游景区（长白山天池等）——旅游资源质量高（知名度高、有特色）；有朝鲜族民俗村、长白山大峡谷等——旅游资源种类多（有自然景观，也有人文景观）；部分景点位于主要交通线附近——部分景点交通的通达性好。
+              不利：多数景点不临近铁路、高速公路（旅游点分布较偏远）——部分景点交通的通达性较差（旅游活动耗时较长、花费较多）；一般旅游景点多——多数旅游景点吸引力较差；城镇级别较低——接待能力较差（基础设施较差）；东北地区冬季寒冷漫长——旅游季节较短。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 未见官方评分细则。
+            verified: true
+          - {id: "13(4)", type: 简答题, score: 6, stem: 图 11 所示地区生产的矿泉水远近闻名，销量较大。矿泉水生产企业若进一步扩大生产规模，可能对当地自然环境产生哪些不利影响？ , answer: 矿泉水资源遭破坏；地下水位降低；地表径流减少；湿地面积减少；植被遭破坏。, rubric: null, rubric_source: null, rubric_status: not_found, rubric_note: 未见官方评分细则。, verified: true}
+      - id: "14"
+        type: 综合题
+        score: 15
+        material: 图 13 为京津冀地区铁路分布示意图。2016 年唐山至承德的铁路正式开通，使京津冀地区的铁路网进一步完善。（图见来源 PDF）
+        stem: 14.（15 分）读图文材料，回答问题。
+        sub_questions:
+          - {id: "14(1)", type: 简答题, score: 6, stem: 结合图 13 所示信息，说明京、津两城市间铁路线较密集的主要社会经济原因。请回答两项。 , answer: "京、津两城市是重要的铁路交通枢纽（过境和中转的客、货列车多）；经济发达，人口多，客、货运量大（交通需求量大；交通需求的多样化）；资金实力雄厚、技术先进。（任答两项）", rubric: null, rubric_source: null, rubric_status: not_found, rubric_note: 未见官方评分细则。, verified: true}
+          - {id: "14(2)", type: 简答题, score: 3, stem: 唐山至承德之间铁路修建的工程难度较大。据图 13 所示信息说明原因。 , answer: 穿越山地（地表起伏大；地质条件复杂）。, rubric: null, rubric_source: null, rubric_status: not_found, rubric_note: 未见官方评分细则。, verified: true}
+          - {id: "14(3)", type: 简答题, score: 6, stem: 京津冀地区铁路网的完善，提升了承德市的旅游服务功能，对承德市社会经济发展有何促进作用？请回答两项。 , answer: 增加收入；扩大就业；完善基础设施；保护旅游资源。（任答两项）, rubric: null, rubric_source: null, rubric_status: not_found, rubric_note: 未见官方评分细则。, verified: true}

@@ -1,0 +1,390 @@
+meta:
+  year: 2018
+  paper: 全国Ⅱ卷
+  region: 全国
+  province:
+  - 内蒙古
+  - 吉林
+  - 黑龙江
+  - 辽宁
+  - 宁夏
+  - 陕西
+  - 甘肃
+  - 新疆
+  - 青海
+  - 西藏
+  - 重庆
+  subject: 地理
+  exam_type: 普通高考
+  source:
+    name: 南京市江宁高级中学
+    url: http://www.jnsms.com/Html/201809/NewShow-3543.html
+    accessed: '2026-11-30'
+  completeness: full
+  notes: '仅收录2018年全国卷Ⅱ（新课标Ⅱ卷）文综地理部分：选择题1～11题、必考题36（24分）/37（22分）、选考题43/44（二选一，原卷题号如此）。
+
+    选择题44分＋必考题46分＋选考题10分，满分100分。
+
+    21世纪教育网解析版将必考题重排为12/13，本库按原卷恢复为36/37。
+
+    评分细则未找到官方原文，综合题与选考题一律 rubric_status: not_found。'
+verification:
+  method: dual_domain
+  status: verified
+  checked_at: '2026-11-30'
+  rule: 两个不同注册域名的同源试卷，逐题核对题干、题号、选项与分值一致；答案另行多源比对。
+  sources:
+  - domain: jnsms.com
+    title: 2018高考地理试卷全国2卷
+    url: http://www.jnsms.com/Html/201809/NewShow-3543.html
+    format: 网页文字版
+    used_for: 题干、题号、选项、分值、答案、解析
+  - domain: 21cnjy.com
+    title: 2018年高考全国卷Ⅱ文综试题（解析版）
+    url: https://zy.21cnjy.com/4603088
+    format: 网页文字版（WebFetch）
+    used_for: 题干、题号、选项、答案核对
+  question_text: 两源均为2018年新课标Ⅱ卷文综地理：1～11题题干与四选项、36（6/10/4/4）与37（8/6/4/4）各小问分值、43/44设问及分值逐题一致。
+  answer_key: 1 A、2 D、3 A、4 C、5 C、6 A、7 D、8 B、9 B、10 B、11 D；两源答案表逐题一致。
+  discrepancies: 21cnjy 将必考题重排为12/13，已按原卷恢复为36/37；两源题干用字以 jnsms.com（原卷扫描转录）为准。
+  rubric_note: 检索两源，未见官方评分细则原文；含分值参考答案不等于细则，故一律 not_found。
+sections:
+- name: 选择题
+  note: 本题共11小题，每小题4分，共44分。在每小题给出的四个选项中，只有一项是符合题目要求的。
+  materials:
+    B1: 1994年，我国M公司（服装企业）在浙江温州成立，发展过程如图1所示。据此完成1～3题。
+    B2: 澳门半岛以低矮的丘陵为主，现在的部分土地是历年填海而成的。图2示意澳门半岛山丘分布、街道格局及部分街道名称。据此完成4～5题。
+    B3: 恩克斯堡岛（图3）是考察南极冰盖雪被、陆缘冰及海冰的理想之地。2017年2月7日，五星红旗在恩克斯堡岛上徐徐升起，我国第五个南极科学考察站选址奠基仪式正式举行。据此完成6～8题。
+    B4: 地处黄土高原的汾川河流域多年来植被覆盖率大幅度提高。2013年7月，汾川河流域降水异常增多，表1为当月6次降水过程的时长、降水量和汾川河洪峰情况。第5次降水形成的洪水含沙量低，第6次降水形成的洪水含沙量极高。据此完成9～11题。
+  questions:
+  - id: '1'
+    type: 单项选择题
+    score: 4
+    material_ref: B1
+    stem: 1996年，M公司关闭自有生产厂，主要是为了
+    options:
+    - A. 提高附加值
+    - B. 降低人工成本
+    - C. 缩小规模
+    - D. 加强合作
+    answer: A
+    rubric: null
+    rubric_source: null
+    rubric_status: not_applicable
+    verified: true
+  - id: '2'
+    type: 单项选择题
+    score: 4
+    material_ref: B1
+    stem: M公司依次将研发中心和总部迁入上海，主要是因为上海
+    options:
+    - A. 基础设施好
+    - B. 交通便利
+    - C. 销售市场大
+    - D. 信息通达
+    answer: D
+    rubric: null
+    rubric_source: null
+    rubric_status: not_applicable
+    verified: true
+  - id: '3'
+    type: 单项选择题
+    score: 4
+    material_ref: B1
+    stem: 从发展过程看，M公司一直致力于
+    options:
+    - A. 打造自主品牌
+    - B. 扩大生产规模
+    - C. 产品款式多样
+    - D. 增强国际影响
+    answer: A
+    rubric: null
+    rubric_source: null
+    rubric_status: not_applicable
+    verified: true
+  - id: '4'
+    type: 单项选择题
+    score: 4
+    material_ref: B2
+    stem: 由于填海造地，海岸线向海推移距离最长的地方位于澳门半岛的
+    options:
+    - A. 东北部
+    - B. 西北部
+    - C. 东南部
+    - D. 西南部
+    answer: C
+    rubric: null
+    rubric_source: null
+    rubric_status: not_applicable
+    verified: true
+  - id: '5'
+    type: 单项选择题
+    score: 4
+    material_ref: B2
+    stem: 澳门老城区少见自行车，原因可能是老城区街道
+    options:
+    - A. 狭窄
+    - B. 曲折
+    - C. 坡大
+    - D. 路面凹凸
+    answer: C
+    rubric: null
+    rubric_source: null
+    rubric_status: not_applicable
+    verified: true
+  - id: '6'
+    type: 单项选择题
+    score: 4
+    material_ref: B3
+    stem: 2月7日，当恩克斯堡岛正午时，北京时间约为
+    options:
+    - A. 2月7日9时
+    - B. 2月7日15时
+    - C. 2月7日17时
+    - D. 2月8日7时
+    answer: A
+    rubric: null
+    rubric_source: null
+    rubric_status: not_applicable
+    verified: true
+  - id: '7'
+    type: 单项选择题
+    score: 4
+    material_ref: B3
+    stem: 五星红旗在恩克斯堡岛上迎风飘扬。推测红旗常年飘扬的主要方向是
+    options:
+    - A. 东北方向
+    - B. 西南方向
+    - C. 东南方向
+    - D. 西北方向
+    answer: D
+    rubric: null
+    rubric_source: null
+    rubric_status: not_applicable
+    verified: true
+  - id: '8'
+    type: 单项选择题
+    score: 4
+    material_ref: B3
+    stem: 对于极地科学考察而言，恩克斯堡岛所在区域的优势在于
+    options:
+    - A. 生物类型多样
+    - B. 对全球变暖敏感
+    - C. 大气质量优良
+    - D. 人类活动影响少
+    answer: B
+    rubric: null
+    rubric_source: null
+    rubric_status: not_applicable
+    verified: true
+  - id: '9'
+    type: 单项选择题
+    score: 4
+    material_ref: B4
+    stem: 汾川河流域植被覆盖率大幅度提高能够
+    options:
+    - A. 减小降水变率
+    - B. 减少河水含沙量
+    - C. 增加降水量
+    - D. 加大河流径流量
+    answer: B
+    rubric: null
+    rubric_source: null
+    rubric_status: not_applicable
+    verified: true
+  - id: '10'
+    type: 单项选择题
+    score: 4
+    material_ref: B4
+    stem: 第5次降水产生洪峰原因是此次降水 ①历时长 ②强度大 ③下渗少 ④植被截流少
+    options:
+    - A. ①②
+    - B. ②③
+    - C. ③④
+    - D. ①④
+    answer: B
+    rubric: null
+    rubric_source: null
+    rubric_status: not_applicable
+    verified: true
+  - id: '11'
+    type: 单项选择题
+    score: 4
+    material_ref: B4
+    stem: 第6次降水产生的洪水含沙量极高，其泥沙主要源于
+    options:
+    - A. 河床
+    - B. 沟谷
+    - C. 裸露坡面
+    - D. 植被覆盖坡面
+    answer: D
+    rubric: null
+    rubric_source: null
+    rubric_status: not_applicable
+    verified: true
+- name: 非选择题（必考题）
+  note: 第36～37题为必考题，每个试题考生都必须作答，共46分。
+  questions:
+  - id: '36'
+    type: 综合题
+    score: 24
+    material: 数据中心是用特定设备在互联网上传输、存储数据信息的场所。数据中心的规模以设备运行耗能的多少来衡量，规模越大，运营成本越高。2010年之前，我国的数据中心一般规模较小，主要布局在东部沿海地区。2010年之后，一些大规模的数据中心开始在中西部地区布局，位于贵州省中部的贵安新区（国家级新区，位置见图7），因气候凉爽、用电成本较低、自然灾害少等优势，吸引了数十个大规模数据中心在此集聚，快速发展成为我国南方最大的数据中心基地。
+    stem: 阅读图文材料，完成下列要求。
+    sub_questions:
+    - id: 36(1)
+      type: 简答题
+      score: 6
+      stem: 说明我国东部沿海地区建设数据中心的主要优势。
+      answer: 通信和市政基础设施配套较好，有利于数据中心建设和维护；接近用户且有人才优势，方便数据的分析与利用。
+      rubric: null
+      rubric_source: null
+      rubric_status: not_found
+      rubric_note: 已检索多个来源，未见官方评分细则原文；所录为网络整理参考答案，不冒充细则。
+      verified: true
+    - id: 36(2)
+      type: 简答题
+      score: 10
+      stem: 分析数据中心在贵安新区集聚的有利条件与集聚发展的益处。
+      answer: 集聚的有利条件：国家级新区，有政策优惠；有气候、水和电价等优势，可大幅降低运营成本；临近贵阳和安顺，便于对接或利用城市基础设施和社会服务设施等。集聚发展的益处：可以共享基础设施，节省个体数据中心建设与运行的成本；有利于数据中心之间的联系，促进相互间的交流和合作。
+      rubric: null
+      rubric_source: null
+      rubric_status: not_found
+      rubric_note: 已检索多个来源，未见官方评分细则原文；所录为网络整理参考答案，不冒充细则。
+      verified: true
+    - id: 36(3)
+      type: 简答题
+      score: 4
+      stem: 如果把数据中心的数据比喻为“原料”，指出贵安新区利用这些“原料”可以发展的产业。
+      answer: 数据加工、数据分析、数据交易、数据服务、智能制造等。
+      rubric: null
+      rubric_source: null
+      rubric_status: not_found
+      rubric_note: 已检索多个来源，未见官方评分细则原文；所录为网络整理参考答案，不冒充细则。
+      verified: true
+    - id: 36(4)
+      type: 简答题
+      score: 4
+      stem: 东部沿海地区的一些数据中心开始采取节能降耗措施。你认为目前贵安新区的数据中心是否有必要这样做？请表明观点并解释原因。
+      answer: 没必要。因为贵安新区气候凉爽，电力资源丰富且电价低，没必要支付节能降耗的成本。有必要。因为节能降耗有利于资源节约和环境友好，是可持续发展模式。
+      rubric: null
+      rubric_source: null
+      rubric_status: not_found
+      rubric_note: 已检索多个来源，未见官方评分细则原文；所录为网络整理参考答案，不冒充细则。
+      verified: true
+    rubric: null
+    rubric_source: null
+    rubric_status: not_found
+    rubric_note: '综合题按小问标注，各小问 rubric_status: not_found。'
+  - id: '37'
+    type: 综合题
+    score: 22
+    material: 龙卷风是大气中强烈的涡旋现象，湿热气团强烈抬升，产生了携带正电荷的云团，一旦正电荷在云团局部大量积聚，吸引携带负电荷的地面大气急速上升，在地面就形成小范围的超强低气压，带动汇聚的气流高速旋转，形成龙卷风。图8示意美国本土龙卷风发生频次的分布。在美国龙卷风多发区，活跃着“追风人”，他们寻找、追逐、拍摄龙卷风，为人们提供龙卷风的相关信息。
+    stem: 阅读图文材料，完成下列要求。
+    sub_questions:
+    - id: 37(1)
+      type: 简答题
+      score: 8
+      stem: 读图8，指出龙卷风多发区湿热气团的主要源地，抬升的原因，以及气流发生旋转的原因。
+      answer: 主要源地：墨西哥湾。抬升原因：与北来的冷干气流（气团）交汇，湿热空气抬升；地处中低纬，太阳辐射较强，下垫面温度较高，湿热空气受热抬升；湿热空气抬升过程中，水汽凝结释放热量，加热并进一步抬升空气。旋转原因：地转偏向力的作用。
+      rubric: null
+      rubric_source: null
+      rubric_status: not_found
+      rubric_note: 已检索多个来源，未见官方评分细则原文；所录为网络整理参考答案，不冒充细则。
+      verified: true
+    - id: 37(2)
+      type: 简答题
+      score: 6
+      stem: 分析美国中部平原在龙卷风形成过程中的作用。
+      answer: 地势平坦，对气流旋转阻挡作用弱（摩擦力小）；平原南北延伸，面积广大，利于（南北向）冷暖气团交汇。
+      rubric: null
+      rubric_source: null
+      rubric_status: not_found
+      rubric_note: 已检索多个来源，未见官方评分细则原文；所录为网络整理参考答案，不冒充细则。
+      verified: true
+    - id: 37(3)
+      type: 简答题
+      score: 4
+      stem: 解释美国中部平原龙卷风春季高发的原因。
+      answer: 北美大陆春季中低纬升温快，南北温差加大，气压梯度大，冷暖空气交汇频繁、强烈。
+      rubric: null
+      rubric_source: null
+      rubric_status: not_found
+      rubric_note: 已检索多个来源，未见官方评分细则原文；所录为网络整理参考答案，不冒充细则。
+      verified: true
+    - id: 37(4)
+      type: 简答题
+      score: 4
+      stem: 说明龙卷风被人们高度关注的理由。
+      answer: 强烈的涡旋，从地面至云端，壮观；历时短，局地性强，不易见到；破坏力大，对生命财产构成巨大威胁。
+      rubric: null
+      rubric_source: null
+      rubric_status: not_found
+      rubric_note: 已检索多个来源，未见官方评分细则原文；所录为网络整理参考答案，不冒充细则。
+      verified: true
+    rubric: null
+    rubric_source: null
+    rubric_status: not_found
+    rubric_note: '综合题按小问标注，各小问 rubric_status: not_found。'
+- name: 非选择题（选考题）
+  note: 共10分。请考生从2道地理选考题中任选一题作答，如果多做，则按所做的第一题计分。
+  questions:
+  - id: '43'
+    type: 选考题（旅游地理）
+    score: 10
+    material: 我国某地的“佛手山药”有三百多年的种植历史，2009年获国家农产品地理标志认证。“佛手山药”形如手掌，品质优良，味道鲜美，营养丰富。过去，因深藏于大山之中，加之外形不规则，皮薄、贮存期短，长距离运输容易损坏或变质，“佛手山药”鲜为人知。近年来，当地政府依托“佛手山药”大力发展乡村旅游，带领农民走上脱贫致富之路。
+    stem: 阅读材料，完成下列要求。
+    sub_questions:
+    - id: 43(1)
+      type: 简答题
+      score: 6
+      stem: 简述依托“佛手山药”发展乡村旅游带来的效益。
+      answer: 提高“佛手山药”种植效益，增加农民的收入；延长产业链，（引领“佛手山药”由传统种植向农产品加工、旅游观光体验升级，）增加地方财政收入和就业岗位；提高“佛手山药”的品牌价值，扩大其知名度。
+      rubric: null
+      rubric_source: null
+      rubric_status: not_found
+      rubric_note: 已检索多个来源，未见官方评分细则原文；所录为网络整理参考答案，不冒充细则。
+      verified: true
+    - id: 43(2)
+      type: 简答题
+      score: 4
+      stem: 设计两项依托“佛手山药”开展的旅游项目。
+      answer: 观光项目，如设立“佛手山药”展室（陈列馆）等；体验项目，如“佛手山药采挖”等；购物项目，如建设“佛手山药”农副产品一条街等。
+      rubric: null
+      rubric_source: null
+      rubric_status: not_found
+      rubric_note: 已检索多个来源，未见官方评分细则原文；所录为网络整理参考答案，不冒充细则。
+      verified: true
+    rubric: null
+    rubric_source: null
+    rubric_status: not_found
+    rubric_note: '综合题按小问标注，各小问 rubric_status: not_found。'
+  - id: '44'
+    type: 选考题（环境保护）
+    score: 10
+    material: 素有“华北之肾”之称的白洋淀具有重要的生态服务价值。白洋淀分布广泛的芦苇，曾是当地居民收入的重要支撑。但前些年由于其经济价值减弱，居民管护芦苇的积极性下降，大量芦苇弃收，出现了芦苇倒伏水中的现象。雄安新区设立后，管委会全面贯彻习近平总书记关于“建设雄安新区，一定要把白洋淀修复好、保护好”的指示精神，高度重视白洋淀的生态环境保护，积极推行芦苇的资源化综合利用，大大提高了当地居民管护、收割芦苇的积极性。
+    stem: 阅读材料，完成下列要求。
+    sub_questions:
+    - id: 44(1)
+      type: 简答题
+      score: 6
+      stem: 指出芦苇对白洋淀生态功能的作用。
+      answer: 吸收水体和淤泥中的营养物质，减缓水体富营养化进程；吸收污染物（重金属等），起到净化水体、稳定水体自净化能力的作用，提高水环境质量；为鸟类等多种动物提供栖息地，维护生物多样性。
+      rubric: null
+      rubric_source: null
+      rubric_status: not_found
+      rubric_note: 已检索多个来源，未见官方评分细则原文；所录为网络整理参考答案，不冒充细则。
+      verified: true
+    - id: 44(2)
+      type: 简答题
+      score: 4
+      stem: 说明当地居民积极管护、收割芦苇对白洋淀生态环境保护的意义。
+      answer: 管护好芦苇，可维持芦苇对白洋淀水体的净化功能，利于改良水质，提高白洋淀生态环境质量；收割芦苇，能减少芦苇倒伏、腐烂数量。
+      rubric: null
+      rubric_source: null
+      rubric_status: not_found
+      rubric_note: 已检索多个来源，未见官方评分细则原文；所录为网络整理参考答案，不冒充细则。
+      verified: true
+    rubric: null
+    rubric_source: null
+    rubric_status: not_found
+    rubric_note: '综合题按小问标注，各小问 rubric_status: not_found。'

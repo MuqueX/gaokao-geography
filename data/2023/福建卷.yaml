@@ -17,7 +17,9 @@ meta:
     第4、9、11题存在“官方发布版”与“教辅改编版”的选项措辞/顺序差异，两版答案字母不同，
     按官方发布版录入并在 verification.discrepancies 留痕，相关题目标 verified: false。
     第16题选项为堆积体剖面图，文字来源无法还原图形内容，保留选项标号并注明。
-    未检索到福建省教育考试院评分细则原件，综合题各小问一律 not_found + rubric: null。
+    deep-dive 阶段在 jczhijia.com（教程之家）找到含逐点分值的“参考答案及评分标准/细则”，
+    renrendoc.com《2023福建卷高考地理真题（含官方答案及阅卷标准）》同文互证；按检索协议
+    以 found 收录，rubric_source 标“二手：jczhijia.com（教程之家）”，非省考试院原件。
 verification:
   method: dual_domain
   status: verified
@@ -64,9 +66,13 @@ verification:
     4. 官方答案版第19题小问标题分别标 8、4、8 分（合计20分，与卷面总分一致），
        但其后附的详解文字把三小问各标“共6分”（合计18分），自相矛盾；按小问标题分值录入。
   rubric_note: |
-    检索 mp.weixin.qq.com、jyeoo.com、renrendoc.com、21cnjy.com 等，可得参考答案、
-    逐题解析与试题评析，但未发现按采分点逐点给分的福建省教育考试院评分细则原件。
-    故综合题各小问全部 not_found、rubric: null，不以解析反推细则。
+    检索 mp.weixin.qq.com、jyeoo.com、renrendoc.com、21cnjy.com、jczhijia.com。
+    jczhijia.com《2023年福建卷高考地理真题卷+参考答案》与 renrendoc.com《2023福建卷
+    高考地理真题（含官方答案及阅卷标准）》载有17—19题逐点分值及评分标准/评分细则
+    （如“数量增多（1分）”“要素流动分类，且结论正确各点得2分”“写出三个岩层得2分”）。
+    均为二手教研整理、非省考试院原件，按协议以 found 收录并标二手来源；不以解析反推。
+    原文见 papers/2023/福建卷/sources/jczhijia.com-rubric.txt。
+    注意：来源把19(2)标为6分（1+1+4），本文件按官方答案小问标题记4分，按边界不改 score，仅留痕。
 
 sections:
   - name: 选择题
@@ -298,10 +304,15 @@ sections:
         material_ref: M17
         stem: 阅读图文材料，完成下列要求。分析浸泡法不适用于准确测算冬季A处枯落物实际吸水量的自然原因。
         answer: A处冬季盛行偏北风，降雨量较少；坡度较陡，枯落物层较薄，保水量较小，雨水流失较多；土壤为砂土，雨水容易下渗，难以达到浸泡法所需浸泡时间长、含水量饱和的条件。
-        rubric: null
-        rubric_source: null
-        rubric_status: not_found
-        rubric_note: 原卷本题只有一个整体设问，无编号小问，故不拆分为 sub_questions；未检索到官方评分细则原件。
+        rubric: |
+          ①气候：冬季（受冬季风影响；西北风影响）（1分）降水少（1分）;
+          ②地形：A地坡度大（1分），雨水流失严重（1分）;
+          ③土壤：A地土壤为砂土（1分），下渗快（1分）;
+          ④植被：A地枯落层薄（少）（1分），保水量少（1分）;
+          ⑤总结：A地的浸泡时间和含水量不满足浸泡法条件（2分）
+        rubric_source: 二手：jczhijia.com（教程之家）
+        rubric_status: found
+        rubric_note: 二手“阅卷标准”逐点分值原文，非省考试院原件。见 papers/2023/福建卷/sources/jczhijia.com-rubric.txt。
         verified: true
       - id: "18"
         type: 综合题
@@ -314,20 +325,34 @@ sections:
             score: 4
             stem: 归纳阶段Ⅰ到Ⅲ上海郊区功能区演变的特点。
             answer: 数量增加，类型增多，规模扩大，部分工业区、开发区和卫星城融合为新城。
-            rubric: null
-            rubric_source: null
-            rubric_status: not_found
-            rubric_note: 仅找到参考答案与解析，未获得福建省教育考试院评分细则原件。
+            rubric: |
+              数量增多（或密度增大）（1分）
+              种类增加（或类型增加）（1分）
+              规模扩大（或占地面积扩大）（1分）
+              有些工业区、开发区与卫星城融合（或产城不断融合、有些功能区不断融合、多功能区融合度提高）（1分）
+            rubric_source: 二手：jczhijia.com（教程之家）
+            rubric_status: found
+            rubric_note: 二手“阅卷标准”逐点分值原文，非省考试院原件。见 papers/2023/福建卷/sources/jczhijia.com-rubric.txt。
             verified: true
           - id: "18(2)"
             type: 简答题
             score: 6
             stem: 说明阶段Ⅲ各要素流动对上海人口流向郊区的拉力作用。
             answer: 生产要素流向郊区，郊区就业岗位增多；居住要素流向郊区，郊区居住环境改善；消费要素流向郊区，郊区生活更加便利。
-            rubric: null
-            rubric_source: null
-            rubric_status: not_found
-            rubric_note: 仅找到参考答案与解析，未获得福建省教育考试院评分细则原件。
+            rubric: |
+              参考答案：①生产要素向郊区流动，就业岗位增加。或者促进经济发展或者收入增加或者产业转入郊区；（2分）
+              ②居住要素向郊区流动，改善居住条件。或者增加居住地或者基础设施完善；（2分）
+              ③消费要素向郊区流动，生活更加便利。或者消费条件改善，布局大型购物中心。（2分）
+              评分标准：
+              1.要素流动分类，且结论正确各点得2分，结论错误不得分。
+              2.要素流动没有分类，结论正确各点得1分。
+              3.结论体现动态过程，静态的状态描述不得分，比如基础设施完善不得分，但完善基础设施或者基础设施的完善得分。有大型购物中心不得分，建设或者布局大型购物中心得分。就业岗位岗位多不得分，就业岗位增多得分。
+              4.学生写各要素，默认分类。因为是说明，已经有要素流向郊区的意思。
+              5.对比不同阶段的要素流动不得分，题意为阶段三内部要素流动的作用。
+              6.对比中心城市和郊区，不得分。
+            rubric_source: 二手：jczhijia.com（教程之家）
+            rubric_status: found
+            rubric_note: 二手“阅卷标准/评分标准”逐点分值原文，非省考试院原件。见 papers/2023/福建卷/sources/jczhijia.com-rubric.txt。
             verified: true
           - id: "18(3)"
             type: 简答题
@@ -336,20 +361,28 @@ sections:
             answer: |
               利：大型购物中心使商家集聚，便于共享基础设施，扩大知名度和影响力，降低交易成本；满足多样化的消费需求，吸引消费者，提高商家经济效益。
               弊：大型购物中心同类商家集聚可能导致恶性竞争，推高店租。
-            rubric: null
-            rubric_source: null
-            rubric_status: not_found
-            rubric_note: 仅找到参考答案与解析，未获得福建省教育考试院评分细则原件。
+            rubric: |
+              利:商家集聚，共用公共设施（1分），降低成本（1分）。
+              扩大知名度（或影响力，市场）或消费群体（人流或客源）（1分），提高利润（增加收益）（1分）。
+              弊：加剧内部竞争（1分），减少收益（1分）。
+            rubric_source: 二手：jczhijia.com（教程之家）
+            rubric_status: found
+            rubric_note: 二手“阅卷标准”逐点分值原文，非省考试院原件。见 papers/2023/福建卷/sources/jczhijia.com-rubric.txt。
             verified: true
           - id: "18(4)"
             type: 简答题
             score: 6
             stem: 说明临港新城是如何实现自然环境调节功能的。
             answer: 合理布局功能区，保留生态涵养空间；利用海滨、湖泊和森林，调节气候，净化空气；铺设透水路面，增加下渗，减轻内涝；循环利用废弃物，减轻自然环境压力。
-            rubric: null
-            rubric_source: null
-            rubric_status: not_found
-            rubric_note: 仅找到参考答案与解析，未获得福建省教育考试院评分细则原件。
+            rubric: |
+              评分细则（答案按照学生答到概率由大到小排序）
+              [ 大气圈部分]：利用海滨（森林、湖泊）（1分），调节气候（缓解热岛效应、减小昼夜温差）或者写净化空气（减少空气污染、释放氧气吸收二氧化碳/空气污染物）（1分）
+              [环境污染部分]：循环利用再生地砖（1分），减少环境污染（减少环境压力）（1分）
+              [水圈部分]：铺设透水路面（1分），增加下渗（减少城市内涝可能）（1分）
+              [ 城市空间布局]：合理规划城市功能区（1分），保留生态空间（减少生态破坏）（1分）
+            rubric_source: 二手：jczhijia.com（教程之家）
+            rubric_status: found
+            rubric_note: 二手“评分细则”逐点分值原文，非省考试院原件。见 papers/2023/福建卷/sources/jczhijia.com-rubric.txt。
             verified: true
       - id: "19"
         type: 综合题
@@ -362,20 +395,32 @@ sections:
             score: 8
             stem: 根据沉积地层特征，分别说明古大湖区域干旱化和甲处先于乙处露出湖面的依据。
             answer: 自下往上，由黏土层到石灰岩层的变化，说明湖水减少（变咸）；再到风成砂层，说明湖水变干（由湖相沉积变成风成砂相沉积）。甲地石灰岩层顶部海拔高于乙地，表明露出湖面时甲地海拔高于乙地。（或甲地石灰岩层厚度小于乙地，表明甲地先于乙地停止沉积。）
-            rubric: null
-            rubric_source: null
-            rubric_status: not_found
-            rubric_note: 仅找到参考答案与解析，未获得福建省教育考试院评分细则原件。
+            rubric: |
+              自下往上，由粘土层到石灰岩层的变化，说明湖水减少（变咸）（2分）；再到风砂层，说明湖水变干（由湖相沉积变成风砂相沉积）。（2分）
+              甲地石灰岩层顶部海拔高于乙地，表明露出湖面时甲地海拨高于乙地。（或甲地石灰岩层厚度小于乙地，表明甲地先于乙地停止沉积。）（4分）
+              评分标准:
+              （1）写出三个岩层得2分；二个岩层得1分；湖水减少或变咸得1分；湖水变干或干涸得1分。
+              （2）写出甲地沉积岩海拔高于乙地得2分，甲地海拔高于乙地得1分，湖水变干过程中甲先于乙出露湖面得1分。
+            rubric_source: 二手：jczhijia.com（教程之家）
+            rubric_status: found
+            rubric_note: 二手“阅卷标准/评分标准”逐点分值原文，非省考试院原件。见 papers/2023/福建卷/sources/jczhijia.com-rubric.txt。
             verified: true
           - id: "19(2)"
             type: 简答题
             score: 4
             stem: 墨累河曾因P处海拔较高而无法入海，后又经P处重新入海。推测使墨累河重新入海的主要内、外力作用。
             answer: 流水侵蚀（流水下蚀、冲刷等外力侵蚀）；构造活动（地壳运动、构造运动）；P地下游水位低于上游水位（P地以上河段地壳上升、P地以下河段地壳下降，或P处海拔比上游河流/湖泊水位低）。
-            rubric: null
-            rubric_source: null
-            rubric_status: not_found
-            rubric_note: 仅找到参考答案与解析，未获得福建省教育考试院评分细则原件。
+            rubric: |
+              流水侵蚀（流水下蚀，冲刷，外力侵蚀）（1分）
+              构造活动（地壳运动，构造运动）（1分）
+              P地下游水位低于上游水位（p地以上河段地壳上升，p地以下河段地壳下降或者p处海拔比上游河流或者湖泊水位低）（4分）—要突出河段才有4分。
+              评分标准：
+              （1）只要侵蚀就得分，但风力侵蚀不得分
+              （2）地壳下降，断裂下陷，板块运动均得分
+              （3）地壳下降可得2分，其中1分是内力作用，另1分是第3点得地壳下降。
+            rubric_source: 二手：jczhijia.com（教程之家）
+            rubric_status: found
+            rubric_note: 二手“阅卷标准/评分标准”逐点分值原文（来源标6分，本文件 score 按官方小问标题记4分，按边界不改）。见 papers/2023/福建卷/sources/jczhijia.com-rubric.txt。
             verified: true
           - id: "19(3)"
             type: 简答题
@@ -385,8 +430,12 @@ sections:
               化石：在P处北侧附近沉积地层寻找化石，均为陆地生物化石（没有海洋生物化石、遗迹或遗骸）。
               古海岸线：在P处南侧附近寻找古海岸线（或贝壳堤等替代事物），南侧海岸线海拔低于北侧（或北侧没有海岸线）。
               沉积特征：在P处北侧寻找海洋沉积剖面，没有海相沉积（沉积岩层没有海水作用的痕迹）。
-            rubric: null
-            rubric_source: null
-            rubric_status: not_found
-            rubric_note: 仅找到参考答案与解析，未获得福建省教育考试院评分细则原件。
+            rubric: |
+              化石：在p点北侧附近寻找海洋生物化石，（1分）均为陆地生物化石（没有海洋生物化石、遗迹或遗骸）（1分）
+              古海岸线：在p点南侧（北侧）寻找古海岸线（或替代海岸线的事物，如贝壳堤等），（1分）南侧海岸线海拔低于北侧（或北侧没有海岸线）（1分）
+              沉积特征：在p点北侧寻找海洋沉积剖面，（1分）没有海相沉积（沉积岩层没有海水作用的痕迹）（1分）
+              注意没有出现“北侧”都不得分。
+            rubric_source: 二手：jczhijia.com（教程之家）
+            rubric_status: found
+            rubric_note: 二手“阅卷标准”逐点分值原文，非省考试院原件。见 papers/2023/福建卷/sources/jczhijia.com-rubric.txt。
             verified: true

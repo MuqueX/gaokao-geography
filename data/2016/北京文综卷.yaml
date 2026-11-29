@@ -1,0 +1,110 @@
+meta:
+  year: 2016
+  paper: 北京文综卷
+  region: 北京
+  subject: 地理
+  exam_type: 普通高考
+  total_score: 100
+  source:
+    name: 新东方在线（北京卷文综 PDF）
+    url: https://bj.xdf.cn/bj_static/pdf/zhongxue/2016beijing_wenzong.pdf
+    accessed: 2026-11-30
+  completeness: full
+  notes: |
+    仅收录 2016 年文科综合能力测试（北京卷）地理部分：选择题 1～11（每题 4 分，共 44 分），
+    综合题 36（36 分）、40 题第（2）问（10 分）、41 题第（1）问（10 分），合计 100 分。
+    北京卷综合题编号为 36/40/41，按原卷题号录入；40、41 为文综共用题，仅录地理设问。
+    双源为 bj.xdf.cn 原卷 PDF 与 book118.com 地理卷文字预览，题干、题号、选项一致；
+    综合题答案另据 ooniu.com 整理页核对，三源答案一致。无官方评分细则。
+
+verification:
+  method: dual_domain
+  status: verified
+  checked_at: 2026-11-30
+  rule: 两个不同域名来源的同一份试卷，逐题核对题干、题号、选项、分值一致；答案另行多源核对。
+  sources:
+    - domain: bj.xdf.cn
+      title: 2016年普通高等学校招生全国统一考试 文科综合能力测试（北京卷）
+      url: https://bj.xdf.cn/bj_static/pdf/zhongxue/2016beijing_wenzong.pdf
+      format: PDF 文字版
+      used_for: 题干、题号、分值
+    - domain: book118.com
+      title: 2016年北京卷(地理)含答案.doc（文本预览）
+      url: https://max.book118.com/html/2021/1204/5204020134004131.shtm
+      format: 网页文字预览（含答案）
+      used_for: 题干、题号、选项、选择题答案
+    - domain: ooniu.com
+      title: 2016年高考地理北京卷试题及答案
+      url: http://www.ooniu.com/zhishi/d2b81ac9197303be.html
+      format: 网页文本
+      used_for: 选择题与综合题答案核对
+  question_text: 第 1～11 题题干与选项在 bj.xdf.cn 原卷与 book118 预览中逐题一致；book118 导语“11 小题 44 分”与卷头一致。
+  answer_key: 1 A、2 B、3 A、4 D、5 D、6 C、7 C、8 C、9 D、10 B、11 B
+  rubric_note: 已检索 bj.xdf.cn、book118、ooniu 等来源，仅得参考答案，未见含得分点与分值的官方评分细则；综合题小问一律 not_found。
+
+sections:
+  - name: 选择题
+    note: 本题共 11 小题，每小题 4 分，共 44 分。在每小题给出的四个选项中，只有一项是符合题目要求的。
+    materials:
+      M1: 2016 年 8 月 21～25 日，第 33 届国际地理学大会将在北京举办。往届大会曾在华盛顿、首尔等地举办。读图 1，回答第 1、2 题。（图见来源 PDF）
+      M2: 图 2 表示某日 20 时海平面气压分布及 16～24 时北京空气质量指数变化。读图，回答第 3 题。（图见来源 PDF）
+      M3: 图 3 示意平顶海山的形成过程。读图，回答第 4 题。（图见来源 PDF）
+      M4: 图 4 为某流域局部景观示意图。读图，回答第 5、6 题。（图见来源 PDF）
+      M5: 图 5 为某山地气象站一年中每天的日出、日落时间及逐时气温（℃）变化图。读图，回答第 7、8 题。（图见来源 PDF）
+      M6: 读图 6（芬兰燕麦种植北界与人口分布北界图），回答第 9、10 题。（图见来源 PDF）
+      M7: 城市居民往返于居住地和各功能区之间所耗费的能量总和，即出行能耗。图 7 示意某大城市居民月出行次数与出行能耗的组合关系。读图，回答第 11 题。（图见来源 PDF）
+    questions:
+      - {id: "1", type: 单项选择题, score: 4, material_ref: M1, stem: 本届大会期间，北京, options: ["A. 适逢中国农历处暑节气", "B. 八达岭长城漫山红叶", "C. 比首尔正午太阳高度大", "D. 比华盛顿日出时间晚"], answer: A, rubric: null, rubric_source: null, rubric_status: not_applicable, verified: true}
+      - {id: "2", type: 单项选择题, score: 4, material_ref: M1, stem: 图中举办地所在国家, options: ["A. 位于北半球中纬度", "B. 地处环太平洋灾害带", "C. 人口增长模式不同", "D. 南部沿海有寒流经过"], answer: B, rubric: null, rubric_source: null, rubric_status: not_applicable, verified: true}
+      - {id: "3", type: 单项选择题, score: 4, material_ref: M2, stem: 该日 20 时, options: ["A. 北京大风扬沙，空气污染加重", "B. 东海海域天气晴朗，风大浪高", "C. 低压天气系统中，P 强度最强", "D. Q 地位于暖锋锋前，出现降水"], answer: A, rubric: null, rubric_source: null, rubric_status: not_applicable, verified: true}
+      - {id: "4", type: 单项选择题, score: 4, material_ref: M3, stem: 平顶海山, options: ["A. 为褶皱山", "B. 由沉积岩构成", "C. 顶部形态由内力作用塑造", "D. 随着板块的移动没入水下"], answer: D, rubric: null, rubric_source: null, rubric_status: not_applicable, verified: true}
+      - {id: "5", type: 单项选择题, score: 4, material_ref: M4, stem: 图中, options: ["A. ①处冰川融化，湖泊水位升高", "B. ②处流量稳定，河流的落差小", "C. ③处谷宽、流速慢，适宜修建水库", "D. ④处地形平坦，农业生产条件优越"], answer: D, rubric: null, rubric_source: null, rubric_status: not_applicable, verified: true}
+      - {id: "6", type: 单项选择题, score: 4, material_ref: M4, stem: 若该图示意中国某流域，图中, options: ["A. 地物按 1:10 万比例描绘，特征清晰", "B. 冰川地处新疆，覆盖范围沿山脊延伸", "C. 径流季节变化大，存在不同程度水患", "D. 海域位于北回归线以南，港口数量少"], answer: C, rubric: null, rubric_source: null, rubric_status: not_applicable, verified: true}
+      - {id: "7", type: 单项选择题, score: 4, material_ref: M5, stem: 气温日较差大的月份是, options: ["A. 1月", "B. 4月", "C. 7月", "D. 10月"], answer: C, rubric: null, rubric_source: null, rubric_status: not_applicable, verified: true}
+      - {id: "8", type: 单项选择题, score: 4, material_ref: M5, stem: 该山地, options: ["A. 冬季受副热带高压带控制", "B. 因台风暴雨引发的滑坡多", "C. 基带的景观为热带雨林", "D. 山顶海拔低于 1000 米"], answer: C, rubric: null, rubric_source: null, rubric_status: not_applicable, verified: true}
+      - {id: "9", type: 单项选择题, score: 4, material_ref: M6, stem: 芬兰, options: ["A. 盛行西风，终年温和多雨", "B. 山区水土流失严重，城镇数量少", "C. 人口稀疏区以大牧场放牧业为主", "D. 森林资源丰富，木材加工业发达"], answer: D, rubric: null, rubric_source: null, rubric_status: not_applicable, verified: true}
+      - {id: "10", type: 单项选择题, score: 4, material_ref: M6, stem: 燕麦种植北界呈图示走向，主要是由于该国, options: ["A. 东部地区的河湖密布，灌溉条件好", "B. 西部受暖流、地形影响，气温偏高", "C. 东南部土层较深厚，耕作技术高", "D. 西北部多晴朗天气，日照时间长"], answer: B, rubric: null, rubric_source: null, rubric_status: not_applicable, verified: true}
+      - id: "11"
+        type: 单项选择题
+        score: 4
+        material_ref: M7
+        stem: 据图判断
+        options: ["A. 甲区多公共服务设施，靠近住宅区", "B. 乙是位于郊区的高新技术产业园区", "C. 丙区商业网点等级低，服务半径小", "D. 丁为中心商务区，能耗昼夜差异大"]
+        answer: B
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+  - name: 非选择题（必考题）
+    note: 北京卷地理综合题按原卷题号录入；第 36 题 36 分，第 40 题第（2）问 10 分，第 41 题第（1）问 10 分，合计 56 分。
+    questions:
+      - id: "36"
+        type: 综合题
+        score: 36
+        material: |
+          古人登上大别山主峰，不禁感叹南北两侧的景色：“山之南山花烂漫，山之北白雪皑皑，此山大别于他山也！”
+          图示灌区是我国高产农田建设的重点区域之一，该区水利工程具有“蓄、引、提、排相结合”的特色。
+          国家大力推进信息化、工业化协同发展，实施精准扶贫政策，为大别山区农产品加工业发展带来新契机。（图 12 见来源 PDF）
+        stem: 36.（36 分）读图 12，回答下列问题。
+        sub_questions:
+          - {id: "36(1)", type: 简答题, score: 8, stem: 推断古人登山的季节，分析该季节南北景色差异的原因。 , answer: "春季。位于亚热带北部；主峰海拔高，气温低，有季节性积雪；山北为阴坡，山南为阳坡，阴坡气温低于阳坡。", rubric: null, rubric_source: null, rubric_status: not_found, rubric_note: 未见官方评分细则。, verified: true}
+          - {id: "36(2)", type: 简答题, score: 10, stem: 简述形成该特色的自然条件，说明灌区水利工程在高产农田建设中的功能。 , answer: "地势低平，河网密布；年降水量较大且集中在夏季，降水量年际变化大。灌溉，抗旱，蓄洪，排涝。", rubric: null, rubric_source: null, rubric_status: not_found, rubric_note: 未见官方评分细则。, verified: true}
+          - {id: "36(3)", type: 简答题, score: 10, stem: 分析甲高速公路施工难度大的原因，概述该公路对大别山区社会经济发展的影响。 , answer: "经过山地、河流，需要修建隧道、桥梁。扩大对外联系；缩短距离，节约时间；带动相关产业；增加就业。", rubric: null, rubric_source: null, rubric_status: not_found, rubric_note: 未见官方评分细则。, verified: true}
+          - {id: "36(4)", type: 简答题, score: 8, stem: 阐述大别山区发展农产品加工业的有利因素。 , answer: "政策和技术支持；农产品资源丰富，接近原料地；距合肥、武汉等大中城市较近，市场广阔；修建高速公路，交通运输条件改善。", rubric: null, rubric_source: null, rubric_status: not_found, rubric_note: 未见官方评分细则。, verified: true}
+      - id: "40"
+        type: 综合题
+        score: 10
+        material: |
+          河南安阳西高穴曹操墓和江西南昌刘贺墓都是近年来的重大考古发现（原表见来源 PDF）。海昏侯墓将规划建设成国家考古遗址公园。
+        stem: 40.（18 分）本题为文综共用题，仅录其中的地理设问第（2）问（10 分）。
+        sub_questions:
+          - {id: "40(2)", type: 简答题, score: 10, stem: 列举该遗址公园对当地旅游业发展的影响。 , answer: "增加旅游资源数量，丰富旅游资源种类，扩展旅游线路，提高旅游目的地知名度；扩大客源市场，增加旅游业收入；促进旅游设施建设和交通条件改善。", rubric: null, rubric_source: null, rubric_status: not_found, rubric_note: 未见官方评分细则。, verified: true}
+      - id: "41"
+        type: 综合题
+        score: 10
+        material: |
+          法国作家大仲马在《基督山伯爵》中，对马赛进行了刻画。图 13 为马赛的地理位置及港区旧貌图。马赛三面被石灰岩山丘所环抱，气候宜人，拥有法国最大的海港。（图见来源 PDF）
+        stem: 41.（26 分）本题为文综共用题，仅录其中的地理设问第（1）问（10 分）。
+        sub_questions:
+          - {id: "41(1)", type: 简答题, score: 10, stem: 简述马赛成为法国天然良港的条件。 , answer: "位于地中海沿岸；为基岩海岸，港阔水深；海湾风浪小，潮差小；靠近罗讷河口；腹地广阔。", rubric: null, rubric_source: null, rubric_status: not_found, rubric_note: 未见官方评分细则。, verified: true}

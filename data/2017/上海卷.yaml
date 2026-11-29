@@ -1,0 +1,422 @@
+meta:
+  year: 2017
+  paper: 上海卷
+  region: 上海
+  subject: 地理
+  exam_type: 学业水平考试
+  total_score: 100
+  source:
+    name: 博档网 bodocs.net（上海市高中毕业统一学业考试地理试卷 Word 版）
+    url: https://www.bodocs.net/doc/0f22638475.html
+    accessed: 2026-11-30
+  completeness: partial
+  notes: |
+    卷头原文（据 bodocs.net 与 huixiang.com）：“2017年上海市普通高中学业水平等级性考试 地理试卷
+    考生注意：1.试卷满分100分，考试时间60分钟。2.本考试分设试卷和答题纸。试卷包括两部分，
+    第一部分为选择题，第二部分为综合分析题，所有试题均为简答题。”
+    选择题20题×2分=40分，综合分析题三大题各20分=60分，合计100分。
+    2017年起上海地理高考改为“普通高中学业水平等级性考试”（等级考），与2015—2016年的全国高考上海卷（150分）不同。
+    上海市教育考试院不公开该卷官方原件，所获为 bodocs.net Word 版与 huixiang.com 解析版：
+    两站题干、题号、选项、分值、答案键一致，但均非考试院原件，故 verification.status: partial。
+    原卷配图（人口年龄构成图、地月位置图、光照节气图、芬兰区域图、青藏高原震区图、白洋淀区域图）未取得可用图件，
+    figures 留空，材料文字中保留“下图/图中”提示，不臆造图形内容。
+    deep-dive 阶段在 book118.com、wenku.baidu.com 找到《2017年上海市普通高中学业水平等级考试
+    地理试卷 答案要点及评分标准》（21—32题逐点分值，如“（2分）”“任答两点，每点2分”），
+    题干、题号、分值与本卷逐项一致；按协议以 found 收录，rubric_source 标“二手：文库转载”，
+    非直接取自考试院官网。
+
+verification:
+  method: dual_domain
+  status: partial
+  checked_at: 2026-11-30
+  rule: 两个不同注册域名的同名试卷，题干、题号、选项、分值逐题一致才判定 verified；上海官方不公开原件，仅有第三方转载，故降级 partial。
+  sources:
+    - domain: bodocs.net
+      title: 上海市高中毕业统一学业考试地理试卷(word版)（页内标题为2017年上海市普通高中学业水平等级性考试地理试卷）
+      url: https://www.bodocs.net/doc/0f22638475.html
+      format: 网页文档预览（Word 版全文）
+      used_for: 卷头、题干、题号、选项、分值
+    - domain: huixiang.com
+      title: 2017年上海市高考地理试题及答案
+      url: http://www.huixiang.com/edu/gaokao/22/22439.html
+      format: 网页文档预览（含参考答案）
+      used_for: 题干核对、答案键、综合题参考答案
+  question_text: |
+    逐题比对 bodocs.net Word 版与 huixiang.com 解析版：第1题文昌卫星发射基地影响因素四个选项、
+    第2题东京飞上海的北京时间四个选项、第3题智利火山岩浆岩四个选项，题干、题号、选项与答案
+    （1.A 2.C 3.A）两站完全一致；第4—20题题干、题号、选项一致。综合分析题（一）芬兰、
+    （二）青藏高原地震、（三）白洋淀与雄安新区，材料主题、设问内容与分值两站一致（各20分）。
+    图形题（第11、19、20题）选项在 huixiang 版中被剥离为 A/B/C/D 标号，按 bodocs 版文字选项录入。
+  answer_key: |
+    两源答案键一致：1 A、2 C、3 A、4 A、5 D、6 A、7 D、8 D、9 C、10 B、11 C、12 B、
+    13 B、14 A、15 C、16 B、17 D、18 A、19 C、20 D。
+    综合题21—32题答案按 huixiang.com 解析版录入，bodocs.net 搜索摘要可核对其前若干题要点一致。
+  discrepancies: |
+    1. 第16题选项：bodocs.net 作“A.①② B.②④ C.①③ D.③④”，huixiang.com 网页文本中四项序号被剥离，
+       仅存 A．B．C．D．，按 bodocs.net 录入。第11、19、20题同属图形/图像选项，huixiang 版亦仅剩标号。
+    2. 第32题（雄安新区解决白洋淀“干淀”措施）：huixiang.com 网页预览在“防治水污…”处截断，
+       其余要点未取得，answer 字段只录已获文本并注明截断，不臆造补全。
+    3. 上海考试院未公布官方原件与官方答案，全部来源均为第三方转载，按任务要求不标 verified。
+  rubric_note: |
+    检索范围：bodocs.net、huixiang.com、diyifanwen.net、21cnjy.com、ksft.cn、book118.com、
+    wenku.baidu.com。前五站仅第三方解析版答案；book118.com《2017年上海市地理等级考试卷.doc》
+    与 wenku.baidu.com 同标题文档含“答案要点及评分标准”逐点分值原文（21—32题），
+    属文库转载、非直接取自考试院官网，按协议以 found 收录并标二手来源；不以解析反推。
+    原文见 papers/2017/上海卷/sources/book118.com-rubric.txt。
+    注意：来源把第30题标为（4分）但点值合计为6分，本文件按原卷题干与 score 记6分，按边界不改 score。
+
+sections:
+  - name: 选择题
+    note: 共40分，每小题2分，每小题只有一个正确答案；第11、19、20题原卷为图形选项，文字版仅保留 A—D 标号。
+    questions:
+      - id: "1"
+        type: 单项选择题
+        score: 2
+        stem: “椰林婆娑送天舟”。选择海南文昌作为我国又一个卫星发射基地的重要影响因素是
+        options: ["A. 纬度", "B. 地貌", "C. 水文", "D. 气候"]
+        answer: A
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "2"
+        type: 单项选择题
+        score: 2
+        stem: 当地时间某日14时，一架飞机从东京国际机场（东9区）起飞，大约3小时后抵达上海浦东国际机场，到达时的北京时间约为
+        options: ["A. 14时", "B. 15时", "C. 16时", "D. 17时"]
+        answer: C
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "3"
+        type: 单项选择题
+        score: 2
+        stem: 2017年3月智利比亚里卡火山再次爆发。火山喷出的岩浆物质冷凝形成的岩石是
+        options: ["A. 玄武岩", "B. 花岗岩", "C. 石灰岩", "D. 大理岩"]
+        answer: A
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "4"
+        type: 单项选择题
+        score: 2
+        stem: 我国新一代静止气象卫星“风云四号”能对云、雾、雨、雪等天气现象进行精密观测。这些天气现象主要出现在
+        options: ["A. 对流层", "B. 平流层", "C. 中间层", "D. 散逸层"]
+        answer: A
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "5"
+        type: 单项选择题
+        score: 2
+        stem: 在亚欧大陆某些沿海地区，常会出现“东风送雨”现象。在下列气候类型中，最可能出现这一现象的是
+        options: ["A. 热带沙漠气候", "B. 温带海洋性气候", "C. 地中海气候", "D. 亚热带季风气候"]
+        answer: D
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "6"
+        type: 单项选择题
+        score: 2
+        stem: 2016年我国沿海海平面上升近38毫米，上升幅度为30多年来最大。如果这一现象持续下去，沿海城市可采取的应对措施是①提升防潮排涝能力 ②控制城市地面沉降 ③加速城市化进程 ④植树造林修复生态
+        options: ["A. ①②", "B. ①③", "C. ②④", "D. ③④"]
+        answer: A
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "7"
+        type: 单项选择题
+        score: 2
+        stem: 北京借助盛行风正在着手打造六条“城市风道”，其主要目的是为了在冬季
+        options: ["A. 缓解干旱现象", "B. 增强热岛效应", "C. 减轻霜冻危害", "D. 吹散大气雾霾"]
+        answer: D
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "8"
+        type: 单项选择题
+        score: 2
+        stem: 水循环由多个环节组成。下列地理现象中，属于“水汽输送”环节的是
+        options: ["A. 长江东流", "B. 海水倒灌", "C. 台风登陆", "D. 黄河凌汛"]
+        answer: D
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "9"
+        type: 单项选择题
+        score: 2
+        stem: 下列洋流中，能对大陆东部沿海地区产生降温减湿作用的是
+        options: ["A. 加利福尼亚寒流", "B. 千岛寒流", "C. 西澳大利亚寒流", "D. 秘鲁寒流"]
+        answer: C
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "10"
+        type: 单项选择题
+        score: 2
+        stem: 据报道，黑龙江某市近20万老人“南下养老”。从气候因素考虑，最适宜养老的是
+        options: ["A. 上海", "B. 南京", "C. 海南", "D. 杭州"]
+        answer: B
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "11"
+        type: 单项选择题
+        score: 2
+        stem: 下列是我国四个城市2016年的人口年龄构成图（原图见来源链接）。图中能反映“后备劳动人口”比重最大的城市是
+        options: ["A. 甲市", "B. 乙市", "C. 丙市", "D. 丁市"]
+        answer: C
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "12"
+        type: 单项选择题
+        score: 2
+        stem: 我国科学家在盐碱地种植水稻试验已获成功，推广这项技术对世界的意义在于①扩大水稻种植面积 ②降低种植的劳动力需求 ③充分利用土地资源 ④增加水稻年内播种次数
+        options: ["A. ①②", "B. ①③", "C. ②④", "D. ③④"]
+        answer: B
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "13"
+        type: 单项选择题
+        score: 2
+        stem: 北美五大湖沿岸城市群的中心城市是
+        options: ["A. 纽约", "B. 芝加哥", "C. 波士顿", "D. 华盛顿"]
+        answer: B
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "14"
+        type: 单项选择题
+        score: 2
+        stem: 第三产业具有明显的地域差异。根据2015年第三产业比重及全国排名表（上海67.8%、第2；西藏53.8%、第3；海南53.3%、第4；山西53.2%、第5），下列四个省级行政区中，金融业对当地第三产业贡献最大的是
+        options: ["A. 上海", "B. 西藏", "C. 海南", "D. 山西"]
+        answer: A
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "15"
+        type: 单项选择题
+        score: 2
+        stem: 20世纪90年代初，某台商在上海投资建厂，然后逐渐向江苏、安徽等省扩展。2015年开始向东南亚国家柬埔寨转移。由此推测该企业很可能属于
+        options: ["A. 技术主导型", "B. 原料主导型", "C. 劳动力主导型", "D. 能源主导型"]
+        answer: C
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "16"
+        type: 单项选择题
+        score: 2
+        stem: 有那么一个地中海沿岸国家，该国最有可能出口到我国的产品是①稻米 ②葡萄酒 ③香蕉 ④橄榄油
+        options: ["A. ①②", "B. ②④", "C. ①③", "D. ③④"]
+        answer: B
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "17"
+        type: 单项选择题
+        score: 2
+        stem: 近日，中美两国元首在美国佛罗里达州举行了会晤，这是中西文化的一次“握手”。中美两国所属的文化圈分别是东亚文化圈和
+        options: ["A. 拉丁美洲文化圈", "B. 东欧文化圈", "C. 太平洋文化圈", "D. 西欧文化圈"]
+        answer: D
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "18"
+        type: 单项选择题
+        score: 2
+        stem: 为确保2020年上海崇明岛基本达到世界级生态岛的建设要求，科学家需采集岛内土地资源的影像形状和色调特征信息。其所用的技术主要是
+        options: ["A. 遥感技术", "B. 全球定位系统", "C. 地理信息系统", "D. 数字地球"]
+        answer: A
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "19"
+        type: 单项选择题
+        score: 2
+        stem: 下列地月位置关系图中（白色为光照面，原图见来源链接），表示有可能发生月食现象的是
+        options: ["A. 图A", "B. 图B", "C. 图C", "D. 图D"]
+        answer: C
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "20"
+        type: 单项选择题
+        score: 2
+        stem: 我国二十四节气已成功入选世界非物质文化遗产名录。图中阴影部分为夜半球，虚线为极圈，箭头表示地球自转方向（原图见来源链接）。该图反映的节气是北半球的
+        options: ["A. 春分", "B. 夏至", "C. 秋分", "D. 冬至"]
+        answer: D
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+  - name: 综合题
+    note: 共60分。三大题各20分；均为简答题。原卷小问连续编号21—32。
+    questions:
+      - id: "一"
+        type: 综合题
+        score: 20
+        stem: （一）芬兰素有“千湖之国”的美称，地理环境南北各具特色。读图文资料，回答问题。（20分）
+        material: |
+          芬兰位于欧洲北部，约三分之一的国土在北极圈以内。地势北高南低，北部与中部以丘陵为主，南部沿海以平原为主。芬兰的森林覆盖率达到86%，乳畜产品世界闻名。
+          （附图：芬兰区域图，标有A、B地区，原图见来源链接）
+        sub_questions:
+          - id: "21"
+            type: 简答题
+            score: 4
+            stem: 判断芬兰地理环境的地域差异所体现的地带性规律，并说明判断依据。（4分）
+            answer: 纬度地带性。随着纬度升高，热量降低，农业生产方式由种植业向林业及狩猎业过渡。
+            rubric: 纬度地带性（2分）年均温等温线东西延伸，基本与纬线平行（或年均温由南向北递减）。（2分）
+            rubric_source: 二手：book118.com／wenku.baidu.com（转载《答案要点及评分标准》）
+            rubric_status: found
+            rubric_note: 文库转载官方《答案要点及评分标准》逐点分值原文，非直接取自考试院官网。见 papers/2017/上海卷/sources/book118.com-rubric.txt。
+            verified: true
+          - id: "22"
+            type: 简答题
+            score: 4
+            stem: 分析芬兰亚寒带针叶林广泛分布的自然地理原因。（4分）
+            answer: 该地属于亚寒带针叶林气候，纬度较高，气温较低，蒸发量较小；受副极地低气压带控制时多锋面雨，极地东风将北冰洋水汽输入，降水量较大，形成亚寒带针叶林带。
+            rubric: 地处高纬（或北极圈穿过），热量偏低，以针叶林为主；大气环流主要受副极地低气压和西风影响，有一定水汽供给；地形以丘陵为主，适宜树木生长。（任答两点，每点2分，共4分。）
+            rubric_source: 二手：book118.com／wenku.baidu.com（转载《答案要点及评分标准》）
+            rubric_status: found
+            rubric_note: 文库转载官方《答案要点及评分标准》逐点分值原文，非直接取自考试院官网。见 papers/2017/上海卷/sources/book118.com-rubric.txt。
+            verified: true
+          - id: "23"
+            type: 简答题
+            score: 6
+            stem: 根据B地区地理环境特征，推测其第一、第二、第三产业适合发展的产业部门。（6分）
+            answer: 第一产业：发展林业；第二产业：利用森林资源丰富的优势，积极发展木材加工业；第三产业：利用独特的极地风光（森林广布，北极圈以北有极光现象），发展旅游业。
+            rubric: |
+              第一产业：以林业（副业、牧业、渔业）为主。（2分）
+              第二产业：以造纸、木材加工及林业机械制造业为主。（2分）
+              第三产业：适宜发展以湖泊、森林景观资源为主的旅游业。（2分）
+            rubric_source: 二手：book118.com／wenku.baidu.com（转载《答案要点及评分标准》）
+            rubric_status: found
+            rubric_note: 文库转载官方《答案要点及评分标准》逐点分值原文，非直接取自考试院官网。见 papers/2017/上海卷/sources/book118.com-rubric.txt。
+            verified: true
+          - id: "24"
+            type: 简答题
+            score: 6
+            stem: A地区是芬兰人口密集、城市众多、经济发达的地区，概述其主要的有利条件。（6分）
+            answer: 气候：纬度较低，气温较高；沿海，受副极地低气压带和极地东风带控制，降水量较大。地形：主要为平原，地势平坦。水资源：有河流流经，水资源丰富。交通：海岸线漫长，海运便捷。经济：较为发达。
+            rubric: 气候相对温和湿润；水资源丰富；地势平坦；耕地较多；岸线曲折可建良港。（任答三点，每点2分，共6分。）
+            rubric_source: 二手：book118.com／wenku.baidu.com（转载《答案要点及评分标准》）
+            rubric_status: found
+            rubric_note: 文库转载官方《答案要点及评分标准》逐点分值原文，非直接取自考试院官网。见 papers/2017/上海卷/sources/book118.com-rubric.txt。
+            verified: true
+      - id: "二"
+        type: 综合题
+        score: 20
+        stem: （二）青藏高原是我国地震频发地区。读图文资料，回答问题。（20分）
+        material: |
+          2016年1月21日，青藏高原东北部某地发生6.4级地震，震源深度10千米。地震发生后，甲村的地震烈度大于乙村。该地区冬、夏季多为偏南风。
+          （附图：震区位置与等高线图，标有甲、乙、丙村，原图见来源链接）
+        sub_questions:
+          - id: "25"
+            type: 简答题
+            score: 4
+            stem: 引起该次地震的是哪两大板块？地震烈度甲村大于乙村的判断理由是什么？（4分）
+            answer: 印度洋板块与亚欧板块碰撞，地壳运动活跃。甲村震中距较小，居民点较多、人口稠密，故烈度较大。
+            rubric: 亚欧板块和印度洋板块。（2分）甲村比乙村的震中距小。（2分）
+            rubric_source: 二手：book118.com／wenku.baidu.com（转载《答案要点及评分标准》）
+            rubric_status: found
+            rubric_note: 文库转载官方《答案要点及评分标准》逐点分值原文，非直接取自考试院官网。见 papers/2017/上海卷/sources/book118.com-rubric.txt。
+            verified: true
+          - id: "26"
+            type: 简答题
+            score: 6
+            stem: 分析影响图示震区开展救灾工作的不利自然条件。（6分）
+            answer: 气候：地处青藏高原，地势高，高寒缺氧，不利于救援。地形地势：地处洼地，落差较大，交通不便；位于两条断裂带之间，地质结构不稳定。土壤：地势落差大，地震易引发滑坡。
+            rubric: 地震发生在当地的冬季，天气寒冷（2分）；地处高原，地形复杂（2分）；地震导致山体崩塌、堰塞湖溃坝等次生灾害（或余震频发）（2分）。
+            rubric_source: 二手：book118.com／wenku.baidu.com（转载《答案要点及评分标准》）
+            rubric_status: found
+            rubric_note: 文库转载官方《答案要点及评分标准》逐点分值原文，非直接取自考试院官网。见 papers/2017/上海卷/sources/book118.com-rubric.txt。
+            verified: true
+          - id: "27"
+            type: 简答题
+            score: 4
+            stem: 该震区可以采取哪些抗震救灾措施？（4分）
+            answer: 预防类：加强教育和宣传，提高防灾减灾安全意识；加强预报、及时预警；制定防震减灾应急方案等。治理类：加固山体，防止滑坡；及时救援等。
+            rubric: 及时接收余震预报与监测信息；快速提供救援物资、设备和资金；加强防寒保暖工作；做好当地居民的心理疏导；防止瘟疫疾病传染。（任答两点，每点2分，共4分。）
+            rubric_source: 二手：book118.com／wenku.baidu.com（转载《答案要点及评分标准》）
+            rubric_status: found
+            rubric_note: 文库转载官方《答案要点及评分标准》逐点分值原文，非直接取自考试院官网。见 papers/2017/上海卷/sources/book118.com-rubric.txt。
+            verified: true
+          - id: "28"
+            type: 简答题
+            score: 6
+            stem: 在灾后重建过程中，有专家认为丙村不适合原址重建。说明丙村需要异地重建的依据。（6分）
+            answer: 丙地等高线较密集，坡度较大；该地冬夏季节的偏南风将印度洋水汽输入，在丙处受地形抬升，多地形雨，易引发泥石流、滑坡等地质灾害。
+            rubric: 丙村位于断裂带附近，地质构造复杂，地质基础不稳定（2分）；等高线密集，地势陡峭（2分）；且位于迎风坡，因地形雨易引发山体滑坡或泥石流（2分）。
+            rubric_source: 二手：book118.com／wenku.baidu.com（转载《答案要点及评分标准》）
+            rubric_status: found
+            rubric_note: 文库转载官方《答案要点及评分标准》逐点分值原文，非直接取自考试院官网。见 papers/2017/上海卷/sources/book118.com-rubric.txt。
+            verified: true
+      - id: "三"
+        type: 综合题
+        score: 20
+        stem: （三）“水到白洋阔连天”，被誉为“华北之肾”的三百里白洋淀，在建设雄安新区过程中成为生态保护重点。读图文资料，回答问题。（20分）
+        material: |
+          白洋淀（淀为浅湖）是华北地区主要的淡水湿地分布区。自20世纪80年代以来，白洋淀流域人口激增，工农业发展较快，大量开采地下水，上游大批水库截水，毁林开荒，水土流失严重，河道淤积，入淀水量明显下降。
+          2017年4月1日，我国正式发布设立雄安新区的重要决定。
+          （附图：白洋淀区域图，原图见来源链接）
+        sub_questions:
+          - id: "29"
+            type: 简答题
+            score: 4
+            stem: 从人文地理角度，概述白洋淀所在的雄安新区的区域开发优势条件。（4分）
+            answer: 交通：公路、铁路网络密集，交通便捷；临近北京空港，航空运输便捷。科技：临近北京，便于引进先进的产业、技术和人才。政策：政府政策扶持。人口：现阶段人口较少，城市开发程度低，开发成本低，发展空间宽阔。
+            rubric: 临近京津地区，能够承接大都市经济、技术、文化等方面的功能；公路、铁路四通八达，交通便利；土地资源丰富，地价较低；劳动力资源较充足。（任答两点，每点2分，共4分。）
+            rubric_source: 二手：book118.com／wenku.baidu.com（转载《答案要点及评分标准》）
+            rubric_status: found
+            rubric_note: 文库转载官方《答案要点及评分标准》逐点分值原文，非直接取自考试院官网。见 papers/2017/上海卷/sources/book118.com-rubric.txt。
+            verified: true
+          - id: "30"
+            type: 简答题
+            score: 6
+            stem: 从气候的角度，分析白洋淀1、2月和5、6月水位偏低的原因。（6分）
+            answer: 1、2月受冬季风控制，降水量较少；5、6月夏季风未临，降水量较少，且气温回升快，蒸发量较大。
+            rubric: 1、2月：受冬季风影响（1分），降水明显偏少，因此入淀水量小（2分）。5、6月：升温快，蒸发旺盛（1分），东部雨带未进入该区域，气候比较干旱，因此入径流量小（2分）。
+            rubric_source: 二手：book118.com／wenku.baidu.com（转载《答案要点及评分标准》）
+            rubric_status: found
+            rubric_note: 文库转载官方《答案要点及评分标准》逐点分值原文（来源标题标4分，点值合计6分；本文件按原卷题干记6分）。见 papers/2017/上海卷/sources/book118.com-rubric.txt。
+            verified: true
+          - id: "31"
+            type: 简答题
+            score: 4
+            stem: 概述白洋淀在调节保护生态环境方面的具体表现。（4分）
+            answer: 气候：调节气温，使气温日变化和季节变化减小；增加蒸发量，增加降水量。水文：调节河流径流量，使径流量季节变化减小、洪峰推迟；涵养水源，使河流含沙量减少。生物：保持生物多样性。
+            rubric: 涵养水源；调节气候；降解污染，净化水体；调节径流，减少洪涝灾害；保护生物多样性。（任答两点，每点2分，共4分。）
+            rubric_source: 二手：book118.com／wenku.baidu.com（转载《答案要点及评分标准》）
+            rubric_status: found
+            rubric_note: 文库转载官方《答案要点及评分标准》逐点分值原文，非直接取自考试院官网。见 papers/2017/上海卷/sources/book118.com-rubric.txt。
+            verified: true
+          - id: "32"
+            type: 简答题
+            score: 6
+            stem: 20世纪80年代以来，白洋淀几度面临“干淀”困境。为解决这一困境，雄安新区在建设中可以采取哪些有效措施？（6分）
+            answer: 开源：引黄河水入白洋淀（跨流域调水）；海水淡化；合理开采地下水等。节流：提高水资源利用率；发展节水农业（滴灌或喷灌）；防治水污……（huixiang.com 网页预览在此处截断，其余要点未获取，不臆造补全）
+            rubric: 植树造林，退耕还湖；控制地下水开采；控制人口容量；统筹调配流域用水量；发展节水型产业；提高水资源利用率。（任答三点，每点2分，共6分。）
+            rubric_source: 二手：book118.com／wenku.baidu.com（转载《答案要点及评分标准》）
+            rubric_status: found
+            rubric_note: 文库转载官方《答案要点及评分标准》逐点分值原文，非直接取自考试院官网；评分细则要点与 huixiang.com 截断的参考答案互补，不臆造。见 papers/2017/上海卷/sources/book118.com-rubric.txt。
+            verified: false

@@ -1,0 +1,421 @@
+meta:
+  year: 2015
+  paper: 广东文综卷
+  region: 广东
+  subject: 地理
+  exam_type: 普通高考
+  total_score: 100
+  source:
+    name: 二一教育（21cnjy.com 广东卷文综地理试题与解析）
+    url: https://zy.21cnjy.com/1866516
+    accessed: 2026-11-30
+  completeness: full
+  notes: |
+    仅收录 2015 年广东省文科综合试卷（文科综合试卷 A）中的地理部分。按原卷卷头：地理为“一、选择题：本大题共 11 小题，每小题 4 分，共 44 分”，
+    非选择题为 40 题（26 分）与 41 题（30 分），合计 100 分；本卷地理部分无选做题。
+    （任务简报中“选择题 1-11、综合 36/37、选考 43/44 二选一”为文综地理通用示例；广东卷经原卷版 PDF 文字预览、二一教育文综试题、
+    86doc 参考答案页核对，实际原卷题号为 1～11、40、41，故按原卷题号录入。）
+    题干、题号、选项与分值以 86doc.com 原卷文字预览与 21cnjy.com 文综试题版互校；答案键取自 86doc.com“参考答案及评分标准”，
+    并经二一教育解析版、蚂蚁文库解析版、百度文库版多方比对。原卷配图未取得可用图片文件，故不写 figures，原图见各来源链接。
+    参考答案为网络整理版，非广东省教育考试院官方发布；评分细则未找到，40、41 题各小问一律 rubric_status: not_found。
+
+verification:
+  method: dual_domain
+  status: verified
+  checked_at: 2026-11-30
+  rule: 两个不同域名来源的同名试卷，题干、题号、选项与分值逐题一致，即判定试卷真实；答案另行多源比对。
+  sources:
+    - domain: 21cnjy.com
+      title: 2015广东高考文综试题下载_2015高考真题精编版／广东卷文综（地理部分）-2015年高考部分试题解析（参考版）
+      url: https://zy.21cnjy.com/1866516
+      format: 网页文字版（含试题与解析）
+      used_for: 题干、题号、分值、答案、解析
+    - domain: 86doc.com
+      title: 2015年广东高考地理试题及答案（含2015年广东卷文科综合地理参考答案及评分标准）
+      url: http://www.86doc.com/edu/shijuan/0/727.html
+      format: PDF 原卷文字预览（试卷 A）
+      used_for: 原卷题号、选项、分值、答案键
+    - domain: mayiwenku.com
+      title: 2015广东高考文综地理、答案和解析
+      url: https://www.mayiwenku.com/p-53872793.html
+      format: 网页文字版
+      used_for: 题干、选项、答案核对
+    - domain: ksft.cn
+      title: 2015年广东省高考地理试卷（含解析）
+      url: https://www.ksft.cn/article/v7l0
+      format: 网页文字版
+      used_for: 题干、题号核对
+    - domain: jinchutou.com
+      title: 2015年广东高考文科综合地理试卷(含答案及详细解析).pdf
+      url: https://m.jinchutou.com/p-47320728.html
+      format: 网页文字预览
+      used_for: 题干、答案核对
+    - domain: ytowin.com
+      title: 2015年高考文综(地理)广东卷-41.统计图判读、湖泊的作用、南水北调、土地利用类型和工业发展
+      url: https://news.ytowin.com/2016/315/9/496458c25730e9.html
+      format: 网页文字版
+      used_for: 第 41 题答案核对
+  question_text: 逐题一致（86doc.com 原卷文字预览与 21cnjy.com 文综试题版比对第 1、2、3、4、6、9、11、40、41 题的题干、题号、选项与分值，全部一致；mayiwenku.com、ksft.cn、jinchutou.com 提供旁证）
+  answer_key: 1 C、2 D、3 A、4 D、5 B、6 B、7 C、8 B、9 C、10 D、11 A
+  discrepancies: |
+    第 5 题 D 项：86doc.com 原卷预览、mayiwenku.com、百度文库版均为“浙江”，21cnjy.com 误作“湛江”；按原卷取“浙江”。
+    第 7 题 B 项：86doc.com 原卷预览与 21cnjy.com 均为“华北地区”，mayiwenku.com 误作“华南地区”；按原卷取“华北地区”。两版答案均为 C，不影响答案键。
+    第 40(2) 判断理由：86doc.com 作“马苏库位于河流上游”，21cnjy.com 作“图示河流由马苏库流向博韦”，两者语义一致，正文并列保留。
+    第 40(4)、41(5) 答案要点在不同整理版中措辞与数量略有差异（如 21cnjy.com 含“地形平坦，利于建厂”，86doc.com 含“地处沿海平原，建港条件好”；
+    41(5) 有“限制造纸等污染企业规模”与“限制污水排放量大的工业”两种表述），均属要点措辞差异，正文取 86doc.com 官方味更重的版本并在 analysis 中注明另一版本。
+    个别网站把地理部分重排为“1～11、12～13”，本库按原卷题号 1～11、40、41 录入。
+  rubric_note: |
+    已按协议执行三组检索：①“2015 广东卷 文综 地理 评分细则 阅卷 给分点 评分标准”；②“2015 广东高考地理 40题 41题 评分参考 逐点给分 得分点”；
+    ③排查 86doc.com（页面标题含“参考答案及评分标准”）、百度文库、二一教育、蚂蚁文库、人人文库《高考地理评卷情况2015》、新浪教育阅卷点评、优途升学等。
+    结论：86doc.com 虽题名为“参考答案及评分标准”，但主体仅列各小问参考答案与小问总分（4/4/6/6/6、6/4/6/6/8），**未逐点给出分值**；
+    百度文库某转录版对 40(2)、40(3) 拆出 2 分/4 分等细项，但与 86doc.com 版在要点归并与 40(4) 答案上冲突，且非考试院原件，不足以采信为官方细则。
+    另命中《高考地理评卷情况2015》与阅卷组长点评，均为评析性质，无给分点分值。
+    故 40、41 题各小问一律 rubric_status: not_found、rubric: null，不以解析反推细则。
+
+sections:
+  - name: 选择题
+    note: 一、选择题：本大题共 11 小题，每小题 4 分，共 44 分。在每小题列出的四个选项中，只有一项是符合题目要求的。
+    materials:
+      M1: |
+        数字高程模型是对地貌形态的虚拟表示，可描述地面高程信息。图 1 为某旅游区的数字高程模型图，图中甲、乙、丙、丁四处观景平台视野最广的可能是（  ）
+      M2: |
+        大规模的火山爆发可能造成地表温度下降。其合理的解释是火山爆发导致（  ）
+      M3: |
+        有文献表述：“地带性就是地球形状和地球的运动特征引起地球上太阳辐射分布不均而产生有规律的分异”。按此理解。下列景观变化属于地带性的是（  ）
+      M4: |
+        表 1 为 2009 年四个国家的人口数及百万人口以上大城市人口占本国人口比重统计表。由此可判断该年（  ）
+        表 1：中国 1338 百万人、17%；印度 1155 百万人、1.3%（86doc 版作 13%）；德国 82 百万人、8%；美国 307 百万人、4.5%（86doc 版作 45%）。*未含台湾省统计数据。
+      M5: |
+        图 2 为 2005 年～2012 年我国某省常住人口数量变化图。由图可推断该省是（  ）
+      M6: |
+        河流的河床形态，受流域内多种因素的影响，下列因素中，对河床形态影响不大的是（  ）
+      M7: |
+        雾是悬浮于近地面空气中的大量水滴或冰晶，使水平能见度小于 1 km 的物理现象。读我国某省多年平均年雾日数分布图（图 3），结合所学知识，完成 7～8 题。
+      M8: |
+        夏季，我国部分城市城区常因暴雨而出现积水成灾的内涝现象。下列措施中，对减轻此类灾害基本无效的是（  ）
+      M9: |
+        图 4 为地震灾后城市重建选址地质因素分析示意图。从地质安全角度考虑，图示甲、乙、丙、丁四个区域中，最适宜城市重建的是（  ）
+      M10: |
+        调查研究发现，内蒙古东部某农牧交错区（43°32′N—44°32′N）居民点的密度，阴坡大于阳坡。其合理的解释是阴坡冬半年（  ）
+    questions:
+      - id: "1"
+        type: 单项选择题
+        score: 4
+        material_ref: M1
+        stem: 图中甲、乙、丙、丁四处观景平台视野最广的可能是（  ）
+        options:
+          - A. 甲
+          - B. 乙
+          - C. 丙
+          - D. 丁
+        answer: C
+        analysis: 丙地海拔高，视野广。（二一教育解析版）
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "2"
+        type: 单项选择题
+        score: 4
+        material_ref: M2
+        stem: 其合理的解释是火山爆发导致（  ）
+        options:
+          - A. 大气二氧化碳浓度增加
+          - B. 高纬度地区极光现象减少
+          - C. 地球表面长波辐射增强
+          - D. 到达地面的短波辐射减弱
+        answer: D
+        analysis: 火山灰削弱太阳短波辐射，使到达地面的短波辐射减弱，地表温度下降；二氧化碳增加会使气温上升。（二一教育解析版）
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "3"
+        type: 单项选择题
+        score: 4
+        material_ref: M3
+        stem: 按此理解。下列景观变化属于地带性的是（  ）
+        options:
+          - A. 非洲西部从赤道向南北出现的森林——草原——荒漠景观
+          - B. 阿尔卑斯山从山麓向上出现的森林——草甸——寒漠景观
+          - C. 内蒙古自治区从东向西出现的森林——草原——荒漠景观
+          - D. 新疆维吾尔自治区塔里木盆地出现的荒漠——绿洲景观
+        answer: A
+        analysis: 文献所述“地带性”指由地球形状与运动导致的太阳辐射纬度差异，即从赤道到两极的地域分异；非洲西部从赤道向南北的景观变化符合此规律。（蚂蚁文库解析版）
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "4"
+        type: 单项选择题
+        score: 4
+        material_ref: M4
+        stem: 由此可判断该年（  ）
+        options:
+          - A. 中国的城市化水平已经明显超过了德国
+          - B. 中国百万人口以上大城市数量比德国少
+          - C. 中国百万人口以上大城市人口比美国少
+          - D. 中国百万人口以上大城市人口比印度多
+        answer: D
+        analysis: 表中数据不能判断城市化水平与大城市数量；但由人口总数与百万人口以上大城市人口比重可推算大城市人口数量，中国多于美国和印度。（二一教育解析版）
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "5"
+        type: 单项选择题
+        score: 4
+        material_ref: M5
+        note: 21cnjy.com 把 D 项误作“湛江”，86doc.com 原卷预览、mayiwenku.com 与百度文库版均为“浙江”，按原卷取“浙江”。
+        stem: 由图可推断该省是（  ）
+        options:
+          - A. 海南
+          - B. 四川
+          - C. 广东
+          - D. 浙江
+        answer: B
+        analysis: 图中该省常住人口总量下降，四川经济发展水平相对较低、人口外迁多，且 2010 年重庆分离使人口减少更多；海南、广东、浙江以人口迁入为主。（蚂蚁文库解析版）
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "6"
+        type: 单项选择题
+        score: 4
+        material_ref: M6
+        stem: 下列因素中，对河床形态影响不大的是（  ）
+        options:
+          - A. 岩石性质
+          - B. 通航里程
+          - C. 地质构造
+          - D. 降水多少
+        answer: B
+        analysis: 岩石性质、地质构造、降水多少影响河水对河床的侵蚀，进而影响河床形态；通航里程不影响侵蚀作用。（二一教育解析版）
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "7"
+        type: 单项选择题
+        score: 4
+        material_ref: M7
+        note: mayiwenku.com 把 B 项误作“华南地区”，86doc.com 原卷预览与 21cnjy.com 均为“华北地区”，按原卷取“华北地区”；两版答案均为 C。
+        stem: 该省位于我国的（  ）
+        options:
+          - A. 西北地区
+          - B. 华北地区
+          - C. 东北地区
+          - D. 西南地区
+        answer: C
+        analysis: 从图示经纬度判断，该省位于东北地区。（二一教育解析版）
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "8"
+        type: 单项选择题
+        score: 4
+        material_ref: M7
+        stem: 下列因素中，对该省多年平均年雾日数空间分布影响最大的是（  ）
+        options:
+          - A. 河流泥沙含量
+          - B. 地形起伏
+          - C. 西南季风强弱
+          - D. 土壤厚度
+        answer: B
+        analysis: 东南部位于东南季风迎风坡，降水多、水汽足，雾日多；向西北受山地阻挡降水少。河流泥沙与土壤厚度影响不大，该省不受西南季风影响。（二一教育解析版）
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "9"
+        type: 单项选择题
+        score: 4
+        material_ref: M8
+        stem: 下列措施中，对减轻此类灾害基本无效的是（  ）
+        options:
+          - A. 优化城区雨污管网
+          - B. 扩大城区湖泊面积
+          - C. 加高城区防洪大堤
+          - D. 疏浚城区河流水道
+        answer: C
+        analysis: 优化管网、扩大湖面、疏浚河道均利于排水蓄水；加高防洪大堤不能排放城区积水，基本无效。（二一教育解析版）
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "10"
+        type: 单项选择题
+        score: 4
+        material_ref: M9
+        stem: 从地质安全角度考虑，图示甲、乙、丙、丁四个区域中，最适宜城市重建的是（  ）
+        options:
+          - A. 甲
+          - B. 乙
+          - C. 丙
+          - D. 丁
+        answer: D
+        analysis: 据图 4 图例分析地质灾害对城市规划的影响，丁处地质条件最安全。（二一教育、蚂蚁文库解析版）
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "11"
+        type: 单项选择题
+        score: 4
+        material_ref: M10
+        stem: 其合理的解释是阴坡冬半年（  ）
+        options:
+          - A. 冻融作用影响小，房屋地基较稳定
+          - B. 正好地处背风坡，利于抵御强寒潮
+          - C. 积雪较厚，便于牲畜和冬小麦越冬
+          - D. 采光更为充分，利于居民照明取暖
+        answer: A
+        analysis: 该地冬季漫长，阳坡昼夜温差大、冻融作用强，对地基破坏大；阴坡冻融影响小，地基较稳定。阴坡为北坡、迎风坡，气候寒冷，采光差，积雪厚不利于越冬。（二一教育解析版）
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+  - name: 非选择题
+    note: 二、非选择题：第 40 题 26 分、第 41 题 30 分，共 56 分。本卷地理部分无选做题。
+    questions:
+      - id: "40"
+        type: 综合题
+        score: 26
+        material: |
+          加蓬石油、森林资源丰富，但种植业较落后，已耕地面积不到全国土地面积的 2%。根据材料，结合所学知识，完成（1）—（5）题。
+          材料一：加蓬地理位置示意图（图 8）。
+          材料二：加蓬从 2010 年开始禁止原木出口，并制定了长期出口木制成品和半成品的目标。
+        stem: 阅读材料，回答问题。（26 分）
+        sub_questions:
+          - id: "40(1)"
+            type: 简答题
+            score: 4
+            stem: 利伯维尔的气候特点是____________。（4 分）
+            answer: 全年高温多雨。
+            analysis: 利伯维尔位于赤道附近，属热带雨林气候。（二一教育解析版）
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 86doc.com“参考答案及评分标准”仅列小问总分 4 分，未逐点给分；已检索未找到官方评分细则。
+            verified: true
+          - id: "40(2)"
+            type: 简答题
+            score: 4
+            stem: 与博韦处的河面海拔相比，马苏库处的河面海拔较_____。判断理由是____________________。（4 分）
+            answer: 高。判断理由：图示河流由马苏库流向博韦（马苏库位于河流上游）。
+            analysis: 86doc.com 作“马苏库位于河流上游”，21cnjy.com 作“图示河流由马苏库流向博韦”，二者语义一致。（二一教育／86doc 版）
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索但仅得参考答案与小问总分，未见逐点分值的官方细则。
+            verified: true
+          - id: "40(3)"
+            type: 简答题
+            score: 6
+            stem: 我国某企业从加蓬进口一批原油，北京时间 2015 年 5 月 4 日 18 时电话联系对方，此时利伯维尔的区时是 2015 年 5 月_____日_____时。加蓬原油出口到我国的最佳运输方式是__________。（6 分）
+            answer: 4 日 11 时；海洋运输（海运）。
+            analysis: 利伯维尔约东 1 区，比北京时间（东 8 区）晚 7 小时，18－7＝11 时；原油量大、距离远，适宜海运。（二一教育解析版）
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 百度文库某转录版把“海洋运输”拆为 2 分、时间与航运合计 6 分，但与 86doc.com 版归并方式不同且非官方原件，不采信为细则。
+            verified: true
+          - id: "40(4)"
+            type: 简答题
+            score: 6
+            stem: 从自然因素考虑，在让蒂尔港建木材加工厂有哪些优势？（6 分）
+            answer: 近原料地（森林资源丰富）；临近海洋，地理位置优越；地处沿海平原，建港条件好。
+            analysis: 二一教育版另列“土地面积广阔；临近海洋，气候较凉爽，工人便于工作；地形平坦，利于建厂”，属同类要点的不同表述。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索但仅得参考答案要点，未见逐点分值的官方细则。
+            verified: true
+          - id: "40(5)"
+            type: 简答题
+            score: 6
+            stem: 分析加蓬发展种植业的有利自然条件。（6 分）
+            answer: 地处低纬，热量充足（或处热带雨林气候区，水热充足）；后备耕地资源丰富；地形平坦。
+            analysis: 从气候（水热）、土地（后备耕地）、地形三方面归纳。（二一教育／86doc 版）
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索但仅得参考答案要点，未见逐点分值的官方细则。
+            verified: true
+
+      - id: "41"
+        type: 综合题
+        score: 30
+        material: |
+          山东省南部的南四湖，是微山湖、昭阳湖、独山湖、南阳湖等四个相连湖的总称，是南水北调东线工程的重要通道，沿湖地区工业以煤炭、电力、造纸为主。根据材料，结合所学知识，完成（1）—（5）题。
+          材料一：南四湖地理位置示意图（图 9）。
+          材料二：南四湖及周边地区 1982 年与 2012 年各景观类型面积统计图（图 10）。
+        stem: 阅读材料，回答问题。（30 分）
+        sub_questions:
+          - id: "41(1)"
+            type: 简答题
+            score: 6
+            stem: 南四湖湖盆狭长，总体呈_____走向。部分入湖河流不定期出现断流现象。主要原因可能是_____。（6 分）
+            answer: 西北—东南走向；地处季风气候区，河流流量的季节变化大；工农业及生活用水（尤其灌溉用水）量大，导致断流。
+            analysis: 由湖盆延伸方向判断为西北—东南走向；断流与降水季节变化大、用水量大有关。（86doc／优途升学版）
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索但仅得参考答案要点与小问总分，未见逐点分值的官方细则。
+            verified: true
+          - id: "41(2)"
+            type: 简答题
+            score: 4
+            stem: 南四湖及周边地区各景观类型中，1982 年面积最大的是_____；1982—2012 年间，面积增加最多的景观类型是_____。（4 分）
+            answer: 湖泊；台田鱼塘。
+            analysis: 读图 10，注意图例年份信息，1982 年湖泊面积最大，台田鱼塘增加最多。（二一教育解析版）
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索但仅得参考答案，未见逐点分值的官方细则。
+            verified: true
+          - id: "41(3)"
+            type: 简答题
+            score: 6
+            stem: 分析 1982—2012 年南四湖及周边地区沼泽面积大幅度减少的主要人为原因。（6 分）
+            answer: 农业用地增加（开辟为水稻田、台田鱼塘）；建设用地增加；修建人工水渠及水库。
+            analysis: 从图示景观类型面积变化推断人类活动对沼泽的占用。（86doc／优途升学版）
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索但仅得参考答案要点，未见逐点分值的官方细则。
+            verified: true
+          - id: "41(4)"
+            type: 简答题
+            score: 6
+            stem: 分析南水北调东线工程通水后对南四湖地理环境可能带来的有利影响。（6 分）
+            answer: 增加水量，扩大湖水面积，调节气候（缩小温差，增加空气湿度）；利于保护生物栖息地（生物的多样性）。
+            analysis: 二一教育／百度文库版另列“利于通航、发展养殖业及旅游业”“改善水质”等，属同类要点的不同表述。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 各整理版要点数量不同，且无逐点分值，不采信为官方细则。
+            verified: true
+          - id: "41(5)"
+            type: 简答题
+            score: 8
+            stem: 为了满足调水的水质要求，南四湖沿湖地区工业发展应采取哪些措施？（8 分）
+            answer: 调整工业结构，限制造纸等污染企业的规模；大力发展新兴工业；实行清洁生产；改进生产工艺和设备水平；加强工业污水处理技术及循环使用（污水先处理后排放）；制定相关的规章制度，加强对沿岸工业生产的监督管理。
+            analysis: 优途升学版要点与上一致；百度文库版另列“完善污水处理设施，实施达标排放”“加强教育宣传”等，属同类表述差异。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索但仅得参考答案要点与小问总分 8 分，未见逐点分值的官方细则。
+            verified: true

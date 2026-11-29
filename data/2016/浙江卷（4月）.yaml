@@ -1,0 +1,574 @@
+meta:
+  year: 2016
+  paper: 浙江卷（4月）
+  region: 浙江
+  subject: 地理
+  exam_type: 新高考
+  total_score: 100
+  source:
+    name: 人人文库转载《2016年4月浙江省普通高校招生选考地理试题与解析》；博档网；考神附题；二一教育
+    url: https://m.renrendoc.com/paper/251038924.html
+    accessed: 2026-11-30
+  completeness: full
+  notes: |
+    试卷为 2016 年 4 月浙江省普通高校招生选考科目考试地理卷。
+    卷头：选择题 25×2＝50 分；非选择题 26、27 各 10 分；加试题 28、29 各 15 分；满分 100 分。
+    题干以 renrendoc.com 转载的《试题与解析》全文（含卷头、25 道选择题、
+    26—29 非选择题及各小问分值）为主，bodocs.net 选择题 1—25 逐题互校，
+    ksft.cn 前 7 题互校，zy.21cnjy.com 题组编号版全文互校。
+    选择题答案键在 bodocs.net 与 renrendoc.com 两源完全一致；
+    非选择题答案以 renrendoc.com“【答案】”为准，并与 zy.21cnjy.com 逐题核对。
+    zy.21cnjy.com 题目内容一致但按“题组”重新编号（选择题 1—19 组、
+    非选择题 20—21 组、加试题 22—23 组），本卷按正式题号 1—29 录入。
+    两处答案措辞差异已记入 verification.discrepancies。
+    原卷配图（人口老龄化统计图、凌日示意图、“十三五”产业方向图、城市群模式图、
+    浙江天气变化图、世界气候分布图、欧洲西部图、长江经济带图、美国西部图、
+    贵州省略图等）未取得可用图件，figures 留空，材料保留“下图/图1/图2”提示，不臆造图形内容。
+    评分细则：来源为《试题与解析》，有逐题解析与答案要点，但无“评分参考/评分标准”原文、
+    也无逐点采分分值（卷面小问分值不计为采分点），故全部非选择题小问按 not_found 处理。
+
+verification:
+  method: dual_domain
+  status: verified
+  checked_at: 2026-11-30
+  rule: 两个及以上不同注册域名的同名同场次试卷，题干、题号、选项与分值逐题一致，即判定试卷真实；答案另行多源比对。
+  sources:
+    - domain: renrendoc.com
+      title: 2016年4月浙江省普通高校招生选考地理试题与解析
+      url: https://m.renrendoc.com/paper/251038924.html
+      format: 网页文本（全卷题干、小问分值、解析、答案）
+      used_for: 全卷题干、题号、分值、答案键、非选择题答案（主来源）
+    - domain: bodocs.net
+      title: 2016年4月浙江普通高校招生选考地理试题与解析
+      url: http://www.bodocs.net/doc/6210971211.html
+      format: 网页文本（选择题 1—25 及答案、解析）
+      used_for: 选择题题干、题号、选项、答案键核对
+    - domain: ksft.cn
+      title: 2016年4月浙江省高考地理试卷(含解析)
+      url: https://www.ksft.cn/article/wn6g
+      format: 网页文本（选择题前 7 题）
+      used_for: 选择题前 7 题题干核对
+    - domain: zy.21cnjy.com
+      title: 2016年4月浙江省普通高校招生选考科目考试地理试题
+      url: https://zy.21cnjy.com/9582785
+      format: 网页文本（题组编号版全文、解析、答案）
+      used_for: 题干全文与非选择题答案互校（题号按题组编号，不用于正式题号）
+  question_text: |
+    四源同指“2016年4月浙江省普通高校招生选考科目考试 地理”。
+    首题“下列既属于清洁能源，又为可再生能源的是（煤炭/天然气/风能/核能）”四源一致；
+    第 8—9 题微商、第 10—11 题长征 5 号、第 12—13 题和田玉、
+    第 14—15 题粮食产量与城市化、第 16—17 题人口老龄化、第 19—20 题“十三五”产能、
+    第 23—24 题浙江暴雪，题干与 A—D 选项逐字一致；
+    非选择题 26（欧洲西部）、27（长江经济带）、28（美国西部 85 号公路/洛杉矶光化学烟雾）、
+    29（贵州易地搬迁）材料与小问一致，各小问分值见题目。
+  answer_key: 1 C、2 A、3 B、4 C、5 B、6 D、7 C、8 A、9 C、10 D、11 A、12 C、13 D、14 C、15 A、16 D、17 B、18 A、19 D、20 B、21 B、22 D、23 B、24 D、25 A
+  discrepancies: |
+    bodocs.net 同页另混入 2016 年 6 月全国卷（浙江）文综地理题及一套模拟卷，非本卷，未采用；
+    ksft.cn 仅显示前 7 题，其余需登录下载 PDF，未作后半卷依据。
+    zy.21cnjy.com 题号按题组编号，正式题号以 renrendoc.com 为准。
+    答案措辞差异：26(2) renrendoc 作“煤炭丰富、单一（第二产业为主）”，
+    zy.21cnjy.com 作“资源丰富、以第二产业为主”；28(1) renrendoc 作“城市分布、气候、先进的纺织技术”，
+    zy.21cnjy.com 作“社会经济因素、气候、政策支持”；28(3) 当地时间 renrendoc 作 18:38、zy.21cnjy.com 作 18:30。
+    以上均按 renrendoc.com《试题与解析》原文录入，差异如实记录。
+  rubric_note: |
+    检索 renrendoc.com、bodocs.net、ksft.cn、zy.21cnjy.com 等来源，
+    所得为《试题与解析》，仅含解析与答案要点，无逐点采分分值或“评分参考/评分标准”原文，
+    全部非选择题小问按 not_found 处理，不据卷面小问分值反推采分点。
+
+sections:
+  - name: 选择题
+    note: 本大题共25小题，每小题2分，共50分。每小题列出的四个备选项中只有一个符合题目要求，不选、多选、错选均不得分。
+    materials:
+      M2: 某山区发生地震后，由于道路毁坏、通讯中断，救灾指挥部急需掌握抢险队所在位置、受灾面积和受灾程度等信息，能满足上述要求的地理信息技术是（ ）
+      M4: 华北某一山区，在石灰岩山坡，土壤呈碱性，多生长柏树；在花岗岩山坡，土壤呈酸性，多生长油松。这反映的是（ ）
+      M5: 统计数据表明，在多数太阳活动高峰年，全球农业倾向于增产；在太阳活动低峰年，歉收的几率更高一些。这说明太阳活动会（ ）
+      M8: 微商是基于微信生态与社交为一体的新型电商模式。这种商业模式会对许多产业产生影响。完成8、9题。
+      M10: 我国新一代大型运载火箭长征5号在天津制造完成后，拟运至海南文昌航天发射基地进行首次发射。完成10、11题。
+      M12: 和田玉分布于昆仑山，是由大理岩与岩浆接触形成的玉石，其中产于山上原生矿处的称为山料，产于河床中磨圆程度好的称为籽料。完成12、13题。
+      M14: 2004年以来，我国城市化水平持续上升，同时粮食总产量连年增长。完成14、15题。
+      M16: 65岁及以上人口比重≥7％称为人口老龄化。下图为中国与美国1970～2010年人均GDP与65岁及以上人口比重统计图。完成16、17题。
+      M18: 某行星从地球与太阳之间经过时，地球上的观察者会看到有一个黑点从太阳圆面通过，这种现象称为“凌日”。下图数码代表的行星中，能产生“凌日”的是（ ）
+      M19: 近年来，我国经济进入中高速增长为主要特征的新常态，同时部分行业产能过剩严重。下图为我国某区域“十三五”规划中产业发展方向示意图。完成19、20题。
+      M21: 2016年中央城市工作会议提出，我国城市群内应逐步形成横向错位发展、纵向分工协作的产业发展新格局，下图为其理想模式（实线圆圈表示不同等级城市）。完成21、22题。
+      M23: 下图示意浙江省某地2016年1月21～25日的天气变化。完成23、24题。
+      M25: 下图为世界某区域气候类型分布图。图中（ ）
+    questions:
+      - id: "1"
+        type: 单项选择题
+        score: 2
+        stem: 下列既属于清洁能源，又为可再生能源的是（ ）
+        options: ["A. 煤炭", "B. 天然气", "C. 风能", "D. 核能"]
+        answer: C
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "2"
+        type: 单项选择题
+        score: 2
+        material_ref: M2
+        stem: 能满足上述要求的地理信息技术是（ ）①地理信息系统 ②卫星遥感 ③全球定位系统 ④雷达预警 ⑤虚拟现实
+        options: ["A. ①②③", "B. ②③④", "C. ①③⑤", "D. ②④⑤"]
+        answer: A
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "3"
+        type: 单项选择题
+        score: 2
+        stem: 若用GIS技术叠加某城市地质、人口密度、交通、植被等图层，可选出地质条件适宜、人口密度小、远离主干道路、植被覆盖率高的区域，则该区域适宜建设（ ）
+        options: ["A. 汽车加油站", "B. 度假村", "C. 垃圾处理场", "D. 大型超市"]
+        answer: B
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "4"
+        type: 单项选择题
+        score: 2
+        material_ref: M4
+        stem: 上述现象反映的是（ ）
+        options: ["A. 垂直分异规律", "B. 纬度地带分异规律", "C. 地方性分异规律", "D. 干湿度地带分异规律"]
+        answer: C
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "5"
+        type: 单项选择题
+        score: 2
+        material_ref: M5
+        stem: 材料说明太阳活动会（ ）
+        options: ["A. 改变地貌形态，影响农作物产量", "B. 改变气候状况，影响农作物产量", "C. 改变水文状况，影响农作物产量", "D. 改变土壤性状，影响农作物产量"]
+        answer: B
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "6"
+        type: 单项选择题
+        score: 2
+        stem: 全球气候变暖可能导致（ ）
+        options: ["A. 厄尔尼诺频率减小", "B. 高山雪线下降", "C. 水稻分布北界南移", "D. 大陆海岸线变短"]
+        answer: D
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "7"
+        type: 单项选择题
+        score: 2
+        stem: 下列自然带中，成土过程微弱的是（ ）
+        options: ["A. 热带雨林带", "B. 温带落叶阔叶林带", "C. 热带荒漠带", "D. 亚热带常绿阔叶林带"]
+        answer: C
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "8"
+        type: 单项选择题
+        score: 2
+        material_ref: M8
+        stem: 下列受微商冲击较大的有（ ）①零售实体店 ②商业地产 ③电信公司 ④航空公司
+        options: ["A. ①②", "B. ②③", "C. ③④", "D. ①④"]
+        answer: A
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "9"
+        type: 单项选择题
+        score: 2
+        material_ref: M8
+        stem: 对微商影响较小的区位因素有（ ）①交通 ②市场 ③集聚 ④地价
+        options: ["A. ①②", "B. ②③", "C. ③④", "D. ①④"]
+        answer: C
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "10"
+        type: 单项选择题
+        score: 2
+        material_ref: M10
+        stem: 选择天津制造长征5号运载火箭的主要原因是（ ）
+        options: ["A. 土地成本较低", "B. 劳动力成本较低", "C. 铁路运输发达", "D. 产业协作条件好"]
+        answer: D
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "11"
+        type: 单项选择题
+        score: 2
+        material_ref: M10
+        stem: 与西昌、酒泉、太原相比，选择文昌作为我国大型航天器发射基地，考虑的主要因素是（ ）
+        options: ["A. 运输能力", "B. 科技力量", "C. 国防安全", "D. 劳动力素质"]
+        answer: A
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "12"
+        type: 单项选择题
+        score: 2
+        material_ref: M12
+        stem: 和田玉属于（ ）
+        options: ["A. 侵入岩", "B. 沉积岩", "C. 变质岩", "D. 喷出岩"]
+        answer: C
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "13"
+        type: 单项选择题
+        score: 2
+        material_ref: M12
+        stem: 导致和田玉籽料磨圆程度好的主要地质作用是（ ）
+        options: ["A. 接触变质作用", "B. 风力侵蚀作用", "C. 流水沉积作用", "D. 流水搬运作用"]
+        answer: D
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "14"
+        type: 单项选择题
+        score: 2
+        material_ref: M14
+        stem: 我国粮食总产量连年增长的主要原因是（ ）
+        options: ["A. 交通运输条件改善", "B. 耕地面积增加", "C. 农业技术水平提高", "D. 气象条件稳定"]
+        answer: C
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "15"
+        type: 单项选择题
+        score: 2
+        material_ref: M14
+        stem: 我国城市化水平持续上升（ ）
+        options: ["A. 有利农业规模化经营", "B. 有利优质耕地保护", "C. 制约农业劳动力转出", "D. 阻碍商品农业发展"]
+        answer: A
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "16"
+        type: 单项选择题
+        score: 2
+        material_ref: M16
+        stem: 与美国相比，中国（ ）
+        options: ["A. 较早进入人口老龄化", "B. 1970年后老龄人口比重增速较慢", "C. 2010年老龄人口较少", "D. 2000年后人口老龄化速度较快"]
+        answer: D
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "17"
+        type: 单项选择题
+        score: 2
+        material_ref: M16
+        stem: 关于两国人口老龄化的分析，正确的是（ ）
+        options: ["A. 国际移民加速美国人口老龄化", "B. 独生子女政策加速中国人口老龄化", "C. 经济发展制约美国人口老龄化", "D. 经济快速增长制约中国人口老龄化"]
+        answer: B
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "18"
+        type: 单项选择题
+        score: 2
+        material_ref: M18
+        stem: 图中数码代表的行星中，能产生“凌日”的是（ ）
+        options: ["A. ①", "B. ②", "C. ③", "D. ④"]
+        answer: A
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "19"
+        type: 单项选择题
+        score: 2
+        material_ref: M19
+        stem: 该区域降低煤炭、钢铁、水泥等行业产能的主要原因是（ ）①环境污染严重 ②劳动力短缺 ③矿产资源枯竭 ④经济效益低
+        options: ["A. ①③", "B. ②④", "C. ②③", "D. ①④"]
+        answer: D
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "20"
+        type: 单项选择题
+        score: 2
+        material_ref: M19
+        stem: 该区域按“十三五”规划发展，可以（ ）①缓解就业压力 ②有利于科技文化发展 ③优化产业结构 ④加快高耗能产业转出
+        options: ["A. ①②", "B. ②③", "C. ③④", "D. ①④"]
+        answer: B
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "21"
+        type: 单项选择题
+        score: 2
+        material_ref: M21
+        stem: 我国把城市群作为城镇化发展主体形态的主要目的是（ ）
+        options: ["A. 扩大城镇总体规模", "B. 促进城镇协调发展", "C. 提高城镇人口密度", "D. 改善城镇交通联系"]
+        answer: B
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "22"
+        type: 单项选择题
+        score: 2
+        material_ref: M21
+        stem: 下列城市群中，目前产业发展格局最接近该理想模式的是（ ）
+        options: ["A. 中原城市群", "B. 长株潭城市群", "C. 成渝城市群", "D. 长三角城市群"]
+        answer: D
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "23"
+        type: 单项选择题
+        score: 2
+        material_ref: M23
+        stem: 该地21日出现暴雪天气的主要原因是（ ）
+        options: ["A. 气压低，暖湿气流强烈上升", "B. 冷空气强烈抬升暖湿空气", "C. 气压高，干冷气流强烈下沉", "D. 暖空气强烈抬升干冷空气"]
+        answer: B
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "24"
+        type: 单项选择题
+        score: 2
+        material_ref: M23
+        stem: 该地24日风力减小，其主要原因是（ ）
+        options: ["A. 气温下降，气压上升", "B. 气温上升，气压下降", "C. 雪过天晴，天气转好", "D. 水平气压梯度力减小"]
+        answer: D
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "25"
+        type: 单项选择题
+        score: 2
+        material_ref: M25
+        stem: 图中（ ）
+        options: ["A. ①③两地气候类型不同但成因相似", "B. ②④两地气候类型相同成因也相同", "C. ③⑥两地气候类型不同但成因相似", "D. ⑤⑥两地气候类型相同成因也相同"]
+        answer: A
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+  - name: 非选择题
+    note: 本大题共2小题，共20分。
+    materials:
+      M26: 读欧洲西部部分区域略图（图1）及图中②地的气温曲线与降水量柱状图（图2），完成下列问题。
+      M27: 读长江经济带略图，完成下列问题。
+    questions:
+      - id: "26"
+        type: 综合题
+        score: 10
+        material_ref: M26
+        stem: 读欧洲西部部分区域略图（图1）及图中②地的气温曲线与降水量柱状图（图2），完成下列问题。（10分）
+        sub_questions:
+          - id: "26(1)"
+            type: 填空题
+            score: 2
+            stem: 图中勃朗峰所在山脉是欧亚板块与________板块________（填“碰撞”或“张裂”）而成。（2分）
+            answer: 非洲；碰撞。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 来源为《试题与解析》，仅答案要点与解析，无逐点采分分值。
+            verified: true
+          - id: "26(2)"
+            type: 填空题
+            score: 2
+            stem: 图中①是世界著名的工业区，该工业区形成时期，主导区位条件是________，产业结构特点是________。（2分）
+            answer: 煤炭丰富；单一（第二产业为主）。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 同上；zy.21cnjy.com 作“资源丰富、以第二产业为主”，按 renrendoc.com 原文录入。
+            verified: true
+          - id: "26(3)"
+            type: 填空题
+            score: 3
+            stem: 图中②地的农业地域类型是________。该地的气候特征是________，其形成原因是终年受________控制。（3分）
+            answer: 乳畜业；终年温和多雨；西风带。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 同上，仅答案要点。
+            verified: true
+          - id: "26(4)"
+            type: 简答题
+            score: 3
+            stem: 比较图1中③地和④地冬季气温高低，并分析其原因。（3分）
+            answer: ③地气温高；③地受（北大西洋）暖流影响；④地距海远，地势高。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 同上，仅答案要点。
+            verified: true
+      - id: "27"
+        type: 综合题
+        score: 10
+        material_ref: M27
+        stem: 读长江经济带略图，完成下列问题。（10分）
+        sub_questions:
+          - id: "27(1)"
+            type: 填空题
+            score: 2
+            stem: 四川省内以AB一线为界，________（填“东”或“西”）部人口稠密。造成这种人口分布差异的主要自然因素是________。（2分）
+            answer: 东；地形。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 来源为《试题与解析》，仅答案要点与解析，无逐点采分分值。
+            verified: true
+          - id: "27(2)"
+            type: 填空题
+            score: 2
+            stem: 江西省、湖南省是我国重要的有色金属冶炼基地。该类工业在这两省布局，主要是考虑接近________和________。（2分）
+            answer: 原料地（矿产资源）；动力基地（水电站）。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 同上，仅答案要点。
+            verified: true
+          - id: "27(3)"
+            type: 填空题
+            score: 2
+            stem: 生态保护和修复是长江经济带规划的重点内容之一。从保护长江水环境的角度，图中C、D两地的生态保护重点分别是________、________。（2分）
+            answer: 植被；湿地。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 同上，仅答案要点。
+            verified: true
+          - id: "27(4)"
+            type: 填空题
+            score: 2
+            stem: 与区域内其它河流相比，乌江冬季径流量较丰富，其主要原因是乌江流域冬季受________（天气系统）影响，流域内________丰富。（2分）
+            answer: 锋面（准静止锋）；降水。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 同上，仅答案要点；zy.21cnjy.com 作“冷锋”，按 renrendoc.com 原文录入。
+            verified: true
+          - id: "27(5)"
+            type: 简答题
+            score: 2
+            stem: 从能源消费的角度，简述西电东送工程对长三角地区的积极意义。（2分）
+            answer: 增加能源供应；改善能源消费结构。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 同上，仅答案要点。
+            verified: true
+  - name: 加试题
+    note: 本大题共2小题，共30分。
+    materials:
+      M28: |
+        材料一  图1为美国西部略图。图中85号州际公路沿线是美国重要的制造业带，分布众多的纺织工业基地，但近年来纺织工业发展缓慢，棉花大量出口到其他国家。图2为85号州际公路在洛杉矶市的一块标志碑（南北朝向）。
+        材料二  洛杉矶市（34°N，118°W）三面环山，一面临海。随着经济发展和人口剧增，20世纪40年代初，该市汽车拥有量达250万辆之多。50至70年代，洛杉矶市光化学烟雾时有发生，危害人体健康，影响交通安全。
+      M29: 下图为贵州省略图。贵州省拥有国家级贫困县50个，贫困人口623万，是全国贫困人口最多、比重较高的省份。根据“十三五”规划，贵州省拟通过易地搬迁实现142万贫困人口脱贫，就近相对集中安置迁出人口。
+    questions:
+      - id: "28"
+        type: 综合题
+        score: 15
+        material_ref: M28
+        stem: 【加试题】阅读材料，完成下列问题。（15分）
+        sub_questions:
+          - id: "28(1)"
+            type: 填空题
+            score: 3
+            stem: 美国85号州际公路选线的主导区位是________；影响该公路北段城市密度大于南段的最主要自然因素是________。美国政府提出重振制造业的设想，降低生产成本，吸引纺织工业回归，主要依赖于________。（3分）
+            answer: 城市分布；气候；先进的纺织技术。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 来源为《试题与解析》，仅答案要点与解析，无逐点采分分值；zy.21cnjy.com 答案措辞不同，按 renrendoc.com 原文录入。
+            verified: true
+          - id: "28(2)"
+            type: 简答题
+            score: 4
+            stem: 甲区域农业生产由粗放的放牧业向蔬菜、水果、乳酪为主体的方向转变，说明其农业区位条件发生了哪些变化？（4分）
+            answer: 交通运输条件改善；农业产品保鲜、冷藏等技术发展；市场需求变化；农业生产技术提高；灌溉条件改善；城市发展。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 同上，仅答案要点。
+            verified: true
+          - id: "28(3)"
+            type: 简答题
+            score: 4
+            stem: 6月22日，某观测者测得图2中标志碑影子的最小面积是0.3平方米；另于该日某时（北京时间10：30）观测到该碑影子朝向东南。判断上述两种观测结果是否正确，并分别说明理由。（4分）
+            answer: 面积错误。6月22日，洛杉矶市正午时太阳高度79.5°（大于45°），影子长度小于0.5米，面积小于0.3平方米。朝向正确。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 同上，仅答案要点；当地时间 renrendoc.com 作18:38、zy.21cnjy.com 作18:30，差异已记录。
+            verified: true
+          - id: "28(4)"
+            type: 简答题
+            score: 4
+            stem: 分析20世纪50至70年代洛杉矶市出现光化学烟雾的主要原因。（4分）
+            answer: 汽车拥有量大，尾气排放量多；地形较封闭，不利废气扩散；多逆温现象，阻碍气流扩散；夏季副热带高压控制，多晴天，太阳紫外线（辐射）强烈。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 同上，仅答案要点。
+            verified: true
+      - id: "29"
+        type: 综合题
+        score: 15
+        material_ref: M29
+        stem: 【加试题】阅读材料，完成下列问题。（15分）
+        sub_questions:
+          - id: "29(1)"
+            type: 简答题
+            score: 4
+            stem: 简述贵州省地形地貌的主要特征。（4分）
+            answer: 地形以高原为主，地势大致是西高东低，地形崎岖、喀斯特地貌广布。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 来源为《试题与解析》，仅答案要点与解析，无逐点采分分值。
+            verified: true
+          - id: "29(2)"
+            type: 填空题
+            score: 4
+            stem: 贵州省主要地质灾害有滑坡、________、泥石流和地面塌陷等，分析该省地面塌陷多发的原因。（4分）
+            answer: 崩塌；贵州省多山、地形起伏大、地表重力作用明显，石灰岩分布广泛、喀斯特地貌广布、多地下溶洞、裂隙发育，地面易塌陷，贫困人口多、人类经济活动频繁、促使地面塌陷多发。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 同上，仅答案要点。
+            verified: true
+          - id: "29(3)"
+            type: 简答题
+            score: 4
+            stem: 分析贵州省将易地搬迁作为脱贫途径的主要原因。（4分）
+            answer: 贵州省地形崎岖，土层薄，生态环境脆弱，交通不便是造成贫困人口最多、比重较高的主要原因，将人口搬迁至生态环境较好、交通便利的地方，既可以保护生态环境，又可以促进贫困人口生产转型，增加收入。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 同上，仅答案要点。
+            verified: true
+          - id: "29(4)"
+            type: 简答题
+            score: 3
+            stem: 在第一、二、三产业中，各写出一个易地搬迁后劳动力就业的合理方向，并分别说明理由。（3分）
+            answer: 第一产业：畜牧养殖业，农民有养殖的经验；第二产业：纺织业（电子装配），劳动力密集型工业能吸收大量劳动力，且对技术要求较低；第三产业：餐饮业，贵州各地都有民族特色食品和饮食。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 同上，仅答案要点。
+            verified: true

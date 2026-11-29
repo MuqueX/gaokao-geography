@@ -1,0 +1,358 @@
+meta:
+  year: 2017
+  paper: 全国Ⅰ卷
+  region: 全国
+  province:
+  - 河北
+  - 山西
+  - 河南
+  - 山东
+  - 安徽
+  - 湖南
+  - 湖北
+  - 江西
+  - 福建
+  - 广东
+  subject: 地理
+  exam_type: 普通高考
+  source:
+    name: 北斗学习网（728地理工作室）
+    url: http://www.beidoustudy.com/Item/Show.asp?d=355&m=122
+    accessed: '2026-11-30'
+  completeness: full
+  notes: '仅收录2017年全国卷Ⅰ（新课标Ⅰ卷， = 原乙卷）文综地理部分：选择题1～11题、必考题36（22分）/37（24分）、选考题43/44（二选一，原卷题号如此）。
+
+    选择题44分＋必考题46分＋选考题10分，满分100分。
+
+    “北斗学习网”网页用“第Ⅰ套（乙卷）”称呼本卷，按卷内题目内容判定即2017年新课标Ⅰ卷。
+
+    评分细则未找到官方原文，综合题与选考题一律 rubric_status: not_found。'
+verification:
+  method: dual_domain
+  status: verified
+  checked_at: '2026-11-30'
+  rule: 两个不同注册域名的同源试卷，逐题核对题干、题号、选项与分值一致；答案另行多源比对。
+  sources:
+  - domain: beidoustudy.com
+    title: 2017年高考文科综合能力测试(全国卷Ⅰ)地理试题答案及分析
+    url: http://www.beidoustudy.com/Item/Show.asp?d=355&m=122
+    format: 网页文字版
+    used_for: 题干、题号、选项、分值、答案、解析
+  - domain: mp.weixin.qq.com
+    title: 2017年高考全国Ⅰ卷文综地理试题（地理湾）
+    url: http://mp.weixin.qq.com/s?__biz=MzU2ODg0NTU3MA==&mid=2247485923&idx=2&sn=f1e9abcfc911e1245f2bfc22a912cf4e
+    format: 搜索引擎缓存的公众号正文摘录
+    used_for: 题干、选项、分值、答案
+  - domain: zxxk.com
+    title: 2017年全国1文科综合高考答案
+    url: https://www.zxxk.com/article/738798.html
+    format: 网页文字版（WebFetch）
+    used_for: 答案复核
+  question_text: 两源均为2017年新课标Ⅰ卷文综地理：1～11题题干与四选项、36（8/4/4/6）与37（4×6）各小问分值、43/44题设问逐题一致。
+  answer_key: 1 B、2 D、3 A、4 A、5 D、6 C、7 A、8 B、9 B、10 C、11 D；三源答案一致。
+  discrepancies: 微信原页在沙箱内需人机验证，正文经搜索引擎缓存摘录归档；仅作为核对证据，未用于补全北斗页缺失内容。
+  rubric_note: 检索三源，未见官方评分细则原文；含分值参考答案不等于细则，故一律 not_found。
+sections:
+- name: 选择题
+  note: 本题共11小题，每小题4分，共44分。在每小题给出的四个选项中，只有一项是符合题目要求的。
+  materials:
+    D1: 图1为我国东部地区某城市街道机动车道与两侧非机动车道绿化隔离带的景观对比照片，拍摄于2017年3月25日。数年前，两侧的绿化隔离带按同一标准栽种了常绿灌木；而如今，一侧灌木修剪齐整（左图），另一侧则杂树丛生，灌木零乱（右图）。拍摄当日，这些杂树隐有绿色，新叶呼之欲出。据此完成1～3题。
+    D2: 德国海德堡某印刷机公司创始人及其合作者设计了轮转式印刷机，开创了现代印刷业的先河。至1930年，海德堡已成立了6家大的印刷机公司。同时，造纸、油墨和制版企业也先后在海德堡集聚。产业集聚、挑剔的国内客户以及人力成本高等因素的综合作用，不断刺激海德堡印刷机技术革新。据此完成4～5题。
+    D3: 图2示意我国西北某闭合流域的剖面。该流域气候较干，年均降水量仅为210毫米，但湖面年蒸发量可达2000毫米。湖水浅，盐度饱和，水下已形成较厚盐层。据此完成6～8题。
+    D4: 我国某地为保证葡萄植株安全越冬，采用双层覆膜技术（两层覆膜间留有一定空间），效果显著。图3中的曲线示意当地寒冷期（12月至次年2月）丰、枯雪年的平均气温日变化和丰、枯雪年的膜内平均温度日变化。据此完成9～11题。
+  questions:
+  - id: '1'
+    type: 单项选择题
+    score: 4
+    material_ref: D1
+    stem: 当地的自然植被属于
+    options:
+    - A. 常绿阔叶林
+    - B. 落叶阔叶林
+    - C. 常绿硬叶林
+    - D. 针叶林
+    answer: B
+    rubric: null
+    rubric_source: null
+    rubric_status: not_applicable
+    verified: true
+  - id: '2'
+    type: 单项选择题
+    score: 4
+    material_ref: D1
+    stem: 造成图示绿化隔离带景观差异的原因可能是该街道两侧
+    options:
+    - A. 用地类型差异
+    - B. 居民爱好差异
+    - C. 景观规划差异
+    - D. 行政管辖不同
+    answer: D
+    rubric: null
+    rubric_source: null
+    rubric_status: not_applicable
+    verified: true
+  - id: '3'
+    type: 单项选择题
+    score: 4
+    material_ref: D1
+    stem: 图示常绿灌木成为我国很多城市的景观植物，制约其栽种范围的主要自然因素是
+    options:
+    - A. 气温
+    - B. 降水
+    - C. 光照
+    - D. 土壤
+    answer: A
+    rubric: null
+    rubric_source: null
+    rubric_status: not_applicable
+    verified: true
+  - id: '4'
+    type: 单项选择题
+    score: 4
+    material_ref: D2
+    stem: 造纸、油墨和制版企业在海德堡集聚，可以节省
+    options:
+    - A. 市场营销成本
+    - B. 原料成本
+    - C. 劳动力成本
+    - D. 设备成本
+    answer: A
+    rubric: null
+    rubric_source: null
+    rubric_status: not_applicable
+    verified: true
+  - id: '5'
+    type: 单项选择题
+    score: 4
+    material_ref: D2
+    stem: 海德堡印刷机在国际市场长期保持竞争优势，主要依赖于
+    options:
+    - A. 产量大
+    - B. 价格低
+    - C. 款式新
+    - D. 质量优
+    answer: D
+    rubric: null
+    rubric_source: null
+    rubric_status: not_applicable
+    verified: true
+  - id: '6'
+    type: 单项选择题
+    score: 4
+    material_ref: D3
+    stem: 盐湖面积多年稳定，表明该流域的多年平均实际蒸发量
+    options:
+    - A. 远大于2000毫米
+    - B. 约为2000毫米
+    - C. 约为210毫米
+    - D. 远小于210毫米
+    answer: C
+    rubric: null
+    rubric_source: null
+    rubric_status: not_applicable
+    verified: true
+  - id: '7'
+    type: 单项选择题
+    score: 4
+    material_ref: D3
+    stem: 流域不同部位实际蒸发量差异显著，实际蒸发量最小的是
+    options:
+    - A. 坡面
+    - B. 洪积扇
+    - C. 河谷
+    - D. 湖盆
+    answer: A
+    rubric: null
+    rubric_source: null
+    rubric_status: not_applicable
+    verified: true
+  - id: '8'
+    type: 单项选择题
+    score: 4
+    material_ref: D3
+    stem: 如果该流域大量种植耐旱植物，可能会导致
+    options:
+    - A. 湖盆蒸发量增多
+    - B. 盐湖面积缩小
+    - C. 湖水富营养化加重
+    - D. 湖水盐度增大
+    answer: B
+    rubric: null
+    rubric_source: null
+    rubric_status: not_applicable
+    verified: true
+  - id: '9'
+    type: 单项选择题
+    score: 4
+    material_ref: D4
+    stem: 图中表示枯雪年膜内平均温度日变化的曲线是
+    options:
+    - A. ①
+    - B. ②
+    - C. ③
+    - D. ④
+    answer: B
+    rubric: null
+    rubric_source: null
+    rubric_status: not_applicable
+    verified: true
+  - id: '10'
+    type: 单项选择题
+    score: 4
+    material_ref: D4
+    stem: 该地寒冷期
+    options:
+    - A. 最低气温高于-16℃
+    - B. 气温日变化因积雪状况差异较大
+    - C. 膜内温度日变化因积雪状况差异较大
+    - D. 膜内温度日变化与气温日变化一致
+    answer: C
+    rubric: null
+    rubric_source: null
+    rubric_status: not_applicable
+    verified: true
+  - id: '11'
+    type: 单项选择题
+    score: 4
+    material_ref: D4
+    stem: 该地可能位于
+    options:
+    - A. 吉林省
+    - B. 河北省
+    - C. 山西省
+    - D. 新疆维吾尔自治区
+    answer: D
+    rubric: null
+    rubric_source: null
+    rubric_status: not_applicable
+    verified: true
+- name: 非选择题（必考题）
+  note: 第36～37题为必考题，每个试题考生都必须作答，共46分。
+  questions:
+  - id: '36'
+    type: 综合题
+    score: 22
+    material: 剑麻是一种热带经济作物。剑麻纤维韧性强，耐海水腐蚀，是制作船用缆绳、汽车内衬、光缆衬料等的上乘材料。非洲坦桑尼亚曾是世界最重要的剑麻生产国，被称为“剑麻王国”。自1999年，中国某公司在坦桑尼亚的基洛萨（位置见图5）附近投资兴建剑麻农场，并建设配套加工厂，所产剑麻纤维主要销往我国。该农场一期种植1000多公顷，雇佣当地长期和临时工超过1000人，预计2020年种植面积达3000公顷，年产剑麻纤维1万吨。该公司还帮助当地修建学校、卫生所等。
+    stem: 阅读图文材料，完成下列要求。
+    sub_questions:
+    - id: 36(1)
+      type: 简答题
+      score: 8
+      stem: 根据剑麻生长的气候条件和用途，说明我国国内剑麻纤维产需矛盾较大的原因。
+      answer: 剑麻纤维生产：我国热带地区面积小，用于种植剑麻的土地较少，产量低；我国热带地区纬度较高，气候季节差异大，种植的剑麻质量较差。剑麻纤维需求：我国船舶、汽车制造等规模大，对剑麻纤维需求量大。
+      rubric: null
+      rubric_source: null
+      rubric_status: not_found
+      rubric_note: 已检索多个来源，未见官方评分细则原文；所录为网络整理参考答案，不冒充细则。
+      verified: true
+    - id: 36(2)
+      type: 简答题
+      score: 4
+      stem: 据图指出与其他地区相比，中国公司在基洛萨附近兴建剑麻农场的有利条件。
+      answer: 离沿海（首都、港口）较近，临铁路（便于剑麻纤维运输），临河流。
+      rubric: null
+      rubric_source: null
+      rubric_status: not_found
+      rubric_note: 已检索多个来源，未见官方评分细则原文；所录为网络整理参考答案，不冒充细则。
+      verified: true
+    - id: 36(3)
+      type: 简答题
+      score: 4
+      stem: 说明剑麻收割后需要及时加工的原因。
+      answer: 在热带气候条件下，收割的剑麻极易腐烂、变质，影响纤维质量。
+      rubric: null
+      rubric_source: null
+      rubric_status: not_found
+      rubric_note: 已检索多个来源，未见官方评分细则原文；所录为网络整理参考答案，不冒充细则。
+      verified: true
+    - id: 36(4)
+      type: 简答题
+      score: 6
+      stem: 简述当地从中国公司兴建剑麻农场中获得的利益。
+      answer: 增加就业，增加税收，促进基础（民生）设施建设和经济发展。
+      rubric: null
+      rubric_source: null
+      rubric_status: not_found
+      rubric_note: 已检索多个来源，未见官方评分细则原文；所录为网络整理参考答案，不冒充细则。
+      verified: true
+    rubric: null
+    rubric_source: null
+    rubric_status: not_found
+    rubric_note: '综合题按小问标注，各小问 rubric_status: not_found。'
+  - id: '37'
+    type: 综合题
+    score: 24
+    material: 山地垂直带内部的分异规律，日益为地理学研究所重视。在山地苔原带，植物多样性存在随海拔升高呈单峰变化的规律：在山地苔原带下部，少数植物种类通过种间竞争获得优势，植物多样性较低；随着海拔升高，环境压力变大，种间竞争减弱，植物多样性升高；在更高海拔区域，适宜生存的植物种类减少。地理科考队调查某山峰的苔原带（海拔2000—2600米）时发现，该苔原带部分地区存在干扰，导致优势植物数量减少，植物多样性异常；阴、阳坡降水量与坡度差别不大，但植物多样性差异显著（图6）。
+    stem: 阅读图文材料，完成下列要求。
+    sub_questions:
+    - id: 37(1)
+      type: 简答题
+      score: 6
+      stem: 确定该苔原带遭受干扰的坡向和部位，以及干扰强度的垂直分布特征。
+      answer: 遭受干扰的坡向和部位：阳坡，苔原带的下部（中下部，2000—2300米左右）。干扰强度分布特征：随海拔升高而降低（海拔越低，干扰越强烈）。
+      rubric: null
+      rubric_source: null
+      rubric_status: not_found
+      rubric_note: 已检索多个来源，未见官方评分细则原文；所录为网络整理参考答案，不冒充细则。
+      verified: true
+    - id: 37(2)
+      type: 简答题
+      score: 6
+      stem: 判断在未遭受干扰时，阴坡与阳坡苔原带植物多样性的差异，并说明判断依据。
+      answer: （未遭受干扰时）阴坡较阳坡植物多样性高。依据：（按单峰变化规律，）阳坡苔原带植物多样性最高值应在中部（2300米左右），低于阴坡最高值。
+      rubric: null
+      rubric_source: null
+      rubric_status: not_found
+      rubric_note: 已检索多个来源，未见官方评分细则原文；所录为网络整理参考答案，不冒充细则。
+      verified: true
+    - id: 37(3)
+      type: 简答题
+      score: 6
+      stem: 分析与阴坡相比，苔原带阳坡地表温度和湿度的特点及产生原因。
+      answer: 特点：阳坡地表温度高、湿度低（水分条件差）。原因：阳坡太阳辐射强，地表温度高，蒸发强度大；阳坡融雪早，蒸发历时长。
+      rubric: null
+      rubric_source: null
+      rubric_status: not_found
+      rubric_note: 已检索多个来源，未见官方评分细则原文；所录为网络整理参考答案，不冒充细则。
+      verified: true
+    - id: 37(4)
+      type: 简答题
+      score: 6
+      stem: 说明从2300米至2600米，阴、阳坡植物多样性差异逐渐缩小的原因。
+      answer: 随着海拔升高，阴、阳坡面积减小，坡面差异对植物多样性的影响减弱；阴、阳坡相互影响（水分、热量交换作用）增强。
+      rubric: null
+      rubric_source: null
+      rubric_status: not_found
+      rubric_note: 已检索多个来源，未见官方评分细则原文；所录为网络整理参考答案，不冒充细则。
+      verified: true
+    rubric: null
+    rubric_source: null
+    rubric_status: not_found
+    rubric_note: '综合题按小问标注，各小问 rubric_status: not_found。'
+- name: 非选择题（选考题）
+  note: 共10分。请考生从2道地理选考题中任选一题作答，如果多做，则按所做的第一题计分。
+  questions:
+  - id: '43'
+    type: 选考题（旅游地理）
+    score: 10
+    material: 近年来，我国许多传统古村落被开发成旅游观光地。一些古村落的村民仍留在村内，如“中国最具旅游价值古村落”之一的桂林江头洲村，至今仍完整地保存着明清时期的建筑格局（图7），依然有百余户村民生活在村中，坚守着那份宁静与质朴。
+    stem: 分析村民生活在村中对促进当地旅游业健康发展的作用。
+    answer: 保留村落的原生活状态，可满足外来旅游者的体验需求；尊重原有的传统，传承和保护富有浓郁文化传统的遗产，保护村落的生命力；激发村民对自身文化传统的自豪感和保护古村落的热情，在开发与保护、生活与旅游之间维持良好的平衡。
+    rubric: null
+    rubric_source: null
+    rubric_status: not_found
+    rubric_note: 已检索多个来源，未见官方评分细则原文。
+    answer_note: 开放性试题，所录为网络整理参考答案示例，非唯一答案。
+    verified: false
+  - id: '44'
+    type: 选考题（环境保护）
+    score: 10
+    material: 干旱区的柽柳为耐旱灌木，侧向枝条多，种子多，不易发生病虫害，移栽易成活。近年来，某东北林区的公路绿化中引种了柽柳，生长良好。然而不久，在公路两侧的天然林中，发现了柽柳幼苗。
+    stem: 分析该林区潜在的柽柳入侵天然林的危害。
+    answer: 柽柳种子多，繁殖快（易扩散），侵占其他植物的生存空间；侧向枝条多，妨碍其他乔木幼苗的生长，导致森林结构变化（乔木林向灌木林演化）。破坏食物链，减少植食动物数量。
+    rubric: null
+    rubric_source: null
+    rubric_status: not_found
+    rubric_note: 已检索多个来源，未见官方评分细则原文。
+    answer_note: 开放性试题，所录为网络整理参考答案示例，非唯一答案。
+    verified: false
