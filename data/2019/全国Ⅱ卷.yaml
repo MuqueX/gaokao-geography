@@ -2,6 +2,7 @@ meta:
   year: 2019
   paper: 全国Ⅱ卷
   region: 全国
+<<<<<<< HEAD
   province: [甘肃, 青海, 黑龙江, 吉林, 辽宁, 宁夏, 新疆, 内蒙古, 陕西, 重庆]
   subject: 地理
   exam_type: 普通高考
@@ -464,3 +465,355 @@ sections:
         rubric_status: not_found
         rubric_note: 已检索评分细则/阅卷给分点，仅见连续参考答案与解析，无逐点分值细则。
         verified: false
+=======
+  province:
+  - 内蒙古
+  - 吉林
+  - 黑龙江
+  - 辽宁
+  - 宁夏
+  - 陕西
+  - 甘肃
+  - 新疆
+  - 青海
+  - 西藏
+  - 重庆
+  subject: 地理
+  exam_type: 普通高考
+  source:
+    name: 金课件
+    url: https://kimooc.com/moni-show-6128.html
+    accessed: '2026-11-30'
+  completeness: full
+  notes: '仅收录2019年全国卷Ⅱ（新课标Ⅱ卷）文综地理部分：选择题1～11题、必考题36（24分）/37（22分）、选考题43/44（二选一，原卷题号如此）。
+
+    选择题44分＋必考题46分＋选考题10分，满分100分。
+
+    金课件页将必考题重排为12/13、选考题重排为14（A/B），本库按原卷恢复为36/37/43/44。
+
+    评分细则未找到官方原文，综合题与选考题一律 rubric_status: not_found。'
+verification:
+  method: dual_domain
+  status: verified
+  checked_at: '2026-11-30'
+  rule: 两个不同注册域名的同源试卷，逐题核对题干、题号、选项与分值一致；答案另行多源比对。
+  sources:
+  - domain: kimooc.com
+    title: 2019年高考真题 地理（全国Ⅱ卷）
+    url: https://kimooc.com/moni-show-6128.html
+    format: 网页文字版（WebFetch）
+    used_for: 题干、题号、选项、分值、答案、解析
+  - domain: renrendoc.com
+    title: 2019年高考真题全国卷2地理-含答案
+    url: https://renrendoc.com/paper/292510350.html
+    format: 网页文字版（文档预览）
+    used_for: 选择题1～8题题干、选项、答案核对
+  question_text: 两源均为2019年新课标Ⅱ卷文综地理：选择题1～8题题干与四选项逐字一致；kimooc 页另给出9～11题及全部综合题，renrendoc 预览仅覆盖前8题，两源无冲突。
+  answer_key: 1 D、2 B、3 A、4 B、5 D、6 C、7 D、8 A、9 B、10 C、11 C；renrendoc 前8题答案与 kimooc 一致。
+  discrepancies: kimooc 将必考题重排为12/13、选考题重排为14（A/B），已按原卷恢复为36/37/43/44；第11题 kimooc 正确答案栏为空，依其解析“周边地区土地更容易沙化”判定为C，并在答案中注明。
+  rubric_note: 检索两源，未见官方评分细则原文；含分值参考答案不等于细则，故一律 not_found。
+sections:
+- name: 选择题
+  note: 本题共11小题，每小题4分，共44分。在每小题给出的四个选项中，只有一项是符合题目要求的。
+  materials:
+    E1: 在城镇化进程中，城市人口、土地利用和产业需要协调发展。根据协调发展水平，将长江三角洲城市群的城市由高到低分为Ⅰ、Ⅱ、Ⅲ、Ⅳ四个等级类型。图1为2001年至2016年长江三角洲城市群的城市协调发展水平变化，图2示意长江三角洲城市群的范围及城市分布。据此完成1～3题。
+    E2: 美国某快递公司最大的空运枢纽设在路易斯维尔机场。该机场是美国主要的货运机场之一。在机场周边聚集了诸如美国红十字会应急救援中心、汽车配件中心，以及乳制品、珠宝、手机制造等100多家企业。据此完成4～5题。
+    E3: 积云为常见的一类云，其形成受下垫面影响强烈。空气在对流过程中，气流携带来自下垫面的水汽上升，温度不断下降，至凝结温度时，水汽凝结成云。水汽开始凝结的高度即为积云的云底高度。据此完成6～8题。
+    E4: 霍林河发源于大兴安岭，为山前半干旱区及部分半湿润区的平原带来了流水及泥沙。受上游修建水库和灌溉的影响，山前平原河段多年断流。断流期间，山前平原上的洼地增多增大。据此完成9～11题。
+  questions:
+  - id: '1'
+    type: 单项选择题
+    score: 4
+    material_ref: E1
+    stem: 2016年协调发展水平Ⅰ型中的多数城市
+    options:
+    - A. 海港规模大
+    - B. 沿长江分布
+    - C. 集聚长江口
+    - D. 行政等级较高
+    answer: D
+    rubric: null
+    rubric_source: null
+    rubric_status: not_applicable
+    verified: true
+  - id: '2'
+    type: 单项选择题
+    score: 4
+    material_ref: E1
+    stem: 以上海为核心，协调发展水平Ⅳ型的城市，在空间分布上呈现
+    options:
+    - A. 均衡性
+    - B. 边缘性
+    - C. 集中性
+    - D. 对称性
+    answer: B
+    rubric: null
+    rubric_source: null
+    rubric_status: not_applicable
+    verified: true
+  - id: '3'
+    type: 单项选择题
+    score: 4
+    material_ref: E1
+    stem: 与2001年相比，2016年协调发展水平上升的城市，多数与上海
+    options:
+    - A. 空间位置邻近
+    - B. 发展模式相同
+    - C. 城市性质相似
+    - D. 产业部门接近
+    answer: A
+    rubric: null
+    rubric_source: null
+    rubric_status: not_applicable
+    verified: true
+  - id: '4'
+    type: 单项选择题
+    score: 4
+    material_ref: E2
+    stem: 该快递公司在路易斯维尔机场附近需要配建大型的货物
+    options:
+    - A. 生产中心
+    - B. 分拣中心
+    - C. 销售中心
+    - D. 质检中心
+    answer: B
+    rubric: null
+    rubric_source: null
+    rubric_status: not_applicable
+    verified: true
+  - id: '5'
+    type: 单项选择题
+    score: 4
+    material_ref: E2
+    stem: 多家企业在路易斯维尔机场附近集聚，主要是为了
+    options:
+    - A. 利用机场的基础设施
+    - B. 降低交通运输成本
+    - C. 方便企业间产品交换
+    - D. 快速响应客户需求
+    answer: D
+    rubric: null
+    rubric_source: null
+    rubric_status: not_applicable
+    verified: true
+  - id: '6'
+    type: 单项选择题
+    score: 4
+    material_ref: E3
+    stem: 大气对流过程中上升气流与下沉气流相间分布，因此积云常常呈
+    options:
+    - A. 连续层片状
+    - B. 鱼鳞状
+    - C. 间隔团块状
+    - D. 条带状
+    answer: C
+    rubric: null
+    rubric_source: null
+    rubric_status: not_applicable
+    verified: true
+  - id: '7'
+    type: 单项选择题
+    score: 4
+    material_ref: E3
+    stem: 积云出现频率最高的地带是
+    options:
+    - A. 寒温带针叶林地带
+    - B. 温带落叶阔叶林地带
+    - C. 亚热带常绿阔叶林地带
+    - D. 热带雨林地带
+    answer: D
+    rubric: null
+    rubric_source: null
+    rubric_status: not_applicable
+    verified: true
+  - id: '8'
+    type: 单项选择题
+    score: 4
+    material_ref: E3
+    stem: 在下垫面温度决定水汽凝结高度的区域，积云的云底高度低值多出现在
+    options:
+    - A. 日出前后
+    - B. 正午
+    - C. 日落前后
+    - D. 午夜
+    answer: A
+    rubric: null
+    rubric_source: null
+    rubric_status: not_applicable
+    verified: true
+  - id: '9'
+    type: 单项选择题
+    score: 4
+    material_ref: E4
+    stem: 修建水库前，营造该地区山前平原地表形态的力主要来自
+    options:
+    - A. 构造运动
+    - B. 流水
+    - C. 冰川
+    - D. 风
+    answer: B
+    rubric: null
+    rubric_source: null
+    rubric_status: not_applicable
+    verified: true
+  - id: '10'
+    type: 单项选择题
+    score: 4
+    material_ref: E4
+    stem: 断流期间，山前平原上的洼地增多增大是由于
+    options:
+    - A. 地面沉降
+    - B. 流水侵蚀
+    - C. 风力侵蚀
+    - D. 冻融塌陷
+    answer: C
+    rubric: null
+    rubric_source: null
+    rubric_status: not_applicable
+    verified: true
+  - id: '11'
+    type: 单项选择题
+    score: 4
+    material_ref: E4
+    stem: 伴随着洼地增多增大，周边地区可能出现
+    options:
+    - A. 水土流失
+    - B. 沼泽化
+    - C. 土地沙化
+    - D. 盐碱化
+    answer: C
+    rubric: null
+    rubric_source: null
+    rubric_status: not_applicable
+    verified: true
+- name: 非选择题（必考题）
+  note: 第36～37题为必考题，每个试题考生都必须作答，共46分。
+  questions:
+  - id: '36'
+    type: 综合题
+    score: 24
+    material: 云南省宾川县位于横断山区边缘，高山地区气候凉湿，河谷地区气候干热。为解决河谷地区农业生产的缺水问题，该县曾在境内山区实施小规模调水，但效果有限。1994年“引洱（海）入宾（川）”工程竣工通水，加之推广节水措施，当地农业用水方得以保障。近些年来，宾川县河谷地区以热带、亚热带水果为主的经济作物种植业蓬勃发展。
+    stem: 阅读图文材料，完成下列要求。
+    sub_questions:
+    - id: 36(1)
+      type: 简答题
+      score: 6
+      stem: 指出宾川县地形的主要特点，并推测耕地分布及数量的特点。
+      answer: 地形特点：山高谷深。耕地特点：耕地主要分布在谷地和山间盆地，数量少（或面积小、占土地面积比重小）。
+      rubric: null
+      rubric_source: null
+      rubric_status: not_found
+      rubric_note: 已检索多个来源，未见官方评分细则原文；所录为网络整理参考答案，不冒充细则。
+      verified: true
+    - id: 36(2)
+      type: 简答题
+      score: 8
+      stem: 说明地形对宾川县河谷地区干热气候特征形成的影响。
+      answer: 宾川县位于温暖湿润的亚热带季风气候区，因山高谷深，谷地盛行下沉气流，气流下沉过程中增温且谷地热量不易散失，导致热（气温高），同时不易形成降水，导致干（降水少）。
+      rubric: null
+      rubric_source: null
+      rubric_status: not_found
+      rubric_note: 已检索多个来源，未见官方评分细则原文；所录为网络整理参考答案，不冒充细则。
+      verified: true
+    - id: 36(3)
+      type: 简答题
+      score: 6
+      stem: 用水得到保障后，当地热带、亚热带水果种植业蓬勃发展，从气候角度分析其原因。
+      answer: 全年气温高，热量充足，热带、亚热带水果全年可以生长；（海拔高，晴天多，）气温日较差大，光照强，有利于水果品质提高（糖分积累）。
+      rubric: null
+      rubric_source: null
+      rubric_status: not_found
+      rubric_note: 已检索多个来源，未见官方评分细则原文；所录为网络整理参考答案，不冒充细则。
+      verified: true
+    - id: 36(4)
+      type: 简答题
+      score: 4
+      stem: 以水果种植业为基础，提出宾川县为促进经济进一步发展可采取的措施。
+      answer: 吸引相关企业投资，发展水果加工业；引进并培育优良品种，树立品牌；加大宣传力度，开拓水果销售市场；促进以水果种植为基础的旅游产业化；完善交通等基础设施建设等。
+      rubric: null
+      rubric_source: null
+      rubric_status: not_found
+      rubric_note: 已检索多个来源，未见官方评分细则原文；所录为网络整理参考答案，不冒充细则。
+      verified: true
+    rubric: null
+    rubric_source: null
+    rubric_status: not_found
+    rubric_note: '综合题按小问标注，各小问 rubric_status: not_found。'
+  - id: '37'
+    type: 综合题
+    score: 22
+    material: “北京2022年冬奥会”申办成功带来了“全民上冰雪”热潮。近年来，浙江省建立了10余个室外人工滑雪场。这些滑雪场散布于全省各地的山地丘陵中，且多建于当地旅游景区内或其附近。雪道厚度一般维持在1米以上，建设和维护成本较高。目前，浙江省滑雪场多为初级雪道，主要接待一日体验型滑雪者，平均接待人次和旅游收入排在全国前列。下图示意浙江省主要滑雪场分布。
+    stem: 阅读图文材料，完成下列要求。
+    sub_questions:
+    - id: 37(1)
+      type: 简答题
+      score: 6
+      stem: 分析浙江省室外滑雪场布局分散的原因。
+      answer: 山地丘陵广布，冬季山区气温低，可建人工滑雪场的地点多；南方居民对雪和滑雪有好奇心，各地都有滑雪市场的需求；多为体验型滑雪者，就近体验即可满足其好奇心。
+      rubric: null
+      rubric_source: null
+      rubric_status: not_found
+      rubric_note: 已检索多个来源，未见官方评分细则原文；所录为网络整理参考答案，不冒充细则。
+      verified: true
+    - id: 37(2)
+      type: 简答题
+      score: 4
+      stem: 说明滑雪场建于旅游景区内或其附近的益处。
+      answer: 便于利用旅游景区的基础设施和对外交通条件；有利于提高滑雪场的知名度，吸引更多的滑雪爱好者。
+      rubric: null
+      rubric_source: null
+      rubric_status: not_found
+      rubric_note: 已检索多个来源，未见官方评分细则原文；所录为网络整理参考答案，不冒充细则。
+      verified: true
+    - id: 37(3)
+      type: 简答题
+      score: 6
+      stem: 解释浙江省室外滑雪场雪道建设和维护成本较高的原因。
+      answer: 因无天然积雪，初始造雪量大，人工造雪要消耗大量电力和水资源；气温较高，融雪快，需经常补雪。
+      rubric: null
+      rubric_source: null
+      rubric_status: not_found
+      rubric_note: 已检索多个来源，未见官方评分细则原文；所录为网络整理参考答案，不冒充细则。
+      verified: true
+    - id: 37(4)
+      type: 简答题
+      score: 6
+      stem: 有人建议浙江省各滑雪场应由一日体验型向多日度假型转变，并增建酒店和中高级雪道等。你是否赞同此建议，请表明态度并说明理由。
+      answer: 赞同：增建酒店可满足滑雪者的度假需求；增建中高级雪道可满足当地运动型滑雪者需求；可增加滑雪者逗留天数，有利于提高滑雪场收入。反对：滑雪期短，建设投资难以短期收回；发展度假型滑雪竞争力弱，难于形成市场规模；雪场均向度假型转变不符合因地制宜原则。
+      rubric: null
+      rubric_source: null
+      rubric_status: not_found
+      rubric_note: 已检索多个来源，未见官方评分细则原文；所录为网络整理参考答案，不冒充细则。
+      verified: true
+    rubric: null
+    rubric_source: null
+    rubric_status: not_found
+    rubric_note: '综合题按小问标注，各小问 rubric_status: not_found。'
+- name: 非选择题（选考题）
+  note: 共10分。请考生从2道地理选考题中任选一题作答，如果多做，则按所做的第一题计分。
+  questions:
+  - id: '43'
+    type: 选考题（旅游地理）
+    score: 10
+    material: 英国康沃尔郡在一个废弃的矿山上开发了伊甸园项目。该项目主体是温室，由8个充满未来主义艺术风格的巨大蜂巢式穹顶建筑构成。穹顶建筑内仿造地球上不同的生态环境，汇集了不同种类的植物。作为英国最大的环境保护教育中心，该项目本身就是一个节能环保的典范。2001年开园以来，连续多年被评为英国最佳休闲旅游景区。下图是该项目的景观照片。
+    stem: 分析该项目对旅游者吸引力大的原因。
+    answer: 在废弃矿山上兴建的伊甸园，改善了当地的生态环境，以丰富的植物资源和独特的艺术建筑风格为特色，为旅游者营造优美舒适的旅游环境；以环境保护和环境教育为主题，项目建设体现环保理念，观赏性强又能寓教于乐；（作为英国最大的环境保护教育中心，）规模大，建设时间较早，具有规模效应和品牌效应。
+    rubric: null
+    rubric_source: null
+    rubric_status: not_found
+    rubric_note: 已检索多个来源，未见官方评分细则原文。
+    answer_note: 开放性试题，所录为网络整理参考答案示例，非唯一答案。
+    verified: false
+  - id: '44'
+    type: 选考题（环境保护）
+    score: 10
+    material: 韩国首尔市的清溪川，历史上是一条著名的河流。20世纪五六十年代，随着人口增长和工业发展，清溪川的水质迅速恶化，后被覆盖为暗河，并在其上兴建了高架道路。2003年当地启动“清溪川复原工程”：恢复自然河道；在河流两岸修建生态公园；建设独立排污系统，对生活污水进行隔离处理；拆除高架道路，兴建各具特色的横跨河道的桥梁。
+    stem: 说明“清溪川复原工程”对改善当地环境的作用。
+    answer: 恢复自然河道，恢复水生态环境；对污水隔离处理，有利于河流水质改善；恢复自然河道，对局地微气候具有调节作用；河流两岸修建生态公园，能有效吸附灰尘，净化空气；拆除高架，减少汽车尾气的排放。
+    rubric: null
+    rubric_source: null
+    rubric_status: not_found
+    rubric_note: 已检索多个来源，未见官方评分细则原文。
+    answer_note: 开放性试题，所录为网络整理参考答案示例，非唯一答案。
+    verified: false
+>>>>>>> origin/main

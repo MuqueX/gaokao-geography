@@ -1,0 +1,295 @@
+meta:
+  year: 2013
+  paper: 重庆文综卷
+  region: 重庆
+  subject: 地理
+  exam_type: 普通高考
+  total_score: 100
+  source:
+    name: 二一教育（21世纪教育网）
+    url: https://zy.21cnjy.com/1272594
+    accessed: 2026-11-30
+  completeness: partial
+  notes: |
+    仅收录 2013 年重庆卷文科综合中的地理部分。据三个独立域名来源的原始试卷文本，本卷地理部分为
+    选择题第 1～11 题（每题 4 分，共 44 分）+ 综合题第 12 题（26 分）、第 13 题（30 分），
+    共 56 分，满分 100 分。此结构与 WEST_HISTORY_GUIDE 中"12 题选择 + 13、14 题综合"的概括不同，
+    系以原卷文本为准（44+56=100，自洽）；已在 verification.discrepancies 记录。
+    题干、题号、选项、答案经 zy.21cnjy.com、renrendoc.com、bodocs.net 三个不同域名逐题核对一致。
+    未找到可直接下载的原卷 PDF，故未生成页面图；图中信息以文字随材料保留，figures 留空。
+    综合题各小问仅见参考答案与解析，未见含得分点与分值的官方评分细则，一律标 not_found。
+
+verification:
+  method: dual_domain
+  status: verified
+  checked_at: 2026-11-30
+  rule: 三个不同注册域名的同名试卷文本，题干、题号、选项、分值逐题一致，答案相互印证，即判定试卷真实。
+  sources:
+    - domain: zy.21cnjy.com
+      title: 2013年高考真题——文综地理（重庆卷）解析
+      url: https://zy.21cnjy.com/1272594
+      format: 网页文本
+      used_for: 题干、题号、选项、分值、参考答案与解析（主源）
+    - domain: renrendoc.com
+      title: 2013年高考真题—文综地理(重庆卷)答案精析
+      url: https://m.renrendoc.com/p-68627265.html
+      format: 网页文本
+      used_for: 第 1～11 题及综合题 12、13 的独立比对
+    - domain: bodocs.net
+      title: 2013年高考真题——文综地理(重庆卷)解析版(2) Word版含答案
+      url: https://www.bodocs.net/doc/0c23168563.html
+      format: 网页预览（curl 403，WebFetch 渲染成功）
+      used_for: 第 1～11 题及综合题 12、13 的独立比对
+  question_text: |
+    逐题一致。第 1 题"47°N 部分地点海拔与年降水量对照图"、第 4 题"美国与巴西两国城市的土地、
+    淡水、能源产出效益"、第 6～8 题"城市主要道路分布图"、第 10 题"流域产沙量"等题干、选项
+    在三源中完全相同；综合题 12（26 分）、13（30 分）的小问与分值一致。
+  answer_key: 1 B、2 B、3 C、4 A、5 D、6 C、7 C、8 A、9 B、10 D、11 A
+  discrepancies: |
+    1. 本卷地理选择题为 11 题（1～11），综合题为 12、13 题，与采集规范中的概括（12 题选择+13/14 题综合）不同；
+       三源文本一致且 44+56=100 自洽，故按原卷实际题号录入。
+    2. bodocs.net 因 OCR 将第 11 题四个选项均识别为"①"、第 12(2) 题两个观测点均识别为"①"；
+       zy.21cnjy.com 与 renrendoc.com 中语境与解析显示应为"②"与"①"的对比，按后者还原。
+    3. 第 4 题 C 选项在三源均作"能源产出效益美国低于"（"巴西"二字缺失），系原卷录入缺漏，按原文保留。
+  rubric_note: |
+    已检索 zy.21cnjy.com、renrendoc.com、bodocs.net 等来源，仅见参考答案与解析，
+    未找到含得分点与分值的官方评分细则原文。第 12、13 题各小问一律标 rubric_status: not_found。
+
+sections:
+  - name: 选择题
+    note: 本大题共 11 小题，每小题 4 分，共 44 分。在每小题列出的四个选项中，只有一项是符合题目要求的。
+    materials:
+      M1: |
+        图 1 是 47°N 部分地点海拔与年降水量对照图。读图 1，回答 1～3 题。（图中甲地海拔较高、降水较多，乙地海拔较低、降水较少；原图见试卷，本库无页面图）
+      M2: |
+        图 2 为美国与巴西两国城市的土地、淡水、能源产出交界图（土地产出效益、淡水产出效益、能源产出效益三项指标）。读图 2，回答 4～5 题。（原图见试卷，本库无页面图）
+      M3: |
+        图 3 为某城市主要道路分布图，标注数字表示道路长度，图中另标有科技馆、学校、甲、乙、丙、丁及盛行风向、断道施工等信息。读图 3，回答 6～8 题。（原图见试卷，本库无页面图）
+      M4: |
+        地理兴趣小组对某小流域进行水土流失的调查。据此回答 9～11 题。
+    questions:
+      - id: "1"
+        type: 单项选择题
+        score: 4
+        material_ref: M1
+        stem: 与乙地相比，甲地年降水量大的主要影响因素是（ ）
+        options: ["A. 距海距离", "B. 地形条件", "C. 局地水域", "D. 植被分布"]
+        answer: B
+        analysis: 甲处海拔较高、降水较多，乙地海拔低、降水少；结合 47°N 经纬度，甲地位于小兴安岭迎风坡，降水较多，故主要影响因素为地形。（解析原文：renrendoc.com）
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "2"
+        type: 单项选择题
+        score: 4
+        material_ref: M1
+        stem: 乙地所在地形区春季影响农作物生长的突出自然灾害是（ ）
+        options: ["A. 虫害", "B. 冻害", "C. 滑坡", "D. 洪水"]
+        answer: B
+        analysis: 乙地纬度较高（47°N），春季易受寒潮影响产生低温冻害，不利于农作物生长。（解析原文：renrendoc.com）
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "3"
+        type: 单项选择题
+        score: 4
+        material_ref: M1
+        stem: 材料所示地区河流具有的共同特征是（ ）
+        options: ["A. 含沙量高", "B. 流程较短", "C. 春、夏汛明显", "D. 冰川补给为主"]
+        answer: C
+        analysis: 该区域位于我国东北地区，森林覆盖率高、含沙量低，平原面积广、流程较长；春季积雪融化形成春汛，夏季降水形成夏汛。（解析原文：renrendoc.com）
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "4"
+        type: 单项选择题
+        score: 4
+        material_ref: M2
+        stem: 两国相比（ ）
+        options: ["A. 淡水产出效益美国低于巴西", "B. 淡水产出效益相等", "C. 能源产出效益美国低于", "D. 能源产出效益相等"]
+        answer: A
+        analysis: 图中美国的土地产出效益、能源产出效益高于巴西，而淡水产出效益低于巴西。（解析原文：renrendoc.com）
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "5"
+        type: 单项选择题
+        score: 4
+        material_ref: M2
+        stem: 与巴西相比，形成美国城市土地产出效益特点的原因可能是（ ）
+        options: ["A. 国土面积广大", "B. 城市绿地面积大", "C. 城市人口比重高", "D. 科技发展水平高"]
+        answer: D
+        analysis: 美国城市土地产出效益高，主要因科技发展水平高、土地利用效率高，单位城市土地面积经济产值高。（解析原文：renrendoc.com）
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "6"
+        type: 单项选择题
+        score: 4
+        material_ref: M3
+        stem: 同学们从学校乘车到科技馆参观，到路口 A 时为保证到科技馆的距离最短，汽车应选择的行驶方向为（ ）
+        options: ["A. 东", "B. 南", "C. 西", "D. 北"]
+        answer: C
+        analysis: 按图中指向标与道路长度计算：向东 24+25+20+40=109，向南 33+20+23+27=103，向西 15+17+19+23+27=101，向北明显过长；故向西最短。（解析原文：zy.21cnjy.com）
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "7"
+        type: 单项选择题
+        score: 4
+        material_ref: M3
+        stem: 老师要利用学校建成的 GIS 了解全班同学居住点的空间分布状况，主要用到的 GIS 功能是（ ）
+        options: ["A. 输入", "B. 管理", "C. 分析", "D. 输出"]
+        answer: C
+        analysis: 了解居住点的空间分布状况主要运用 GIS 的空间分析功能。（解析原文：renrendoc.com）
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "8"
+        type: 单项选择题
+        score: 4
+        material_ref: M3
+        stem: 该城市计划布局一座垃圾发电厂，较适宜的选址为（ ）
+        options: ["A. 甲", "B. 乙", "C. 丙", "D. 丁"]
+        answer: A
+        analysis: 垃圾发电厂污染大气，应布局在盛行风向的下风向或与盛行风向垂直的郊外；图中甲位于盛行风向的下风向。（解析原文：renrendoc.com）
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "9"
+        type: 单项选择题
+        score: 4
+        material_ref: M4
+        stem: 在调查之前，该组同学需要优先收集调查区的地形图和（ ）
+        options: ["A. 气温分布图", "B. 降水量分布图", "C. 工业分布图", "D. 旅游景点分布图"]
+        answer: B
+        analysis: 水土流失除受地形、地质条件影响外，还与降水量大小及季节分布密切相关，故需收集降水量分布图。（解析原文：renrendoc.com）
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "10"
+        type: 单项选择题
+        score: 4
+        material_ref: M4
+        stem: 流域产沙量（一定时间内流域内产出的泥沙总量）是水土流失调查中的一项重要指标。同学们提出了四种获得流域产沙量的方法，可行的是（ ）
+        options:
+          - A. 测定一年内每次暴雨的土壤流失量做累加
+          - B. 测定一年内每次暴雨的土壤流失量做平均
+          - C. 在流域源头设置收集池，年终称取泥沙总量
+          - D. 在流域出口处设置收集池，年终称取泥沙总量
+        answer: D
+        analysis: 流域水土流失产生的泥沙最终全部流经流域出口，在出口处设置收集池、年终称取泥沙总量较合理。（解析原文：renrendoc.com）
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "11"
+        type: 单项选择题
+        score: 4
+        material_ref: M4
+        stem: 图 4 是几位同学根据调查结果绘制的坡度与单位面积产沙量关系曲线，其中符合水土流失一般规律的是（ ）（四选项分别为曲线①、②、③、④，原图见试卷）
+        options: ["A. ①", "B. ②", "C. ③", "D. ④"]
+        answer: A
+        analysis: 坡度小于 20° 时单位面积产沙量较小；坡度增大侵蚀迅速加强；坡度超过 40°～50° 后受雨面积减小、径流量减小，产沙量变化不大。符合曲线①。（解析原文：zy.21cnjy.com）
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+  - name: 综合题
+    note: 本大题共 2 小题，第 12 题 26 分、第 13 题 30 分，共 56 分。
+    questions:
+      - id: "12"
+        type: 综合题
+        score: 26
+        material: |
+          图 5 为某河段示意图，图 6 表示该河段上①、②两观测点所测得的年流量变化。表 1 为该河段所在地区部分社会经济指标：2000 年常住人口 1013 万人、其中城镇人口 346 万人、粮食总产量 364 万吨、粮食播种面积 62 万公顷、经济作物播种面积 10 万公顷；2010 年分别为 1149 万人、651 万人、275 万吨、45 万公顷、15 万公顷。（原图见试卷，本库无页面图）
+        stem: 阅读图文材料，完成下列要求。
+        sub_questions:
+          - id: "12(1)"
+            type: 简答题
+            score: 6
+            stem: 当地政府为了提高甲河道流量，计划在图 5 中 A、B 两点之间修建拦河坝，该措施可能使河水对 C 点河岸的冲刷______。（2 分）为使甲河道流量在汛期提高不致太多，请对如何修建该拦河坝提出两条合理建议。（4 分）
+            answer: 加剧。建议：控制堤坝高度，修调节水闸。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索三来源，仅见参考答案，未见含得分点与分值的官方评分细则。
+            verified: true
+          - id: "12(2)"
+            type: 简答题
+            score: 4
+            stem: 与观测点②相比，观测点①测得的流量较______。（2 分）其原因是______。（2 分）
+            note: 21cnjy 与 bodocs 的 OCR 文本将两处均识别为"①"，据答案"大（多）"及解析"②处水量小"还原为"②"与"①"对比。
+            answer: 大（多）。原因是乙河道的分流作用。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索三来源，仅见参考答案，未见含得分点与分值的官方评分细则。
+            verified: true
+          - id: "12(3)"
+            type: 简答题
+            score: 4
+            stem: 请在答题卡的图 6 上绘出图 5 中点③所在断面 1—7 月的流量变化曲线趋势。
+            answer: 绘图题：③断面流量约等于①流量与②流量之差，先描点后连线，只需绘出 1—7 月段。（参考答案为"如右图"，原图未提供）
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索三来源，仅见参考答案，未见含得分点与分值的官方评分细则；绘图答案原图未取得。
+            verified: false
+          - id: "12(4)"
+            type: 简答题
+            score: 12
+            stem: 表 1 是该河段所在地区部分社会经济指标。据表 1 指出该地区近 10 年来粮食生产的变化趋势，（4 分）并分析原因。（8 分）
+            answer: 趋势：粮食总产量和播种面积减少。原因：城镇人口增加，城镇化快速发展，农业劳动力减少，耕地面积减少；生产技术进步较慢，单产提高不明显；种植业结构调整，经济作物播种面积增加。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索三来源，仅见参考答案，未见含得分点与分值的官方评分细则。
+            verified: true
+      - id: "13"
+        type: 综合题
+        score: 30
+        material: |
+          广东省地下水资源丰富。图 7 为地表组成物质与地形起伏剖面（基岩、基岩裂隙、断裂、风化物，海拔 0～400m、水平距离 0～30km），图 8 为地下水开采点分布示意图。（原图见试卷，本库无页面图）
+        stem: 阅读图文材料，结合所学知识完成下列要求。
+        sub_questions:
+          - id: "13(1)"
+            type: 简答题
+            score: 12
+            stem: 充足的水源补给是地下水资源形成的重要条件。指出图 7 中地表组成物质和地形起伏特点，（6 分）并分析其对地下水量的影响。（6 分）
+            answer: 特点：地表组成物质以松散风化物为主，厚度大；地形起伏和缓。影响：地表组成物质疏松，有利于地表水下渗；厚度大、地形和缓，有利于延长地表水下渗的时间；最终有利于地下水水量的补给增加。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索三来源，仅见参考答案，未见含得分点与分值的官方评分细则。
+            verified: true
+          - id: "13(2)"
+            type: 简答题
+            score: 6
+            stem: 某公司拟在图 8 乙地利用地下水设立饮用水生产厂。与甲地相比，请指出在乙地设厂的优势。
+            answer: 土地价格较低；有利于水源地的保护（或远离城市密集区，环境污染小）；劳动力成本低。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索三来源，仅见参考答案，未见含得分点与分值的官方评分细则。
+            verified: true
+          - id: "13(3)"
+            type: 简答题
+            score: 12
+            stem: 分析乙地大量发展种植业可能对地下水资源的负面影响，（8 分）并就不同负面影响分别提出一条防治措施。（4 分）
+            answer: 负面影响：削弱了土层的涵养水源能力，对地下水水源补给能力降低；化肥、农药的大量使用对地下水造成污染。措施：防止水土流失（或增加森林覆盖率）；减少农药化肥的使用（或使用高效低毒农药、使用有机肥、生物防治病虫害技术）。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索三来源，仅见参考答案，未见含得分点与分值的官方评分细则。
+            verified: true

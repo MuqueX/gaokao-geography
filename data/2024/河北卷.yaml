@@ -382,7 +382,7 @@ sections:
             rubric: null
             rubric_source: null
             rubric_status: not_found
-            rubric_note: 仅见官方解读转载的含分值参考答案，未取得省考试院评分细则原件。
+            rubric_note: 已穷尽检索微信"官方解析/官方答案"版、renrendoc.com、21cnjy.com、100hsl.com、百度文库等；各来源仅给参考答案与小问分值（如4分/6分），无逐点给分，未找到带逐点分值的细则原文，维持 not_found。
             verified: false
 
           - id: "17(2)"
@@ -394,7 +394,7 @@ sections:
             rubric: null
             rubric_source: null
             rubric_status: not_found
-            rubric_note: 仅见官方解读转载的含分值参考答案，未取得省考试院评分细则原件。
+            rubric_note: 已穷尽检索微信"官方解析/官方答案"版、renrendoc.com、21cnjy.com、100hsl.com、百度文库等；各来源仅给参考答案与小问分值（如4分/6分），无逐点给分，未找到带逐点分值的细则原文，维持 not_found。
             verified: false
 
           - id: "17(3)"
@@ -407,7 +407,7 @@ sections:
             rubric: null
             rubric_source: null
             rubric_status: not_found
-            rubric_note: 仅见官方解读转载的含分值参考答案，未取得省考试院评分细则原件。
+            rubric_note: 已穷尽检索微信"官方解析/官方答案"版、renrendoc.com、21cnjy.com、100hsl.com、百度文库等；各来源仅给参考答案与小问分值（如4分/6分），无逐点给分，未找到带逐点分值的细则原文，维持 not_found。
             verified: false
 
       - id: "18"
@@ -426,7 +426,7 @@ sections:
             rubric: null
             rubric_source: null
             rubric_status: not_found
-            rubric_note: 仅见官方解读转载的含分值参考答案，未取得省考试院评分细则原件。
+            rubric_note: 已穷尽检索微信"官方解析/官方答案"版、renrendoc.com、21cnjy.com、100hsl.com、百度文库等；各来源仅给参考答案与小问分值（如4分/6分），无逐点给分，未找到带逐点分值的细则原文，维持 not_found。
             verified: false
 
           - id: "18(2)"
@@ -439,7 +439,7 @@ sections:
             rubric: null
             rubric_source: null
             rubric_status: not_found
-            rubric_note: 仅见官方解读转载的含分值参考答案，未取得省考试院评分细则原件。
+            rubric_note: 已穷尽检索微信"官方解析/官方答案"版、renrendoc.com、21cnjy.com、100hsl.com、百度文库等；各来源仅给参考答案与小问分值（如4分/6分），无逐点给分，未找到带逐点分值的细则原文，维持 not_found。
             verified: false
 
           - id: "18(3)"
@@ -452,7 +452,7 @@ sections:
             rubric: null
             rubric_source: null
             rubric_status: not_found
-            rubric_note: 仅见官方解读转载的含分值参考答案，未取得省考试院评分细则原件。
+            rubric_note: 已穷尽检索微信"官方解析/官方答案"版、renrendoc.com、21cnjy.com、100hsl.com、百度文库等；各来源仅给参考答案与小问分值（如4分/6分），无逐点给分，未找到带逐点分值的细则原文，维持 not_found。
             verified: false
 
       - id: "19"
@@ -472,7 +472,7 @@ sections:
             rubric: null
             rubric_source: null
             rubric_status: not_found
-            rubric_note: 仅见官方解读转载的含分值参考答案，未取得省考试院评分细则原件。
+            rubric_note: 已穷尽检索微信"官方解析/官方答案"版、renrendoc.com、21cnjy.com、100hsl.com、百度文库等；各来源仅给参考答案与小问分值（如4分/6分），无逐点给分，未找到带逐点分值的细则原文，维持 not_found。
             verified: false
 
           - id: "19(2)"
@@ -485,7 +485,7 @@ sections:
             rubric: null
             rubric_source: null
             rubric_status: not_found
-            rubric_note: 仅见官方解读转载的含分值参考答案，未取得省考试院评分细则原件。
+            rubric_note: 已穷尽检索微信"官方解析/官方答案"版、renrendoc.com、21cnjy.com、100hsl.com、百度文库等；各来源仅给参考答案与小问分值（如4分/6分），无逐点给分，未找到带逐点分值的细则原文，维持 not_found。
             verified: false
 
           - id: "19(3)"
@@ -500,5 +500,5 @@ sections:
             rubric: null
             rubric_source: null
             rubric_status: not_found
-            rubric_note: 绘图题，仅见官方解读文字说明，未取得省考试院评分细则原件。
+            rubric_note: 已穷尽检索微信"官方解析/官方答案"版、renrendoc.com、21cnjy.com等；绘图题仅见官方解读文字说明，无逐点给分细则，维持 not_found。
             verified: false

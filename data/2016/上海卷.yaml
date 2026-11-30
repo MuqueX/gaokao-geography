@@ -1,0 +1,691 @@
+meta:
+  year: 2016
+  paper: 上海卷
+  region: 上海
+  subject: 地理
+  exam_type: 普通高考
+  total_score: 150
+  source:
+    name: 二一教育 21cnjy.com（《精校版）2016年上海地理高考试题文档版（含答案）》）
+    url: https://zy.21cnjy.com/2302067
+    accessed: 2026-11-30
+  completeness: partial
+  notes: |
+    卷头原文（据 21cnjy.com 精校版）：“上海地理试卷 本试卷共10页，满分150分，考试试卷120分钟。
+    全卷包括两大题，第一大题为选择题；第二大题为综合分析题，包括共同部分和选做部分。”
+    选择题30题×2分=60分，综合分析题共同部分（十六）—（二十）共80分，选做部分A组或B组各10分，合计150分。
+    本卷为“2016年普通高等学校招生全国统一考试（上海卷）地理”，属上海自主命题的地理单科卷。
+    上海市教育考试院不公开该卷官方原件，所获为 21cnjy.com 精校文档版与 blog.sina.com.cn 解析版：
+    两站题干、题号、选项、分值、答案键一致，但均非考试院原件，故 verification.status: partial。
+    原卷配图（月相图、等高线图、台风路径图、洋流图、人口图、崇明产业表、意大利图表、北美气候图等）未取得可用图件，
+    figures 留空，材料文字中保留“下图/右图/表中”提示，不臆造图形内容。
+    未检索到含得分点与分值的官方评分细则，综合题各小问一律 rubric_status: not_found。
+
+verification:
+  method: dual_domain
+  status: partial
+  checked_at: 2026-11-30
+  rule: 两个不同注册域名的同名试卷，题干、题号、选项、分值逐题一致才判定 verified；上海官方不公开原件，仅有第三方转载，故降级 partial。
+  sources:
+    - domain: 21cnjy.com
+      title: （精校版）2016年上海地理高考试题文档版（含答案）
+      url: https://zy.21cnjy.com/2302067
+      format: 网页全文（含逐题答案）
+      used_for: 卷头、题干、题号、选项、分值、参考答案
+    - domain: blog.sina.com.cn
+      title: 2016年上海地理高考试题【解析】
+      url: https://blog.sina.com.cn/s/blog_5a18c50f0102wkgn.html
+      format: 网页全文（试题＋答案＋解析）
+      used_for: 题干、答案键、综合题参考答案核对
+  question_text: |
+    逐题比对 21cnjy.com 与 blog.sina.com.cn：选择题第1题月壤成因四个选项、第2题嫦娥4号威胁四个选项、
+    第3题月相四个选项，题干、题号、选项与答案（1.D 2.C 3.D）两站完全一致；第4—30题题干、题号、选项一致。
+    综合分析题（十六）绿色长城、（十七）渭河、（十八）崇明、（十九）意大利、（二十）北美气候，
+    以及选做A组怒江州、B组海南岛西部，材料主题、设问内容、分值两站一致。
+  answer_key: |
+    两源答案键一致：1 D、2 C、3 D、4 A、5 D、6 C、7 B、8 C、9 A、10 A、11 C、12 D、
+    13 D、14 A、15 A、16 B、17 B、18 C、19 C、20 A、21 C、22 B、23 D、24 B、25 A、
+    26 B、27 B、28 B、29 D、30 A。综合题答案按两站一致版本录入。
+  discrepancies: |
+    1. 两站卷头均写“第二大题选做部分分为A、B两组，两组试题分值不同”，但两站正文A组（二十一）与B组（二十二）
+       均标10分；另据微信转载版（mp.weixin.qq.com“筑梦地理”）卷头写“两组试题分值相同”。
+       卷头文字与正文分值自相矛盾，按正文实际标注两组各10分录入，并在此留痕。
+    2. 第2题题干年份：21cnjy.com 与 sina 版均作“2018年我国将发射嫦娥4号飞行器”，按原卷录入。
+    3. 第12题选项在 21cnjy 版为“A.退耕恢复湿地 B.铺设防渗路面 C.完善排水系统 D.增加绿地面积”，
+       微信转载版排版次序不同（C、D、B 前置），内容一致，按 21cnjy 版录入。
+    4. 上海考试院未公布官方原件与官方答案，全部来源均为第三方转载，按任务要求不标 verified。
+  rubric_note: |
+    检索范围：21cnjy.com、blog.sina.com.cn、mp.weixin.qq.com、hnyhjy.com。
+    所获为第三方解析版答案（sina 版含“任答一点即可”等提示），非考试院发布的含得分点与分值的评分细则，
+    按“无官方含分值细则一律 not_found + rubric: null”处理，不以解析冒充细则。
+
+sections:
+  - name: 选择题
+    note: 共60分，每小题2分，每小题只有一个正确答案；按原卷（一）—（十五）分组。
+    materials:
+      M1: "（一）太空中隐藏着无限的奥秘，人类对太空的探索越来越深入……"
+      M2: "（二）下图为北半球中纬度某地，半个月内清晨6点出现的月相示意图。"
+      M3: "（三）北京（40°N）某中学高中生开展地理课外活动，在连续三个月内三次测量正午太阳高度角，获得测量的数据（见下表）。"
+      M4: "（四）等高线图可以反映一个地方的地貌特征。下图为某地区等高线（单位：m）图。"
+      M5: "（五）火山是地球奉献给人类的最伟大奇观之一。"
+      M6: "（六）“海绵城市”是指城市能够像海绵一样，下雨时蓄水，需要时“放水”。"
+      M7: "（七）大洋在不同因素作用下形成了多种类型的洋流。"
+      M8: "（八）在经济开放的条件下，劳动力倾向于从经济落后地区向发达地区流动，通过地区间观念、信息和技术的交流，促使地区间的经济差异逐渐缩小，劳动力流动减弱。"
+      M9: "（九）黄浦江笑迎米奇，迪士尼情牵金猴。"
+      M10: "（十）人口地理研究对国家和地区的社会经济决策和发展具有重要意义。"
+      M11: "（十一）工业是国民经济的主导产业，而工业区位选择是多种区位因素综合作用的结果。"
+      M12: "（十二）海港城市秦皇岛市为响应北京城市功能的拓展，调整城市空间布局，致力于发展成为北京的又一出海大通道。"
+      M13: "（十三）气候异常是当今人类面临的重大环境问题，它严重威胁与影响人类的生存和生活。"
+      M14: "（十四）重庆在产业结构调整中，充分利用当地优势条件，积极发展国际贸易。"
+      M15: "（十五）澳大利亚是独占一块大陆的南半球国家。"
+    questions:
+      - id: "1"
+        type: 单项选择题
+        score: 2
+        material_ref: M1
+        stem: 人类在探月过程中发现，月球表面覆盖着厚厚的月壤。月壤的形成主要是由于月球表面
+        options: ["A. 平均温度过低", "B. 平均温度过高", "C. 温度变化无常", "D. 昼夜温差过大"]
+        answer: D
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "2"
+        type: 单项选择题
+        score: 2
+        material_ref: M1
+        stem: 2018年我国将发射嫦娥4号飞行器，实现人类首次在月球背面软着陆。飞行器在月球表面会受到诸多来自宇宙空间的威胁，其中人类难以估计的威胁可能是月球表面
+        options: ["A. 空气太稀薄", "B. 宇宙辐射太强", "C. 陨石撞击太多", "D. 月球引力太小"]
+        answer: C
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "3"
+        type: 单项选择题
+        score: 2
+        material_ref: M2
+        stem: 当月球出现在天际最高位置甲处时，其月相是
+        options: ["A. 满月", "B. 上弦月", "C. 新月", "D. 下弦月"]
+        answer: D
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "4"
+        type: 单项选择题
+        score: 2
+        material_ref: M2
+        stem: 当月球出现在天际的乙位置时，有可能发生的现象是
+        options: ["A. 日食、大潮", "B. 日食、小潮", "C. 月食、大潮", "D. 月食、小潮"]
+        answer: A
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "5"
+        type: 单项选择题
+        score: 2
+        material_ref: M3
+        stem: 从第一次到第三次测量期间，该地昼夜长短状况及其变化是
+        options: ["A. 先昼短夜长，后昼长夜短，昼渐短", "B. 先昼长夜短，后昼短夜长，夜渐短", "C. 先昼短夜长，后昼长夜短，夜渐短", "D. 先昼长夜短，后昼短夜长，昼渐短"]
+        answer: D
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "6"
+        type: 单项选择题
+        score: 2
+        material_ref: M3
+        stem: 三次测量中，其中一次测量的当天，正值
+        options: ["A. 春分日", "B. 夏至日", "C. 秋分日", "D. 冬至日"]
+        answer: C
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "7"
+        type: 单项选择题
+        score: 2
+        material_ref: M4
+        stem: 图中主体部分表示的地表景观最可能是
+        options: ["A. 新月形沙丘", "B. 山地梯田", "C. 三角洲平原", "D. 滨海沙滩"]
+        answer: B
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "8"
+        type: 单项选择题
+        score: 2
+        material_ref: M4
+        stem: 图中河流的流向及河流与水渠的关系是
+        options: ["A. 河流自南向北流，河流水补给水渠", "B. 河流自北向南流，河流水补给水渠", "C. 河流自北向南流，水渠水汇入河流", "D. 河流自南向北流，水渠水汇入河流"]
+        answer: C
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "9"
+        type: 单项选择题
+        score: 2
+        material_ref: M5
+        stem: 2016年，日本九州南部的樱岛活火山频频喷发。该火山形成于板块的消亡边界。下列火山中，同样形成于消亡边界的是
+        options: ["A. 南美大陆西部圣何塞火山", "B. 大西洋中脊上的冰岛海克拉火山", "C. 太平洋中部的夏威夷火山", "D. 东非大裂谷中的乞力马扎罗火山"]
+        answer: A
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "10"
+        type: 单项选择题
+        score: 2
+        material_ref: M5
+        stem: 樱岛火山岩浆喷出地表形成的岩石类似于
+        options: ["A. 黑色玄武岩", "B. 灰色石灰岩", "C. 褐色沉积砂岩", "D. 肉红色花岗岩"]
+        answer: A
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "11"
+        type: 单项选择题
+        score: 2
+        material_ref: M6
+        stem: 上海建设“海绵城市”，除能够提高地下水位外，对地理环境产生的影响还有
+        options: ["A. 加强城郊间热力环流", "B. 防止海水倒灌", "C. 减缓地面沉降", "D. 减弱酸雨污染"]
+        answer: C
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "12"
+        type: 单项选择题
+        score: 2
+        material_ref: M6
+        stem: 上海建设“海绵城市”可以采取的措施之一是
+        options: ["A. 退耕恢复湿地", "B. 铺设防渗路面", "C. 完善排水系统", "D. 增加绿地面积"]
+        answer: D
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "13"
+        type: 单项选择题
+        score: 2
+        material_ref: M7
+        stem: 7月，一艘货船从日本横滨出发，沿图中路线前往瑞典的哥德堡。途中会遇到风海流、密度流、涌升流三种洋流。货船遇到这三种洋流的海区位置分别是
+        options: ["A. 甲、乙、丙", "B. 甲、丙、丁", "C. 丁、乙、甲", "D. 丁、丙、乙"]
+        answer: D
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "14"
+        type: 单项选择题
+        score: 2
+        material_ref: M7
+        stem: 若一艘前往日本的油轮在E海域发生石油泄漏，则油污可能漂向
+        options: ["A. 我国东海海域", "B. 我国南海海域", "C. 印度尼西亚海域", "D. 菲律宾海域"]
+        answer: A
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "15"
+        type: 单项选择题
+        score: 2
+        material_ref: M8
+        stem: 2000年我国劳动力区域流动的特点是
+        options: ["A. 东部地区以省际流动为主", "B. 西部地区以省际流动为主", "C. 中部地区以省内县际流动为主", "D. 全国平均以省内县际流动为主"]
+        answer: A
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "16"
+        type: 单项选择题
+        score: 2
+        material_ref: M8
+        stem: 图中数据显示，从2000年到2010年十年间，我国东部地区经济发展的特点是①省际经济差异变小 ②县内经济差异变小 ③省际经济差异变大 ④县内经济差异变大
+        options: ["A. ①②", "B. ②③", "C. ③④", "D. ①④"]
+        answer: B
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "17"
+        type: 单项选择题
+        score: 2
+        material_ref: M9
+        stem: 上海迪士尼乐园融入了中国风，例如，某些墙面饰有中国12生肖的马赛克壁画。这表明商业服务会越来越考虑
+        options: ["A. 客户的消费能力", "B. 地域的文化元素", "C. 服务的专业水平", "D. 地区的自然资源"]
+        answer: B
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "18"
+        type: 单项选择题
+        score: 2
+        material_ref: M9
+        stem: 迪士尼耗费巨资，在乐园中配置了很多自动化的服务设施。例如，在花车巡游沿线的路灯内设置了探测装置，其可以根据巡游队伍表演节目的变化自动选择播放合适的音乐。这反映未来的商业服务中某些因素可能越来越重要，这些因素包括①员工素质 ②科学技术 ③资本投入 ④客户需求
+        options: ["A. ①③", "B. ①④", "C. ②③", "D. ②④"]
+        answer: C
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "19"
+        type: 单项选择题
+        score: 2
+        material_ref: M10
+        stem: 水资源和耕地资源是制约一个地区人口容量的重要因素。根据下表数据，若不考虑其他条件，我国四省中，人口容量最小的省份可能是
+        options: ["A. 甲省", "B. 乙省", "C. 丙省", "D. 丁省"]
+        answer: C
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "20"
+        type: 单项选择题
+        score: 2
+        material_ref: M10
+        stem: 工业强国都是技师技工的人才资源强国。技师技工一般是通过中等专业训练和实践经验的积累成长起来的。由图中数据可以推测，与其他三国相比，我国从制造业大国向制造业强国迈进的不利条件主要有
+        options: ["A. 劳动人口平均受教育年限偏低", "B. 技师技工数量偏低", "C. 制造业从业人口数量偏低", "D. 研发人员数量偏低"]
+        answer: A
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "21"
+        type: 单项选择题
+        score: 2
+        material_ref: M11
+        stem: 以下世界著名工业区中，钢铁、冶金企业主要依靠进口原料、燃料的是
+        options: ["A. 德国鲁尔工业区", "B. 中国京津唐工业区", "C. 日本阪神工业区", "D. 美国东北部工业区"]
+        answer: C
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "22"
+        type: 单项选择题
+        score: 2
+        material_ref: M11
+        stem: 曾经的杨浦“工业锈带”上，科技园区、创业园区、孵化基地如雨后春笋般地兴起。“锈带铮亮”反映了某些区位要素的影响力越来越强，这些要素主要是
+        options: ["A. 能源与原材料", "B. 技术与人文环境", "C. 物流与市场", "D. 劳动力与土地价格"]
+        answer: B
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "23"
+        type: 单项选择题
+        score: 2
+        material_ref: M12
+        stem: 在城市空间布局调整中，秦皇岛市依托海岸线打造由北向南延伸的城市发展轴。这样做是为了
+        options: ["A. 扩大城市土地面积", "B. 优化城市生态环境", "C. 传承悠久历史文化", "D. 发挥自然环境优势"]
+        answer: D
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "24"
+        type: 单项选择题
+        score: 2
+        material_ref: M12
+        stem: 秦皇岛市将玻璃制品制造、食品加工、金属冶炼等企业从沿海向中部发展轴转移。这样做的作用主要是
+        options: ["A. 转移企业污染空间", "B. 优化城市功能分区", "C. 调整第二产业结构", "D. 扩大农业用地范围"]
+        answer: B
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "25"
+        type: 单项选择题
+        score: 2
+        material_ref: M13
+        stem: 全球气候变暖的趋势会导致①欧亚大陆的冰川后退 ②太平洋部分岛屿逐渐消失 ③北美中高纬小麦减产 ④影响东亚的台风数量减少
+        options: ["A. ①②", "B. ②③", "C. ③④", "D. ①④"]
+        answer: A
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "26"
+        type: 单项选择题
+        score: 2
+        material_ref: M13
+        stem: 今年4月，太平洋周边某些国家出现异常高温干旱天气，有专家认为这与厄尔尼诺有关。根据厄尔尼诺影响的一般规律判断，发生干旱的国家可能是
+        options: ["A. 日本", "B. 泰国", "C. 智利", "D. 秘鲁"]
+        answer: B
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "27"
+        type: 单项选择题
+        score: 2
+        material_ref: M14
+        stem: 2009年到2012年，重庆商品出口中比重变化最大的产品产自于①资源密集型企业 ②技术密集型企业 ③资本密集型企业 ④劳动密集型企业
+        options: ["A. ①②", "B. ②③", "C. ③④", "D. ①④"]
+        answer: B
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "28"
+        type: 单项选择题
+        score: 2
+        material_ref: M14
+        stem: 重庆发展国际贸易的优势条件主要表现为
+        options: ["A. 长江航运交通较便利", "B. 劳动力资源丰富，商品价格低", "C. 能源、矿产品产量大", "D. 农业较发达，农产品种类多样"]
+        answer: B
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "29"
+        type: 单项选择题
+        score: 2
+        material_ref: M15
+        stem: 前往澳大利亚旅游的人，无论在乡村还是城市，都能感受到某一文化圈的浓浓乡情。这一文化圈是
+        options: ["A. 拉丁美洲文化圈", "B. 太平洋文化圈", "C. 东欧文化圈", "D. 西欧文化圈"]
+        answer: D
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "30"
+        type: 单项选择题
+        score: 2
+        material_ref: M15
+        stem: 某些国家虽然远隔重洋，但仍同属于一个文化圈。这主要是由于文化圈划分考虑的核心依据是
+        options: ["A. 文化源地", "B. 生活习俗", "C. 语言文字", "D. 思想观念"]
+        answer: A
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+  - name: 综合题
+    note: |
+      共90分。第（十六）至（二十）题为共同部分（18+14+18+16+14=80分），选做部分A组或B组各10分，
+      考生任选一组作答（数据文件仅给A组计10分，B组不重复计入合计）。原卷小问连续编号31—51。
+    questions:
+      - id: "十六"
+        type: 综合题
+        score: 18
+        stem: （十六）撒哈拉沙漠南缘的11个国家正联手打造一条横穿非洲大陆的绿化带。读图文资料，回答问题。（18分）
+        material: |
+          材料一：这条被称为“绿色长城”的绿化带，计划总长度为7100千米，宽15千米。
+          材料二：绿化带沿线地区的天然树木旱季落叶。新建的绿化带要求树木种植的密度比较大，且树木旱季不落叶。沿线国家计划在毛里塔尼亚建立一个植物园，为绿色长城项目筛选、引进适应性树种。
+          （附图：非洲“绿色长城”位置图，原图见来源链接）
+        sub_questions:
+          - id: "31"
+            type: 简答题
+            score: 2
+            stem: 图示的非洲“绿色长城”大致是沿着哪两种气候类型区的交接带延伸？（2分）
+            answer: 热带沙漠气候区与热带稀树草原气候区。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 仅获第三方解析版答案，未获官方评分细则。
+            verified: true
+          - id: "32"
+            type: 简答题
+            score: 6
+            stem: 解释“绿色长城”沿线荒漠分布的自然原因。（6分）
+            answer: 地处热带，受副热带高气压带和来自大陆内部的东北信风带交替影响，终年高温，蒸发量大，降水稀少，不利于植被生长；北面是面积广大的撒哈拉沙漠区，在东北信风驱动下，风沙易于向南移动。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 仅获第三方解析版答案，未获官方评分细则。
+            verified: true
+          - id: "33"
+            type: 简答题
+            score: 2
+            stem: 为遏制荒漠化发展，除建设“绿色长城”外，沿线国家还可以采取什么措施？（2分）
+            answer: 防止过度的开垦与放牧；控制过快的人口增长。（任答一点即可）
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 仅获第三方解析版答案，未获官方评分细则。
+            verified: true
+          - id: "34"
+            type: 简答题
+            score: 4
+            stem: 从气候的角度，分析11个国家研究选择适应性强的树种的原因，并说明该类树种的基因特性。（4分）
+            answer: 原因：绿化带地处热带稀树草原气候区北缘，旱季干旱，土壤水分含量低，本地原有树种无法密集生长，且旱季落叶，起不到遏制荒漠化发展的作用。特性：比本地原有树种更加耐旱，且旱季不落叶，以利密集种植，有效抵御风沙。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 仅获第三方解析版答案，未获官方评分细则。
+            verified: true
+          - id: "35"
+            type: 简答题
+            score: 4
+            stem: 对11个国家采取的合作行动做出评价。（4分）
+            answer: 荒漠化问题是绿色长城沿线国家面对的共同问题，只有大家共同行动，才能有效遏制荒漠化的蔓延；这一项目体现了相关国家面对共同问题采取的国际合作精神。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 仅获第三方解析版答案，未获官方评分细则。
+            verified: true
+      - id: "十七"
+        type: 综合题
+        score: 14
+        stem: （十七）渭河是黄河的最大支流，它滋润了八百里秦川。读图文材料，回答问题。（14分）
+        material: |
+          材料：横贯关中平原的渭河全长787千米。关中平原是中国历史上农业最富庶地区之一，也是目前陕西省城市最多、人口密度最大、经济最发达的地带。
+          （附图：渭河流域图，原图见来源链接）
+        sub_questions:
+          - id: "36"
+            type: 简答题
+            score: 4
+            stem: 概括渭河干流的主要水文特征。（4分）
+            answer: 河流径流量较小；流速较稳定；汛期一般出现在7、8月；河水含沙量较大；有结冰期。（“汛期”必答，其余任答一点即可）
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 第三方答案含“任答一点即可”提示，非官方细则，按 not_found 处理。
+            verified: true
+          - id: "37"
+            type: 简答题
+            score: 4
+            stem: 目前渭河河道淤积严重。根据南、北两侧支流的特征，分析该问题产生的原因。（4分）
+            answer: 渭河北侧：支流多而长，流经黄土高原，带来大量泥沙，尤其每年7、8月暴雨多，水土流失更加严重，带来的泥沙更多。渭河南侧：多发源于秦岭山区，支流短，水流急，易于带来泥沙。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 仅获第三方解析版答案，未获官方评分细则。
+            verified: true
+          - id: "38"
+            type: 简答题
+            score: 6
+            stem: 近年来，渭河流域水资源紧缺问题日益严重。从人类活动的角度，分析造成这一问题的原因，并针对问题产生的原因提出合理的对策。（6分）
+            answer: |
+              原因：沿河城市大量抽水截留；人口增加，生产、生活用水量激增；沿河城市污染排放，导致水质下降。（“抽水截留”必答，其余任答一点即可）
+              对策：加强上、中、下游水资源的统一管理与调配；发展节水型农业；防止水资源污染；提高水资源循环利用率；制定合理利用水资源的政策等。（“统一管理与调配”必答，其余任答一点即可）
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 第三方答案含“任答一点即可”提示，非官方细则，按 not_found 处理。
+            verified: true
+      - id: "十八"
+        type: 综合题
+        score: 18
+        stem: （十八）城市化与产业结构升级在区域发展中相伴而行，城市化率、产业结构是城市与区域发展的重要标志。读图文资料，回答问题。（18分）
+        material: |
+          材料一：2012年崇明农业总产值中传统种植业占51.88%，种植业以农户家庭经营为主。工业以传统工业为主，主要部门为黑色金属、机械和纺织，占重点骨干企业的70%，且主要分布于各个乡镇，布局零散。
+          材料二：2012年，崇明县GDP仅占上海全市GDP的1.2%。
+          （附表：2012年崇明与全国三大产业产值比重和从业人员比重，原表见来源链接）
+        sub_questions:
+          - id: "39"
+            type: 简答题
+            score: 1
+            stem: 概括2012年崇明城市化率特点。（1分）
+            answer: 2012年崇明城市化率低于全市和全国平均水平。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 仅获第三方解析版答案，未获官方评分细则。
+            verified: true
+          - id: "40"
+            type: 简答题
+            score: 3
+            stem: 据表中数据，分别归纳2012年崇明三大产业的特点。（3分）
+            answer: 第一产业：产值比重低于全国平均值，但从业人员比重高于全国平均值。第二产业：产值比重高于全国平均值，但从业人员比重低于全国平均值。第三产业：产值比重低于全国平均值，从业人员比重也低于全国平均值。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 仅获第三方解析版答案，未获官方评分细则。
+            verified: true
+          - id: "41"
+            type: 简答题
+            score: 8
+            stem: 分别说明2012年崇明第一、第二产业对其城市化发展的影响，并分析原因。（8分）
+            answer: |
+              第一产业：滞留的农业劳动力过多，影响劳动力转移，不利于城市化；原因是种植业为主、规模小、效率低，难以提供足够剩余劳动力。
+              第二产业：对农村剩余劳动力吸纳能力偏弱，工业化对城市化的拉动作用不够强；原因是以传统产业、乡镇企业为主，布局零散、集聚程度低、规模小。（任答一点即可）
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 仅获第三方解析版答案，未获官方评分细则。
+            verified: true
+          - id: "42"
+            type: 简答题
+            score: 6
+            stem: 上海市《崇明生态岛建设纲要》提出2020年崇明城市化率要达到70%。对此有专家建议，崇明应大力发展以现代服务业为主的第三产业，并以此作为城市化建设的强劲动力。评价这一建议的合理性。（6分）
+            answer: 三大产业中第三产业对剩余劳动力吸纳能力最强；崇明第三产业不强，发展空间很大；发展以现代服务业为主的第三产业既可促进经济发展、加速城市化进程，也可有效保持优良生态环境，兼顾社会效益、生态效益与经济效益，因此这一建议是积极、合理的。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 仅获第三方解析版答案，未获官方评分细则。
+            verified: true
+      - id: "十九"
+        type: 综合题
+        score: 16
+        stem: （十九）意大利是欧盟的重要国家，了解该国的自然和人文地理环境，有助于更好地发展与欧盟的友好合作关系。读图表资料，回答问题。（16分）
+        material: |
+          （附图表：意大利气候类型和农业分布示意图；2010年农业劳动力年龄结构与农户生产规模结构表；2013年主要出口货物构成表；2013年主要第三产业出口服务收入表，原图表见来源链接）
+        sub_questions:
+          - id: "43"
+            type: 简答题
+            score: 4
+            stem: 概况意大利地形和气候类型的分布状况。（4分）
+            answer: 地形：北部为阿尔卑斯山脉，山脉南侧为平原；半岛主体以山脉和丘陵为主。气候：北部阿尔卑斯山脉主要为高山气候，其他地区为地中海气候。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 仅获第三方解析版答案，未获官方评分细则。
+            verified: true
+          - id: "44"
+            type: 简答题
+            score: 4
+            stem: 从气候、灌溉水源的角度，分析意大利粮食作物种植的自然条件。（4分）
+            answer: 气候：以种植粮食作物为主的北部平原地处地中海气候区，雨热不同季，夏季热量充足而水分不足，需要人工灌溉。灌溉水源：流经平原的河流主要支流多发源于北面阿尔卑斯山脉，夏季冰雪融水通过河流系统给平原农业带来充沛灌溉水源。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 仅获第三方解析版答案，未获官方评分细则。
+            verified: true
+          - id: "45"
+            type: 简答题
+            score: 4
+            stem: 据表1、表2资料，归纳意大利农业生产进一步发展所面临的问题。（4分）
+            answer: 问题一：农业劳动力人口老化严重。问题二：农户以土地面积很小的农场为主，难以开展大规模农业机械化生产。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 仅获第三方解析版答案，未获官方评分细则。
+            verified: true
+          - id: "46"
+            type: 简答题
+            score: 4
+            stem: 分析意大利出口贸易的主要特征。（4分）
+            answer: 货物出口以工业制成品占绝对优势，其次为葡萄酒、橄榄油；服务出口以旅游业占绝对优势。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 仅获第三方解析版答案，未获官方评分细则。
+            verified: true
+      - id: "二十"
+        type: 综合题
+        score: 14
+        stem: （二十）北美洲各类气候的形成与自然地理环境诸要素密切相关。读图回答问题。（14分）
+        material: |
+          （附图：北美洲气候类型分布图，原图见来源链接）
+        sub_questions:
+          - id: "47"
+            type: 简答题
+            score: 14
+            stem: 据图综合分析相关自然地理要素对A、B、C三类气候形成的影响。（14分）
+            answer: |
+              A气候：温带海洋性气候，分布于北美西部沿海北部。位于温带，常年受西风带影响；高大山系紧逼西海岸，西风影响主要局限于山系两侧狭长平原地带；沿岸暖流增温增湿。
+              B气候：地中海气候，分布于北美西部沿海中部。位于亚热带，冬季受西风带影响，夏季受副热带高气压带控制；地形为狭长平原、位于高山迎风坡。
+              C气候：温带大陆性气候，分布于北美大陆主体。主要位于中高纬度，地势平坦、东西开阔，受西海岸暖流影响，该气候带西北缘有向西北延伸趋势。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 仅获第三方解析版答案，未获官方评分细则。
+            verified: true
+      - id: "A组"
+        type: 综合题
+        score: 10
+        stem: 选做部分 A组（适合选修“任选模块一”的考生）。（二十一）自然资源是区域经济发展的物质基础。精准扶贫，需要厘清贫困的主要原因。读图文资料，回答问题。（10分）
+        material: |
+          材料一：云南省怒江州地处滇西北横断山脉纵谷地带，山地面积占全州总面积的98%以上。
+          材料二：怒江州国家级森林及生物多样性生态功能保护区占全州土地总面积的41.31%。
+          材料三：怒江州境内水能资源丰富，梯级电站建设淹没了部分谷地农田。
+          （附表：适宜建设用地与实际建设用地对比，原表见来源链接）
+        sub_questions:
+          - id: "48"
+            type: 简答题
+            score: 6
+            stem: 说明影响怒江州经济发展的主要问题，并分析造成这一问题的自然和人类活动的原因。（6分）
+            answer: 主要问题：可供建设的土地资源紧缺，用地规模已超出可供建设的土地资源。自然原因：山区面积大，地表破碎，可利用土地较少。人类活动原因：生态功能保护区占地较多，梯级电站开发淹没部分谷地农田。（任答一点即可）
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 仅获第三方解析版答案，未获官方评分细则。
+            verified: true
+          - id: "49"
+            type: 简答题
+            score: 4
+            stem: 简述怒江州经济发展可以采取的对策。（4分）
+            answer: 因地制宜，发展特色农业、林果业及初级农产品加工业；利用国家级森林及生物多样性生态功能区资源，适度发展生态旅游业。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 仅获第三方解析版答案，未获官方评分细则。
+            verified: true
+      - id: "B组"
+        type: 综合题
+        stem: 选做部分 B组（适合选修“任选模块二”的考生）。（二十二）海南岛西部某些地方呈现热带稀疏草原的自然景观，这一现象引起地理工作者的思考。读图文材料，回答问题。（10分）
+        material: |
+          材料一：海南岛地处热带季风气候，一年分为旱、雨两季。专家研究认为，海南岛西部某些地方旱季比岛内其他地区更干旱，是那里形成热带稀树草原景观的关键因素。
+          材料二：海南岛旱季以偏东风为主。
+          材料三：海南岛西部一些地方沉积岩透水性强，地表水易于渗漏。
+        sub_questions:
+          - id: "50"
+            type: 简答题
+            score: 4
+            stem: 海南岛西部的热带稀树草原景观反映了什么地域分异现象？说明判断理由。（4分）
+            answer: 现象：非地带性地域分异现象。理由：海南岛地处热带季风气候区，应该出现热带季雨林景观，而西部却呈现热带稀树草原景观。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 仅获第三方解析版答案，未获官方评分细则。
+            verified: true
+          - id: "51"
+            type: 简答题
+            score: 6
+            stem: 海南岛西部“旱季更显干旱”的一个主要因素是降水量低。从风向、地形角度分析降水量低的原因，并概括造成这里“旱季更显干旱”的其他因素及其作用。（6分）
+            answer: 原因：旱季以北偏东风为主，水汽受中部山脉阻挡与拦截，西部为雨影区，降水明显减少。其他因素及作用：风速大、日照长导致蒸发量大；岩石和土壤持水性差，旱季土壤含水量更小，旱季更旱。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 仅获第三方解析版答案，未获官方评分细则。
+            verified: true

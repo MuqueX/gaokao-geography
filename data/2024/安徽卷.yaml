@@ -389,7 +389,7 @@ sections:
             rubric: null
             rubric_source: null
             rubric_status: not_found
-            rubric_note: 已检索 gaokao.cn、高考直通车、学科网解析版、zizzs 等，未找到官方评分细则原文；解析版分值标注未采用。
+            rubric_note: 已检索 gaokao.cn、高考直通车、学科网解析版、zizzs 等，未找到官方评分细则原文；解析版分值标注未采用。2026-11-30复检static-gkcx.gaokao.cn、oss-cn-qingdao.aliyuncs.com、mp.weixin.qq.com、zizzs解析版，均仅列答案要点无逐点给分。
             verified: true
           - id: "17(2)"
             type: 简答题
@@ -401,7 +401,7 @@ sections:
             rubric: null
             rubric_source: null
             rubric_status: not_found
-            rubric_note: 已检索多个来源，未找到官方评分细则原文。
+            rubric_note: 已检索多个来源，未找到官方评分细则原文。2026-11-30复检static-gkcx.gaokao.cn、oss-cn-qingdao.aliyuncs.com、mp.weixin.qq.com、zizzs解析版，均仅列答案要点无逐点给分。
             verified: true
           - id: "17(3)"
             type: 简答题
@@ -413,7 +413,7 @@ sections:
             rubric: null
             rubric_source: null
             rubric_status: not_found
-            rubric_note: 解析版对该小问有 4 分与 6 分两种标注，本卷据原卷分值自洽取 4 分；未找到官方评分细则原文。
+            rubric_note: 解析版对该小问有 4 分与 6 分两种标注，本卷据原卷分值自洽取 4 分；未找到官方评分细则原文。2026-11-30复检static-gkcx.gaokao.cn、oss-cn-qingdao.aliyuncs.com、mp.weixin.qq.com、zizzs解析版，均仅列答案要点无逐点给分。
             verified: true
 
       - id: "18"
@@ -437,7 +437,7 @@ sections:
             rubric: null
             rubric_source: null
             rubric_status: not_found
-            rubric_note: 未取得该小问可靠分值标注，故不填 score；亦未找到官方评分细则原文。
+            rubric_note: 未取得该小问可靠分值标注，故不填 score；亦未找到官方评分细则原文。2026-11-30复检static-gkcx.gaokao.cn、oss-cn-qingdao.aliyuncs.com、mp.weixin.qq.com、zizzs解析版，均仅列答案要点无逐点给分。
             verified: true
           - id: "18(2)"
             type: 简答题
@@ -448,7 +448,7 @@ sections:
             rubric: null
             rubric_source: null
             rubric_status: not_found
-            rubric_note: 未取得该小问可靠分值标注，故不填 score；亦未找到官方评分细则原文。
+            rubric_note: 未取得该小问可靠分值标注，故不填 score；亦未找到官方评分细则原文。2026-11-30复检static-gkcx.gaokao.cn、oss-cn-qingdao.aliyuncs.com、mp.weixin.qq.com、zizzs解析版，均仅列答案要点无逐点给分。
             verified: true
           - id: "18(3)"
             type: 简答题
@@ -459,7 +459,7 @@ sections:
             rubric: null
             rubric_source: null
             rubric_status: not_found
-            rubric_note: 未取得该小问可靠分值标注，故不填 score；亦未找到官方评分细则原文。
+            rubric_note: 未取得该小问可靠分值标注，故不填 score；亦未找到官方评分细则原文。2026-11-30复检static-gkcx.gaokao.cn、oss-cn-qingdao.aliyuncs.com、mp.weixin.qq.com、zizzs解析版，均仅列答案要点无逐点给分。
             verified: true
 
       - id: "19"
@@ -483,7 +483,7 @@ sections:
             rubric: null
             rubric_source: null
             rubric_status: not_found
-            rubric_note: 已检索多个来源，未找到官方评分细则原文。
+            rubric_note: 已检索多个来源，未找到官方评分细则原文。2026-11-30复检static-gkcx.gaokao.cn、oss-cn-qingdao.aliyuncs.com、mp.weixin.qq.com、zizzs解析版，均仅列答案要点无逐点给分。
             verified: true
           - id: "19(2)"
             type: 简答题
@@ -495,7 +495,7 @@ sections:
             rubric: null
             rubric_source: null
             rubric_status: not_found
-            rubric_note: 已检索多个来源，未找到官方评分细则原文。
+            rubric_note: 已检索多个来源，未找到官方评分细则原文。2026-11-30复检static-gkcx.gaokao.cn、oss-cn-qingdao.aliyuncs.com、mp.weixin.qq.com、zizzs解析版，均仅列答案要点无逐点给分。
             verified: true
           - id: "19(3)"
             type: 简答题
@@ -507,5 +507,5 @@ sections:
             rubric: null
             rubric_source: null
             rubric_status: not_found
-            rubric_note: 已检索多个来源，未找到官方评分细则原文。
+            rubric_note: 已检索多个来源，未找到官方评分细则原文。2026-11-30复检static-gkcx.gaokao.cn、oss-cn-qingdao.aliyuncs.com、mp.weixin.qq.com、zizzs解析版，均仅列答案要点无逐点给分。
             verified: true

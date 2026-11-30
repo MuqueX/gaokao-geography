@@ -249,10 +249,16 @@ sections:
             stem: 概括2025年该品牌新能源汽车海外市场的分布特征。
             answer: |
               海外市场总体规模大，除南极洲之外均有分布，各大洲差异显著；亚洲市场销量最大，欧洲、南美洲其次，大洋洲市场最小；欧洲、非洲市场销量增长较快。
-            rubric: null
-            rubric_source: null
-            rubric_status: not_found
-            rubric_note: 已检索微信公众号原题、cgzdl、chujuan，未见官方评分细则原文。
+            rubric: |
+              得分点1：规模大/销量大 1分
+              得分点2：除南极洲之外均有分布 1分 写各大洲均有不给分
+              得分点3：差异显著/差异大/分布不均 1分
+              得分点4：亚洲最大/大洋洲最小 1分
+              得分点5：欧洲/非洲增长快 1分
+              最多4分
+            rubric_source: "二手：微信公众号「谈天说地蚺蛇尖」《【西北卷】2026高考地理西北卷细则网络版》，http://mp.weixin.qq.com/s?__biz=MzI0MTc2NzY1MQ==&mid=2247488057&idx=2&sn=ae368036afb90f7b9dd62c19321ca711"
+            rubric_status: found
+            rubric_note: 已找到逐点评分细则（每点1分、最多4分），原文注明为陕晋宁青网传版，归档见 papers/2026/陕西卷/sources/mp.weixin.qq.com-xibei-rubric.txt。
             verified: true
           - id: "16(2)"
             type: 简答题
@@ -260,10 +266,15 @@ sections:
             stem: 说明该品牌新能源汽车销量在欧洲市场显著增长的原因。
             answer: |
               技术实力雄厚，实用价值高，满足欧洲市场消费者需求；成本较低，产品性价比高；全球化布局策略得当，知名度提高，品牌效应逐渐凸显；低碳环保的设计对标欧洲的准入门槛。
-            rubric: null
-            rubric_source: null
-            rubric_status: not_found
-            rubric_note: 已检索微信公众号原题、cgzdl、chujuan，未见官方评分细则原文。
+            rubric: |
+              得分点1：技术高/科技/创新/实用价值高2分
+              得分点2：成本低/价格低/性价比高 2分
+              得分点3：布局策略/战略/知名度/品牌 2分
+              得分点4：低碳/环保/绿色 1分
+              最多6分
+            rubric_source: "二手：微信公众号「谈天说地蚺蛇尖」《【西北卷】2026高考地理西北卷细则网络版》，http://mp.weixin.qq.com/s?__biz=MzI0MTc2NzY1MQ==&mid=2247488057&idx=2&sn=ae368036afb90f7b9dd62c19321ca711"
+            rubric_status: found
+            rubric_note: 已找到逐点评分细则（2/2/2/1分、最多6分），归档见 papers/2026/陕西卷/sources/。
             verified: true
           - id: "16(3)"
             type: 简答题
@@ -271,10 +282,15 @@ sections:
             stem: 分析“储充一体化”技术对该品牌新能源汽车拓展海外市场的积极影响。
             answer: |
               储存低谷时期低价电能，降低用电成本；降低对高质量电网的依赖，扩大适用范围；高功率闪充改善用户充电体验，提升消费意愿；错峰使用清洁能源，符合海外市场对低碳的要求。
-            rubric: null
-            rubric_source: null
-            rubric_status: not_found
-            rubric_note: 已检索微信公众号原题、cgzdl、chujuan，未见官方评分细则原文。
+            rubric: |
+              得分点1：用电成本低 2分
+              得分点2：扩大适用范围/降低电网改造成本/减轻对电网负荷的冲击 2分
+              得分点3：充电效率高/时间短/改善体验/提升意愿 2分
+              得分点4：错峰/低碳/绿色/环保 2分
+              最多6分
+            rubric_source: "二手：微信公众号「谈天说地蚺蛇尖」《【西北卷】2026高考地理西北卷细则网络版》，http://mp.weixin.qq.com/s?__biz=MzI0MTc2NzY1MQ==&mid=2247488057&idx=2&sn=ae368036afb90f7b9dd62c19321ca711"
+            rubric_status: found
+            rubric_note: 已找到逐点评分细则（每点2分、最多6分），归档见 papers/2026/陕西卷/sources/。
             verified: true
       - id: "17"
         type: 综合题
@@ -289,10 +305,14 @@ sections:
             stem: 推测花岗岩体、岩脉和捕虏体形成的先后顺序，并说明依据。
             answer: |
               捕虏体、花岗岩体、岩脉。捕虏体位于花岗岩体中，是形成花岗岩体的早期岩浆侵入过程中捕获的周围岩石碎块；后期岩浆沿裂隙侵入，切穿花岗岩体，形成形态完整的岩脉。
-            rubric: null
-            rubric_source: null
-            rubric_status: not_found
-            rubric_note: 已检索微信公众号原题、cgzdl、chujuan，未见官方评分细则原文。
+            rubric: |
+              得分点1：捕虏体、花岗岩体、岩脉 顺序全对2分，否则0分
+              得分点2：捕虏体位于花岗岩体中/花岗岩体包含捕虏体 2分
+              得分点3：岩脉切穿花岗岩体/岩脉形态完整 2分
+              顺序判断错误，后面正确也可给分
+            rubric_source: "二手：微信公众号「谈天说地蚺蛇尖」《【西北卷】2026高考地理西北卷细则网络版》，http://mp.weixin.qq.com/s?__biz=MzI0MTc2NzY1MQ==&mid=2247488057&idx=2&sn=ae368036afb90f7b9dd62c19321ca711"
+            rubric_status: found
+            rubric_note: 已找到逐点评分细则（3个得分点各2分），归档见 papers/2026/陕西卷/sources/。
             verified: true
           - id: "17(2)"
             type: 简答题
@@ -300,10 +320,16 @@ sections:
             stem: 简述“植被岛”的形成和演化过程。
             answer: |
               岩脉风化较快，形成风化壳，积累细颗粒物质和养分；外力将草本、苔藓的种子带到风化壳，逐渐萌发生长；植物根系和凋落物加快风化，增加有机质，改良土壤；竞争力更强的灌木和针叶树出现，植被多样性增强，与周边形成鲜明对比的“植被岛”。
-            rubric: null
-            rubric_source: null
-            rubric_status: not_found
-            rubric_note: 已检索微信公众号原题、cgzdl、chujuan，未见官方评分细则原文。
+            rubric: |
+              得分点1：风化快/细粒物质/养分积累 2分
+              得分点2：接纳水分/养分 1分
+              得分点3：种子/种源 1分
+              得分点4：改良土壤/增加有机质 2分
+              得分点5：种间竞争/多样性增强 1分
+              最多6分
+            rubric_source: "二手：微信公众号「谈天说地蚺蛇尖」《【西北卷】2026高考地理西北卷细则网络版》，http://mp.weixin.qq.com/s?__biz=MzI0MTc2NzY1MQ==&mid=2247488057&idx=2&sn=ae368036afb90f7b9dd62c19321ca711"
+            rubric_status: found
+            rubric_note: 已找到逐点评分细则（2/1/1/2/1分、最多6分），归档见 papers/2026/陕西卷/sources/。
             verified: true
           - id: "17(3)"
             type: 简答题
@@ -313,10 +339,26 @@ sections:
               正向：植被涵养水源，根系改良土壤结构，凋落物补充有机质；高等级植被种间竞争力强，随着条件的改善逐渐在群落中占据优势；亚热带湿润气候低海拔地区的地带性植被为阔叶树种，目前仍未演替到地带性植被。
               或反向：岩脉宽度小、体积有限，长期风化产生的养分总量较少；高等级植被对养分的需求更大，土壤有机质和矿质养分逐渐耗竭；亚热带湿润气候降水丰富，土壤侵蚀较强。
               或稳定：土壤养分与植被消耗取得动态平衡；未受人为干扰，保持自然系统的稳定；竞争加剧时，植被自疏，密度降低，又会促进植被生长，形成自我调节。
-            rubric: null
-            rubric_source: null
-            rubric_status: not_found
-            rubric_note: 开放性试题；已检索微信公众号原题、cgzdl、chujuan，未见官方评分细则原文。
+            rubric: |
+              正向：
+              得分点1：改良土壤/补充有机质/涵养水源/加速风化 2分
+              得分点2：沉积（堆积）作用强于侵蚀（冲刷）作用 2分
+              得分点3：种间竞争 2分
+              得分点4：地带性植被为阔叶树种 2分
+              最多6分
+              或反向：
+              得分点1：宽度小/面积小/体积小2分
+              得分点2：侵蚀/冲刷强 2分
+              得分点3：养分需求大/有机质需求大 2分
+              得分点4：极端气象/野火/人类活动干扰 2分
+              最多6分
+              或稳定：
+              得分点1：侵蚀与更新（新风化壳）平衡 2分
+              得分点2：未受极端气象/野火/人类活动干扰 2分
+              得分点3：自我调节/自疏 2分
+            rubric_source: "二手：微信公众号「谈天说地蚺蛇尖」《【西北卷】2026高考地理西北卷细则网络版》，http://mp.weixin.qq.com/s?__biz=MzI0MTc2NzY1MQ==&mid=2247488057&idx=2&sn=ae368036afb90f7b9dd62c19321ca711"
+            rubric_status: found
+            rubric_note: 已找到开放题分方向给分细则（三种演化方向各列2分得分点），归档见 papers/2026/陕西卷/sources/。
             verified: false
       - id: "18"
         type: 综合题
@@ -334,10 +376,15 @@ sections:
             stem: 从地下径流的角度，分析遗址所在地有利于遗址保存的原因。
             answer: |
               遗址地势较高，远高于河面，排水顺畅；地表黄土覆盖层较厚，垂直节理发育，下渗快，遗址区不易积水；砾石层和砂层孔隙大、渗透性强，利于地下径流排泄，保持遗址所在的黄土层相对干燥；地下水埋藏较深，难以通过毛细作用上升。
-            rubric: null
-            rubric_source: null
-            rubric_status: not_found
-            rubric_note: 已检索微信公众号原题、cgzdl、chujuan，未见官方评分细则原文。
+            rubric: |
+              得分点1：地势较高/高于河面 2分
+              得分点2：黄土垂直节理/多节理/黄土疏松 2分
+              得分点3：孔隙大/渗透性强/不易积水 2分
+              得分点4：地下水埋藏深/地下水位较低/潜水埋藏较深/毛细作用较弱 2分
+              最多6分
+            rubric_source: "二手：微信公众号「谈天说地蚺蛇尖」《【西北卷】2026高考地理西北卷细则网络版》，http://mp.weixin.qq.com/s?__biz=MzI0MTc2NzY1MQ==&mid=2247488057&idx=2&sn=ae368036afb90f7b9dd62c19321ca711"
+            rubric_status: found
+            rubric_note: 已找到逐点评分细则（每点2分、最多6分），归档见 papers/2026/陕西卷/sources/。
             verified: true
           - id: "18(2)"
             type: 简答题
@@ -345,10 +392,15 @@ sections:
             stem: 推断壕沟在水资源利用和管理方面发挥的作用。
             answer: |
               加快排水，减轻洪涝灾害；旱季时提供水源，满足用水需求；沉淀泥沙，人工清淤，维系引水水量和水质；壕沟作为天然物理屏障，具备防卫功能。
-            rubric: null
-            rubric_source: null
-            rubric_status: not_found
-            rubric_note: 已检索微信公众号原题、cgzdl、chujuan，未见官方评分细则原文。
+            rubric: |
+              得分点1：排水/排洪/防洪/泄洪 2分
+              得分点2：水源/蓄水/取水/用水 2分 灌溉不给分
+              得分点3：沉淀/净化 2分
+              得分点4：防御/防卫/屏障/军事 2分
+              最多6分
+            rubric_source: "二手：微信公众号「谈天说地蚺蛇尖」《【西北卷】2026高考地理西北卷细则网络版》，http://mp.weixin.qq.com/s?__biz=MzI0MTc2NzY1MQ==&mid=2247488057&idx=2&sn=ae368036afb90f7b9dd62c19321ca711"
+            rubric_status: found
+            rubric_note: 已找到逐点评分细则（每点2分），归档见 papers/2026/陕西卷/sources/。
             verified: true
           - id: "18(3)"
             type: 简答题
@@ -356,10 +408,12 @@ sections:
             stem: 请将“制作专题地图”“划定保护范围”“北斗系统测量数据”“构建遗址数据库”填写到下面流程图的合适位置。
             answer: |
               ①北斗系统测量数据 ②构建遗址数据库 ③制作专题地图 ④划定保护范围。
-            rubric: null
-            rubric_source: null
-            rubric_status: not_found
-            rubric_note: 已检索微信公众号原题、cgzdl、chujuan，未见官方评分细则原文。
+            rubric: |
+              ①北斗系统测量数据 ②构建遗址数据库 ③制作专题地图 ④划定保护范围（4分）
+              一空一分，答案固定唯一
+            rubric_source: "二手：微信公众号「谈天说地蚺蛇尖」《【西北卷】2026高考地理西北卷细则网络版》，http://mp.weixin.qq.com/s?__biz=MzI0MTc2NzY1MQ==&mid=2247488057&idx=2&sn=ae368036afb90f7b9dd62c19321ca711"
+            rubric_status: found
+            rubric_note: 已找到逐点评分细则（一空一分），归档见 papers/2026/陕西卷/sources/。
             verified: true
       - id: "19"
         type: 综合题

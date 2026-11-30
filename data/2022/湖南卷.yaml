@@ -43,8 +43,13 @@ verification:
     gaokao.eol.cn 答案页给出第 10 题 A、第 16 题 C，而 51jiaoxi.com 解析版、21cnjy.com、mp.weixin.qq.com 解析均为第 10 题 B、第 16 题 D，且解析逻辑自洽（第 10 题“土壤侵蚀加剧”；第 16 题“绿洲面积增加”），故判定答案页这两题有误，未采用。
     17～21 题网络参考答案的措辞在不同来源间有差异（如 17(1) 的“地形多样/地势起伏大”、20(1) 的图表描述角度），本库采用 51jiaoxi.com 解析版答案，并在各题 answer_note 说明。
   rubric_note: |
-    已检索 gaokao.eol.cn、51jiaoxi.com、21cnjy.com、mp.weixin.qq.com、zizzs.com、cgzdl.com，均只提供参考答案与解析，未见官方评分细则原文；
-    17～21 题各小问一律 rubric_status: not_found，不以解析或答案要点冒充评分细则。
+    已检索 gaokao.eol.cn、51jiaoxi.com、21cnjy.com、mp.weixin.qq.com、zizzs.com、cgzdl.com、doc88.com、985ks.com、sina.com.cn（2026-11-30 补检索）。
+    本轮重点查找微信公众号"官方答案/评分细则/逐题赋分"类推文及 book118、21cnjy 解析版：
+    gaokao.eol.cn、985ks.com、zy.21cnjy.com、doc88.com、m.cgzdl.com、edu.sina.com.cn 给出的 17～21 题均为参考答案要点或解析文字，
+    没有任何逐点分值标注（仅整题分值如"（4分）"不算），不符合 found 判定门槛。
+    检索中命中一篇新浪教育"2022高考地理真题及参考答案(湖南卷)"，其题目为泰国、里海、抽水蓄能等，与本卷题号完全不符，系误标/串卷，未采信；
+    另命中若干"每点2分"结果均为湖南本地模拟卷/期末卷，非本卷，未采信。
+    穷尽检索后仍无逐点细则原文，17～21 题共 13 个小问维持 rubric_status: not_found。
 
 sections:
   - name: 选择题

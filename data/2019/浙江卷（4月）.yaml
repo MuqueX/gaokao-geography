@@ -1,0 +1,550 @@
+meta:
+  year: 2019
+  paper: 浙江卷（4月）
+  region: 浙江
+  subject: 地理
+  exam_type: 新高考
+  total_score: 100
+  source:
+    name: 地理蹊（微信公众平台）转载原卷与解析；二一教育；自主选拔在线
+    url: http://mp.weixin.qq.com/s?__biz=MzI3NjM2OTU4OA==&mid=2247549362&idx=3&sn=28517e0391e44008e94828a9af35975d
+    accessed: 2026-11-30
+  completeness: full
+  notes: |
+    试卷为 2019 年 4 月浙江省普通高校招生选考科目考试地理卷，是旧制（4月/11月）最后一场省级选考。
+    卷头：选择题 25×2＝50 分；非选择题 4 题共 50 分（26、27 各 10 分，28、29 加试题各 15 分），合计满分 100 分。
+    题干与答案键以微信公众平台“地理蹊”转载的完整原卷及解析为主，
+    二一教育（zy.21cnjy.com）图片版答案键、自主选拔在线（zizzs.com）答案互校，三源答案键一致。
+    原卷配图（美国农业带、黄浦江、产业比重、气压带、湖泊构造、红树林遥感、月球轨道等）未取得可用图件，
+    figures 留空，材料中保留“下图/图1/图2”提示，不臆造图形内容。
+    三源均只有参考答案与解析，未给出逐点分值的评分细则，26—29 各小问按 not_found + rubric: null 处理。
+
+verification:
+  method: dual_domain
+  status: verified
+  checked_at: 2026-11-30
+  rule: 三个不同注册域名的同名同场次试卷，题干、题号、选项与分值逐题一致，即判定试卷真实；答案另行多源比对。
+  sources:
+    - domain: mp.weixin.qq.com
+      title: 高考地理 | 2019年地理高考真题 浙江卷（4月）
+      url: http://mp.weixin.qq.com/s?__biz=MzI3NjM2OTU4OA==&mid=2247549362&idx=3&sn=28517e0391e44008e94828a9af35975d
+      format: 网页文本（题干＋参考答案＋解析）
+      used_for: 题干、题号、选项、分值、答案键、非选择题参考答案
+    - domain: zy.21cnjy.com
+      title: 2019年4月浙江省普通高校招生选考科目考试地理试题（清晰图片版含答案）
+      url: https://zy.21cnjy.com/5664337
+      format: 网页文本（图片版资源简介含答案键）
+      used_for: 答案键核对、分值结构
+    - domain: zizzs.com
+      title: 浙江省2019年4月选考科目考试地理试题答案
+      url: https://www.zizzs.com/c/201904/33443.html
+      format: 网页文本
+      used_for: 答案核对
+  question_text: |
+    三源指向同一场“2019年4月浙江省普通高校招生选考科目考试 地理”。
+    微信全文与二一教育图片版的答案键逐题一致（1—10：A C A B B C A C D B；
+    11—20：C C B D D A A C C B；21—25：D A B B D），题号、选项与分值结构一致。
+    自主选拔在线转载的答案为同一场次。
+  answer_key: 1 A、2 C、3 A、4 B、5 B、6 C、7 A、8 C、9 D、10 B、11 C、12 C、13 B、14 D、15 D、16 A、17 A、18 C、19 C、20 B、21 D、22 A、23 B、24 B、25 D
+  discrepancies: |
+    未发现实质性题干或答案冲突。微信转载的解析中夹带“命题意图/解题思路/易错提醒/拓展提升”等教辅内容，
+    已剔除，仅取原卷题干与“参考答案”原文。
+  rubric_note: |
+    检索 mp.weixin.qq.com、zy.21cnjy.com、zizzs.com 及网络解析版，所得均为参考答案与逐题解析，
+    未发现标注得分点的评分细则原文，故 26—29 全部小问 not_found、rubric 为 null。
+
+sections:
+  - name: 选择题
+    note: 本大题共25小题，每小题2分，共50分。每小题列出的四个备选项中只有一个符合题目要求，不选、多选、错选均不得分。
+    materials:
+      M1: 我国西北地区盛产苹果、梨、红枣、核桃等特色农产品。电商企业从西北地区采购农产品在中、东部地区进行加工、包装，并在网上大量销售。完成1、2题。
+      M3: 下表为2017年我国上海、浙江、陕西和新疆四省（区、市）不同土地利用类型面积比重表（单位：%）。完成3、4题。
+      M5: 美国生猪养殖实行大规模工厂化生产。下图为美国部分农业带分布图。完成5、6题。
+      M7: 下图为浙江省三次产业产值比重与城镇人口比重变化统计图。完成7、8题。
+      M9: 全球气候变暖导致海平面上升，极端天气发生概率增大。局部地区的相对海平面变化是区域性陆地升降与海平面升降共同作用的结果。图1为黄浦江部分江段示意图，图2为上海市黄浦江防汛墙高度变化示意图。完成9、10题。
+      M11: 总和生育率是妇女在生育年龄期间，平均每人生育的子女数，数值低于2.1为低生育水平。下图为1980—2015年我国妇女总和生育率变化图。完成11、12题。
+      M13: 下图为某地近地面垂直方向气温、气压分布示意图（图中虚线为等温线、实线为等压线）。完成13、14题。
+      M15: 随着产业升级发展，外资研发中心相继进入我国。下图为2000—2016年外资研发中心在上海市空间布局演化示意图。完成15、16题。
+      M17: 近年来，浙江多地将农作物秸秆、农药包装物等分散分布的农业废弃物收集起来，集中进行循环利用或无害化处理。完成17、18题。
+      M19: “理想大陆”是不考虑山地、高原等地形要素干扰的假想大陆。图1为“理想大陆”自然带分布示意图，图2为非洲自然带分布示意图。完成19、20题。
+      M21: 下图为某湖泊区域地质构造示意图。图中等值线为该区域250万年以来沉积物等厚度线。完成21、22题。
+      M23: 遥感图像是地物反射特征在图像上的反映，地物在某波段反射率高，则其在遥感图像上的亮度高（图中显示为浅色），反之亮度低（图中显示为深色）。图1是不同波段红树林的遥感图像，图2是红树林反射率曲线图。完成第23题。
+      M24: 月球表面既无大气，又无液态水。我国“嫦娥四号”是人类首次成功着陆于月球背向地球一面的航天器。图1为地月系示意图，图2示意某时刻月球远离地球的一端看到的太阳系中的明亮天体。完成24、25题。
+    questions:
+      - id: "1"
+        type: 单项选择题
+        score: 2
+        material_ref: M1
+        stem: 电商企业在中、东部地区加工、包装、销售的主要优势是（ ）
+        options: ["A. 距离市场较近", "B. 土地成本较低", "C. 人才资源丰富", "D. 运输距离较短"]
+        answer: A
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "2"
+        type: 单项选择题
+        score: 2
+        material_ref: M1
+        stem: 依托电商销售农产品，可提高西北地区农业（ ）①规模化水平 ②自给率水平 ③商品化水平 ④专业化水平
+        options: ["A. ①②③", "B. ①②④", "C. ①③④", "D. ②③④"]
+        answer: C
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "3"
+        type: 单项选择题
+        score: 2
+        material_ref: M3
+        stem: 甲是（ ）
+        options: ["A. 新疆", "B. 上海", "C. 浙江", "D. 陕西"]
+        answer: A
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "4"
+        type: 单项选择题
+        score: 2
+        material_ref: M3
+        stem: 乙、丙两省（区、市）建设用地比重差异大的主要因素有（ ）①人口密度差异 ②矿产资源开发程度 ③经济发展水平 ④城市公共服务水平
+        options: ["A. ①②", "B. ①③", "C. ②④", "D. ③④"]
+        answer: B
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "5"
+        type: 单项选择题
+        score: 2
+        material_ref: M5
+        stem: 美国生猪养殖场集中分布在甲带内，主要影响因素是（ ）
+        options: ["A. 自然环境", "B. 饲料供应", "C. 交通条件", "D. 市场需求"]
+        answer: B
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "6"
+        type: 单项选择题
+        score: 2
+        material_ref: M5
+        stem: 乙农业带为（ ）
+        options: ["A. 棉花带", "B. 混合农业带", "C. 亚热带作物带", "D. 水果和灌溉农业带"]
+        answer: C
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "7"
+        type: 单项选择题
+        score: 2
+        material_ref: M7
+        stem: 表示城镇人口比重的是（ ）
+        options: ["A. ①", "B. ②", "C. ③", "D. ④"]
+        answer: A
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "8"
+        type: 单项选择题
+        score: 2
+        material_ref: M7
+        stem: 图中折线反映了（ ）
+        options: ["A. 城镇人口比重显著下降", "B. 第一产业产值逐年下降", "C. 第三产业发展是城市化的主要动力", "D. 第二产业比重变化与城市化正相关"]
+        answer: C
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "9"
+        type: 单项选择题
+        score: 2
+        material_ref: M9
+        stem: 黄浦江沿岸地区易受内涝威胁，主要因（ ）①降雨较多，蒸发量小 ②河网密度小，河道较狭窄 ③地势低平，流速缓慢 ④受台风影响，易发生暴雨
+        options: ["A. ①②", "B. ①③", "C. ②④", "D. ③④"]
+        answer: D
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "10"
+        type: 单项选择题
+        score: 2
+        material_ref: M9
+        stem: 不考虑防汛标准提高，造成黄浦江防汛墙高度变化的直接原因是（ ）
+        options: ["A. 河流淤积加剧，河岸高度升高", "B. 相对海平面升高，风暴潮位升高", "C. 陆地构造抬升，河床高度升高", "D. 相对海平面升高，地下水位升高"]
+        answer: B
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "11"
+        type: 单项选择题
+        score: 2
+        material_ref: M11
+        stem: 1980—2015年，我国（ ）
+        options: ["A. 新生儿数量持续增加", "B. 劳动年龄人口数量减少", "C. 老年人口比重呈上升趋势", "D. 人口自然增长率由正转负"]
+        answer: C
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "12"
+        type: 单项选择题
+        score: 2
+        material_ref: M11
+        stem: 1995年以来，我国总和生育率偏低的原因有（ ）①女性人口比重低 ②子女养育成本高 ③医疗卫生条件改善 ④妇女生育观念改变
+        options: ["A. ①②", "B. ①③", "C. ②④", "D. ③④"]
+        answer: C
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "13"
+        type: 单项选择题
+        score: 2
+        material_ref: M13
+        stem: 若该地位于我国西北沙漠地区，则其成因和空气垂直运动正确的是（ ）
+        options: ["A. 动力　辐合上升", "B. 热力　辐合上升", "C. 动力　下沉辐散", "D. 热力　下沉辐散"]
+        answer: B
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "14"
+        type: 单项选择题
+        score: 2
+        material_ref: M13
+        stem: 易形成这种大气物理状况的是（ ）
+        options: ["A. 夏季白天的内陆湖面", "B. 冬季晴朗夜晚的谷底", "C. 夏季晴朗白天的郊区", "D. 冬季暖流流经的海面"]
+        answer: D
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "15"
+        type: 单项选择题
+        score: 2
+        material_ref: M15
+        stem: 2000—2016年外资研发中心在上海市空间布局演化的特点是（ ）①空间差异扩大 ②从城市核心区向郊区迁移 ③大分散，小集中 ④从城市核心区向远郊扩散
+        options: ["A. ①②", "B. ①③", "C. ②④", "D. ③④"]
+        answer: D
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "16"
+        type: 单项选择题
+        score: 2
+        material_ref: M15
+        stem: 2016年，影响外资研发中心在上海市空间布局的主要区位因素有（ ）①地价 ②劳动力 ③集聚 ④市场规模
+        options: ["A. ①③", "B. ①④", "C. ②③", "D. ②④"]
+        answer: A
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "17"
+        type: 单项选择题
+        score: 2
+        material_ref: M17
+        stem: 影响农业废弃物分散分布的主要因素是（ ）
+        options: ["A. 土地", "B. 技术", "C. 资金", "D. 劳动力"]
+        answer: A
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "18"
+        type: 单项选择题
+        score: 2
+        material_ref: M17
+        stem: 与分散处理农业废弃物相比，集中处理的主要目的是（ ）
+        options: ["A. 促进产业集聚", "B. 降低运输成本", "C. 提高规模效益", "D. 促进产业协作"]
+        answer: C
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "19"
+        type: 单项选择题
+        score: 2
+        material_ref: M19
+        stem: 北回归线沿线自然带的分布，图2与图1明显不同的主要影响因素是（ ）
+        options: ["A. 距海远近", "B. 沿岸洋流", "C. 海陆分布", "D. 海拔高度"]
+        answer: C
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "20"
+        type: 单项选择题
+        score: 2
+        material_ref: M19
+        stem: 图2中甲自然带为图1中（ ）
+        options: ["A. ①", "B. ②", "C. ③", "D. ④"]
+        answer: B
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "21"
+        type: 单项选择题
+        score: 2
+        material_ref: M21
+        stem: 该湖湖盆形成主要因（ ）
+        options: ["A. 风化侵蚀", "B. 搬运沉积", "C. 构造抬升", "D. 断裂下陷"]
+        answer: D
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "22"
+        type: 单项选择题
+        score: 2
+        material_ref: M21
+        stem: 在外力作用下，该湖盆区的湖泊最容易形成陆地的是（ ）
+        options: ["A. 甲", "B. 乙", "C. 丙", "D. 丁"]
+        answer: A
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "23"
+        type: 单项选择题
+        score: 2
+        material_ref: M23
+        stem: 图2反射率波段与图1遥感图像对应正确的是（ ）
+        options: ["A. ①—丙　②—乙　③—甲", "B. ①—乙　②—丙　③—甲", "C. ①—丙　②—甲　③—乙", "D. ①—乙　②—甲　③—丙"]
+        answer: B
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "24"
+        type: 单项选择题
+        score: 2
+        material_ref: M24
+        stem: 图2时刻，月球可能位于轨道上的位置是（ ）
+        options: ["A. ①", "B. ②", "C. ③", "D. ④"]
+        answer: B
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "25"
+        type: 单项选择题
+        score: 2
+        material_ref: M24
+        stem: “嫦娥四号”在月面上可观察到（ ）
+        options: ["A. 地球遮住银河系的光芒", "B. 流星拖着亮线飞过头顶", "C. 太阳在月面上西升东落", "D. 水星金星太阳同在星空"]
+        answer: D
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+  - name: 非选择题
+    note: 本大题共4小题，共50分；其中28、29为加试题，各15分。
+    materials:
+      M26: |
+        材料一  2018年7月1日，参加“金球杯”单人环球帆船赛的帆船从法国某海港出发，一个月后穿过赤道，经过230天完成环球航行。
+        材料二  下图为“金球杯”单人环球帆船赛航行路线图。
+      M27: |
+        材料一  下图为我国部分区域略图。
+        材料二  为满足社会经济发展的需要，2019年1月国务院批准某快递公司在乙城市建设我国第一个专业货运机场，该城市距武汉约1小时车程。
+      M28: |
+        材料一  图1为坦桑尼亚略图。图2为图1中乙地降水量统计图。
+        材料二  坦桑尼亚矿产资源丰富，境内大部分地区为高原，东部沿海地区有狭窄平原。自然保护区众多，约占国土面积的1/3。该国经济欠发达，交通、电力等基础设施相对落后。近年来，坦桑尼亚实施经济改革，东部沿海地区吸引了大量外资，经济获得了较快发展。
+      M29: |
+        材料一  图1为云南省略图。图2为图1中乙地的气温统计图。图3为图1中甲地与我国某中学正午太阳高度角之差的年变化示意图。
+        材料二  橡胶原产于赤道雨林地区。橡胶树抗风能力差，18℃是其正常生长的临界温度，低于5℃时会受低温危害。我国橡胶生产集中在云南、海南、广东三省。云南是橡胶园面积和橡胶产量最大的省份。
+        材料三  云南铜矿资源丰富，有大中小型铜矿一百多处，铜矿的平均品位（单位重量矿石中有用矿物的含量）0.98%。铜业生产包括采矿、选矿、冶炼，大型铜冶炼厂主要分布在铜冶炼城市。
+    questions:
+      - id: "26"
+        type: 综合题
+        score: 10
+        material_ref: M26
+        stem: 阅读材料，完成下列问题。（10分）
+        sub_questions:
+          - id: "26(1)"
+            type: 简答题
+            score: 2
+            stem: 帆船环球航行经过①②③④四地，风浪最小的是____地（填数字），帆船在正面顶风航行时会采用“Z”字形线路，上述四地应该采用“Z”字形线路航行的是____地（填数字）。（2分）
+            answer: ②；③。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 三源仅给参考答案与解析，无逐点分值的评分细则。
+            verified: true
+          - id: "26(2)"
+            type: 简答题
+            score: 2
+            stem: 图中④地两艘帆船遭遇暴风雨，因桅杆折断而被迫退出比赛，桅杆折断的自然原因是处在____带（填风带名称），受____（填洋流名称）影响，风浪大。（2分）
+            answer: 西风；西风漂流。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 同上。
+            verified: true
+          - id: "26(3)"
+            type: 简答题
+            score: 3
+            stem: 图中③地海底位于板块边界，其地形为____。⑤地沿岸的气候类型是____气候，附近洋流对沿岸气候起____作用。（3分）
+            answer: 海岭；热带雨林；增温增湿。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 同上。
+            verified: true
+          - id: "26(4)"
+            type: 简答题
+            score: 3
+            stem: 说出法国西部沿海发展风力发电的有利自然条件。（3分）
+            answer: 常年受西风影响；风力较强；风电场可用地多。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 同上。
+            verified: true
+      - id: "27"
+        type: 综合题
+        score: 10
+        material_ref: M27
+        stem: 阅读材料，完成下列问题。（10分）
+        sub_questions:
+          - id: "27(1)"
+            type: 简答题
+            score: 2
+            stem: 甲、丙两地为南水北调工程取水点。与丙地相比，甲地水质____（填“好”或“差”），可调水量____（填“大”或“小”）。（2分）
+            answer: 好；小。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 三源仅给参考答案与解析，无逐点分值的评分细则。
+            verified: true
+          - id: "27(2)"
+            type: 简答题
+            score: 2
+            stem: 长江中游河湖密布，湖泊水体更新速度比河流____（填“快”或“慢”）；离湖远近不同，自然要素存在明显差异，它体现了地域分异的____分异规律。（2分）
+            answer: 慢；地方性。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 同上。
+            verified: true
+          - id: "27(3)"
+            type: 简答题
+            score: 3
+            stem: 长江干流修建大坝后，库区水位上升，水生生物量____（填“增加”或“减少”），库区泥沙淤积量最大的季节是____季，大坝下游径流量季节变化____（填“增大”或“减小”）。（3分）
+            answer: 增加；夏；减小。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 同上。
+            verified: true
+          - id: "27(4)"
+            type: 简答题
+            score: 3
+            stem: 说出在乙城市建设货运机场的主要原因。（3分）
+            answer: 航空货运需求增长快；位于我国中部，便于货物集散；便于与武汉开展联运。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 同上。
+            verified: true
+      - id: "28"
+        type: 综合题
+        score: 15
+        material_ref: M28
+        stem: 【加试题】阅读材料，完成下列问题。（15分）
+        sub_questions:
+          - id: "28(1)"
+            type: 简答题
+            score: 3
+            stem: 甲地处于内流区，简述该内流区形成的自然条件。（3分）
+            answer: 盆地地形；降水量较小；蒸发量大。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 三源仅给参考答案与解析，无逐点分值的评分细则。
+            verified: true
+          - id: "28(2)"
+            type: 简答题
+            score: 3
+            stem: 该国东部地区河流不宜发展航运，说明其自然原因。（3分）
+            answer: 降水季节变化大，水位变化大；河流落差大，流速快；河流长度较短。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 同上。
+            verified: true
+          - id: "28(3)"
+            type: 简答题
+            score: 5
+            stem: 与开发水电相比，有人认为该国更宜利用天然气发电，请说明理由。（5分）
+            answer: 天然气资源丰富；生产受季节影响较小；接近电力消费市场；有利于保护自然保护区；有利于保护河流生态环境。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 同上。
+            verified: true
+          - id: "28(4)"
+            type: 简答题
+            score: 4
+            stem: 简述该国规划建设图中经济走廊的主要目的。（4分）
+            answer: 开发西部地区矿产资源；带动走廊沿线地区发展；加快西部落后地区发展；促进东西部协调发展。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 同上。
+            verified: true
+      - id: "29"
+        type: 综合题
+        score: 15
+        material_ref: M29
+        stem: 【加试题】阅读材料，完成下列问题。（15分）
+        sub_questions:
+          - id: "29(1)"
+            type: 简答题
+            score: 3
+            stem: 分析云南大型铜冶炼厂布局的区位条件。（3分）
+            answer: 接近铜矿产地，降低运输成本；有铁路或公路通过，运输比较便利；利用城市的劳动力、人才、科技和基础设施等。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 三源仅给参考答案与解析，无逐点分值的评分细则。
+            verified: true
+          - id: "29(2)"
+            type: 简答题
+            score: 4
+            stem: 泥石流是云南主要的自然灾害，铜矿开采中如果水土保持措施落实不到位，可能会引发泥石流。指出铜矿区可能引发泥石流的人为原因。（4分）
+            answer: 矿山开采破坏植被；矿山开挖改变地貌形态；采矿产生大量碎石；选矿产生大量废渣。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 同上。
+            verified: true
+          - id: "29(3)"
+            type: 简答题
+            score: 5
+            stem: 分析我国云南省有利于橡胶种植的自然原因。说明影响云南橡胶生产不利的气候条件。（5分）
+            answer: 原因：纬度低，光照和热量资源丰富；受北部高原、山地阻挡，冬季不受寒潮影响；地处内陆，地形封闭，夏秋季不受台风影响。不利气候条件：1月和12月温度低，橡胶树不能正常生长；1月和12月极端低温会造成低温冷害。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 同上。
+            verified: true
+          - id: "29(4)"
+            type: 简答题
+            score: 3
+            stem: 计算该中学的纬度，说出P至Q时段甲地与该中学直立物正午日影的朝向及长短变化。（3分）
+            answer: 20°N；甲地影子朝北，由短变长；该中学影子朝南，由长变短。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 同上。
+            verified: true

@@ -1,0 +1,667 @@
+meta:
+  year: 2015
+  paper: 上海卷
+  region: 上海
+  subject: 地理
+  exam_type: 普通高考
+  total_score: 150
+  source:
+    name: 中地网 sinomaps.com（《2015年高考上海地理试题（高清、部分重绘和解析）》PDF）
+    url: https://www.sinomaps.com/files/head/3-151116105503.pdf
+    accessed: 2026-11-30
+  completeness: partial
+  notes: |
+    卷头原文（据 sinomaps.com PDF）：“本试卷共10页，满分150分，考试时间120分钟。全套包括两大题，
+    第一大题为选择题；第二大题为综合分析题，包括共同部分和选做部分。”选择题30题×2分=60分，
+    综合分析题共同部分（十四）—（十八）共80分，选做部分A组或B组各10分，合计150分。
+    本卷为“2015年普通高等学校招生全国统一考试（上海卷）地理（文科使用）”，属上海长期自主命题的地理单科卷。
+    上海市教育考试院不公开该卷官方原件，所获均为第三方高清重绘PDF、网页转载与解析版：
+    sinomaps.com、21cnjy.com、mp.weixin.qq.com（上海中学地理）。三站题干、题号、选项、分值一致，
+    答案键一致；但均非考试院原件，故 verification.status: partial。
+    原卷配图（等高线图、台风路径图、产业比重图、人口增长图、地形剖面图、光照图、经济联系图等）未取得可用图件，
+    figures 留空，材料文字中保留“下图/右图/图中”提示，不臆造图形内容。
+    未检索到含得分点与分值的官方评分细则，综合题各小问一律 rubric_status: not_found。
+
+verification:
+  method: dual_domain
+  status: partial
+  checked_at: 2026-11-30
+  rule: 两个及以上不同注册域名的同名试卷，题干、题号、选项、分值逐题一致才判定 verified；上海官方不公开原件，仅有第三方转载，故降级 partial。
+  sources:
+    - domain: sinomaps.com
+      title: 2015年高考上海地理试题（高清、部分重绘和解析）
+      url: https://www.sinomaps.com/files/head/3-151116105503.pdf
+      format: PDF 文字版（12页，含逐题答案与解析）
+      used_for: 卷头、题干、题号、选项、分值、参考答案、综合题答案
+    - domain: 21cnjy.com
+      title: 2015年高考真题——地理(上海卷) Word版含解析
+      url: https://zy.21cnjy.com/1880069
+      format: 网页全文（含逐题答案与解析）
+      used_for: 题干、题号、选项、答案键核对
+    - domain: mp.weixin.qq.com
+      title: 2015年上海高考地理卷评析及试题（上海中学地理）
+      url: http://mp.weixin.qq.com/s?__biz=MzI3NTA4NDk3OQ==&mid=400223303&idx=1&sn=e8dbe8ce47b971beba448bc03b1d46b4
+      format: 网页全文（试卷评析＋试题）
+      used_for: 题干、答案键旁证
+  question_text: |
+    逐题比对 sinomaps.com PDF、21cnjy.com 网页版与 mp.weixin.qq.com 转载版：
+    第1题“一带一路”东部/中部/西部互补性四个序号选项、第2题“新丝绸之路”文化圈四个选项、
+    第3题太阳能海水淡化地区四个选项，题干、题号、选项与答案（1.A 2.D 3.C）三站完全一致；
+    第4—30题题干、题号、选项与 sinomaps 版一致。综合分析题（十四）黄土地貌、（十五）罗讷河、
+    （十六）新西兰、（十七）长三角制造业、（十八）中亚，以及选做A组石油、B组优秀旅游城市，
+    材料主题、设问内容、分值三站一致。原卷“两组试题分值相同”，A、B组各10分。
+  answer_key: |
+    三源答案键一致：1 A、2 D、3 C、4 A、5 C、6 D、7 B、8 A、9 D、10 D、11 C、12 C、
+    13 D、14 D、15 D、16 A、17 D、18 A、19 A、20 A、21 B、22 B、23 C、24 B、25 A、
+    26 B、27 C、28 C、29 B、30 B。综合题答案按 sinomaps.com 与 21cnjy.com 一致版本录入。
+  discrepancies: |
+    1. 第1题题干：sinomaps.com 作“需要对外合作”，21cnjy.com 与微信版作“需要加强对外合作”；
+       sinomaps 第3题“淡化”作“咸水淡化”而 21cnjy/微信版作“海水淡化”。均属转录异文，按 sinomaps 原卷录入并在题干注明。
+    2. 第34—36题（罗讷河，共14分）与第43题（中亚，共14分）：sinomaps.com 原卷只标大题总分，
+       未标各小问分值；21cnjy.com 解析版答案按点给分，但不等于官方细则，故小问不填 score。
+    3. 第47题题干：sinomaps.com 作“优秀旅游城市”，21cnjy.com 作“优秀旅旅游城市”，属排印讹字，按 sinomaps 录入。
+    4. 上海考试院未公布官方原件与官方答案，全部来源均为第三方转载，按任务要求不标 verified。
+  rubric_note: |
+    检索范围：sinomaps.com、21cnjy.com、mp.weixin.qq.com、bodocs.net、renrendoc.com、wenku.baidu.com。
+    所获为第三方解析版答案：21cnjy.com 对第44—46题等按点标注“（1分）”，但非考试院发布的评分细则，
+    且各站标注方式互相冲突，按“无官方含分值细则一律 not_found + rubric: null”处理，不以解析冒充细则。
+
+sections:
+  - name: 选择题
+    note: 共60分，每小题2分，每小题只有一个正确答案；按原卷（一）—（十三）分组。
+    materials:
+      M1: "（一）一带一路是经济互补之路，是文化融合之路，是创新圆梦之路。"
+      M2: "（二）“互联网+商业”即电商，作为一种新业态，对传统的第三产业产生了多方面影响。"
+      M3: "（三）上海某商厦屋顶上铺满了一个个种植箱，这里被称为“屋顶农庄”。商家专门从长白山运来优质土壤，吸引附近居民租借种植箱种植蔬果。屋顶农庄运作以来，整栋商厦夏季空调用电量下降……"
+      M4: "（四）赤潮是海洋中由海水富营养化造成的常见污染类型。20—30℃是赤潮发生最适宜的温度范围，赤潮发生的环境条件如下图所示（图为赤潮与环境条件关系图）。"
+      M5: "（五）板块构造学说科学地解释了地震、火山等地壳运动的机理。"
+      M6: "（六）根据岩石的质地，如矿物颗粒的大小、有无气孔、疏密程度、形状等可以推测岩石的形成过程。"
+      M7: "（七）等高线图可以反映一个地区的地貌特征，下图为某地区等高线（单位：m）图。"
+      M8: "（八）台风是影响我国东部地区的重要天气系统，它既给人们带来甘露，也会给人们带来灾难。下图为某次台风路径图。"
+      M9: "（九）在区域发展过程中，城镇化进程与产业结构演化相伴相随。下图为崇明县三大产业产值比重和城镇化率变化图。"
+      M10: "（十）人口状况对一个地区的社会和经济发展有重要影响。下图为上海市人口机械增长率与自然增长率变化图。"
+      M11: "（十一）下图为某洲大陆沿22°S纬线的地形剖面图。"
+      M12: "（十二）下图所示为某天日、地、月三者的相对位置，箭头为地球公转方向。"
+      M13: "（十三）下图为甲、乙两地某日从日出到日落太阳高度角日变化示意图，其中甲地位于北半球。"
+    questions:
+      - id: "1"
+        type: 单项选择题
+        score: 2
+        material_ref: M1
+        stem: 一带一路东部连接快速发展的中国，西部连接发达的欧洲，而中部是亟待发展的中亚、南亚等地区。东、中、西部的经济具有互补性，表现为①东部产能增强，需要对外合作 ②西部地区经济发达，需要大量人才 ③中亚油气丰富，需要寻求消费市场 ④南亚农业发达，需要扩大粮食出口
+        options: ["A. ①③", "B. ①④", "C. ②③", "D. ②④"]
+        answer: A
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "2"
+        type: 单项选择题
+        score: 2
+        material_ref: M1
+        stem: "“新丝绸之路”横贯亚欧大陆，自东向西依次经过的世界文化圈是东亚文化圈与"
+        options: ["A. 伊斯兰文化圈、西欧文化圈、东欧文化圈", "B. 东欧文化圈、伊斯兰文化圈、西欧文化圈", "C. 西欧文化圈、东欧文化圈、伊斯兰文化圈", "D. 伊斯兰文化圈、东欧文化圈、西欧文化圈"]
+        answer: D
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "3"
+        type: 单项选择题
+        score: 2
+        material_ref: M1
+        stem: 上海科研人员将太阳能技术与海水淡化工程巧妙“嫁接”，大幅度降低了咸水淡化的成本，这一成果将惠泽“一带一路”上严重缺水而光热资源丰富的地区。这些地区只要是
+        options: ["A. 大洋洲、西欧", "B. 东欧、东南亚", "C. 中亚、西亚", "D. 东亚、南亚"]
+        answer: C
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "4"
+        type: 单项选择题
+        score: 2
+        material_ref: M2
+        stem: 若干年前，某国际著名出版社利用互联网开办网上书店，消费者订购图书后，通过第三方支付平台付款即可。在网上书店购书不但方便，而且更加便宜。但网上书店也对某些企业产生不良影响，这些企业包括①实体书店 ②实体银行 ③电信公司 ④航空公司
+        options: ["A. ①②", "B. ②③", "C. ③④", "D. ①④"]
+        answer: A
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "5"
+        type: 单项选择题
+        score: 2
+        material_ref: M2
+        stem: 网上购书之所以便宜，部分原因是某些传统的商业区位要素对网上书店影响变得很小。影响变小的要素主要是①交通 ②人口 ③集聚 ④地价
+        options: ["A. ①②", "B. ②③", "C. ③④", "D. ①④"]
+        answer: C
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "6"
+        type: 单项选择题
+        score: 2
+        material_ref: M3
+        stem: 商家在经营屋顶农庄时，重点关注的是
+        options: ["A. 土壤", "B. 地形", "C. 劳动力", "D. 市场"]
+        answer: D
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "7"
+        type: 单项选择题
+        score: 2
+        material_ref: M3
+        stem: 除了经济效益外，开设屋顶农庄还可获得环境效益。因为它有助于
+        options: ["A. 减少灰霾污染", "B. 缓和热岛效应", "C. 削弱紫外辐射", "D. 增强雨岛效应"]
+        answer: B
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "8"
+        type: 单项选择题
+        score: 2
+        material_ref: M4
+        stem: 根据赤潮发生的主要环境条件可以判断，在我国较易发生赤潮的海域一般是①南方近岸海域 ②城市近岸海域 ③北方近岸海域 ④乡村近岸海域
+        options: ["A. ①②", "B. ②③", "C. ①④", "D. ③④"]
+        answer: A
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "9"
+        type: 单项选择题
+        score: 2
+        material_ref: M4
+        stem: 我国沿海赤潮一般发生在
+        options: ["A. 9月到11月", "B. 12月到2月", "C. 3月到5月", "D. 6月到8月"]
+        answer: D
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "10"
+        type: 单项选择题
+        score: 2
+        material_ref: M4
+        stem: 如果赤潮发生的海域，有寒冷的沿岸流经过，其对赤潮的影响是①使污染区域更集中 ②加剧污染程度 ③使污染区域更分散 ④减轻污染程度
+        options: ["A. ①②", "B. ①④", "C. ②③", "D. ③④"]
+        answer: D
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "11"
+        type: 单项选择题
+        score: 2
+        material_ref: M5
+        stem: 两个大陆板块碰撞的地区，一般出现的地壳运动现象是
+        options: ["A. 地震和火山", "B. 火山和断裂", "C. 地震和断裂", "D. 火山和褶皱"]
+        answer: C
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "12"
+        type: 单项选择题
+        score: 2
+        material_ref: M5
+        stem: 2亿年前的海洋板块不全在俯冲带下沉消熔，部分随地壳抬升变为陆地，其证据包括①部分沉积岩转变为岩浆岩 ②古老大陆地壳中有大量沉积岩 ③部分沉积岩转变为变质岩 ④部分沉积岩中有海洋生物化石
+        options: ["A. ①②", "B. ①③", "C. ②④", "D. ③④"]
+        answer: C
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "13"
+        type: 单项选择题
+        score: 2
+        material_ref: M6
+        stem: 某山体由岩浆岩组成。该岩浆岩表面无气孔，矿物颗粒粗大，对其成因的合理推测是①岩浆冷却较快 ②岩浆冷却较慢 ③在地表形成 ④在地下形成
+        options: ["A. ①③", "B. ①④", "C. ②③", "D. ②④"]
+        answer: D
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "14"
+        type: 单项选择题
+        score: 2
+        material_ref: M6
+        stem: 历史上，苏州人利用当地砚瓦山的岩石做原料生产优质砚台。这种岩石岩性致密，呈薄板状。该岩石可能是
+        options: ["A. 喷出岩", "B. 侵入岩", "C. 沉积岩", "D. 变质岩"]
+        answer: D
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "15"
+        type: 单项选择题
+        score: 2
+        material_ref: M7
+        stem: 图中两条400米等高线之间部分表示的地形单元是
+        options: ["A. 山脊", "B. 陡崖", "C. 断块山脉", "D. 峡谷"]
+        answer: D
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "16"
+        type: 单项选择题
+        score: 2
+        material_ref: M7
+        stem: 图中310米等高线相邻的灰色部分最可能是①崩塌堆积物 ②突出小基岩 ③河中的沙洲 ④低矮的山丘
+        options: ["A. ①②", "B. ②③", "C. ③④", "D. ①④"]
+        answer: A
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "17"
+        type: 单项选择题
+        score: 2
+        material_ref: M8
+        stem: 9月间，当台风中心位于图中甲海域时，台湾东北地区暴雨如注，其主要原因是台风气流①受山体阻挡影响 ②与盛行偏西风叠加 ③受地面增温影响 ④与盛行东北风叠加
+        options: ["A. ①②", "B. ②③", "C. ③④", "D. ①④"]
+        answer: D
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "18"
+        type: 单项选择题
+        score: 2
+        material_ref: M8
+        stem: 如图示台风中心向北移动，在浙江北部沿海登陆时，上海地区的地面天气状况是①气压降低 ②风向偏西 ③雨势增强 ④风速减弱
+        options: ["A. ①③", "B. ②③", "C. ②④", "D. ①④"]
+        answer: A
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "19"
+        type: 单项选择题
+        score: 2
+        material_ref: M9
+        stem: 2000年到2012年，崇明县城镇化水平不断提高的主要原因是①第一产业效率提高，农村出现剩余劳力 ②第二产业长足进步，吸纳农村剩余劳动力 ③第三产业产值稳定，城镇人口不断增加 ④产业结构基本稳定，就业人口基本不变
+        options: ["A. ①②", "B. ②③", "C. ③④", "D. ①④"]
+        answer: A
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "20"
+        type: 单项选择题
+        score: 2
+        material_ref: M9
+        stem: 崇明县需根据自身的环境和人才条件，调整第三产业，推进城镇化建设。其应该优先发展的行业是
+        options: ["A. 休闲旅游业", "B. 高端金融业", "C. 农贸批发业", "D. 房地产业"]
+        answer: A
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "21"
+        type: 单项选择题
+        score: 2
+        material_ref: M10
+        stem: 图示上海市人口增长率最高的年份是
+        options: ["A. 2003年", "B. 2008年", "C. 2010年", "D. 2012年"]
+        answer: B
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "22"
+        type: 单项选择题
+        score: 2
+        material_ref: M10
+        stem: 图中反映上海市人口总量的变动态势是
+        options: ["A. 基本稳定", "B. 逐年增加", "C. 先增后减", "D. 整体趋减"]
+        answer: B
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "23"
+        type: 单项选择题
+        score: 2
+        material_ref: M10
+        stem: “一方是独生子女的夫妇可生育两个孩子”的人口新政给上海社会经济发展带来的长远影响可能是①增加人口老龄化带来的压力 ②导致人口增长率大幅度上升 ③缓解劳动人口比重减少趋势 ④改善男女性别比例失衡状况
+        options: ["A. ①②", "B. ②③", "C. ③④", "D. ①④"]
+        answer: C
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "24"
+        type: 单项选择题
+        score: 2
+        material_ref: M11
+        stem: 图中乙地气候类型属于
+        options: ["A. 热带季风气候", "B. 热带稀树草原气候", "C. 热带沙漠气候", "D. 高原山地气候"]
+        answer: B
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "25"
+        type: 单项选择题
+        score: 2
+        material_ref: M11
+        stem: 导致乙地降水量与甲地明显不同的主要因素是乙地
+        options: ["A. 处于盛行风向的迎风坡上", "B. 受沿岸寒流影响", "C. 全年受赤道低气压带影响", "D. 受高峻地势影响"]
+        answer: A
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "26"
+        type: 单项选择题
+        score: 2
+        material_ref: M12
+        stem: 从该日起大约经过4天，在上海能够看到的月相是
+        options: ["A. 新月", "B. 上弦月", "C. 满月", "D. 下弦月"]
+        answer: B
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "27"
+        type: 单项选择题
+        score: 2
+        material_ref: M12
+        stem: 假设一个月内会发生月食现象，则月球从图示位置开始，到出现月食，大约需要的天数是
+        options: ["A. 3天", "B. 8天", "C. 12天", "D. 16天"]
+        answer: C
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "28"
+        type: 单项选择题
+        score: 2
+        material_ref: M13
+        stem: 据图推测，乙地位于
+        options: ["A. 东半球赤道上", "B. 东半球北回归线上", "C. 西半球赤道上", "D. 西半球北回归线上"]
+        answer: C
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "29"
+        type: 单项选择题
+        score: 2
+        material_ref: M13
+        stem: 据图推测，该日应该是北半球的
+        options: ["A. 春分日", "B. 夏至日", "C. 秋分日", "D. 冬至日"]
+        answer: B
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "30"
+        type: 单项选择题
+        score: 2
+        material_ref: M13
+        stem: 甲、乙两地实际距离大约是
+        options: ["A. 1万千米", "B. 2万千米", "C. 3万千米", "D. 4万千米"]
+        answer: B
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+  - name: 综合题
+    note: |
+      共90分。第（十四）至（十八）题为共同部分（18+14+18+16+14=80分），选做部分A组或B组各10分，
+      考生任选一组作答（故数据文件仅给A组计10分，B组不重复计入合计）。原卷小问连续编号31—48。
+    questions:
+      - id: "十四"
+        type: 综合题
+        score: 18
+        stem: （十四）黄土地貌是一种独特的地貌形态，它对当地人们的生产、生活方式有着巨大的影响。读图文资料，回答问题。（18分）
+        material: |
+          材料一：黄土峁、黄土梁和黄土塬是黄土高原的基本地貌形态。
+          材料二：随着时间的推移，黄土高原的地表越来越破碎，对农业生产的不利影响越来越严重，为减少这种影响，需要采取一系列针对性的措施。
+          （附图：甲、乙、丙三幅黄土地貌形态图，原图见来源链接）
+        sub_questions:
+          - id: "31"
+            type: 简答题
+            score: 8
+            stem: 分别写出甲、乙、丙图所示黄土地貌的名称。从自然地理的角度阐述黄土高原基本地貌形态的演变过程。（8分）
+            answer: |
+              甲为黄土塬、乙为黄土梁、丙为黄土峁。
+              由于黄土结构疏松，加之黄土高原地处东部季风区，降雨主要集中在7、8、9月，多暴雨，易于形成冲沟，原始地表被破坏，形成黄土塬。
+              黄土塬在持久的流水作用下，原有的及新形成的冲沟进一步发展、深切、变宽，顶部面积减少，变成长条形的黄土梁。
+              黄土梁被后来形成的沟壑横向切割，逐渐破碎，演变为黄土峁。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 仅获第三方解析版答案，未获官方评分细则。
+            verified: true
+          - id: "32"
+            type: 简答题
+            score: 4
+            stem: 简述黄土地貌的演变对农业生产的不利影响。（4分）
+            answer: 黄土地貌塬、梁、峁的演变过程实际上是碎片化过程，可耕地面积不断缩减，耕种条件越来越差，土壤逐渐贫瘠化，水土流失加剧。（后三点任答一点即可）
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 仅获第三方解析版答案，未获官方评分细则。
+            verified: true
+          - id: "33"
+            type: 简答题
+            score: 6
+            stem: 为减缓黄土地貌演变对农业生产的不利影响，人们动用了推土机等大型机械，实施土地平整工程。简要分析这一措施的有利作用及产生的不利影响。（6分）
+            answer: |
+              有利：平整土地可以使地表不易形成径流或减少地表径流，减少冲沟和沟壑形成，防止地表形态破碎，有利于耕地面积扩大、机械化耕作和农田灌溉。
+              不利：可能导致平整后的土地更加疏松，加剧水土流失，破坏原有耕作层。（任答一点即可）
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 仅获第三方解析版答案，未获官方评分细则。
+            verified: true
+      - id: "十五"
+        type: 综合题
+        score: 14
+        stem: （十五）罗讷河源自阿尔卑斯山脉，流经法国东南部，注入地中海。读图文资料，回答问题。（14分）
+        material: |
+          材料一：罗讷河流域具有较强的径流调节能力，如上世纪80年代，罗讷河上游出现百年一遇的大洪水，洪峰流经里昂以上河段后，干流流量在短期内从3250m³/秒减少到2450m³/秒。
+          材料二：500多公里的罗讷河上曾有20多座水电站，为河流水能梯级开发的“世界之最”。然而，上世纪80年代以来，法国开始拆除水坝和河堤，恢复河漫滩湿地。
+          （附图：罗讷河流域图，原图见来源链接）
+        sub_questions:
+          - id: "34"
+            type: 简答题
+            stem: 说明洪峰在罗讷河里昂以上河段得到有效削减的自然环境原因。
+            answer: 罗讷河里昂以上河段沿岸附近分布有较大面积的沼泽与湖泊，可以起到积蓄径流、削减洪峰的作用。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 原卷未标小问分值，不填 score；未获官方评分细则。
+            verified: true
+          - id: "35"
+            type: 简答题
+            stem: 罗讷河里昂以上河段一般在春季出现汛期，而河口地区夏末通常会出现枯水期，从河水补给的角度分析其主要原因。
+            answer: 里昂以上径流补给部分依靠阿尔卑斯山的积雪融水，春季温度升高积雪融化，形成汛期；下游河水补给主要来自大气降水，该地区多属地中海气候区，夏季干旱少雨，径流补给减少，形成枯水期。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 原卷未标小问分值，不填 score；未获官方评分细则。
+            verified: true
+          - id: "36"
+            type: 简答题
+            stem: 解析法国拆除部分水电站的可能原因。
+            answer: 随着人们对径流生态保护意义认识的提高，上世纪80年代开始罗讷河整治进入以自然生态环境修复和保护为中心的时代；同时核电逐步成为法国的主要能源，具备了拆除部分水电站的条件。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 原卷未标小问分值，不填 score；未获官方评分细则。
+            verified: true
+      - id: "十六"
+        type: 综合题
+        score: 18
+        stem: （十六）新西兰是大洋洲最美丽的国家之一，被誉为“绿色之国”。读图文资料，回答问题。（18分）
+        material: |
+          材料一：对外贸易在新西兰经济中占有重要地位。中国已是新西兰最大的贸易伙伴，新西兰从中国进口的产品以服装、电信设备、电子数据处理与办公设备、金属制品、化学成品等为主；出口到中国的产品主要有肉类、鱼类、水果、乳制品、林产品、毛毯、食品、造纸、木材等。
+          材料二：畜牧业是新西兰农产业的主要部门，第三产业以金融业、进出口贸易、通信邮电、旅游业为主。
+          （附图：新西兰地理位置与地形图，原图见来源链接）
+        sub_questions:
+          - id: "37"
+            type: 简答题
+            score: 2
+            stem: 新西兰享有“绿色生态”，植被覆盖率约80%。810万公顷森林中，原始森林约占78%，拥有丰富的珍稀动植物资源。从自然地理角度分析其原因。（2分）
+            answer: 新西兰气候终年温和多雨，地形以山地丘陵为主；为南太平洋岛国，远离大陆，受外界影响小，有利于植被保护和生长。（任答两点即可）
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 仅获第三方解析版答案，未获官方评分细则。
+            verified: true
+          - id: "38"
+            type: 简答题
+            score: 6
+            stem: 新西兰拥有“绿色能源”，生产生活用电多来自清洁能源。推测其主要能源，并说明理由。（6分）
+            answer: |
+              地热能、水能、风能（任答两点即可）。
+              地热能：位于太平洋板块与印度洋板块碰撞地带，断裂多，岩浆活动频繁。
+              水能：全年降水丰富且均匀，国土狭长，中部为山脉，河流短、落差大、水流湍急。
+              风能：多数国土位于西风带，风力较大。（任答两方面即可，需与推测能源一致）
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 仅获第三方解析版答案，未获官方评分细则。
+            verified: true
+          - id: "39"
+            type: 简答题
+            score: 4
+            stem: 新西兰发展“绿色产业”。根据提供的材料，归纳“绿色产业”的基本特征。（4分）
+            answer: 资源消耗少，能耗低，排放少，对环境污染小，产品安全环保。（任答两点即可）
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 仅获第三方解析版答案，未获官方评分细则。
+            verified: true
+          - id: "40"
+            type: 简答题
+            score: 6
+            stem: 新西兰出口“绿色产品”，概括中新两国贸易的主要特点，并分析这种贸易特点对中国社会经济发展的积极意义。（6分）
+            answer: 新西兰出口到中国的产品主要是初级产品和低附加值制成品，从中国进口的产品主要是附加值较高的资本与技术密集型产品，两国贸易互补性强。可满足我国人民对安全环保优质产品的需求，有利于增加贸易收益、节约有限的土地资源、促进制造业向价值链高端发展。（任答一点即可）
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 仅获第三方解析版答案，未获官方评分细则。
+            verified: true
+      - id: "十七"
+        type: 综合题
+        score: 16
+        stem: （十七）在全球化和产业重组过程中，长三角地区制造业扩散趋势越来越明显。读图文资料，回答问题。（16分）
+        material: |
+          地理研究中常常用某一区域内某行业的就业人口密度（即单位面积中某一行业就业人口的多少）来衡量该行业在该地区的集聚程度，就业密度的变化可以反映行业的聚集和扩散趋势。
+          （附图：2000年与2009年上海及长三角黑色金属冶炼业、纺织服装鞋帽制造业、电子通讯设备制造业就业人口密度图，原图见来源链接）
+        sub_questions:
+          - id: "41"
+            type: 简答题
+            score: 12
+            stem: 由甲图可见，与2000年相比，2009年上海的黑色金属冶炼业就业人口密度大幅度下降，而长三角其他地区密度仍然很低。这主要是因为该行业属高耗能的资源密集型制造业，在上海产业调整中，部分产能被淘汰或转移。长三角其他地区由于矿产资源、能源匮乏，该行业一直不是重点发展行业。据此，以2000年为基准，分别分析纺织服装、鞋帽制造业和电子通讯设备制造业2009年就业人口密度的空间变化及主要原因。（12分）
+            answer: 按图示分别说明两类制造业在上海及长三角其他地区就业人口密度的升高/降低及其产业转移、区位指向原因。（详见 sinomaps.com 与 21cnjy.com 解析版答案；原图为密度分布图，文字版未能完整转录密度数值）
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 该小问答案依赖原图数值，文字版来源未完整转录；未获官方评分细则，不臆造具体密度数据。
+            verified: false
+          - id: "42"
+            type: 简答题
+            score: 4
+            stem: 归纳2000年到2009年上海制造业结构调整的基本策略，并评价其合理性。（4分）
+            answer: 淘汰或转移高耗能、资源密集型制造业，发展高附加值、技术密集型制造业；有利于发挥上海技术、人才、区位优势，缓解资源环境压力，促进产业升级。（由解析版要点整理，非官方细则）
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 仅获第三方解析版答案，未获官方评分细则。
+            verified: false
+      - id: "十八"
+        type: 综合题
+        score: 14
+        stem: （十八）中亚是我国推进“一带一路”战略的重要合作伙伴，深入理解中亚地区自然地理环境和经济发展状况，有助于认识我国与该地区经济合作的重要性。读图回答问题。（14分）
+        material: |
+          （附图：中亚地区地形与年降水量分布图，原图见来源链接）
+        sub_questions:
+          - id: "43"
+            type: 简答题
+            stem: 分析中亚地区自然地理环境特征及其对该地区人文地理环境的影响。
+            answer: |
+              地形：总体东南高西北低，东南部主要为高原、山地，东北部以丘陵为主，西部、南部以平原为主。
+              河流：多发源于东南部山区及东北部丘陵，主要依靠积雪和冰川融水补给，多为内流河，注入内陆湖泊。
+              气候：深居内陆、远离海洋，降水偏低，多数地区年降水量在300mm以下；北部、东部夏季受来自北冰洋和大西洋湿润气流影响在300mm以上；东南部局部迎风坡在600mm以上。
+              农业：北部降水较高、平原耕地广，以小麦种植为主；中西部地形平坦但降水低，以畜牧业为主；沿河谷光热条件好、昼夜温差大、水源充足，发展灌溉农业，以棉花种植为主。
+              城市：多数分布于地形平坦的河谷地区，因绝大多数地区降水偏低，主要依靠河流提供生产和生活用水。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 原卷未标小问分值，不填 score；未获官方评分细则。
+            verified: true
+      - id: "A组"
+        type: 综合题
+        score: 10
+        stem: 选做部分 A组（适合选修“任选模块一”的考生）。（十九）石油是工业的血液。认识我国石油资源开发和利用状况，对我国经济发展具有重要的意义。读图回答问题。（10分）
+        material: |
+          （附图：1999年与2009年我国各地区石油生产量与进口量图，原图见来源链接）
+        sub_questions:
+          - id: "44"
+            type: 简答题
+            score: 4
+            stem: 归纳我国石油生产时空分布的基本格局。（4分）
+            answer: 1999年石油生产主要分布于东北，其他地区相对较少，北方多、南方少，陆上石油生产占主导地位、海洋相对较少；2009年东北、西北石油生产平分秋色，北方多、南方少，陆上占主导地位的格局保持不变。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 第三方答案按点标“（1分）”但非官方细则，按 not_found 处理。
+            verified: true
+          - id: "45"
+            type: 简答题
+            score: 2
+            stem: “我国部分地区油田资源已进入中晚期”，举例说明这一判断。（2分）
+            answer: 东北的石油生产量逐步下降，进口量明显增加，反映该地区油田开发强度大、储量有所减少，需进口部分石油弥补产能下降。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 第三方答案按点标“（1分）”但非官方细则，按 not_found 处理。
+            verified: true
+          - id: "46"
+            type: 简答题
+            score: 4
+            stem: 概述2009年我国石油生产量与进口量的关系，说明2009年华东、华南的石油进口量与其他地区的差异及其原因。（4分）
+            answer: 2009年我国石油进口量明显大于国内生产量；华东、华南石油进口量明显大于其他地区；原因是华东、华南石油生产量远远满足不了本地区经济发展的需要，必须依靠进口弥补缺口。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 第三方答案按点标“（2分）（1分）”但非官方细则，按 not_found 处理。
+            verified: true
+      - id: "B组"
+        type: 综合题
+        stem: 选做部分 B组（适合选修“任选模块二”的考生）。（二十）据不完全统计，目前，除港澳台外，全国31个省级行政单位共拥有优秀旅游城市400个左右。读图回答问题。（10分）
+        material: |
+          （附图：我国优秀旅游城市分布图，原图见来源链接）
+        sub_questions:
+          - id: "47"
+            type: 简答题
+            score: 4
+            stem: 分析我国优秀旅游城市的空间分布特征。（4分）
+            answer: 东部多，西部少；多沿交通干线和海岸线分布。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 仅获第三方解析版答案，未获官方评分细则。
+            verified: true
+          - id: "48"
+            type: 简答题
+            score: 6
+            stem: 据图分析影响省级行政单位拥有优秀旅游城市多寡的主要因素，概述争创优秀旅游城市可以采取的措施。（6分）
+            answer: 主要因素为客源条件、交通条件、旅游资源禀赋和经济发展水平（任答两点即可）。措施：发展经济提高人民收入水平；大力发展交通等基础设施建设；做好旅游资源挖掘和开发的规划，加大景区基础设施建设和景区管理（措施须与所答因素匹配）。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 仅获第三方解析版答案，未获官方评分细则。
+            verified: true

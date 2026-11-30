@@ -1,0 +1,144 @@
+meta:
+  year: 2017
+  paper: 北京文综卷
+  region: 北京
+  subject: 地理
+  exam_type: 普通高考
+  total_score: 100
+  source:
+    name: 菁优网 PDF（北京卷文综，含答案页）
+    url: https://gkb-cms.oss-cn-beijing.aliyuncs.com/attachs/ohr/2017/06/08/195555_59393b4b55118.pdf
+    accessed: 2026-11-30
+  completeness: full
+  notes: |
+    仅收录 2017 年文科综合能力测试（北京卷）地理部分：选择题 1～11（每题 4 分，共 44 分），
+    综合题 36（36 分）、40 题第（1）问（10 分）、41 题第（1）问（10 分），合计 100 分。
+    双源为 OSS PDF 原卷（含答案页）与 21cnjy.com 解析版；21cnjy 将题目重排为 1—6 及综合题 7—9，
+    已按原卷题号还原为 1—11、36、40、41。答案为网络整理版，无官方评分细则。
+    PDF 答案页对 36 题逐点标注“（2 分）”，属解析版答案要点而非官方评分细则，按任务要求仍标 not_found。
+
+verification:
+  method: dual_domain
+  status: verified
+  checked_at: 2026-11-30
+  rule: 两个不同域名来源的同一份试卷，逐题核对题干、题号、选项、分值一致；答案另行多源核对。
+  sources:
+    - domain: oss-cn-beijing.aliyuncs.com
+      title: 2017 年普通高等学校招生全国统一考试 文科综合能力测试（北京卷）
+      url: https://gkb-cms.oss-cn-beijing.aliyuncs.com/attachs/ohr/2017/06/08/195555_59393b4b55118.pdf
+      format: PDF 文字版（含答案页）
+      used_for: 题干、题号、分值、答案
+    - domain: 21cnjy.com
+      title: 2017年高考文综真题试卷（地理部分）（北京卷）
+      url: https://zy.21cnjy.com/9588809
+      format: 网页文字版（含解析、答案）
+      used_for: 题干核对、答案核对（网络版题号已还原）
+  question_text: 第 1～11 题题干与选项两源逐题一致；PDF 原卷题号 1—11、36、40、41，21cnjy 重排题号已还原。
+  answer_key: 1 B、2 D、3 B、4 A、5 C、6 A、7 B、8 C、9 A、10 D、11 D
+  discrepancies: |
+    40 题第（1）问：PDF 答案页为“历史文化价值；美学价值”，21cnjy 解析版另加“经济价值”；按 PDF 原卷答案页录入，差异留痕，该题 verified: false。
+    36 题第（1）问：PDF 作“地形以平原、山地为主……冰川地貌广布”，21cnjy 作“以平原、丘陵为主”；按 PDF 原卷答案页录入。
+  rubric_note: |
+    已检索两源，PDF 答案页虽对 36 题逐点标注“（2 分）”，但属教辅解析版答案要点，
+    非官方评分细则，按任务要求一律标 not_found，rubric 置 null。
+
+sections:
+  - name: 选择题
+    note: 本部分共 11 小题（文综第 1～11 题），每小题 4 分，共 44 分。在每小题列出的四个选项中，选出最符合题目要求的一项。
+    materials:
+      M1: 大数据显示，城市机动车流量变化在一定程度上可体现城市的生活节奏。机动车流量百分比是指某时段机动车流量占当日机动车总流量的比例。图 1 为甲城市工作日机动车流量变化图，回答第 1 题。（图见来源 PDF）
+      M2: 图 2 为影响我国的某台风海面风力分布示意图。读图，回答第 2 题。（图见来源 PDF）
+      M3: 图 3 为某年内我国地跨 10 个经度区域的降水量变化图。读图，回答第 3～5 题。（图见来源 PDF）
+      M4: 图 4 为我国的三个省级行政区土地利用结构图。读图，回答第 6、7 题。（图见来源 PDF）
+      M5: 图 5 表示喜马拉雅山脉某区域不同海拔四个站点的最冷、最热平均气温。读图，回答第 8 题。（图见来源 PDF）
+      M6: 图 6 为 107 国道邯郸—武汉段及其附近区域简图。读图，回答第 9～11 题。（图见来源 PDF）
+    questions:
+      - {id: "1", type: 单项选择题, score: 4, material_ref: M1, stem: 甲城市所处时区是, options: ["A. 西二区", "B. 西十区", "C. 东十区", "D. 东二区"], answer: B, rubric: null, rubric_source: null, rubric_status: not_applicable, verified: true}
+      - {id: "2", type: 单项选择题, score: 4, material_ref: M2, stem: 该台风, options: ["A. 夏季生成于我国黄海海面", "B. 小于 6 级风的范围降水最强", "C. 气压值最低处风速最大", "D. 西北侧的风向为偏北风"], answer: D, rubric: null, rubric_source: null, rubric_status: not_applicable, verified: true}
+      - {id: "3", type: 单项选择题, score: 4, material_ref: M3, stem: 据图可知，, options: ["A. 清明节之前各地阴雨连绵", "B. 5 月起雨带开始向北移动", "C. 35°N 以南地区秋高气爽", "D. 35°N 以北地区伏旱严重"], answer: B, rubric: null, rubric_source: null, rubric_status: not_applicable, verified: true}
+      - {id: "4", type: 单项选择题, score: 4, material_ref: M3, stem: 该区域, options: ["A. 位于地势二、三级阶梯", "B. 绝大部分属于内流区", "C. 东部降水受暖流影响大", "D. 人口密度北部大于南部"], answer: A, rubric: null, rubric_source: null, rubric_status: not_applicable, verified: true}
+      - {id: "5", type: 单项选择题, score: 4, material_ref: M3, stem: 芒种至小暑期间，, options: ["A. 该区域南北气温差异大", "B. 塔里木河蒸发量大，出现断流", "C. 白昼时间北京比上海大", "D. “雪龙号”科考船抵达南极大陆"], answer: C, rubric: null, rubric_source: null, rubric_status: not_applicable, verified: true}
+      - {id: "6", type: 单项选择题, score: 4, material_ref: M4, stem: 甲和土地利用类型Ⅰ、Ⅱ分别为, options: ["A. 新，耕地、牧草地", "B. 滇，耕地、居民点及工矿用地", "C. 川，交通运输用地、牧草地", "D. 藏，牧草地、居民点及工矿用地"], answer: A, rubric: null, rubric_source: null, rubric_status: not_applicable, verified: true}
+      - {id: "7", type: 单项选择题, score: 4, material_ref: M4, stem: 内蒙古, options: ["A. 水域面积大，水能资源丰富", "B. 受降水影响，森林覆盖率东部大于西部", "C. 地势平坦，宜大幅度提高城市建设用地比例", "D. 其他及未利用地面积比黔少，后备土地资源不足"], answer: B, rubric: null, rubric_source: null, rubric_status: not_applicable, verified: true}
+      - {id: "8", type: 单项选择题, score: 4, material_ref: M5, stem: 该山地, options: ["A. 海拔 3000 米左右积雪终年不化", "B. 气温年较差随海拔升高递增", "C. 位于喜马拉雅山脉南坡", "D. 地处板块的生长边界"], answer: C, rubric: null, rubric_source: null, rubric_status: not_applicable, verified: true}
+      - {id: "9", type: 单项选择题, score: 4, material_ref: M6, stem: 该段国道能够, options: ["A. ①②", "B. ③④", "C. ①③", "D. ②④"], answer: A, note: ①增加沿线商业网点数量；②促进沿线地区人口流动；③缓解陇海铁路运输压力；④促使省会城市空间形态呈带状分布。原卷题干“改段国道”按语义订正为“该段国道”。, rubric: null, rubric_source: null, rubric_status: not_applicable, verified: true}
+      - {id: "10", type: 单项选择题, score: 4, material_ref: M6, stem: 图示区域内, options: ["A. 地形复杂多样，风能资源丰富", "B. 以水田农业为主，水稻播种面积大", "C. 国道以西公路建设难度小，路网密度大", "D. 南部水资源丰富，可跨流域向北部调水"], answer: D, rubric: null, rubric_source: null, rubric_status: not_applicable, verified: true}
+      - {id: "11", type: 单项选择题, score: 4, material_ref: M6, stem: 图中黄河以北部分地区将生产冬小麦的土地休耕，种植雨热同季的春玉米。该做法可以, options: ["A. ①②", "B. ③④", "C. ①③", "D. ②④"], answer: D, note: ①提高太阳辐射利用率；②缓解地下水紧张状况；③增强农作物抗旱能力；④调整农业的种植结构。, rubric: null, rubric_source: null, rubric_status: not_applicable, verified: true}
+
+  - name: 非选择题（必考题）
+    note: 北京卷地理综合题按原卷题号录入；第 36 题 36 分，第 40 题第（1）问 10 分，第 41 题第（1）问 10 分，合计 56 分。
+    questions:
+      - id: "36"
+        type: 综合题
+        score: 36
+        material: |
+          匈牙利的汽车工业历史悠久，杰尔是全国重要的汽车工业城市，拥有多家与汽车工业相关的研发和教育机构。近年来，杰尔、肖普朗，埃斯泰尔戈姆和松博特海伊等城市吸引了诸多跨国汽车公司和零部件供应商投资建厂，80%以上的产品用于出口。（图 14 见来源 PDF）
+        stem: 36.（36 分）读图 14，回答下列问题。
+        sub_questions:
+          - {id: "36(1)", type: 简答题, score: 8, stem: 概述匈牙利的地形特征。 , answer: "地形以平原、山地为主，北部为山地，面积小，多流水的侵蚀地貌；南部为平原，面积大，多流水的堆积地貌；地势北高南低；冰川地貌广布。", answer_note: 按 PDF 答案页录入；21cnjy 作“以平原、丘陵为主”，差异已记 discrepancies。, rubric: null, rubric_source: null, rubric_status: not_found, rubric_note: 未见官方评分细则。, verified: true}
+          - {id: "36(2)", type: 简答题, score: 6, stem: 简述巴拉顿湖形成的主要过程。 , answer: 地壳运动中岩层的断裂错动，导致岩体下沉凹陷，地势低洼，水流汇聚形成湖泊。, rubric: null, rubric_source: null, rubric_status: not_found, rubric_note: 未见官方评分细则。, verified: true}
+          - id: "36(3)"
+            type: 简答题
+            score: 10
+            stem: 与甲河段相比，说明乙河段的水文特征及形成原因。
+            answer: |
+              甲河段位于上游山区，乙河段位于下游平原区。与甲河段相比，乙河段有更多的支流汇入，径流量大；乙河段位于平原地区，落差小，流速慢，水能不丰富；乙地人类活动频繁，植被覆盖率低，导致含沙量大；乙河段流速慢，结冰期长；乙地补给主要为大气降水，甲地有大气降水和冰雪融水，因此乙地径流量季节变化小。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 未见官方评分细则。
+            verified: true
+          - id: "36(4)"
+            type: 简答题
+            score: 12
+            stem: 说明匈牙利汽车工业分布特点和原因。
+            answer: |
+              分布特点：汽车工业主要分布在匈牙利西北部的首都和城市中。
+              原因：西北部汽车工业历史悠久，工业基础完善，工业部门齐全；西北部公路铁路线密集，交通便利；有众多的研发和教育机构，汽车工业技术水平高、技术先进；西北部靠近欧洲发达国家，汽车市场广阔。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 未见官方评分细则。
+            verified: true
+      - id: "40"
+        type: 综合题
+        score: 10
+        material: |
+          博物馆是一个城市乃至一个国家的文化符号，承载了丰富的文化内涵，联合国规定每年的 5 月 18 日为国际博物馆日。
+          北京故宫博物院是在明清两代皇宫及其收藏的基础上建立起来的综合性博物馆，建筑艺术精湛，是中国最大的古代文化艺术博物馆。
+        stem: 40.（18 分）本题为文综共用题，仅录其中的地理设问第（1）问（10 分）。
+        sub_questions:
+          - id: "40(1)"
+            type: 简答题
+            score: 10
+            stem: 阐述北京故宫博物院的主要旅游价值，列举故宫博物院在对公众开放游览方面应采取的环境保护措施。
+            answer: |
+              历史文化价值；美学价值。
+              限制每日游客数量；加强管理和疏导，避免游客过于集中在几个热门景点；加强宣传，提高公众环境保护意识；设立禁止拍照警示标志和警戒线。
+            answer_note: PDF 答案页无“经济价值”，21cnjy 解析版有；按 PDF 原卷答案页录入，差异记入 discrepancies。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 未见官方评分细则。
+            verified: false
+      - id: "41"
+        type: 综合题
+        score: 10
+        material: |
+          伴随着古代陆上和海上丝绸之路的开通，东西方交往不断增加。在海上丝绸之路沿线的东非国家中，马拉维具有独特的自然景观。读图回答第（1）题。（图见来源 PDF）
+        stem: 41.（24 分）本题为文综共用题，仅录其中的地理设问第（1）问（10 分）。
+        sub_questions:
+          - id: "41(1)"
+            type: 简答题
+            score: 10
+            stem: 说出该国自然带的类型，并在 1 月和 7 月中任选其一说明该自然带的景观特点和成因。
+            answer: |
+              热带草原带。
+              选 1 月：景观特点：草木葱绿；原因：1 月该地受赤道低气压带，盛行上升气流，降水较多。
+              选 7 月：景观特点：草木枯黄；原因：7 月该地受东南信风影响，受地形阻挡，降水少。
+            answer_note: 开放性二选一题，两源均给出两种作答示例；按 PDF 原卷答案页录入。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 未见官方评分细则。
+            verified: true

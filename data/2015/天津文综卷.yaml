@@ -1,0 +1,305 @@
+meta:
+  year: 2015
+  paper: 天津文综卷
+  region: 天津
+  subject: 地理
+  exam_type: 普通高考
+  total_score: 100
+  source:
+    name: sinomaps（试卷 PDF 文字版）
+    url: https://www.sinomaps.com/files/head/3-151116135209.pdf
+    accessed: 2026-11-30
+  completeness: full
+  notes: |
+    仅收录 2015 年文科综合（天津卷）地理部分：第Ⅰ卷选择题 1～11 题（每题 4 分，共 44 分），
+    第Ⅱ卷综合题 12（25 分）、13（18 分）、14（13 分），共 56 分，满分 100 分。
+    天津卷综合题编号为 12/13/14，不采用全国卷 36/37/43/44 编号。
+    双源为 sinomaps PDF 文字版与 bodocs.net 解析页；两源题干、题号、选项一致。
+    bodocs 将综合题总分误标为 12/20/24 分，与各小问分值（25/18/13）及 sinomaps 原卷不符，按 sinomaps 原卷更正，已记入 discrepancies。
+    参考答案为非官方网络整理版，无官方评分细则。
+
+verification:
+  method: dual_domain
+  status: verified
+  checked_at: 2026-11-30
+  rule: 两个不同域名来源的同一份试卷，逐题核对题干、题号、选项、分值一致；答案另行多源核对。
+  sources:
+    - domain: sinomaps.com
+      title: 2015 年普通高等学校招生全国统一考试（天津卷）文科综合 地理部分
+      url: https://www.sinomaps.com/files/head/3-151116135209.pdf
+      format: PDF 文字版
+      used_for: 题干、题号、选项、分值
+    - domain: bodocs.net
+      title: 2015年天津高考文综卷（地理部分）及答案
+      url: http://www.bodocs.net/doc/2f20280602.html
+      format: 网页文本（含解析、答案）
+      used_for: 题干核对、答案
+  question_text: 第 1～11 题题干与选项两源逐题一致；综合题 12/13/14 各小问设问一致。
+  answer_key: 1 A、2 D、3 C、4 A、5 C、6 B、7 D、8 C、9 B、10 A、11 D
+  discrepancies: |
+    bodocs.net 将综合题 12/13/14 的总分标为 12/20/24 分，与各小问分值之和（25/18/13）及 sinomaps 原卷不符，判定为转录错误，未采用；
+    综合题分值按 sinomaps 原卷录入。
+  rubric_note: 已检索 sinomaps、bodocs 两源，仅得参考答案与解析，未见含得分点与分值的官方评分细则；综合题小问一律 not_found。
+
+sections:
+  - name: 选择题
+    note: 本卷共 11 题，每题 4 分，共 44 分。在每题给出的四个选项中，只有一项是最符合题目要求的。
+    materials:
+      M1: 读 2015 年 5 月某日 12 时海平面等压线分布图（图 1，单位：百帕），回答 1～2 题。（原图见来源 PDF）
+      M2: |
+        某矿物形成于上地幔软流层，后随岩浆活动到达地表。人们在图 2 所示古火山的岩浆岩及河滩泥沙中均发现了该矿物。读图文材料，回答 3～4 题。
+      M3: 读图 3（澳大利亚部分地理要素分布示意图）回答第 5 题。（原图见来源 PDF）
+      M4: 图 4、图 5 分别表示 H 市人口密度和城区在 15 年间的变化。读图回答 6～7 题。（原图见来源 PDF）
+      M5: |
+        艾比湖是准噶尔盆地最大的咸水湖，湖水较浅。湖中有鱼类、芦苇等动植物资源，芦苇对湖水有净化作用。近几十年，艾比湖流域新增了大量耕地、灌渠，湖面缩小了 1/2，芦苇大量枯萎。读材料，回答 8～9 题。
+      M6: 2015 年某日出现了日食现象。在四幅日照图（图 6）中，深色阴影为夜半球，浅色阴影为当时可观测到日食的地区范围。读图，回答 10～11 题。（原图见来源 PDF）
+    questions:
+      - id: "1"
+        type: 单项选择题
+        score: 4
+        material_ref: M1
+        stem: 此时出现大风、降温、雨雪天气的地点是
+        options: ["A. a", "B. b", "C. c", "D. d"]
+        answer: A
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "2"
+        type: 单项选择题
+        score: 4
+        material_ref: M1
+        stem: 此时最可能出现灾害性海浪的是
+        options: ["A. 黄海沿岸", "B. 台湾海峡", "C. 海南岛周围海域", "D. 菲律宾附近海域"]
+        answer: D
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "3"
+        type: 单项选择题
+        score: 4
+        material_ref: M2
+        stem: 该矿物从上地幔软流层到达河滩泥沙中的地质作用，依次应为
+        options: ["A. 岩浆喷发 岩层断裂 风化、侵蚀 搬运、沉积", "B. 岩浆喷发 岩层断裂 搬运、沉积 风化、侵蚀", "C. 岩层断裂 岩浆喷发 风化、侵蚀 搬运、沉积", "D. 岩层断裂 岩浆喷发 搬运、沉积 风化、侵蚀"]
+        answer: C
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "4"
+        type: 单项选择题
+        score: 4
+        material_ref: M2
+        stem: 剖面图中绘制的火山坡度，与实际的火山坡度相比
+        options: ["A. 变陡了", "B. 变缓了", "C. 无变化", "D. 无法判断"]
+        answer: A
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "5"
+        type: 单项选择题
+        score: 4
+        material_ref: M3
+        stem: 结合图 3 判断，在澳大利亚，基本符合地带性分布规律的地理现象是
+        options: ["A. 水系的分布特点", "B. 地形的东西差异", "C. 热带荒漠的分布", "D. 矿产的分布特点"]
+        answer: C
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "6"
+        type: 单项选择题
+        score: 4
+        material_ref: M4
+        stem: 结合图 4 中信息推断，该市人口状况发生的变化是
+        options: ["A. 西北部人口增加的数量最多", "B. 全市人口密度增加", "C. 市中心的人口密度有所降低", "D. 东部人口增长较慢"]
+        answer: B
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "7"
+        type: 单项选择题
+        score: 4
+        material_ref: M4
+        stem: 结合图 5 中信息推断，该城市空间结构发生的变化是
+        options: ["A. 商业区的分布更加集中", "B. 新工业区向老工业区集聚", "C. 住宅区向滨海地区聚集", "D. 中部、南部路网密度增大"]
+        answer: D
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "8"
+        type: 单项选择题
+        score: 4
+        material_ref: M5
+        stem: 结合材料信息推测，艾比湖面积的缩小会使
+        options: ["A. 湖水的含盐量减小", "B. 湖中鱼类密度增大", "C. 湖泊自净能力减弱", "D. 湖水蒸发总量增大"]
+        answer: C
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "9"
+        type: 单项选择题
+        score: 4
+        material_ref: M5
+        stem: 为防止艾比湖继续萎缩，在该湖流域应采取的措施是
+        options: ["A. 修建水库 调节径流", "B. 退耕还草 保护水源", "C. 退耕还湖 水产养殖", "D. 种植芦苇 改善水质"]
+        answer: B
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "10"
+        type: 单项选择题
+        score: 4
+        material_ref: M6
+        stem: 发生日食的这天，在图 6 所示四地中，正午太阳高度角最大的是
+        options: ["A. 甲", "B. 乙", "C. 丙", "D. 丁"]
+        answer: A
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "11"
+        type: 单项选择题
+        score: 4
+        material_ref: M6
+        stem: 在图 6 所示四地中，观测者正朝西南方向观测日食的是
+        options: ["A. 甲", "B. 乙", "C. 丙", "D. 丁"]
+        answer: D
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+  - name: 非选择题
+    note: 本卷共 3 题，共 56 分。
+    questions:
+      - id: "12"
+        type: 综合题
+        score: 25
+        material: |
+          京津冀地区古都众多。这些古都大多是在农业文明基础上形成的，分布有共同特征。（图 7 见来源 PDF）
+          为实现京津冀区域协同发展，河北省作为我国钢铁产量最多的省份，规划将部分钢铁企业向沿海临港地区转移，并实施企业合并和技术改造。（图 8 见来源 PDF）
+          天津中心地区拥有周恩来邓颖超纪念馆、古文化街、五大道、水上公园等旅游资源。近十年来，京、冀等地来津的游客众多，仅周邓纪念馆就接待游客达 1000 多万人次。
+        stem: 12.（25 分）结合图文材料，回答问题。
+        sub_questions:
+          - id: "12(1)"
+            type: 简答题
+            score: 10
+            stem: 据图 7 分析，古都分布于山脉、河流的位置关系是______、______。这种区位为当地农业生产提供了哪些有利的自然条件？请答出两条。
+            answer: |
+              位于山脉东麓（位于山前冲积扇）；位于河流中游地区（位于河流中上游地区）。
+              坡度和缓（排水良好）；水源充足；土壤较肥沃（土层深厚）。（答出任意两条即可）
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索三源，未见官方评分细则。
+            verified: true
+          - id: "12(2)"
+            type: 简答题
+            score: 6
+            stem: 结合图 8 和文字材料分析，这种调整为什么能促进河北省钢铁工业发展，改善京津冀地区的大气环境？请各答一条。
+            answer: |
+              能优化钢铁工业布局（能促进钢铁产业升级；能促进产品升级换代）；
+              利于集中防治污染（减少了污染源）。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索三源，未见官方评分细则。
+            verified: true
+          - id: "12(3)"
+            type: 简答题
+            score: 9
+            stem: 从旅游资源本身的角度，说明参观周邓纪念馆认识众多的原因。请答出三条。
+            answer: |
+              特色突出（知名度高，著名的红色旅游资源）；
+              历史文化价值高（教育功能强）；
+              与市区其他旅游景点的组合、结构好（与市区其他旅游景点距离近）。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索三源，未见官方评分细则。
+            verified: true
+
+      - id: "13"
+        type: 综合题
+        score: 18
+        material: |
+          自古以来，“南方丝绸之路”就是我国西南地区与东南亚、南亚国家的贸易通道。
+          目前我国正在沿此路建设高标准公路、铁路，与缅甸境内的公路、铁路相接，以实现与海上丝绸之路的连通。
+          图 9 所示甲乙两地 2014 年先后发生了地震，相关情况见下表（原表见来源 PDF）。
+        stem: 13.（18 分）读图文材料，回答问题。
+        sub_questions:
+          - id: "13(1)"
+            type: 简答题
+            score: 4
+            stem: 说明古代“南方丝绸之路”基本沿山间谷地分布的自然和人文原因。请各答一条。
+            answer: |
+              自然：地形起伏相对较小（自然屏障较少；水源充足）。
+              人文：聚落较多（人口较多；利于商贸和补给）。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索三源，未见官方评分细则。
+            verified: true
+          - id: "13(2)"
+            type: 简答题
+            score: 6
+            stem: 高标准公路、铁路的建成，将给我国西南地区对外联系带来哪些好处？请列举两条。
+            answer: |
+              增加了一条通向印度洋的便捷通道（使对外联系更加快捷）；
+              有利于加强与东南亚、印度洋沿岸国家的贸易、文化往来（有利于扩大对外联系的区域）。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索三源，未见官方评分细则。
+            verified: true
+          - id: "13(3)"
+            type: 简答题
+            score: 8
+            stem: 甲地损失比乙地大，主要是甲地的地震引发了______灾害，此灾害是如何形成的？请利用表中两条信息加以说明。
+            answer: |
+              滑坡（崩塌、泥石流）。
+              A 信息：高山峡谷地区——山体坡度大，岩体不稳定。
+              B 信息：植被稀疏——地表松散物质裸露，容易滑落。
+              C 信息：地震发生时间为 8 月——正值雨季，降水多。
+              若答滑坡，则 ABC 任答两条；若答崩塌，则 AB 必答；若答泥石流，则 C 必答，AB 任答一条。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索三源，未见官方评分细则；答案中“任答”提示为答案页原文，非评分细则。
+            verified: true
+
+      - id: "14"
+        type: 综合题
+        score: 13
+        material: |
+          T 岛所在国家为发展中国家。该岛东北部年降水量大于 2000 毫米。T 岛盛产甘蔗，并建立了制糖厂，所产蔗糖多远销国外。（图 10 见来源 PDF）
+        stem: 14.（13 分）读图文材料，回答问题。
+        sub_questions:
+          - id: "14(1)"
+            type: 简答题
+            score: 9
+            stem: 结合图 10 所示信息，说明 T 岛东北部年降水量丰富的三条原因。
+            answer: |
+              受赤道低气压带影响；为来自海洋的东北信风的迎风坡，多地形雨；受暖流影响，大气增温、增湿。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索三源，未见官方评分细则。
+            verified: true
+          - id: "14(2)"
+            type: 简答题
+            score: 4
+            stem: 制糖厂建在本岛而不是国外消费市场，可以降低企业的生产成本。为什么？请答出两条。
+            answer: 节省运输成本；减少原料损耗（劳动力成本较低；地租较低）。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索三源，未见官方评分细则。
+            verified: true

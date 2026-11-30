@@ -43,3 +43,10 @@
 ## 版权
 
 本目录文件仅用于教学研究与版本比对。试题、答案著作权归原命题机构及出版单位所有；如有侵权，请发起 Issue，核实后立即删除。
+
+## 评分细则检索记录
+
+- 访问日期：2026-11-30
+- 检索来源：`gengsan.com`、`gaokao.eol.cn`、`kimooc.com`、`gzdl.cooco.net.cn`、`huixiang.com`、`wenku.baidu.com`、`mp.weixin.qq.com`（《21年辽宁卷19题(官方解析)》）。
+- 逐点核对结论：`gengsan.com`、`wenku.baidu.com` 仅给参考答案文字；`kimooc.com`、`huixiang.com` 及“官方解析”文章含 [命题意图][试题解析]，仅在题干标 17～19 题各小问分值（如 19(1) 6分），无逐点给分点与每点分值。属“参考答案/解析+每题分值”，按 DATA_SPEC 不构成评分细则，且禁止由解析反推。
+- 结论：8 个综合题小问维持 `not_found`。

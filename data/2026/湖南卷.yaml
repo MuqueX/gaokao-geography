@@ -309,10 +309,11 @@ sections:
             analysis: |
               从季风气候降水变率大需稳定水源、出山口地形利于自流引水、人口增长需水增加三方面说明。
             answer_note: 网络整理版参考答案（非官方发布）。
-            rubric: null
-            rubric_source: null
-            rubric_status: not_found
-            rubric_note: 已检索 renrendoc.com、sjds.net、gaokaozhitongche.com、zy.21cnjy.com、mp.weixin.qq.com、cgzdl.com，未见官方评分细则。
+            rubric: |
+              当地降水季节分配不均,旱季农业需水缺口大,修建灌溉工程可保障农田灌溉。青衣江水量较丰富,且地形条件适宜无坝引水,可自流灌溉,工程成本较低。(每点2分,共4分)
+            rubric_source: "二手：微信公众号《2026年高考地理湖南卷及官方答案》第17(1)题"
+            rubric_status: found
+            rubric_note: 二手来源逐点给分，非考试院官方评分细则原件。
             verified: true
           - id: "17(2)"
             type: 简答题
@@ -323,10 +324,11 @@ sections:
             analysis: |
               从河流下切导致取水困难、上游迁移提高取水高程扩大灌区、增大落差便于自流三个方面说明。
             answer_note: 网络整理版参考答案（非官方发布）。
-            rubric: null
-            rubric_source: null
-            rubric_status: not_found
-            rubric_note: 已检索上述来源，未见官方评分细则。
+            rubric: |
+              向上游搬迁可获取更稳定、更清洁的水源,避免下游河道淤积或水位下降导致的引水困难;适应灌区扩大需求,提高引水高程,扩大自流灌溉覆盖范围。(每点2分,共4分)。
+            rubric_source: "二手：微信公众号《2026年高考地理湖南卷及官方答案》第17(2)题"
+            rubric_status: found
+            rubric_note: 二手来源逐点给分，非考试院官方评分细则原件。
             verified: true
           - id: "17(3)"
             type: 简答题
@@ -338,10 +340,12 @@ sections:
             analysis: |
               对比两类村落的灌渠形态（规整方格状/顺地势弯曲）、道路走向与住宅分布（条带集中/散点分散），说明灌渠对空间结构的塑造。
             answer_note: 网络整理版参考答案（非官方发布）。
-            rubric: null
-            rubric_source: null
-            rubric_status: not_found
-            rubric_note: 已检索上述来源，未见官方评分细则。
+            rubric: |
+              Ⅰ类村落:渠系高度发达,拥有多级毛细网状渠系,灌溉用水较充足;村落与水系空间关系合理,洪水威胁少,村落完整性高,较大程度保留了网格状农田肌理。(3分)
+              II类村落:渠系发达程度较低、渠网密度较小、灌渠水量小;;村落建设用地占比大,沿渠系发展的农田为块状或分散不规则状;离渠系较远的住宅多沿道路发展为均质斑块。(3分)
+            rubric_source: "二手：微信公众号《2026年高考地理湖南卷及官方答案》第17(3)题"
+            rubric_status: found
+            rubric_note: 二手来源逐点给分，非考试院官方评分细则原件。
             verified: true
           - id: "17(4)"
             type: 简答题
@@ -352,10 +356,11 @@ sections:
             analysis: |
               从 RS 获取影像调查需水区、GIS 统计需水时空分布并计算配水、GNSS 辅助实地勘察三个层次说明。
             answer_note: 网络整理版参考答案（非官方发布）。
-            rubric: null
-            rubric_source: null
-            rubric_status: not_found
-            rubric_note: 已检索上述来源，未见官方评分细则。
+            rubric: |
+              利用遥感(RS)监测灌区作物种植面积、生长状况及土壤墒情,评估需水量;利用全球卫星导航系统(GNSS)精准定位渠系、闸门、水位监测站,辅助工程巡检与调度;利用地理信息系统(GIS)分析水资源时空分布,优化配水方案,模拟不同来水条件下的灌溉计划;结合物联网与GIS,构建数字孪生灌区,实现远程自动控水和水情预警,提高水资源利用效率。(每点2分,任答两点得4分)
+            rubric_source: "二手：微信公众号《2026年高考地理湖南卷及官方答案》第17(4)题"
+            rubric_status: found
+            rubric_note: 二手来源逐点给分，非考试院官方评分细则原件。
             verified: true
       - id: "18"
         type: 综合题
@@ -381,7 +386,7 @@ sections:
             rubric: null
             rubric_source: null
             rubric_status: not_found
-            rubric_note: 已检索上述来源，未见官方评分细则。
+            rubric_note: 已检索微信公众号官方答案版、renrendoc.com、gaokaozhitongche.com、sjds.net、cgzdl.com、百度题库：该小问仅列答案要点无逐点分值，维持 not_found。
             verified: true
           - id: "18(2)"
             type: 简答题
@@ -395,7 +400,7 @@ sections:
             rubric: null
             rubric_source: null
             rubric_status: not_found
-            rubric_note: 已检索上述来源，未见官方评分细则。
+            rubric_note: 已检索微信公众号官方答案版、renrendoc.com、gaokaozhitongche.com、sjds.net、cgzdl.com、百度题库：该小问仅列答案要点无逐点分值，维持 not_found。
             verified: true
           - id: "18(3)"
             type: 简答题
@@ -409,7 +414,7 @@ sections:
             rubric: null
             rubric_source: null
             rubric_status: not_found
-            rubric_note: 已检索上述来源，未见官方评分细则。
+            rubric_note: 已检索微信公众号官方答案版、renrendoc.com、gaokaozhitongche.com、sjds.net、cgzdl.com、百度题库：该小问仅列答案要点无逐点分值，维持 not_found。
             verified: true
           - id: "18(4)"
             type: 简答题
@@ -423,7 +428,7 @@ sections:
             rubric: null
             rubric_source: null
             rubric_status: not_found
-            rubric_note: 已检索上述来源，未见官方评分细则。
+            rubric_note: 已检索微信公众号官方答案版、renrendoc.com、gaokaozhitongche.com、sjds.net、cgzdl.com、百度题库：该小问仅列答案要点无逐点分值，维持 not_found。
             verified: true
       - id: "19"
         type: 综合题
@@ -445,7 +450,7 @@ sections:
             rubric: null
             rubric_source: null
             rubric_status: not_found
-            rubric_note: 已检索上述来源，未见官方评分细则。
+            rubric_note: 已检索微信公众号官方答案版、renrendoc.com、gaokaozhitongche.com、sjds.net、cgzdl.com、百度题库：该小问仅列答案要点无逐点分值，维持 not_found。
             verified: true
           - id: "19(2)"
             type: 简答题
@@ -459,7 +464,7 @@ sections:
             rubric: null
             rubric_source: null
             rubric_status: not_found
-            rubric_note: 已检索上述来源，未见官方评分细则。
+            rubric_note: 已检索微信公众号官方答案版、renrendoc.com、gaokaozhitongche.com、sjds.net、cgzdl.com、百度题库：该小问仅列答案要点无逐点分值，维持 not_found。
             verified: true
           - id: "19(3)"
             type: 简答题
@@ -473,5 +478,5 @@ sections:
             rubric: null
             rubric_source: null
             rubric_status: not_found
-            rubric_note: 已检索上述来源，未见官方评分细则。
+            rubric_note: 已检索微信公众号官方答案版、renrendoc.com、gaokaozhitongche.com、sjds.net、cgzdl.com、百度题库：该小问仅列答案要点无逐点分值，维持 not_found。
             verified: true

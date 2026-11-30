@@ -1,0 +1,519 @@
+meta:
+  year: 2015
+  paper: 山东文综卷
+  region: 山东
+  subject: 地理
+  exam_type: 普通高考
+  source:
+    name: 星空地理工作室（sinomaps.com 原卷高清版 PDF）
+    url: https://www.sinomaps.com/files/head/3-151116140937.pdf
+    accessed: 2026-11-30
+  completeness: full
+  notes: |
+    仅收录 2015 年山东省文科综合试卷中的地理部分。按原卷卷头：第Ⅰ卷共 35 小题、每题 4 分，其中地理为第 1～12 题（12×4＝48 分）；
+    第Ⅱ卷（必做 42 分＋选做 10 分，共 52 分），地理必做为 36 题（26 分）与 37 题（16 分），
+    选做为 44（旅游地理）、45（自然灾害与防治）、46（环境保护）三题各 10 分、三选一；地理部分满分 100 分。
+    （任务简报中“选择题 1-11、综合 36/37、选考 43/44 二选一”为文综地理通用示例；本卷经原卷 PDF 与二一教育文综文字版核对，
+    实际原卷题号为 1～12、36、37、44、45、46，故按原卷题号与卷头分值录入。）
+    因选做题为三选一，若声明 total_score: 100 会把三道各 10 分的选做题一并计入而导致分值合计告警，故依样例惯例不声明该字段。
+    题干、题号、选项与分值以 sinomaps.com 原卷 PDF 为准，21cnjy.com 文综 Word 解析版逐题复核；原图见 papers/2015/山东文综卷/pages/。
+    参考答案为网络整理版（非山东省考试院官方发布），解析来自二一教育解析版；36(1)—(4)、45 题找到网络整理版
+    逐点标分细则（二手：wenku.baidu.com、zy.21cnjy.com），原文见 papers/2015/山东文综卷/sources/；37、44、46 题仍 not_found。
+
+verification:
+  method: dual_domain
+  status: verified
+  checked_at: 2026-11-30
+  rule: 两个不同域名来源的同名试卷，题干、题号、选项与分值逐题一致，即判定试卷真实；答案另行多源比对。
+  sources:
+    - domain: sinomaps.com
+      title: 2015 山东文综地理卷高清版
+      url: https://www.sinomaps.com/files/head/3-151116140937.pdf
+      format: PDF 高清版（7 页，含参考答案）
+      used_for: 题干、题号、选项、分值、原图
+    - domain: 21cnjy.com
+      title: 2015年高考真题——文综（山东卷）Word版含解析
+      url: https://zy.21cnjy.com/1868362
+      format: 网页文字版（含解析）
+      used_for: 题干、题号、分值、答案、解析核对
+    - domain: ksft.cn
+      title: 2015年山东省高考地理试卷（含解析）
+      url: https://www.ksft.cn/article/24gz
+      format: 网页文字版
+      used_for: 题干、答案旁证
+    - domain: bodocs.net
+      title: 2015高考山东卷地理真题清晰答案解析
+      url: https://www.bodocs.net/doc/1210158550.html
+      format: 网页文字版
+      used_for: 题干、答案旁证
+    - domain: dochui.com
+      title: 2015年高考真题 地理(山东卷)（含解析版）
+      url: http://m.dochui.com/edu/gaokao/22/22415.html
+      format: 网页文字版
+      used_for: 题干、答案旁证
+  question_text: 逐题一致（sinomaps.com 原卷 PDF 与 21cnjy.com 文综文字版比对第 1、3、5、9、11、36、37、44 题的题干、题号、选项与分值，全部一致；ksft.cn、bodocs.net、dochui.com 提供第三、四、五方旁证）
+  answer_key: 1 C、2 A、3 A、4 D、5 C、6 D、7 A、8 B、9 C、10 B、11 D、12 C
+  discrepancies: |
+    sinomaps.com 为扫描 OCR 版，存在衍字与讹字：“一些些大型城市郊区”当作“一些大型城市郊区”、“地址剖面”当作“地质剖面”、
+    “表 1 位观测点相关信息表”当作“表 1 为观测点相关信息表”、“原声海岸红杉”当作“原生海岸红杉”、
+    “厄加勒斯海峡”当作“厄勒海峡”、“旅游设置闲置”当作“旅游设施闲置”、“波及范围挂昂”当作“波及范围广”。
+    21cnjy.com 文字版亦有“降水梳头图”（当作“降水量柱状图”）、“内话于心”（当作“内化于心”）等 OCR 讹字。
+    两源在小题分值上存在一处排印差：sinomaps.com 在 36(3) 后印“（6 分）”，21cnjy.com 该小问未单独标分；
+    按 36 题总分 26 分与其余三小问 4＋8＋8＝20 分，36(3) 应为 6 分，与 sinomaps.com 一致。
+    第 46 题 sinomaps.com 答案 OCR 作“占用土地，节约土地资源加气砖保温效果好”，据 21cnjy.com 订正为“减少占用土地，节约土地资源；加气砖保温效果好，节省能源”。
+    部分网站把地理部分重排为 1～11、12～13，本库按原卷题号 1～12、36、37、44、45、46 录入。
+  rubric_note: |
+    已按协议执行三组检索：①“2015 山东卷 文综 地理 评分细则 评分标准 阅卷 给分点”；②“2015年高考 山东卷 地理 36题 37题 评分参考 得分点 分值”；
+    ③对 sinomaps.com、21cnjy.com、ksft.cn、bodocs.net、dochui.com、sdzk.cn（试题评析）、新浪博客等来源逐一排查。
+    未见省考试院官方《参考答案和评分参考》原件；另检索 wenku.baidu.com《2015山东高考地理评分细则》与 zy.21cnjy.com
+    《2015高考地理阅卷总结》，找到 36(1)—(4)、45 题逐点标分细则（二手，非官方原件），已按 found 收录；37、44、46 题仍 not_found。
+
+sections:
+  - name: 选择题
+    note: 第Ⅰ卷共 35 小题，每小题 4 分，共 140 分；其中地理为第 1～12 题，共 48 分。在每小题给出的四个选项中，只有一项是最符合题目要求的。
+    materials:
+      M1: |
+        近年来，我国有些农村出现了“有院无人住，有地无人种”的空心化现象。完成 1～2 题。
+      M2: |
+        近年来，北京市出现了一些大型城郊居住区，而大量就业岗位仍分布在城市中心地区，产生“钟摆”交通现象。完成 3～4 题。
+      M3: |
+        绿洲与荒漠的交错带生态环境脆弱，在其附近的绿洲区过量开采地下水会使交错带生态环境退化，形成“生态裂谷”。图 2 为“生态裂谷”分布示意图。完成 5～6 题。
+      M4: |
+        日照时数指太阳在某地实际照射的时间。图们江是中国与朝鲜的界河。图 3 为图们江流域日照时数年内变化柱状图。完成 7～8 题。
+      M5: |
+        图 4 为我国某山地北坡甲、乙、丙三地垂直自然带随海拔变化示意图。完成 9～10 题。
+      M6: |
+        某地理兴趣小组在一次野外考察中，选择了一条与考察区域总体构造线方向垂直的路线，观测出露的地层，记录了观测点的相关信息并绘制了考察路线地质剖面示意图。表 1 为观测点相关信息表。完成 11～12 题。
+        表 1：地层新老关系（新→老）C、D、S；C：(31°38′13″N，117°50′12″E)、(31°37′54″N，117°50′59″E)；D：(31°38′10″N，117°50′19″E)、(31°38′57″N，117°50′52″E)；S：(31°38′05″N，117°50′32″E)、(31°38′01″N，117°50′43″E)。
+    questions:
+      - id: "1"
+        type: 单项选择题
+        score: 4
+        material_ref: M1
+        stem: 这种空心化现象形成的主要原因是（  ）
+        options:
+          - A. 城市自然环境好
+          - B. 农村人均居住面积小
+          - C. 城乡收入差距大
+          - D. 农村人口自然增长率低
+        answer: C
+        analysis: 城乡收入差距大，农村人口大量迁往城市务工、经商，导致农村“有院无人住，有地无人种”。（二一教育解析版）
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "2"
+        type: 单项选择题
+        score: 4
+        material_ref: M1
+        stem: “有院无人住，有地无人种”带来（  ）
+        options:
+          - A. 土地资源浪费
+          - B. 农业发展水平提高
+          - C. 城乡协调发展
+          - D. 农村老龄化程度降低
+        answer: A
+        analysis: 土地无人耕种而荒芜，造成土地资源浪费；迁出的多为青壮年，农村老龄化程度反而升高。（二一教育解析版）
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "3"
+        type: 单项选择题
+        score: 4
+        material_ref: M2
+        stem: 图 1 为某工作日北京市部分路段路面交通实时路况示意图。图示时刻最有可能是（  ）
+        options:
+          - A. 8:00
+          - B. 12:00
+          - C. 14:00
+          - D. 18:00
+        answer: A
+        analysis: 图中拥挤路段位于环线与放射线交汇处、进城放射线路右侧车道，符合早晨 8:00 进城上班的交通特征。（二一教育解析版）
+        figures:
+          - id: 图1
+            image: papers/2015/山东文综卷/pages/page-1.jpg
+            note: 北京市部分路段路面交通实时路况示意图，见第 1 页
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "4"
+        type: 单项选择题
+        score: 4
+        material_ref: M2
+        stem: 为缓解北京市的“钟摆”交通现象，可以（  ）
+        options:
+          - A. 迁出城市中心地区的部分人口
+          - B. 发展城市中心地区的第三产业
+          - C. 优化城市中心地区的企业投资环境
+          - D. 迁出城市中心地区的部分企事业单位
+        answer: D
+        analysis: 迁出部分企事业单位可带动相关从业人员外迁，减少职住分离，缓解“钟摆”交通。（二一教育解析版）
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "5"
+        type: 单项选择题
+        score: 4
+        material_ref: M3
+        stem: “生态裂谷”形成过程中，附近的交错带（  ）
+        options:
+          - A. 自然植被改善
+          - B. 风力侵蚀减弱
+          - C. 地下水流向绿洲区
+          - D. 流动沙丘转为固定沙丘
+        answer: C
+        analysis: 绿洲区过量开采地下水使地下水位下降，交错带地下水流向绿洲区，植被恶化、风力侵蚀增强、固定沙丘转为流动沙丘。（二一教育解析版）
+        figures:
+          - id: 图2
+            image: papers/2015/山东文综卷/pages/page-2.jpg
+            note: “生态裂谷”分布示意图，见第 2 页
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "6"
+        type: 单项选择题
+        score: 4
+        material_ref: M3
+        stem: “生态裂谷”出现后，为了绿洲区的可持续发展，应该（  ）
+        options:
+          - A. 在荒漠区植树造林
+          - B. 在交错带发展灌溉农业
+          - C. 在绿洲区禁止开采地下水
+          - D. 在流域内合理分配水资源
+        answer: D
+        analysis: 应在流域内合理分配水资源；荒漠区不宜植树造林，交错带生态恶化不宜发展灌溉农业，绿洲区完全禁止开采地下水不现实。（二一教育解析版）
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "7"
+        type: 单项选择题
+        score: 4
+        material_ref: M4
+        stem: 该流域日照时数在 7 月出现低谷的影响因素是（  ）
+        options:
+          - A. 云量
+          - B. 海拔
+          - C. 下垫面
+          - D. 正午太阳高度
+        answer: A
+        analysis: 7 月雨带移至华北、东北，图们江进入雨季，云量多，日照时数少；海拔、下垫面、正午太阳高度不是 7 月出现低谷的主因。（二一教育解析版）
+        figures:
+          - id: 图3
+            image: papers/2015/山东文综卷/pages/page-2.jpg
+            note: 图们江流域日照时数年内变化柱状图，见第 2 页
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "8"
+        type: 单项选择题
+        score: 4
+        material_ref: M4
+        stem: 日照百分率为一个时间段内某地日照时数与理论上最大日照时数的比值（%）。该流域三月份日照百分率约为（  ）
+        options:
+          - A. 53%
+          - B. 62%
+          - C. 70%
+          - D. 78%
+        answer: B
+        analysis: 图中 3 月日照时数约 230 小时；3 月春分附近昼夜近等长，每日理论日照 12 小时，全月理论最大值 360 小时，230÷360≈62%。（二一教育解析版）
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "9"
+        type: 单项选择题
+        score: 4
+        material_ref: M5
+        stem: 该山地可能是（  ）
+        options:
+          - A. 秦岭
+          - B. 南岭
+          - C. 昆仑山
+          - D. 喜马拉雅山
+        answer: C
+        analysis: 图中山地北坡基带为荒漠带，海拔约 1000～1500 米，位于第二阶梯，可能是昆仑山；秦岭、南岭位于第三阶梯，喜马拉雅山北坡海拔约 4000 米。（二一教育解析版）
+        figures:
+          - id: 图4
+            image: papers/2015/山东文综卷/pages/page-3.jpg
+            note: 某山地北坡甲、乙、丙三地垂直自然带随海拔变化示意图，见第 3 页
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "10"
+        type: 单项选择题
+        score: 4
+        material_ref: M5
+        stem: 甲、乙、丙三地垂直自然带的类型组合存在差异的主导因素是（  ）
+        options:
+          - A. 光照
+          - B. 水分
+          - C. 海拔
+          - D. 热量
+        answer: B
+        analysis: 北坡有林地分布，光照、热量较少，自然带类型组合差异主要由水分条件决定。（二一教育解析版）
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "11"
+        type: 单项选择题
+        score: 4
+        material_ref: M6
+        stem: 该考察区域总体构造线方向为（  ）
+        options:
+          - A. 南北方向
+          - B. 东西方向
+          - C. 西北—东南方向
+          - D. 东北—西南方向
+        answer: D
+        analysis: 由各观测点经纬度可判断考察路线走向为西北—东南方向；考察路线与总体构造线方向垂直，故构造线为东北—西南方向。（二一教育解析版）
+        figures:
+          - id: 表1
+            image: papers/2015/山东文综卷/pages/page-3.jpg
+            note: 观测点相关信息表（地层新老关系、地层代号、观测点坐标），见第 3 页
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "12"
+        type: 单项选择题
+        score: 4
+        material_ref: M6
+        note: sinomaps.com 原卷 OCR 把“地质剖面”误作“地址剖面”，据 21cnjy.com 文字版订正。
+        stem: 该小组绘制的考察路线地质剖面示意图应为（  ）
+        options:
+          - A. A
+          - B. B
+          - C. C
+          - D. D
+        answer: C
+        analysis: 由 S、D、C 岩层由老到新，结合各点经度，岩层中间老、两翼新，为背斜构造，对应 C 图。（二一教育解析版）
+        figures:
+          - id: 图5
+            image: papers/2015/山东文综卷/pages/page-3.jpg
+            note: 四个地质剖面示意图选项（A、B、C、D），见第 3 页
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+  - name: 非选择题（必考题）
+    note: 第Ⅱ卷（必做 42 分＋选做 10 分，共 52 分）。第 36～37 题为地理必考题，每个试题考生都必须作答，共 42 分。
+    questions:
+      - id: "36"
+        type: 综合题
+        score: 26
+        material: |
+          有植物界“活化石”之称的海岸红杉，生长快，寿命长，树形高大，材质优良，是世界上最有价值的树种之一。海岸红杉适合生长在温和、湿润、多雾的环境中。目前，原生海岸红杉仅分布于美国西海岸。1972 年尼克松访华时赠送的海岸红杉树苗栽种在杭州。现在我国已有多个省市引种海岸红杉，有的地区已经初具规模。图 7 为美国原生海岸红杉分布及周边区域图，图 8 为杭州和阿克塔的气温变化曲线与降水量柱状图。
+        stem: 阅读材料，回答问题。（26 分）
+        note: sinomaps.com 原卷 OCR“原声海岸红杉”“图 8 位杭州……降水量柱状图”，据 21cnjy.com 订正为“原生海岸红杉”“图 8 为杭州……降水量柱状图”。
+        figures:
+          - id: 图7
+            image: papers/2015/山东文综卷/pages/page-4.jpg
+            note: 美国原生海岸红杉分布及周边区域图，见第 4 页
+          - id: 图8
+            image: papers/2015/山东文综卷/pages/page-4.jpg
+            note: 杭州和阿克塔的气温变化曲线与降水量柱状图，见第 4 页
+        sub_questions:
+          - id: "36(1)"
+            type: 简答题
+            score: 4
+            stem: 描述原生海岸红杉分布区的地形特征。（4 分）
+            answer: 地形以山地、平原为主；地势东高西低。
+            analysis: 据图 7，东部为山地、西部为平原，地势东高西低。（二一教育解析版）
+            rubric: |
+              (1)标准答案:地形以山地、平原为主(2 分) ;地势东高西低(2 分) 。
+              补充说明:地形以山地为主(2 分) ,仅答以平原为主,不得分
+            rubric_source: 二手：百度文库《2015山东高考地理评分细则》（文科综合试题参考答案及评分细则·地理学科）
+            rubric_status: found
+            rubric_note: 已检索 wenku.baidu.com 找到逐点标分评分细则（网络整理版，非省考试院原件，经搜索引擎索引摘录）；原文见 papers/2015/山东文综卷/sources/wenku.baidu.com.txt。
+            verified: true
+          - id: "36(2)"
+            type: 简答题
+            score: 8
+            stem: 分析原生海岸红杉分布区多雨、多雾的原因。（8 分）
+            answer: 地处大陆西岸，距海近；位于西风带，西风从海洋带来大量水汽；地处迎风坡，多地形雨；沿岸受寒流影响，水汽易凝结成雾。
+            analysis: 从海陆位置、大气环流（西风带）、地形（迎风坡）与洋流（加利福尼亚寒流）四方面分析。（二一教育解析版）
+            rubric: |
+              (2)标准答案:地处大陆西岸,距海近(2 分) ;位于西风带,西风从海洋带来大量水汽(2 分) ;地处迎风坡,多地形雨(2 分) ;沿岸受寒流影响,水汽易凝结成雾(2 分) 。
+              补充说明:地处大陆西岸 或 距海近(2 分) ;位于西风带 或 西风从海洋带来大量水汽 或 西风带 或 西风(2 分) ,仅答带来大量水汽,不得分;地处迎风坡 或 多地形雨(2 分) ; 受寒流影响 或 受加利福尼亚寒流影响(2 分) ;仅答水汽易凝结成雾,不得分。
+            rubric_source: 二手：百度文库《2015山东高考地理评分细则》（文科综合试题参考答案及评分细则·地理学科）
+            rubric_status: found
+            rubric_note: 已检索 wenku.baidu.com 找到逐点标分评分细则（网络整理版，非省考试院原件，经搜索引擎索引摘录）；原文见 papers/2015/山东文综卷/sources/wenku.baidu.com.txt。
+            verified: true
+          - id: "36(3)"
+            type: 简答题
+            score: 6
+            stem: 对照阿克塔的气候特征，评价杭州海岸红杉生长的气候条件。（6 分）
+            answer: 有利条件：夏季降水较多。不利条件：夏季气温较高；冬季气温较低。
+            analysis: 杭州为季风气候，夏季降水多有利生长，但夏温偏高、冬温偏低，不如阿克塔温和。（二一教育解析版）
+            rubric: |
+              (3)对照阿克塔的气候特征，评价杭州海岸红杉生长的气候条件。（6分）
+              标准答案：
+              有利条件：夏季降水较多（2分）；
+              不利条件：夏季气温较高（2分）；冬季气温较低（2分）（若不利条件只答“气温年较差大”，可得2分）。
+              补充说明：
+              夏季降水较多或夏季降水多（2分）；
+              夏季气温较高或夏季气温高（2分）；
+              冬季气温较低或冬季气温低（2分）。若答出“气温年较差大，夏季气温较高”或“气温年较差大，冬季气温较低”只得2分。
+            rubric_source: 二手：21世纪教育网《2015高考地理阅卷总结》（山东省青州实验中学张广著）
+            rubric_status: found
+            rubric_note: 已检索 zy.21cnjy.com 找到阅卷总结中的逐点标分评分标准（网络整理版，非省考试院原件）；原文见 papers/2015/山东文综卷/sources/zy.21cnjy.com.txt。
+            verified: true
+          - id: "36(4)"
+            type: 简答题
+            score: 8
+            stem: 指出海岸红杉引种到我国后的开发利用方向。（8 分）
+            answer: 提供工业原料；发展旅游；开展科学研究；改善环境。
+            analysis: 红杉材质优良可作工业原料，有“活化石”之称可发展旅游与科研，森林可改善环境。（二一教育解析版）
+            rubric: |
+              (4)指出海岸红杉引种到我国后的开发利用方向。
+              标准答案：考生要从以下四个角度作答：
+              ①从提高工业原料的角度作答（2分）：如答出“提供工业原料”或具体的木材加工利用方式，如制作家具、木制品、造纸等均可得2分。
+              ②从发展旅游的角度作答（2分）：如答出“发展旅游”或具体的旅游开发利用方式，如建红杉公园等均可得2分。
+              ③从开展科学研究的角度作答（2分）：如答出“开展科学研究”或具体的科学研究内容，如育苗，培育新品种等均可得2分。
+              ④从改善环境的角度作答（2分）：如答出“改善环境”或具体的环境利益，如美化环境、调节气候、净化空气、保持水土、防止水土流失、涵养水源、防风固沙等均可得2分，特别强调减少环境污染不得分。
+              补充说明：提供工业原料或提供木材或制作家具或造纸（2分）；发展旅游或旅游胜地或旅游开发或建红杉公园或森林公园（2分）；开展科学研究或开展研究（2分）；改善环境或改善生态环境或美化环境或调节气候或净化空气或保持水土（2分）。
+            rubric_source: 二手：21世纪教育网《2015高考地理阅卷总结》（山东省青州实验中学张广著）
+            rubric_status: found
+            rubric_note: 已检索 zy.21cnjy.com 找到阅卷总结中的逐点标分评分标准（网络整理版，非省考试院原件）；原文见 papers/2015/山东文综卷/sources/zy.21cnjy.com.txt。
+            verified: true
+
+      - id: "37"
+        type: 综合题
+        score: 16
+        material: |
+          位于瑞典和丹麦两国交界处的厄勒海峡地区拥有多所著名大学，当地政府通过多种方式支持产学研合作项目，促进了生命科学、生物技术、医疗技术和医药技术等产业的集聚发展。目前，该地区已成为欧洲著名的“医药谷”。2000 年，厄勒海峡跨海大桥建成通车。图 9 为厄勒海峡地区及周边区域图。
+        stem: 阅读材料，回答问题。（16 分）
+        note: sinomaps.com 原卷 OCR 作“厄加勒斯海峡”，据 21cnjy.com 文字版订正为“厄勒海峡”（Øresund）。
+        figures:
+          - id: 图9
+            image: papers/2015/山东文综卷/pages/page-5.jpg
+            note: 厄勒海峡地区及周边区域图，见第 5 页
+        sub_questions:
+          - id: "37(1)"
+            type: 简答题
+            score: 8
+            stem: 分析厄勒海峡地区成为“医药谷”的有利条件。（8 分）
+            answer: 高校多，具有技术和人才优势；政府政策支持，医药产业集聚；区内拥有航空港，高速公路贯穿，交通便捷；地处温带海洋性气候区，气候宜人，环境优美。
+            analysis: 从人才技术、政策与产业集聚、交通、气候环境四方面归纳。（二一教育解析版）
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已按三组关键词检索各来源，仅得参考答案与解析，未见含逐点分值的官方评分细则。
+            verified: true
+          - id: "37(2)"
+            type: 简答题
+            score: 4
+            stem: 说明修建跨海大桥对厄勒海峡地区发展的积极作用。（4 分）
+            answer: 交通更加便利，有利于加强两国间的区域联系；降低交通成本，扩大跨国贸易量，促进区域经济发展。
+            analysis: 跨海大桥改善交通、加强两国联系、降低运输成本并扩大贸易。（二一教育解析版）
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已按三组关键词检索各来源，仅得参考答案与解析，未见含逐点分值的官方评分细则。
+            verified: true
+          - id: "37(3)"
+            type: 简答题
+            score: 4
+            stem: 有人认为，与现在的位置相比，厄勒海峡跨海大桥修建在 A 处更合理。你是否赞成？简述理由。（4 分）
+            answer: |
+              赞成。理由：与现在大桥的位置相比，A 处位于海峡最窄处，工程量小，节约建设成本。
+              不赞成。理由：与现在大桥的位置相比，A 处两岸的城市规模小，交通需求量小。（若有其他答案，言之有理，可酌情给分。）
+            analysis: 开放性问题，可从工程量与建设成本（赞成）或城市规模与交通需求（不赞成）两方面作答。（二一教育解析版）
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 开放性试题，两源答案一致；已检索但未见官方评分细则。
+            verified: true
+
+  - name: 非选择题（选考题）
+    note: 共 10 分。请考生从 44（旅游地理）、45（自然灾害与防治）、46（环境保护）三道题中任选一题作答；如果多做，则按所做的第一题计分。
+    questions:
+      - id: "44"
+        type: 选考题（旅游地理）
+        score: 10
+        material: |
+          以自然旅游资源为主的四川省某景区平均海拔 4800 多米，景区游客数量季节差异明显。图 13 为该景区某年各月游客数量比重饼状图。
+        stem: 阅读材料，回答问题。（10 分）
+        figures:
+          - id: 图13
+            image: papers/2015/山东文综卷/pages/page-6.jpg
+            note: 该景区某年各月游客数量比重饼状图，见第 6 页
+        sub_questions:
+          - id: "44(1)"
+            type: 简答题
+            score: 6
+            stem: 分析该景区 7、8 月游客数量明显不同于其他月份的原因。（6 分）
+            answer: 海拔高，7、8 月天气凉爽，适合避暑；7、8 月自然景观丰富、优美；7、8 月为学校暑假。
+            analysis: 海拔高使夏季凉爽可避暑，且夏季景观好、恰逢学校暑假。（二一教育解析版）
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索但未见含逐点分值的官方评分细则。
+            verified: true
+          - id: "44(2)"
+            type: 简答题
+            score: 4
+            stem: 说明游客数量季节差异明显可能对当地旅游业造成的不利影响。（4 分）
+            answer: 淡季游客少，会造成景区旅游设施闲置，降低旅游收入；旺季游客集中，容易破坏景区环境。（若有其他答案，言之有理，可酌情给分）
+            analysis: 淡季设施闲置、收入低；旺季游客集中易破坏环境。（二一教育解析版）
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: sinomaps.com 原卷 OCR 作“旅游设置闲置”，据 21cnjy.com 订正为“旅游设施闲置”；未见官方评分细则。
+            verified: true
+
+      - id: "45"
+        type: 选考题（自然灾害与防治）
+        score: 10
+        material: |
+          1556 年 1 月 23 日 24 时左右，陕西关中地区发生 8.0 级以上地震。据《明史·五行志》记载：“山西、陕西、河南同时地震，声如雷。渭南、华州、朝邑、三原、蒲州等处尤甚。或地裂泉涌，中有鱼物，或城郭房屋陷于地中，或平地突出山阜，或一日数震，或累震不止。河、渭大泛，华岳、终南山鸣，河清数日。官吏、军民压死八十三万有奇。”
+        stem: 据材料分析此次地震导致重大人员伤亡的主要原因。（10 分）
+        answer: 地震震级高，烈度大；地震发生在午夜，人员来不及反应；地震波及的范围广、人口多；房屋倒塌严重；次生灾害（水灾）严重。
+        analysis: 从震级与烈度、发生时间、波及范围与人口密度、房屋倒塌及次生灾害五方面归纳。（二一教育解析版）
+        rubric: |
+          45.（10分）【地理-自然灾害与防治】阅读材料，回答问题。
+          1556年1月23日24时左右，陕西关中地区发生8.0级以上地震。据《明史·五行志》记载：“山西、陕西、河南同时地震，声如雷。渭南、华州、朝邑、三原、蒲州等处尤甚。或地裂泉涌，中有鱼物，或城郭房屋陷于地中，或平地突出山阜，或一日数震，华岳、终南山鸣，河清数日。官吏、军民压死八十三万。”据材料分析此次地震导致重大人员伤亡的主要原因。
+          标准答案：地震震级高，烈度大2分；地震发生在午夜，人员来不及反应2分；地震波及范围广、人口多2分；房屋倒塌严重2分；次生灾害（水灾）严重2分。
+          补充说明：地震震级高或烈度大或地震8.0级以上（2分）；地震发生在午夜或晚上或夜晚或凌晨（2分）；地震波及范围广或波及范围大或人口多（2分）；次生灾害严重或水灾严重或洪水严重（2分）
+        rubric_source: 二手：21世纪教育网《2015高考地理阅卷总结》（山东省青州实验中学张广著）
+        rubric_status: found
+        rubric_note: 已检索 zy.21cnjy.com 找到阅卷总结中的逐点标分评分标准（网络整理版，非省考试院原件）；原文见 papers/2015/山东文综卷/sources/zy.21cnjy.com.txt。
+        verified: true
+
+      - id: "46"
+        type: 选考题（环境保护）
+        score: 10
+        material: |
+          锯泥是石材加工过程中产生的石粉与水的混合物。我国北方某石材生产基地每年产生大量锯泥，其堆放占用了大片土地。石粉质地细、难处置，大风时易漫天飞扬，雨天则随雨水流入河道。近年来，某企业在该基地利用锯泥生产加气砖，加气砖质量轻，保温效果好，是一种新型建筑材料。图 14 是锯泥产生过程及利用示意图。
+        stem: 从资源、环境的角度分析该企业利用锯泥生产加气砖的积极意义。（10 分）
+        figures:
+          - id: 图14
+            image: papers/2015/山东文综卷/pages/page-6.jpg
+            note: 锯泥产生过程及利用示意图，见第 6 页
+        answer: 实现废弃物回收利用（提高资源利用率）；减少占用土地，节约土地资源；加气砖保温效果好，节省能源；减轻空气污染；减轻水污染。
+        analysis: 从资源化利用、节约土地、节省能源、减轻大气与水污染五方面归纳。（二一教育解析版）
+        rubric: null
+        rubric_source: null
+        rubric_status: not_found
+        rubric_note: sinomaps.com 原卷答案 OCR 有粘连，据 21cnjy.com 文字版订正；未见官方评分细则。
+        verified: true

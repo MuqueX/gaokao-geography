@@ -1,0 +1,289 @@
+meta:
+  year: 2012
+  paper: 重庆文综卷
+  region: 重庆
+  subject: 地理
+  exam_type: 普通高考
+  total_score: 100
+  source:
+    name: 二一教育（21世纪教育网）
+    url: https://zy.21cnjy.com/1008011
+    accessed: 2026-11-30
+  completeness: partial
+  notes: |
+    仅收录 2012 年重庆卷文科综合中的地理部分。按原卷文综题号：选择题第 1～11 题（每题 4 分，共 44 分）；
+    综合题第 36 题（36 分）与第 39 题中属地理的 (3)(4)(5) 小问（4+8+8=20 分），共 56 分，满分 100 分。
+    第 39 题在文综原卷为 60 分（(1)(2) 属其他学科），本库只收录其地理部分。
+    题干、题号、选项、答案经 zy.21cnjy.com、renrendoc.com、edu.newdu.com 三个不同域名逐题核对一致。
+    未找到可直接下载的原卷 PDF，故未生成页面图；图中信息以文字随材料保留，figures 留空。
+    综合题各小问仅见参考答案与解析，未见含得分点与分值的官方评分细则，一律标 not_found。
+
+verification:
+  method: dual_domain
+  status: verified
+  checked_at: 2026-11-30
+  rule: 三个不同注册域名的同名试卷文本，题干、题号、选项、分值逐题一致，答案相互印证，即判定试卷真实。
+  sources:
+    - domain: zy.21cnjy.com
+      title: 2012年高考真题——文综地理（重庆卷）解析
+      url: https://zy.21cnjy.com/1008011
+      format: 网页文本
+      used_for: 题干、题号、选项、分值、参考答案与解析（主源）
+    - domain: renrendoc.com
+      title: 2012年高考真题-文综地理(重庆卷)解析版
+      url: https://m.renrendoc.com/paper/350383239.html
+      format: 网页文本
+      used_for: 第 1～11 题与综合题 36、39 的独立比对及参考答案
+    - domain: edu.newdu.com
+      title: 2012年全国高考文科综合（重庆卷）地理试题解析
+      url: http://edu.newdu.com/NECE/Tutorship/202306/397710.html
+      format: 网页文本
+      used_for: 第 1～11 题与综合题 36、39 的独立比对
+  question_text: |
+    逐题一致。第 1～4 题宁夏略图、第 5～7 题南非德班、第 8～11 题木薯与年均温图，
+    三源题干、选项、题号、答案完全相同；综合题 36（36 分）与 39(3)(4)(5)（4+8+8=20 分）
+    的小问文字与分值一致。
+  answer_key: 1 D、2 D、3 C、4 C、5 C、6 A、7 B、8 D、9 B、10 A、11 B
+  discrepancies: |
+    1. 第 9 题 B 选项：zy.21cnjy.com 与 edu.newdu.com 均作"原料有可现生性"，renrendoc.com 作"原料有可再生性"；
+       按语义与多数来源取"可再生性"，仍保留原卷按答案 B 不变。
+    2. 36 题材料：zy.21cnjy.com 与 edu.newdu.com 作"生态环境脆弱的西北地区是我国后备耕地资源主要分布区之一"，
+       renrendoc.com 漏"后备"二字；按多数来源取"后备耕地资源"。
+    3. 36 题材料"俄罗斯经济发展部建设将远东……"中"建设"为"建议"之误（renrendoc.com 作"建议"），按后者录入。
+    4. 第 39 题在文综原卷总分为 60 分，renrendoc.com 的地理摘录标为 20 分；本库仅收录地理 (3)(4)(5) 共 20 分。
+  rubric_note: |
+    已检索 zy.21cnjy.com、renrendoc.com、edu.newdu.com、examcoo.com.cn 等来源，仅见参考答案与解析，
+    未找到含得分点与分值的官方评分细则原文。综合题 36、39 各小问一律标 rubric_status: not_found。
+
+sections:
+  - name: 选择题
+    note: 本大题为文综第一部分选择题中的地理部分，共 11 小题，每小题 4 分，共 44 分。
+    materials:
+      M1: |
+        图 1 是我国某省级行政区略图（宁夏回族自治区，图中标注影视城、银川、固原、中卫、石嘴山等），读图 1 完成 1～4 题。图 2 是该省级行政区某高速公路沿线四处道路地质剖面图（①②③④）。（原图见试卷，本库无页面图）
+      M2: |
+        《联合国气候变化框架公约》第十七次缔约方会议于 2011 年 11 月 28 日在南非德班召开。图 3 是南非矿产资源分布图。读图 3，回答 5～7 题。（原图见试卷，本库无页面图）
+      M3: |
+        我国近年来积极采取包括发展新能源在内的措施应对全球气候变化。木薯是喜高温、不耐霜雪作物，也是生物质能源燃料乙醇（新能源）的重要原料。每生产燃料乙醇 1 吨需要消耗鲜木薯约 7.5 吨。图 4 是某省级行政区年均温分布图（广西，甲、乙、丙、丁四地）。读图 4 和材料，回答 8～11 题。（原图见试卷，本库无页面图）
+    questions:
+      - id: "1"
+        type: 单项选择题
+        score: 4
+        material_ref: M1
+        stem: 图 1 中影视城是我国著名的电影电视拍摄基地，该基地的外景景观特色是（ ）
+        options: ["A. 林海雪原", "B. 奇山秀水", "C. 椰风海韵", "D. 大漠孤烟"]
+        answer: D
+        analysis: 图中城市银川属宁夏回族自治区，位于西北地区，邻近沙漠，外景特色为大漠孤烟。（解析原文：edu.newdu.com）
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "2"
+        type: 单项选择题
+        score: 4
+        material_ref: M1
+        stem: 该省级行政区的城市发展特征是（ ）
+        options: ["A. 城市化水平高", "B. 城市南多北少", "C. 处于逆城市化阶段", "D. 城市沿河分布明显"]
+        answer: D
+        analysis: 该区城市北部多于南部，多沿黄河与铁路分布；西部经济落后，城市化水平低，不会出现逆城市化。（解析原文：edu.newdu.com）
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "3"
+        type: 单项选择题
+        score: 4
+        material_ref: M1
+        stem: 该省级行政区拟建设一个快递货物集散中心，从交通因素考虑该中心最适宜布局在（ ）
+        options: ["A. 固原", "B. 中卫", "C. 银川", "D. 石嘴山"]
+        answer: C
+        analysis: 银川位于该区城市中心，交通便利、方式多样、市场广阔，且为首府，最适宜布局集散中心。（解析原文：edu.newdu.com）
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "4"
+        type: 单项选择题
+        score: 4
+        material_ref: M1
+        stem: 图 2 是该省级行政区某高速公路沿线四处道路地质剖面图，其中易发生滑坡的是（ ）
+        options: ["A. ①", "B. ②", "C. ③", "D. ④"]
+        answer: C
+        analysis: 四个地质剖面中只有③具备滑动面（背斜构造并有断层面），雨水作用下易产生滑坡。（解析原文：edu.newdu.com）
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "5"
+        type: 单项选择题
+        score: 4
+        material_ref: M2
+        stem: 德班宜人的气候受沿岸洋流影响，该洋流自北向南的流向主要受控于（ ）
+        options: ["A. 盛行西风", "B. 盐度差异", "C. 陆地阻挡", "D. 水温特征"]
+        answer: C
+        analysis: 德班沿岸为厄加勒斯暖流，由低纬流向高纬，受陆地阻挡而转向自北向南流。（解析原文：edu.newdu.com）
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "6"
+        type: 单项选择题
+        score: 4
+        material_ref: M2
+        stem: 南非人均碳排放高的主要原因是（ ）
+        options: ["A. 工矿业发达", "B. 人口数量大", "C. 森林覆盖率高", "D. 石油资源丰富"]
+        answer: A
+        analysis: 南非工矿业发达，大量开采和冶炼有色金属消耗能源多、碳排放量大。（解析原文：edu.newdu.com）
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "7"
+        type: 单项选择题
+        score: 4
+        material_ref: M2
+        stem: 人类活动引起的温室效应增强是德班气候大会关注的焦点，温室效应增强的大气过程是大气（ ）
+        options: ["A. 对太阳辐射的散射增强", "B. 射向地面的辐射增强", "C. 对太阳辐射的吸收增强", "D. 射向宇宙空间的辐射增强"]
+        answer: B
+        analysis: 二氧化碳强烈吸收地面长波辐射，使大气射向地面的辐射增强，地面温度升高。（解析原文：edu.newdu.com）
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "8"
+        type: 单项选择题
+        score: 4
+        material_ref: M3
+        stem: 图 4 所示区域最适宜种植木薯的地方是（ ）
+        options: ["A. 甲", "B. 乙", "C. 丙", "D. 丁"]
+        answer: D
+        analysis: 木薯喜高温、不耐霜雪，应选择年均温最高的丁地。（解析原文：renrendoc.com）
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "9"
+        type: 单项选择题
+        score: 4
+        material_ref: M3
+        stem: 与化石能源相比，种植木薯、发展木薯燃料乙醇的优点是（ ）
+        options: ["A. 节约土地资源", "B. 原料有可再生性", "C. 减少原料运输量", "D. 原料适宜长期储存"]
+        answer: B
+        analysis: 木薯为农作物，属生物质能源，原料具有可再生性，而化石能源不可再生。（解析原文：renrendoc.com）
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "10"
+        type: 单项选择题
+        score: 4
+        material_ref: M3
+        stem: 该区域地势总体特征是（ ）
+        options: ["A. 西北高东南低", "B. 东高西低", "C. 中间高四周低", "D. 南高北低"]
+        answer: A
+        analysis: 图中河流自西北向东南流，且西北部年均温较低、东南部较高，故地势西北高东南低。（解析原文：edu.newdu.com）
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "11"
+        type: 单项选择题
+        score: 4
+        material_ref: M3
+        stem: 该区域河流的主要补给是（ ）
+        options: ["A. 地下水", "B. 大气降水", "C. 湖泊水", "D. 冰雪融水"]
+        answer: B
+        analysis: 该区为广西，属珠江流域、湿润地区，河流以大气降水补给为主。（解析原文：edu.newdu.com）
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+  - name: 综合题
+    note: 本大题收录文综原卷第 36 题（36 分）与第 39 题中属地理的 (3)(4)(5) 小问（共 20 分），合计 56 分。
+    questions:
+      - id: "36"
+        type: 综合题
+        score: 36
+        material: |
+          人多地少是我国的基本国情。生态环境脆弱的西北地区是我国后备耕地资源主要分布区之一。为此，我国积极实施国际资源合作开发战略。据报道，俄罗斯经济发展部建议将远东的几百万公顷土地（图 10 中阴影所示区域）出租给外国投资者。我国投资者对此表现出极大兴趣。图 10 是俄罗斯远东局部区域示意图。（原图见试卷，本库无页面图）
+        stem: 依据图文资料和所学知识，完成下列各题。
+        sub_questions:
+          - id: "36(1)"
+            type: 简答题
+            score: 8
+            stem: 指出我国西北地区后备耕地资源开发不当会引起的主要生态环境问题。
+            answer: ①土壤盐渍化；②土地荒漠化；③水资源短缺加剧；④生态系统多样性减少（生物多样性减少）。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索三来源，仅见参考答案与解析，未见含得分点与分值的官方评分细则。
+            verified: true
+          - id: "36(2)"
+            type: 简答题
+            score: 12
+            stem: 俄罗斯拟出租土地所在区主要地带性植被是______。与我国西北地区相比，该区土壤水分含量______。（4 分）分析全球变暖对该地区农作物生长的有利影响。（8 分）
+            answer: 亚寒带针叶林；高。有利影响：①热量条件得到改善；②适宜农作物生长的时间延长；③农作物种植范围扩大；④农作物可利用的水分增加（降水增加）。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索三来源，仅见参考答案与解析，未见含得分点与分值的官方评分细则。
+            verified: true
+          - id: "36(3)"
+            type: 简答题
+            score: 12
+            stem: 大豆是我国主要进口农产品之一。从土地资源和市场因素分析中国某企业拟在俄罗斯租地种植大豆的原因。
+            answer: ①我国耕地资源短缺，后备耕地资源有限，俄罗斯耕地资源充足；②我国人口众多，经济发展迅速，消费能力增强，市场需求大。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索三来源，仅见参考答案与解析，未见含得分点与分值的官方评分细则。
+            verified: true
+          - id: "36(4)"
+            type: 简答题
+            score: 4
+            stem: 归纳在俄罗斯租种土地对我国耕地利用的积极影响。
+            answer: 减轻耕地资源利用强度或有利于因地制宜优化调整耕地利用结构。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索三来源，仅见参考答案与解析，未见含得分点与分值的官方评分细则。
+            verified: true
+      - id: "39"
+        type: 综合题
+        score: 20
+        note: 原卷文综第 39 题共 60 分；(1)(2) 属其他学科，本库仅收录地理部分 (3)(4)(5)，共 20 分。
+        material: |
+          材料三：改革开放以来，中国汽车工业快速崛起，目前我国已成为全球最大的汽车生产国。同时，自主品牌汽车开始利用资金和技术优势走出国门，加快了国际化发展的步伐。图 11 是 2000—2010 年我国四大区域汽车产量的变化图，图 12 是巴西圣保罗州所在区域示意图。（原图见试卷，本库无页面图）
+        stem: 根据图文材料与所学知识，完成下列要求（仅收录原卷地理小问）。
+        sub_questions:
+          - id: "39(3)"
+            type: 简答题
+            score: 4
+            stem: 图 11 所示 2000—2010 年我国各地区汽车产量的共同趋势是______，汽车工业向______地区集中。
+            answer: 大幅增长；东部。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索三来源，仅见参考答案，未见含得分点与分值的官方评分细则。
+            verified: true
+          - id: "39(4)"
+            type: 简答题
+            score: 8
+            stem: 圣保罗市从上世纪五十年代以来就是巴西重要的汽车工业中心。根据图 12 和所学知识分析我国某自主品牌汽车企业在该市附近投资建厂的有利工业基础条件。
+            answer: ①钢铁、化学、纺织工业发达，靠近原料供应地；②汽车零部件协作条件优越；③工业生产技术水平较高；④汽车工业发展时间长，经验丰富。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索三来源，仅见参考答案，未见含得分点与分值的官方评分细则。
+            verified: true
+          - id: "39(5)"
+            type: 简答题
+            score: 8
+            stem: 橡胶是汽车轮胎的主要原料。图 12 中阴影地区是巴西橡胶主产区之一，从该区域的降水特点指出橡胶树生长的有利和不利条件，并分别说明降水特点的成因。
+            answer: ①有利条件：降水丰沛。原因：赤道低压带控制带来丰沛降水。②不利条件：有明显的干季。原因：信风带控制形成干季。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索三来源，仅见参考答案，未见含得分点与分值的官方评分细则。
+            verified: true

@@ -1,0 +1,529 @@
+URL: https://zy.21cnjy.com/9538059
+访问日期: 2026-11-30
+来源域名: 21cnjy.com
+原始文件: TJ2016_21cnjy
+
+---
+
+
+Database Exception – yii\db\Exception
+Database Exception
+ &ndash; 
+yii\db\Exception
+SQLSTATE[HY000] [1226] User &#039;zy-21cnjycom&#039; has exceeded the &#039;max_user_connections&#039; resource (current value: 10)
+&crarr;
+Caused by:
+PDOException
+SQLSTATE[HY000] [1226] User &#039;zy-21cnjycom&#039; has exceeded the &#039;max_user_connections&#039; resource (current value: 10)
+in 
+/www/zy.21cnjy.com/vendor/yiisoft/yii2/db/Connection.php
+ at line 
+630
+1.
+in /www/zy.21cnjy.com/vendor/yiisoft/yii2/db/Connection.php
+ at line 
+568
+559
+560
+561
+562
+563
+564
+565
+566
+567
+568
+569
+570
+571
+572
+573
+574
+575
+576
+577
+ $token = &#039;Opening DB connection: &#039; . $this->dsn;
+ try {
+ Yii::info($token, __METHOD__);
+ Yii::beginProfile($token, __METHOD__);
+ $this->pdo = $this->createPdoInstance();
+ $this->initConnection();
+ Yii::endProfile($token, __METHOD__);
+ } catch (\PDOException $e) {
+ Yii::endProfile($token, __METHOD__);
+ throw new Exception($e->getMessage(), $e->errorInfo, (int) $e->getCode(), $e);
+ }
+ }
+ /**
+ * Closes the currently active DB connection.
+ * It does nothing if the connection is already closed.
+ */
+ public function close()
+ {
+2.
+in /www/zy.21cnjy.com/vendor/yiisoft/yii2/db/Connection.php
+ at line 
+896
+ &ndash; 
+yii\db\Connection::open
+() 
+890
+891
+892
+893
+894
+895
+896
+897
+898
+899
+900
+901
+902
+ * Returns the PDO instance for the currently active master connection.
+ * This method will open the master DB connection and then return [[pdo]].
+ * @return PDO the PDO instance for the currently active master connection.
+ */
+ public function getMasterPdo()
+ {
+ $this->open();
+ return $this->pdo;
+ }
+ /**
+ * Returns the currently active slave connection.
+ * If this method is called for the first time, it will try to open a slave connection when [[enableSlaves]] is true.
+3.
+in /www/zy.21cnjy.com/vendor/yiisoft/yii2/db/Connection.php
+ at line 
+883
+ &ndash; 
+yii\db\Connection::getMasterPdo
+() 
+877
+878
+879
+880
+881
+882
+883
+884
+885
+886
+887
+888
+889
+ * is available and `$fallbackToMaster` is false.
+ */
+ public function getSlavePdo($fallbackToMaster = true)
+ {
+ $db = $this->getSlave(false);
+ if ($db === null) {
+ return $fallbackToMaster ? $this->getMasterPdo() : null;
+ } else {
+ return $db->pdo;
+ }
+ }
+ /**
+4.
+in /www/zy.21cnjy.com/vendor/yiisoft/yii2/db/Command.php
+ at line 
+219
+ &ndash; 
+yii\db\Connection::getSlavePdo
+() 
+213
+214
+215
+216
+217
+218
+219
+220
+221
+222
+223
+224
+225
+ if ($this->db->getTransaction()) {
+ // master is in a transaction. use the same connection.
+ $forRead = false;
+ }
+ if ($forRead || $forRead === null && $this->db->getSchema()->isReadQuery($sql)) {
+ $pdo = $this->db->getSlavePdo();
+ } else {
+ $pdo = $this->db->getMasterPdo();
+ }
+ try {
+ $this->pdoStatement = $pdo->prepare($sql);
+5.
+in /www/zy.21cnjy.com/vendor/yiisoft/yii2/db/Command.php
+ at line 
+896
+ &ndash; 
+yii\db\Command::prepare
+(
+true
+) 
+890
+891
+892
+893
+894
+895
+896
+897
+898
+899
+900
+901
+902
+ Yii::trace(&#039;Query result served from cache&#039;, &#039;yii\db\Command::query&#039;);
+ return $result[0];
+ }
+ }
+ }
+ $this->prepare(true);
+ $token = $rawSql;
+ try {
+ Yii::beginProfile($token, &#039;yii\db\Command::query&#039;);
+ $this->pdoStatement->execute();
+6.
+in /www/zy.21cnjy.com/vendor/yiisoft/yii2/db/Command.php
+ at line 
+362
+ &ndash; 
+yii\db\Command::queryInternal
+(
+'fetchAll'
+, 
+null
+) 
+356
+357
+358
+359
+360
+361
+362
+363
+364
+365
+366
+367
+368
+ * @return array all rows of the query result. Each array element is an array representing a row of data.
+ * An empty array is returned if the query results in nothing.
+ * @throws Exception execution failed
+ */
+ public function queryAll($fetchMode = null)
+ {
+ return $this->queryInternal(&#039;fetchAll&#039;, $fetchMode);
+ }
+ /**
+ * Executes the SQL statement and returns the first row of the result.
+ * This method is best used when only the first row of result is needed for a query.
+ * @param int $fetchMode the result fetch mode. Please refer to [PHP manual](http://www.php.net/manual/en/function.PDOStatement-setFetchMode.php)
+7.
+in /www/zy.21cnjy.com/vendor/yiisoft/yii2/db/Query.php
+ at line 
+213
+ &ndash; 
+yii\db\Command::queryAll
+() 
+207
+208
+209
+210
+211
+212
+213
+214
+215
+216
+217
+218
+219
+ */
+ public function all($db = null)
+ {
+ if ($this->emulateExecution) {
+ return [];
+ }
+ $rows = $this->createCommand($db)->queryAll();
+ return $this->populate($rows);
+ }
+ /**
+ * Converts the raw query results into the format as specified by this query.
+ * This method is internally used to convert the data fetched from database
+8.
+in /www/zy.21cnjy.com/vendor/yiisoft/yii2/db/ActiveQuery.php
+ at line 
+133
+ &ndash; 
+yii\db\Query::all
+(
+null
+) 
+127
+128
+129
+130
+131
+132
+133
+134
+135
+136
+137
+138
+139
+ * @param Connection $db the DB connection used to create the DB command.
+ * If null, the DB connection returned by [[modelClass]] will be used.
+ * @return array|ActiveRecord[] the query results. If the query results in nothing, an empty array will be returned.
+ */
+ public function all($db = null)
+ {
+ return parent::all($db);
+ }
+ /**
+ * @inheritdoc
+ */
+ public function prepare($builder)
+9.
+in /www/zy.21cnjy.com/controllers/SiteController.php
+ at line 
+274
+ &ndash; 
+yii\db\ActiveQuery::all
+() 
+268
+269
+270
+271
+272
+273
+274
+275
+276
+277
+278
+279
+280
+ $intro .=$val[&#039;intro&#039;];
+ }
+ $res->softintro = $intro;
+ }
+ if (!empty($res->softintro)) {
+ //简介敏感词替换
+ $keyword = BanedWords::find()->select([&#039;keyword&#039;])->asArray()->all(); 
+ $res->softintro = str_replace(array_column($keyword, &#039;keyword&#039;), &#039;&#039;,$res->softintro);
+ }
+ $res->dateline = !empty($res->dateline)?strtotime(date(&#039;Y-m-d 00:00:00&#039;,$res->dateline)):&#039;&#039;;
+ $res->editline = !empty($res->editline)?strtotime(date(&#039;Y-m-d 00:00:00&#039;,$res->editline)):&#039;&#039;;
+ $res->lastpost = !empty($res->lastpost)?strtotime(date(&#039;Y-m-d 00:00:00&#039;,$res->lastpost)):&#039;&#039;;
+ if($ret==true){
+10.
+ app\controllers\SiteController::actionDetail(
+'9538059'
+, 
+false
+) 
+11.
+in /www/zy.21cnjy.com/vendor/yiisoft/yii2/base/InlineAction.php
+ at line 
+57
+ &ndash; call_user_func_array([
+app\controllers\SiteController
+, 
+'actionDetail'
+], [
+'9538059'
+, 
+false
+]) 
+51
+52
+53
+54
+55
+56
+57
+58
+59
+ $args = $this->controller->bindActionParams($this, $params);
+ Yii::trace(&#039;Running action: &#039; . get_class($this->controller) . &#039;::&#039; . $this->actionMethod . &#039;()&#039;, __METHOD__);
+ if (Yii::$app->requestedParams === null) {
+ Yii::$app->requestedParams = $args;
+ }
+ return call_user_func_array([$this->controller, $this->actionMethod], $args);
+ }
+}
+12.
+in /www/zy.21cnjy.com/vendor/yiisoft/yii2/base/Controller.php
+ at line 
+156
+ &ndash; 
+yii\base\InlineAction::runWithParams
+([
+'itemid'
+ => 
+'9538059'
+]) 
+150
+151
+152
+153
+154
+155
+156
+157
+158
+159
+160
+161
+162
+ }
+ $result = null;
+ if ($runAction && $this->beforeAction($action)) {
+ // run the action
+ $result = $action->runWithParams($params);
+ $result = $this->afterAction($action, $result);
+ // call afterAction on modules
+ foreach ($modules as $module) {
+ /* @var $module Module */
+13.
+in /www/zy.21cnjy.com/vendor/yiisoft/yii2/base/Module.php
+ at line 
+523
+ &ndash; 
+yii\base\Controller::runAction
+(
+'detail'
+, [
+'itemid'
+ => 
+'9538059'
+]) 
+517
+518
+519
+520
+521
+522
+523
+524
+525
+526
+527
+528
+529
+ $parts = $this->createController($route);
+ if (is_array($parts)) {
+ /* @var $controller Controller */
+ list($controller, $actionID) = $parts;
+ $oldController = Yii::$app->controller;
+ Yii::$app->controller = $controller;
+ $result = $controller->runAction($actionID, $params);
+ if ($oldController !== null) {
+ Yii::$app->controller = $oldController;
+ }
+ return $result;
+ }
+14.
+in /www/zy.21cnjy.com/vendor/yiisoft/yii2/web/Application.php
+ at line 
+102
+ &ndash; 
+yii\base\Module::runAction
+(
+'site/detail'
+, [
+'itemid'
+ => 
+'9538059'
+]) 
+96
+97
+98
+99
+100
+101
+102
+103
+104
+105
+106
+107
+108
+ $params = $this->catchAll;
+ unset($params[0]);
+ }
+ try {
+ Yii::trace(&quot;Route requested: &#039;$route&#039;&quot;, __METHOD__);
+ $this->requestedRoute = $route;
+ $result = $this->runAction($route, $params);
+ if ($result instanceof Response) {
+ return $result;
+ } else {
+ $response = $this->getResponse();
+ if ($result !== null) {
+ $response->data = $result;
+15.
+in /www/zy.21cnjy.com/vendor/yiisoft/yii2/base/Application.php
+ at line 
+380
+ &ndash; 
+yii\web\Application::handleRequest
+(
+yii\web\Request
+) 
+374
+375
+376
+377
+378
+379
+380
+381
+382
+383
+384
+385
+386
+ try {
+ $this->state = self::STATE_BEFORE_REQUEST;
+ $this->trigger(self::EVENT_BEFORE_REQUEST);
+ $this->state = self::STATE_HANDLING_REQUEST;
+ $response = $this->handleRequest($this->getRequest());
+ $this->state = self::STATE_AFTER_REQUEST;
+ $this->trigger(self::EVENT_AFTER_REQUEST);
+ $this->state = self::STATE_SENDING_RESPONSE;
+ $response->send();
+16.
+in /www/zy.21cnjy.com/web/index.php
+ at line 
+15
+ &ndash; 
+yii\base\Application::run
+() 
+9
+10
+11
+12
+13
+14
+15
+$config = yii\helpers\ArrayHelper::merge(
+ require(__DIR__ . &#039;/../config/main.php&#039;),
+ require(__DIR__ . &#039;/../config/main-local.php&#039;)
+);
+$application = new yii\web\Application($config);
+$application->run();
+$_GET = [
+ &#039;itemid&#039; => &#039;9538059&#039;,
+];
+2026-11-30, 01:43:15
+nginx/1.12.1
+Yii Framework
+/
+2.0.11.2

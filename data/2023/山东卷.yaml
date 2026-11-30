@@ -16,7 +16,8 @@ meta:
     题干以 21cnjy.com、renrendoc.com 全文与 gengsan.com 原卷 PDF 三方核对；小问分值以 gengsan.com
     原卷 PDF 为准，与 qq.com 转载的含分值卷头一致；答案以 static-gkcx.gaokao.cn 官方参考答案 PDF 为底本，
     与多源冲突处见 verification.discrepancies，冲突题 verified: false。
-    未检索到山东省教育招生考试院评分细则原件，综合题全部标 not_found。
+    未检索到山东省教育招生考试院评分细则原件；16、17、18 题部分小问找到网络整理版逐点标分细则
+    （二手：docin.com、cgzdl.com、mp.weixin.qq.com），已归档 papers/2023/山东卷/sources/；18(1)、19 题仍 not_found。
 
 verification:
   method: dual_domain
@@ -84,9 +85,9 @@ verification:
     3. 卷头在 renrendoc.com 作“2023年全省普通高中学业水平等级考试”，21cnjy.com 标题作“2023年新高考山东卷”，
        实为同一份山东卷；按原卷卷头命名。
   rubric_note: |
-    检索 gaokao.cn、21cnjy.com、renrendoc.com、qq.com、gaokzx.com 等来源，仅找到参考答案与逐题解析，
-    按 VERIFICATION.md 属“答案/解析”而非评分细则原件；未获得山东省教育招生考试院评分细则，
-    故综合题全部 not_found。原卷小问分值属题面分值，不是评分细则。
+    检索 gaokao.cn、21cnjy.com、renrendoc.com、qq.com、gaokzx.com 仅见答案/解析；另检索 docin.com、
+    cgzdl.com、mp.weixin.qq.com 找到 16、17、18 题部分小问逐点标分细则（二手，非官方原件），已按 found 收录。
+    18(1) 仅给“得分点”未给分值、19 题仅见参考答案，仍按 not_found 处理；原卷小问分值属题面分值，不是细则。
 
 sections:
   - name: 选择题
@@ -394,10 +395,11 @@ sections:
             answer: |
               开垦耕地，破坏了植被，使河流含沙量增大，三角洲沉积的泥沙量增多；开挖沟渠，利于地表水流动，
               带入三角洲沉积的泥沙量增多。
-            rubric: null
-            rubric_source: null
-            rubric_status: not_found
-            rubric_note: 仅见官方参考答案与解析转载，未取得省考试院评分细则原件。
+            rubric: |
+              标准:第一个点是海口河多次疏浚河道,滇池水位降低2,浅滩,湖滩(边缘)裸露2,三角洲出露面积增大2。第二个点,人口大量增加,开垦土地,植被覆盖率减少,泥沙增多2,沉积物增多2,沙多2,含沙量增大2,为三角洲扩大提供丰富物质来源2。刚开始强调体现出变化来,后来也不分变化了,沙多,含沙量大也给分)。第三个点,人工开挖沟渠,使水流分散(没有分),流速减慢2;水动力变小/变弱2;搬运能力减弱2:有利于泥沙在入湖口沉积,堆积,沉淀,淤积,沉积作用增强2 (泥沙沉积,流水沉积都行,只要有沉积就对)。只看水位降低这个关键词,不看前面是滇池还是柴河。
+            rubric_source: 二手：豆丁网 docin.com《2023年高考地理试题参考答案》（阅卷标准转录，得分点后的数字 2 即 2 分）
+            rubric_status: found
+            rubric_note: 已检索 docin.com，找到逐点标分评分标准（网络整理版，非省考试院原件）；原文见 papers/2023/山东卷/sources/。
             verified: false
 
           - id: "16(2)"
@@ -407,10 +409,11 @@ sections:
             answer: |
               A 区域位于河流下游，地势更为平坦，水流不畅，多洪涝灾害；河汊越多，耕地更为破碎；而 B 地地势更高，
               洪涝灾害的隐患更小，同时土地更加集中成片，利于耕作。
-            rubric: null
-            rubric_source: null
-            rubric_status: not_found
-            rubric_note: 仅见官方参考答案与解析转载，未取得省考试院评分细则原件。
+            rubric: |
+              标准:第一个点,成陆时间早/长2;历史悠久2;人类居住时间长2;明代就有聚落2;第二个点,开发早(没有分),水稻土/土壤肥沃2;粮食产量高2土壤土地肥力大2;第三个点,地势高(没有分),水位变动影响小2:洪涝灾害小2(只要出现旱就不给分),居住环境安全2 (只要有安全就给分,强调环境安全,人身安全不给分)。答A不给分。与B相比A地势低,洪涝灾害大给分。A洪涝灾害相对较小不给分。
+            rubric_source: 二手：豆丁网 docin.com《2023年高考地理试题参考答案》（阅卷标准转录，得分点后的数字 2 即 2 分）
+            rubric_status: found
+            rubric_note: 已检索 docin.com，找到逐点标分评分标准（网络整理版，非省考试院原件）；原文见 papers/2023/山东卷/sources/。
             verified: false
 
       - id: "17"
@@ -424,10 +427,11 @@ sections:
             score: 2
             stem: 指出 A 观测点焚风出现的时间（地方时）。（2 分）
             answer: 6 时。
-            rubric: null
-            rubric_source: null
-            rubric_status: not_found
-            rubric_note: 仅见官方参考答案与解析转载，未取得省考试院评分细则原件。
+            rubric: |
+              [评分参考](1)7:00-8:00,闭区间。写这个区间或者区间内的任意时间即可。(2分)必须在区间内,如写6:00-8:00不给分,如果是7:00和8:00 给分。
+            rubric_source: 二手：初高中地理网 cgzdl.com《2023年高考地理山东卷新西兰焚风深度解析》评分参考
+            rubric_status: found
+            rubric_note: 已检索 cgzdl.com，找到逐点标分评分标准（网络整理版，非省考试院原件）；原文见 papers/2023/山东卷/sources/。
             verified: false
 
           - id: "17(2)"
@@ -435,10 +439,14 @@ sections:
             score: 6
             stem: 分析 AB 段地形对焚风发展变化的影响。（6 分）
             answer: 从 A 至 B 地势逐渐降低，有利于气流下沉增温，使焚风势力增强。
-            rubric: null
-            rubric_source: null
-            rubric_status: not_found
-            rubric_note: 仅见官方参考答案与解析转载，未取得省考试院评分细则原件。
+            rubric: |
+              (2)主要体现焚风的风向和风速两个方面。(6分)
+              ①风向:焚风风向为偏北风(西北、东北也可)或向南吹(体现风向即可)或沿着AB的方向也可(很少有学生写出风向)。(2分)写焚风南移不得分。
+              ②狭管效应/风速加大/加大了焚风速度/风力增大/风力强盛/加强了焚风的强度/焚风强盛/有利于焚风的形成(送分点)。(2分)
+              ③峡谷/谷口处/地形十变宽/大/开阔十风速减弱/焚风减弱(必须因果完整才给分)(2分)
+            rubric_source: 二手：初高中地理网 cgzdl.com《2023年高考地理山东卷新西兰焚风深度解析》评分参考
+            rubric_status: found
+            rubric_note: 已检索 cgzdl.com，找到逐点标分评分标准（网络整理版，非省考试院原件）；原文见 papers/2023/山东卷/sources/。
             verified: false
 
           - id: "17(3)"
@@ -448,10 +456,14 @@ sections:
             answer: |
               B 位于湖泊沿岸地区，湖泊增温速度较慢，气温较低；陆地增温快，气温较高，冷暖气团相遇形成锋面。
               锋面向东南方向移动。
-            rubric: null
-            rubric_source: null
-            rubric_status: not_found
-            rubric_note: 仅见官方参考答案与解析转载，未取得省考试院评分细则原件。
+            rubric: |
+              (3)锋面形成原因。(6分)
+              冷空气或湿气团或水汽多或水汽大。(2分)(答出冷或湿任一点性质即可得2分)
+              暖干/干热/温度高,湿度小(必须湿度、温度都强调,干、热缺一不可,要体现出焚风带来的结果)。(2分)
+              (直接背书本原理不得分,暖湿气团相遇,必须结合材料,写清楚从哪里来的什么性质的气团或气流相遇。)移动方向:向北/偏北/转北/西北/东北(只要有北就行)/沿BA方向移动/(由B)向A移动。(2分)
+            rubric_source: 二手：初高中地理网 cgzdl.com《2023年高考地理山东卷新西兰焚风深度解析》评分参考
+            rubric_status: found
+            rubric_note: 已检索 cgzdl.com，找到逐点标分评分标准（网络整理版，非省考试院原件）；原文见 papers/2023/山东卷/sources/。
             verified: false
 
       - id: "18"
@@ -478,10 +490,14 @@ sections:
             answer: |
               该乡地处山区，地形崎岖，交通不便；非农业活动联系松散；采砂、采石等活动附加值低，
               对经济发展的带动作用小。
-            rubric: null
-            rubric_source: null
-            rubric_status: not_found
-            rubric_note: 仅见官方参考答案与解析转载，未取得省考试院评分细则原件。
+            rubric: |
+              评分标准：
+              得分点1：产业方面——产业层次低/技术水平低/规模小/产业关联弱/产业链短(2分)
+              得分点2：劳动力方面——劳动力外流/劳动技术服务能力低下/技能人才少/劳动力素质低(2分)
+              注意:不得分的情况:产业集聚效应弱/产业结构单一/辐射带动能力弱(原题干的话)/示范引领作用弱/产业联系松散(材料原话)/产业附加值低。
+            rubric_source: 二手：微信公众号「知地明理DI月光下的葫芦」《【高考真题赏析与评分标准】之2：2023年山东卷18题》
+            rubric_status: found
+            rubric_note: 已检索 mp.weixin.qq.com，找到逐点标分评分标准（网络整理版，非省考试院原件）；原文见 papers/2023/山东卷/sources/。
             verified: false
 
           - id: "18(3)"
@@ -494,10 +510,15 @@ sections:
               升级方向：服务群众出行、宣传公路文化、展示地方特色。具体措施：完善停车、休憩、餐饮、购物、
               加油加气（充电）等基础设施的建设；加强公路文化建设，通过挂图、宣传栏、液晶显示屏等弘扬先进的
               社会主义文化；展示地方特色文化、特产，加大宣传，提高区域知名度。
-            rubric: null
-            rubric_source: null
-            rubric_status: not_found
-            rubric_note: 仅见官方参考答案与解析转载，未取得省考试院评分细则原件。
+            rubric: |
+              评分标准：
+              得分点1：规模经济/扩大规模经营：联合经营，扩大店面；
+              得分点2：提升服务等级：提升汽修技术，建设4s店，提高服务水平；
+              得分点3：范围经济/拓展服务种类：地方特色产品展销，休闲娱乐，修建高速公路服务区，餐饮住宿，增加零售；
+              不得分：政策倾斜，发展旅游，加强基础设施建设。角度三条，出现任何一条，得2分，最多得2分;具体措施4分(体现一方面的措施，得2分，体现两个方面的措施得4分，最多得4分);
+            rubric_source: 二手：微信公众号「知地明理DI月光下的葫芦」《【高考真题赏析与评分标准】之2：2023年山东卷18题》
+            rubric_status: found
+            rubric_note: 已检索 mp.weixin.qq.com，找到逐点标分评分标准（网络整理版，非省考试院原件）；原文见 papers/2023/山东卷/sources/。
             verified: false
 
       - id: "19"

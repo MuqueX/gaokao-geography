@@ -294,10 +294,11 @@ sections:
             stem: 分析德国修建堤防产生的流域生态问题。
             answer: |
               堤防裁弯取直使河流长度缩短，滞洪面积减少，降低洪水调蓄能力；破坏河道和沿岸生态系统，降低生态系统的自我调节能力。
-            rubric: null
-            rubric_source: null
-            rubric_status: not_found
-            rubric_note: 仅见参考答案要点与小问总分，未见逐点给分细则原文。
+            rubric: |
+              (1)堤防裁弯取直使河流长度缩短，滞洪面积减小，降低洪水调蓄能力；（2分）破坏河道和沿岸生态系统，降低生态系统的自我调节能力；（2分）生物栖息地受到破坏，生物多样性减少。（2分）
+            rubric_source: "二手：二一教育（21世纪教育网）高考地理二轮复习课件《区际联系与区域协调发展》（zy.21cnjy.com/25035782）例1（2024贵州卷17题）"
+            rubric_status: found
+            rubric_note: 教辅二手来源逐点给分（每点2分），非考试院官方评分细则原件。
             verified: false
           - id: "17(2)"
             type: 简答题
@@ -305,10 +306,11 @@ sections:
             stem: 分析德国对捷克实行流域生态补偿的原因。
             answer: |
               德国位于易北河中下游地区，水质和水量均受上游影响；德国境内易北河流域人口稠密，工农业发达，生产和生活需水量大；随着经济水平提高，对水质和生态环境质量的需求也提高；经济发达，资金雄厚，具有补偿能力。
-            rubric: null
-            rubric_source: null
-            rubric_status: not_found
-            rubric_note: 仅见参考答案要点与小问总分，未见逐点给分细则原文。
+            rubric: |
+              (2)德国位于易北河中下游地区，水质和水量均受上游影响，德国境内易北河流域人口稠密，工农业发达，生产和生活需水量大；（2分）随着经济水平提高，对水质和生态环境质量的需求也提高；（2分）经济发达，资金雄厚，具有补偿能力。（2分）
+            rubric_source: "二手：二一教育（21世纪教育网）高考地理二轮复习课件《区际联系与区域协调发展》（zy.21cnjy.com/25035782）例1（2024贵州卷17题）"
+            rubric_status: found
+            rubric_note: 教辅二手来源逐点给分（每点2分），非考试院官方评分细则原件。
             verified: false
           - id: "17(3)"
             type: 简答题
@@ -316,10 +318,11 @@ sections:
             stem: 提出捷克进行易北河上游流域整治的合理措施。
             answer: |
               实施生态保护修复和水土保持工程，提高土壤保持和水源涵养能力，加强河流污染治理，维护上游水质；大力发展节水产业和技术；完善河流保护的法律法规。
-            rubric: null
-            rubric_source: null
-            rubric_status: not_found
-            rubric_note: 仅见参考答案要点与小问总分，未见逐点给分细则原文。
+            rubric: |
+              (3)实施生态保护修复和水土保持工程，提高土壤保持和水源涵养能力，加强河流污染治理，维护上游水质；（2分）大力发展节水产业和技术；（2分）完善河流保护的法律法规。（2分）
+            rubric_source: "二手：二一教育（21世纪教育网）高考地理二轮复习课件《区际联系与区域协调发展》（zy.21cnjy.com/25035782）例1（2024贵州卷17题）"
+            rubric_status: found
+            rubric_note: 教辅二手来源逐点给分（每点2分），非考试院官方评分细则原件。
             verified: false
 
       - id: "18"
@@ -338,7 +341,7 @@ sections:
             rubric: null
             rubric_source: null
             rubric_status: not_found
-            rubric_note: 仅见参考答案要点与小问总分，未见逐点给分细则原文。
+            rubric_note: 已检索微信公众号官方答案版、21cnjy.com课件、zyjl.cn、gaokao.cn：该小问仅见参考答案要点与小问总分，未见逐点给分细则原文，维持 not_found。
             verified: false
           - id: "18(2)"
             type: 简答题
@@ -348,7 +351,7 @@ sections:
             rubric: null
             rubric_source: null
             rubric_status: not_found
-            rubric_note: 仅见参考答案要点与小问总分，未见逐点给分细则原文。
+            rubric_note: 已检索微信公众号官方答案版、21cnjy.com课件、zyjl.cn、gaokao.cn：该小问仅见参考答案要点与小问总分，未见逐点给分细则原文，维持 not_found。
             verified: false
           - id: "18(3)"
             type: 简答题
@@ -358,7 +361,7 @@ sections:
             rubric: null
             rubric_source: null
             rubric_status: not_found
-            rubric_note: 仅见参考答案要点与小问总分，未见逐点给分细则原文。
+            rubric_note: 已检索微信公众号官方答案版、21cnjy.com课件、zyjl.cn、gaokao.cn：该小问仅见参考答案要点与小问总分，未见逐点给分细则原文，维持 not_found。
             verified: false
 
       - id: "19"
@@ -377,7 +380,7 @@ sections:
             rubric: null
             rubric_source: null
             rubric_status: not_found
-            rubric_note: 仅见参考答案要点与小问总分，未见逐点给分细则原文。
+            rubric_note: 已检索微信公众号官方答案版、21cnjy.com课件、zyjl.cn、gaokao.cn：该小问仅见参考答案要点与小问总分，未见逐点给分细则原文，维持 not_found。
             verified: false
           - id: "19(2)"
             type: 简答题
@@ -388,7 +391,7 @@ sections:
             rubric: null
             rubric_source: null
             rubric_status: not_found
-            rubric_note: 仅见参考答案要点与小问总分，未见逐点给分细则原文。
+            rubric_note: 已检索微信公众号官方答案版、21cnjy.com课件、zyjl.cn、gaokao.cn：该小问仅见参考答案要点与小问总分，未见逐点给分细则原文，维持 not_found。
             verified: false
           - id: "19(3)"
             type: 简答题
@@ -398,5 +401,5 @@ sections:
             rubric: null
             rubric_source: null
             rubric_status: not_found
-            rubric_note: 仅见参考答案要点与小问总分，未见逐点给分细则原文。
+            rubric_note: 已检索微信公众号官方答案版、21cnjy.com课件、zyjl.cn、gaokao.cn：该小问仅见参考答案要点与小问总分，未见逐点给分细则原文，维持 not_found。
             verified: false

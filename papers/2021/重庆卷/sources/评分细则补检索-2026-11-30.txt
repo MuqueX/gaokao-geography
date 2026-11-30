@@ -1,0 +1,13 @@
+评分细则补检索记录（2026-11-30）
+检索目标：16～19 题各小问的带逐点分值评分细则原文
+检索结论：未找到，维持 not_found
+
+实际访问过的来源（均逐题核对分值标注）：
+1. http://mp.weixin.qq.com/s?__biz=MzI3NTA4NTYxNw==&mid=2651376660&idx=2&sn=24c0d2fef79abc41370543e92b83fa17 — 「2021年重庆高考地理真题及官方答案」，16～19 仅答案要点，无逐点分值
+2. http://mp.weixin.qq.com/s?__biz=MzU5MjUxNTU2Nw==&mid=2247501419&idx=1&sn=df8ce3bcc9e73657aa640eb125db7c13 — 「真题 2021 重庆卷」含"试题评分参考 地理答案-(重庆卷)"，标题为评分参考但正文 16～19 只列要点，无逐点分值
+3. https://m.renrendoc.com/paper/407266171.html — 2021年高考真题地理(重庆卷)，仅要点，无逐点分值
+4. https://kimooc.com/moni-show-7506.html — 2021年高考真题地理(重庆卷)，仅要点+解析，无逐点分值
+5. https://img.gaokaozhitongche.com/resource/pdf/paper/202205/20220523061508_Pls8of.pdf — 原卷PDF（仅题干分值），无答案细则
+6. https://m.51jiaoxi.com/doc-13296359.html、https://m.51jiaoxi.com/doc-13296356.html — 标为"2021重庆市高三下学期4月第二次学业质量调研抽测…参考答案及评分细则"，带"每点2分"，但题干为葡萄园/人口流动/沙尘等，系模拟卷误标，非本卷，未采信
+
+判定：16～19 题共 10 个小问全部维持 not_found，不以解析或答案要点反推。

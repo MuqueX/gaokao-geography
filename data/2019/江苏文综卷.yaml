@@ -1,0 +1,233 @@
+meta:
+  year: 2019
+  paper: 江苏文综卷
+  region: 江苏
+  subject: 地理
+  exam_type: 普通高考
+  source:
+    name: 21 世纪教育网（2019 江苏卷地理试题 Word 版含答案）
+    url: https://zy.21cnjy.com/5940629
+    accessed: 2026-11-30
+  completeness: full
+  notes: |
+    江苏卷为地理单科自主命题卷：选择题 60 分（单项 18×2、双项 8×3），综合题 60 分（必做 27～29 共 40 分、
+    选做 30 题 A/B/C/D 四选二共 20 分），卷面满分 120 分，按卷头录入；因选做四选二，meta 不声明 total_score。
+    双源为 21cnjy.com（Word 版含答案）与 30gk.com（真题试卷及答案），题干、题号、选项、答案逐题一致。
+    配图（图 1～图 24）与表 1、表 2 未取得可用图片文件，材料中标“图表见来源”；图形选项仅保留 A—D 标号。
+    综合题各小问来源标注了分值，但未见含得分点与评分标准的官方评分细则，一律 not_found。
+
+verification:
+  method: dual_domain
+  status: verified
+  checked_at: 2026-11-30
+  rule: 两个不同域名来源的同一份试卷，逐题核对题干、题号、选项、分值一致；答案另行核对。
+  sources:
+    - domain: 21cnjy.com
+      title: 2019年江苏卷地理高考试题（Word版，含答案）
+      url: https://zy.21cnjy.com/5940629
+      format: 网页文字版（含参考答案）
+      used_for: 题干、题号、选项、分值、答案
+    - domain: 30gk.com
+      title: 2019年江苏高考地理试题及答案【真题试卷】
+      url: http://m.30gk.com/newsdetail/98003.html
+      format: 网页文字版（含部分题干、完整答案）
+      used_for: 题干、选项、答案核对
+  question_text: 单项选择题第 9～18 题、双项选择题第 19～26 题、综合题第 27～30 题两源逐题一致。
+  answer_key: |
+    单项选择：1 B、2 B、3 D、4 C、5 D、6 B、7 A、8 A、9 D、10 C、11 B、12 C、13 C、14 A、15 A、16 D、17 B、18 C。
+    双项选择：19 AD、20 BC、21 AB、22 BD、23 CD、24 AD、25 AC、26 CD。
+  rubric_note: 两源均给出参考答案（综合题小问后标注分值），但未见含得分点与评分标准的官方评分细则；综合题各小问一律 not_found。
+
+sections:
+  - name: 选择题（单项选择题）
+    note: 本大题共 18 小题，每小题 2 分，共计 36 分。在每小题给出的四个选项中，只有一项是符合题目要求的。
+    materials:
+      S1: 雾灵山位于北京与承德交界处，海拔 2118 米，素有“京东第一峰”的美称，是观赏日出和日落的理想之地。表 1 为“雾灵山部分日期的日出和日落时刻表”。据此回答 1～2 题。（表见来源）
+      S2: 图 1 为某次地质野外考察时拍摄的照片。照片中界面 M 之上的“甲”是一水平岩层，界面 M 之下的“乙”是一向斜，“丙”是地表沟谷，N 是岩层层面。读图回答 3～4 题。（图见来源）
+      S3: 图 2 为“某地地形与甲地建筑物布局示意图”。读图回答 5～6 题。（图见来源）
+      S4: 图 3 为“某月 19 日 18 时澳大利亚海平面等压线分布图”。读图回答 7～8 题。（图见来源）
+      S5: 图 4 为“我国某城市不同年份各年龄段人口数量占比图”。读图回答 9～10 题。（图见来源）
+      S6: 城市不透水面是指阻止水分下渗到土壤的城市人工地面。图 5 为“某城市不同年份不透水面比例分布图”。读图回答 11～12 题。（图见来源）
+      S7: 图 6 为“华东地区和东北地区的城市大气 PM2.5 和 SO2 多年平均浓度日变化曲线图”。读图回答 13～14 题。（图见来源）
+      S8: 2019 年，从安徽合肥发车，沿丝绸之路经济带发往中亚、欧洲的货运班列已突破百列。图 7 为“我国丝路班列出境与海上丝路出港部分线路示意图”。据此回答 15～16 题。（图见来源）
+      S9: 图 8 为“黄河干流主要水文站分布和年输沙量比较图”。读图回答 17～18 题。（图见来源）
+    questions:
+      - {id: "1", type: 单项选择题, score: 2, material_ref: S1, stem: 四个日期中，太阳直射点最靠近赤道的是, options: ["A. ①", "B. ②", "C. ③", "D. ④"], answer: B, rubric: null, rubric_source: null, rubric_status: not_applicable, verified: true}
+      - id: "2"
+        type: 单项选择题
+        score: 2
+        material_ref: S1
+        stem: 一游客于 7 月某日去雾灵山旅游，当日的太阳视运动轨迹是（选项为太阳视运动轨迹图，见来源）
+        options: ["A. 图 A", "B. 图 B", "C. 图 C", "D. 图 D"]
+        answer: B
+        note: 选项为四幅太阳视运动轨迹图，文字无法可靠还原，仅保留 A—D 标号，原图见来源链接。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - {id: "3", type: 单项选择题, score: 2, material_ref: S2, stem: 界面 M 反映的地质含义不同于 N 的是, options: ["A. 沉积物变化", "B. 古气候变化", "C. 古环境变化", "D. 构造运动变化"], answer: D, rubric: null, rubric_source: null, rubric_status: not_applicable, verified: true}
+      - {id: "4", type: 单项选择题, score: 2, material_ref: S2, stem: 该区域, options: ["A. 甲抬升前持续接受沉积", "B. 乙形成时代晚于甲岩层", "C. 乙形成后经历长期侵蚀", "D. 丙是背斜受侵蚀的结果"], answer: C, rubric: null, rubric_source: null, rubric_status: not_applicable, verified: true}
+      - {id: "5", type: 单项选择题, score: 2, material_ref: S3, stem: 与乙地相比，将建筑物布局在甲地主要考虑的因素是, options: ["A. 地形", "B. 水源", "C. 植被", "D. 坡向"], answer: D, rubric: null, rubric_source: null, rubric_status: not_applicable, verified: true}
+      - id: "6"
+        type: 单项选择题
+        score: 2
+        material_ref: S3
+        stem: 与甲地地形平整方式相符的剖面是（选项为剖面图，见来源）
+        options: ["A. 图 A", "B. 图 B", "C. 图 C", "D. 图 D"]
+        answer: B
+        note: 选项为四幅地形剖面图，文字无法可靠还原，仅保留 A—D 标号，原图见来源链接。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - {id: "7", type: 单项选择题, score: 2, material_ref: S4, stem: 该月最可能是, options: ["A. 3月", "B. 6月", "C. 8月", "D. 10月"], answer: A, rubric: null, rubric_source: null, rubric_status: not_applicable, verified: true}
+      - {id: "8", type: 单项选择题, score: 2, material_ref: S4, stem: 此时，澳大利亚, options: ["A. ①地天高云淡", "B. ②地干热风大", "C. ③地南风暴雨", "D. ④地北风酷热"], answer: A, rubric: null, rubric_source: null, rubric_status: not_applicable, verified: true}
+      - {id: "9", type: 单项选择题, score: 2, material_ref: S5, stem: 与 2000 年相比，2016 年该城市, options: ["A. 人口总数减少", "B. 老龄化加剧", "C. 平均年龄减小", "D. 劳动力增多"], answer: D, rubric: null, rubric_source: null, rubric_status: not_applicable, verified: true}
+      - {id: "10", type: 单项选择题, score: 2, material_ref: S5, stem: 影响该城市人口年龄结构变化的主要因素是, options: ["A. 自然增长", "B. 医疗水平", "C. 机械增长", "D. 生育观念"], answer: C, rubric: null, rubric_source: null, rubric_status: not_applicable, verified: true}
+      - {id: "11", type: 单项选择题, score: 2, material_ref: S6, stem: 1989 年到 2015 年间，该城市不透水面比例变化最大的区域距市中心, options: ["A. 10～15千米", "B. 15～20千米", "C. 20～25千米", "D. 25～30千米"], answer: B, rubric: null, rubric_source: null, rubric_status: not_applicable, verified: true}
+      - {id: "12", type: 单项选择题, score: 2, material_ref: S6, stem: 不透水面的增加可能导致该城市 ①地下水位上升 ②地表气温升高 ③生物多样性增加 ④地表径流增多, options: ["A. ①②", "B. ①③", "C. ②④", "D. ③④"], answer: C, rubric: null, rubric_source: null, rubric_status: not_applicable, verified: true}
+      - {id: "13", type: 单项选择题, score: 2, material_ref: S7, stem: 两地区的城市大气 PM2.5 浓度一般在 10 时以后下降，其主要原因是, options: ["A. 户外活动减少，利于污染物沉降", "B. 降水频率增加，有利于空气净化", "C. 热岛效应增强，利于污染物扩散", "D. 汽车流量减少，尾气排放量减少"], answer: C, rubric: null, rubric_source: null, rubric_status: not_applicable, verified: true}
+      - {id: "14", type: 单项选择题, score: 2, material_ref: S7, stem: 华东地区大部分时段大气 SO2 浓度低于东北地区，主要的影响因素是, options: ["A. 能源结构", "B. 人口密度", "C. 资源条件", "D. 出行方式"], answer: A, rubric: null, rubric_source: null, rubric_status: not_applicable, verified: true}
+      - {id: "15", type: 单项选择题, score: 2, material_ref: S8, stem: 与海上丝路货运方式相比，丝路班列, options: ["A. 运输时效高", "B. 单次运量大", "C. 单位运价低", "D. 绕行路程远"], answer: A, rubric: null, rubric_source: null, rubric_status: not_applicable, verified: true}
+      - {id: "16", type: 单项选择题, score: 2, material_ref: S8, stem: 合肥发往中亚、欧洲的货运班列增加将有助于安徽省, options: ["A. 完善交通网络", "B. 做强能源产业", "C. 改善环境质量", "D. 增加就业岗位"], answer: D, rubric: null, rubric_source: null, rubric_status: not_applicable, verified: true}
+      - {id: "17", type: 单项选择题, score: 2, material_ref: S9, stem: 与多年平均输沙量相比，1987～2015 年潼关站输沙量急剧减少的主要原因是其以上流域 ①引水灌溉，减少泥沙下泄 ②削山平地，减小坡面径流 ③保持水土，减少泥沙流失 ④气候变暖，降低暴雨强度, options: ["A. ①②", "B. ①③", "C. ②④", "D. ③④"], answer: B, rubric: null, rubric_source: null, rubric_status: not_applicable, verified: true}
+      - {id: "18", type: 单项选择题, score: 2, material_ref: S9, stem: 2016 年以后，黄河下游输沙量较中游明显减少的主要影响因素是, options: ["A. 地形起伏", "B. 流域面积", "C. 兴修水库", "D. 水土保持"], answer: C, rubric: null, rubric_source: null, rubric_status: not_applicable, verified: true}
+
+  - name: 选择题（双项选择题）
+    note: 本大题共 8 小题，每小题 3 分，共计 24 分。每小题有两个选项符合要求；全选对得 3 分，选错、少选或不选均不得分。
+    materials:
+      D1: 2019 年 1 月某日三峡库区出现云海日出奇观，图 9 为某记者拍摄的照片。图 10 为“大气受热过程示意图”。读图回答 19～20 题。（图见来源）
+      D2: 杂交构树具有适应性强、生态效益显著的特点。贵州省某县将杂交构树生态农业列为精准扶贫的重点项目。图 11 为“项目位置和构树生态循环农业模式示意图”。读图回答 21～22 题。（图见来源）
+      D3: 2019 年 3 月 31 日，国家发改委发布的《2019 年新型城镇化建设重点任务》中，要求收缩型中小城市要瘦身强体。图 12 为“某市人口与支柱产业变化图”。读图回答 23～24 题。（图见来源）
+      D4: “川西林盘”主要分布于川西平原，因竹木繁茂、小巧如盘而得名，是集生产、生活、生态于一体，具有悠久历史的独特乡村聚落。成都市有大小林盘约 12 万个。图 13 为“川西林盘景观及模式示意图”。读图回答 25～26 题。（图见来源）
+    questions:
+      - id: "19"
+        type: 双项选择题
+        score: 3
+        material_ref: D1
+        stem: 三峡库区云海形成原理与下列大气热力环流模式相符的有（选项为大气热力环流模式图，见来源）
+        options: ["A. 图 A", "B. 图 B", "C. 图 C", "D. 图 D"]
+        answer: AD
+        note: 选项为四幅大气热力环流模式图，文字无法可靠还原，仅保留 A—D 标号，原图见来源链接。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - {id: "20", type: 双项选择题, score: 3, material_ref: D1, stem: 受云海影响，三峡库区大气受热过程对应于图 10 中, options: ["A. ①增大", "B. ②增大", "C. ③减小", "D. ④减小"], answer: BC, rubric: null, rubric_source: null, rubric_status: not_applicable, verified: true}
+      - {id: "21", type: 双项选择题, score: 3, material_ref: D2, stem: 该县经济社会发展的不利条件主要有, options: ["A. 地形崎岖，交通不便", "B. 水土流失，石漠化严重", "C. 全年多雨，光照条件差", "D. 人口稠密，人均耕地少"], answer: AB, rubric: null, rubric_source: null, rubric_status: not_applicable, verified: true}
+      - {id: "22", type: 双项选择题, score: 3, material_ref: D2, stem: 杂交构树生态农业有助于当地脱贫的原因有, options: ["A. 杂交构树具有很高的经济价值", "B. 杂交构树可有效提高荒地利用率", "C. 沼气制取能解决农村能源问题", "D. 促进养殖业发展，增加农民收入"], answer: BD, rubric: null, rubric_source: null, rubric_status: not_applicable, verified: true}
+      - {id: "23", type: 双项选择题, score: 3, material_ref: D3, stem: 该城市收缩的主要原因有, options: ["A. 环境恶化", "B. 交通拥堵", "C. 资源枯竭", "D. 产业萎缩"], answer: CD, rubric: null, rubric_source: null, rubric_status: not_applicable, verified: true}
+      - {id: "24", type: 双项选择题, score: 3, material_ref: D3, stem: 面对城市收缩，该市宜采取的措施有, options: ["A. 优化产业结构", "B. 加快工业化进程", "C. 建设新城区吸引农村人口", "D. 引导人口和公共资源向城区集中"], answer: AD, rubric: null, rubric_source: null, rubric_status: not_applicable, verified: true}
+      - {id: "25", type: 双项选择题, score: 3, material_ref: D4, stem: 川西林盘形成的背景有, options: ["A. 地形平坦，水网密布", "B. 气候温和，物种丰富", "C. 精耕细作，自给自足", "D. 人多地少，耕地不足"], answer: AC, rubric: null, rubric_source: null, rubric_status: not_applicable, verified: true}
+      - {id: "26", type: 双项选择题, score: 3, material_ref: D4, stem: 发挥川西林盘历史文化价值的途径有, options: ["A. 拆迁合并，扩大林盘的规模", "B. 集中布局，建设规模化小区", "C. 保护性建设，留存文化遗产", "D. 农旅融合，发展特色旅游业"], answer: CD, rubric: null, rubric_source: null, rubric_status: not_applicable, verified: true}
+
+  - name: 综合题（必做题）
+    note: 本大题共 3 题（第 27～29 题），共 40 分。
+    questions:
+      - id: "27"
+        type: 综合题
+        score: 14
+        material: |
+          材料一 恒河、布拉马普特拉河分别源于喜马拉雅山的南、北麓，并在达卡西北汇合成恒河—布拉马普特拉河水系，
+          最后注入孟加拉湾，流域总面积超过 170 万平方千米，年径流总量约 1.3 万亿立方米，年输沙量超过 10.6 亿吨，
+          形成了世界上最大的河口三角洲。
+          材料二 图 14 为“恒河—布拉马普特拉河流域概况及其部分城市气候资料图”，图 15 为“恒河—布拉马普特拉河水系的月平均流量图”。（图表见来源）
+        stem: 27．阅读材料，回答下列问题。（14 分）
+        sub_questions:
+          - {id: "27(1)", type: 简答题, score: 3, stem: 恒河—布拉马普特拉河的主要补给类型有______。 , answer: 冰雪融水、雨水、地下水, rubric: null, rubric_source: null, rubric_status: not_found, rubric_note: 未见官方评分细则。, verified: true}
+          - {id: "27(2)", type: 简答题, score: 4, stem: 比较恒河、布拉马普特拉河月平均流量的差异并解释其成因。______ , answer: "布拉马普特拉河月均流量较大；布拉马普特拉河峰值较早。布拉马普特拉河流域内降水量大，雨季长。", rubric: null, rubric_source: null, rubric_status: not_found, rubric_note: 未见官方评分细则。, verified: true}
+          - {id: "27(3)", type: 简答题, score: 3, stem: 分析恒河—布拉马普特拉河水文特征对三角洲地区的影响。______ , answer: "有利：促进三角洲的形成与发育；提供水源。不利：引发洪涝灾害。", rubric: null, rubric_source: null, rubric_status: not_found, rubric_note: 未见官方评分细则。, verified: true}
+          - {id: "27(4)", type: 简答题, score: 4, stem: 为促进流域内经济社会发展，指出水资源合理利用的途径。______ , answer: "兴修水库，调节径流；加强区域合作；节约利用水资源；合理利用地下水等。", rubric: null, rubric_source: null, rubric_status: not_found, rubric_note: 未见官方评分细则。, verified: true}
+      - id: "28"
+        type: 综合题
+        score: 14
+        material: |
+          材料一 2018 年，国务院正式批复《呼包鄂榆城市群发展规划》，旨在将其培育发展成为中西部地区具有重要影响力的城市群。
+          呼包鄂榆城市群地处我国半干旱半湿润地区，面积 17.5 万平方千米，常住人口 1138.4 万人，城市化率达 69.3%，
+          目前已拥有呼和浩特、包头两座大城市和鄂尔多斯、榆林两座中等城市，有世界最大的稀土矿床以及丰富的煤炭、
+          石油、天然气、石墨、铁矿等矿产资源。
+          材料二 图 16 为“呼包鄂榆城市群概况图”，图 17 为“呼包鄂榆城市群演化示意图”。（图表见来源）
+        stem: 28．阅读材料，回答下列问题。（14 分）
+        sub_questions:
+          - {id: "28(1)", type: 简答题, score: 3, stem: 改革开放以来该地区城市化主要表现为______。 , answer: "城市数量增加；城市用地规模扩大；城市人口比重上升；城市间联系加强。", rubric: null, rubric_source: null, rubric_status: not_found, rubric_note: 未见官方评分细则。, verified: true}
+          - {id: "28(2)", type: 简答题, score: 4, stem: 依据当地资源条件，指出呼包鄂榆城市群可重点发展的优势产业。______ , answer: 能源；重化工；冶金；纺织；农畜产品加工, rubric: null, rubric_source: null, rubric_status: not_found, rubric_note: 未见官方评分细则。, verified: true}
+          - {id: "28(3)", type: 简答题, score: 3, stem: 指出呼包鄂榆城市群发展过程中应协同应对的生态和环境问题。______ , answer: 土地荒漠化；水土流失；环境污染, rubric: null, rubric_source: null, rubric_status: not_found, rubric_note: 未见官方评分细则。, verified: true}
+          - id: "28(4)"
+            type: 简答题
+            score: 4
+            stem: 简述呼包鄂榆城市群建设对国内其他城市群及对外开放的作用。______
+            answer: 合理布局城市群；加强产业分工协作；促进中西部地区发展；促进西部大开发；促进边境贸易；积极融入“一带一路”战略。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 未见官方评分细则。
+            verified: true
+      - id: "29"
+        type: 综合题
+        score: 12
+        material: |
+          材料一 我国东南沿海某行政村总人口 2750 人，其中 70% 外出就业生活。留村人口绝大多数从事农业生产活动，
+          其中 60 岁以上占 36%。近年来，该村农业的总产值与收入有下滑趋势，家庭年均收入约 5 万元，主要源自外出务工。
+          材料二 图 18 为“某村等高线地形及立体农业示意图”，图 19 为“某村土地利用结构图”。（图表见来源）
+        stem: 29．阅读材料，回答下列问题。（12 分）
+        sub_questions:
+          - {id: "29(1)", type: 简答题, score: 2, stem: 该村土地利用结构的主要特征有______。 , answer: 类型多样；以园地和林地为主，耕地较少, rubric: null, rubric_source: null, rubric_status: not_found, rubric_note: 未见官方评分细则。, verified: true}
+          - {id: "29(2)", type: 简答题, score: 3, stem: 分析该村立体农业空间布局形成的主要自然原因。______ , answer: 地形以低山、丘陵为主；气候为亚热带季风气候，雨热同期；灌溉水源充足, rubric: null, rubric_source: null, rubric_status: not_found, rubric_note: 未见官方评分细则。, verified: true}
+          - {id: "29(3)", type: 简答题, score: 4, stem: 指出该村目前经济社会发展中出现的主要问题。______ , answer: 劳动力流失；人口老龄化；产业结构单一；农业衰退, rubric: null, rubric_source: null, rubric_status: not_found, rubric_note: 未见官方评分细则。, verified: true}
+          - {id: "29(4)", type: 简答题, score: 3, stem: 依据当地资源利用状况，为振兴该村经济可积极拓展的产业有______。 , answer: 生态农业；特色农产品加工业；观光农业；农村电商, rubric: null, rubric_source: null, rubric_status: not_found, rubric_note: 未见官方评分细则。, verified: true}
+
+  - name: 综合题（选做题）
+    note: 本题包括 A、B、C、D 四小题，请选定其中两题作答；若多做，按作答的前两题评分。每题 10 分（本库不声明选考题合计满分）。
+    questions:
+      - id: "30A"
+        type: 选考题（海洋地理）
+        score: 10
+        material: 阿拉伯海是北印度洋的一部分，面积约 386 万平方千米，是全球表层海水温度最高的海域之一。图 20 为“阿拉伯海海底地形图”，图 21 为“7 月份阿拉伯海表层海水温度分布图”。（图见来源）
+        stem: 30.A [海洋地理] 回答下列问题。（10 分）
+        sub_questions:
+          - {id: "30A(1)", type: 简答题, score: 2, stem: 图中甲处海底地形为______，判断理由为____________。 , answer: "大陆坡；深度较大，坡度陡", rubric: null, rubric_source: null, rubric_status: not_found, rubric_note: 未见官方评分细则。, verified: true}
+          - {id: "30A(2)", type: 简答题, score: 3, stem: 简析阿拉伯海成为全球表层海水温度最高的海域之一的原因。______ , answer: 纬度低，太阳辐射强；晴天多，日照时间长；受周边陆地影响大, rubric: null, rubric_source: null, rubric_status: not_found, rubric_note: 未见官方评分细则。, verified: true}
+          - {id: "30A(3)", type: 简答题, score: 2, stem: 说明 7 月份阿拉伯海表层海水温度的分布特征。______ , answer: 东南高，西北低；西部形成一个低温中心, rubric: null, rubric_source: null, rubric_status: not_found, rubric_note: 未见官方评分细则。, verified: true}
+          - id: "30A(4)"
+            type: 简答题
+            score: 3
+            stem: 乙海区可能出现的最主要的海洋环境问题是______，其危害有____________。
+            answer: 海洋石油污染。破坏海洋生态；危害渔业发展；影响海滨旅游。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 未见官方评分细则。
+            verified: true
+      - id: "30B"
+        type: 选考题（城乡规划）
+        score: 10
+        material: 某县地处平原，位于暖温带半湿润大陆性季风气候区。图 22 为“某县城区规划示意图”。（图见来源）
+        stem: 30.B [城乡规划] 回答下列问题。（10 分）
+        sub_questions:
+          - {id: "30B(1)", type: 简答题, score: 3, stem: 该城市道路网络类型为_______，对城市交通的影响有____________。 , answer: "方格状。交通分散灵活；不便于对角线方向交通联系。", rubric: null, rubric_source: null, rubric_status: not_found, rubric_note: 未见官方评分细则。, verified: true}
+          - {id: "30B(2)", type: 简答题, score: 3, stem: 图中①地最适宜布局的功能区为_______，理由有____________。 , answer: "仓储区。临近客货运总站，便于货物集散；地处城市郊外，地价低。", rubric: null, rubric_source: null, rubric_status: not_found, rubric_note: 未见官方评分细则。, verified: true}
+          - {id: "30B(3)", type: 简答题, score: 2, stem: 概括甲类功能区布局的相同点。______ , answer: 布局在城市外围；沿交通线分布, rubric: null, rubric_source: null, rubric_status: not_found, rubric_note: 未见官方评分细则。, verified: true}
+          - {id: "30B(4)", type: 简答题, score: 2, stem: 指出该规划在提升人居环境质量方面采取的措施。______ , answer: 工业与居住区之间有绿地隔离；沿河打造生态走廊；绿地面积大, rubric: null, rubric_source: null, rubric_status: not_found, rubric_note: 未见官方评分细则。, verified: true}
+      - id: "30C"
+        type: 选考题（旅游地理）
+        score: 10
+        material: 黄山市某镇有国家级文物保护单位 2 处，国家级历史文化名村 2 处，国家 5A 级和 4A 级景区各 1 处，年接待游客量约 110 万人。图 23 为“某镇旅游资源分布图”。（图见来源）
+        stem: 30.C [旅游地理] 回答下列问题。（10 分）
+        sub_questions:
+          - {id: "30C(1)", type: 简答题, score: 3, stem: 该镇旅游资源的特点有____________。 , answer: 旅游资源类型多样；品质高；自然和人文旅游资源组合好, rubric: null, rubric_source: null, rubric_status: not_found, rubric_note: 未见官方评分细则。, verified: true}
+          - {id: "30C(2)", type: 简答题, score: 2, stem: 简述该镇发展旅游业所拥有的有利条件。______ , answer: 交通便利；旅游资源丰富；距客源市场近, rubric: null, rubric_source: null, rubric_status: not_found, rubric_note: 未见官方评分细则。, verified: true}
+          - {id: "30C(3)", type: 简答题, score: 2, stem: 根据该地资源特点，请设计两个旅游主题。______ , answer: 古韵风情体验游，山水养生游，农家体验游, rubric: null, rubric_source: null, rubric_status: not_found, rubric_note: 未见官方评分细则。, verified: true}
+          - {id: "30C(4)", type: 简答题, score: 3, stem: 说明发展旅游业对该镇产生的积极影响。______ , answer: 促进经济发展；增加就业；改善基础设施和服务设施；保护历史文化遗迹, rubric: null, rubric_source: null, rubric_status: not_found, rubric_note: 未见官方评分细则。, verified: true}
+      - id: "30D"
+        type: 选考题（环境保护）
+        score: 10
+        material: |
+          为评估农药施用对农业环境的影响程度，某农技推广中心选择生产条件相似，无工业污染的 A、B 两区进行对比试验。
+          在作物生长期内，A 区施用农药 2 次，用量 1259.25g/hm2，施用 4 种农药；B 区施用农药 5 次，用量 2959.05g/hm2，
+          施用 7 种农药。表 2 为“A、B 两区环境质量检测结果”，图 24 为“A、B 两区两种农田有益生物密度变化图”。（图表见来源）
+        stem: 30.D [环境保护] 回答下列问题。（10 分）
+        sub_questions:
+          - {id: "30D(1)", type: 简答题, score: 2, stem: 对照相关标准，分析农药施用对 A、B 两区水、土环境质量的影响。______ , answer: "A 区水、土各指标均合格；B 区镉和阴离子表面活性剂超标。", rubric: null, rubric_source: null, rubric_status: not_found, rubric_note: 未见官方评分细则。, verified: true}
+          - {id: "30D(2)", type: 简答题, score: 1, stem: 据试验结果，比较 A、B 两区有益生物密度的差异。______ , answer: A 区有益生物密度较大（B 区有益生物密度较小）, rubric: null, rubric_source: null, rubric_status: not_found, rubric_note: 未见官方评分细则。, verified: true}
+          - {id: "30D(3)", type: 简答题, score: 3, stem: 简析 A、B 两区环境和生态质量差异产生的原因。______ , answer: B 区施用农药次数多；用量大；种类多, rubric: null, rubric_source: null, rubric_status: not_found, rubric_note: 未见官方评分细则。, verified: true}
+          - {id: "30D(4)", type: 简答题, score: 4, stem: 为保护生态环境，在农业生产中应如何科学合理地施用农药？______ , answer: 控制农药使用的频率和用量；选择高效低毒农药；农药防治与生物防治相结合；加强对农户施用农药的指导, rubric: null, rubric_source: null, rubric_status: not_found, rubric_note: 未见官方评分细则。, verified: true}

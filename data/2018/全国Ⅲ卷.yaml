@@ -1,0 +1,338 @@
+meta:
+  year: 2018
+  paper: 全国Ⅲ卷
+  region: 全国
+  province:
+  - 云南
+  - 广西
+  - 贵州
+  - 四川
+  - 西藏
+  subject: 地理
+  exam_type: 普通高考
+  source:
+    name: 南京市江宁高级中学
+    url: http://www.jnsms.net.cn/Html/201809/NewShow-3544.html
+    accessed: '2026-11-30'
+  completeness: full
+  notes: '仅收录2018年全国卷Ⅲ（新课标Ⅲ卷）文综地理部分：选择题1～11题、必考题36（22分）/37（24分）、选考题43/44（二选一，原卷题号如此）。
+
+    选择题44分＋必考题46分＋选考题10分，满分100分。
+
+    36/37题分值：36为8/8/6，37为4/8/8/4，两源一致。
+
+    评分细则未找到官方原文，综合题与选考题一律 rubric_status: not_found。'
+verification:
+  method: dual_domain
+  status: verified
+  checked_at: '2026-11-30'
+  rule: 两个不同注册域名的同源试卷，逐题核对题干、题号、选项与分值一致；答案另行多源比对。
+  sources:
+  - domain: jnsms.net.cn
+    title: 2018高考地理试卷全国3卷
+    url: http://www.jnsms.net.cn/Html/201809/NewShow-3544.html
+    format: 网页文字版
+    used_for: 题干、题号、选项、分值、答案、解析
+  - domain: yysedu.cn
+    title: 2018全国卷Ⅲ地理部分（岳阳市第四中学）
+    url: http://4z.yysedu.cn/jytyj/55623/56015/56017/56059/56063/content_1501182.html
+    format: 网页文字版
+    used_for: 题干、题号、选项、分值、答案核对
+  question_text: 两源均为2018年新课标Ⅲ卷文综地理：1～11题题干与四选项、36（8/8/6）与37（4/8/8/4）各小问分值、43/44设问逐题一致。
+  answer_key: 1 C、2 A、3 D、4 C、5 B、6 A、7 C、8 D、9 B、10 D、11 B；jnsms 答案表与 yysedu 逐题答案一致。
+  discrepancies: ''
+  rubric_note: 检索两源，未见官方评分细则原文；含分值参考答案不等于细则，故一律 not_found。
+sections:
+- name: 选择题
+  note: 本题共11小题，每小题4分，共44分。在每小题给出的四个选项中，只有一项是符合题目要求的。
+  materials:
+    C1: 油纸伞是我国非物质文化遗产，采用传统方法，全手工制作。油纸伞以竹为骨，以纸或丝绸为面，刷桐油以增强韧性并防水，但长期置于干燥环境中易变脆、开裂。近年来，油纸伞走俏国际市场。据此完成1～2题。
+    C2: 大别山区某国家级贫困县农民可分为跨村种田大户农民、种植自家承包地农民、本地务工务农兼业农民和常年外出务工农民等类型。该县以当地优势资源为基础的加工企业在县城活力较弱，但在中心集镇活力较强。图1示意该县居民点的等级结构。据此完成3～5题。
+    C3: 贝加尔湖（图2）是世界上最深的湖泊，监测表明湖水深度还在加大。贝加尔湖湖底沉积物巨厚，可达8千米。据此完成6～8题。
+    C4: 澳大利亚（图3）某地区降水稀少，自然景观极度荒凉，气温年较差大，夏季最高气温可达50℃，冬季气温较低。早年，该地区的矿工经常在矿井里躲避炎热天气，长此以往便形成了具有当地特色的地下住宅（图4）。据此完成9～11题。
+  questions:
+  - id: '1'
+    type: 单项选择题
+    score: 4
+    material_ref: C1
+    stem: 与现代钢骨布面伞相比，油纸伞走俏国际市场依赖的主要优势是
+    options:
+    - A. 携带方便
+    - B. 适用地广
+    - C. 文化蕴涵
+    - D. 经久耐用
+    answer: C
+    rubric: null
+    rubric_source: null
+    rubric_status: not_applicable
+    verified: true
+  - id: '2'
+    type: 单项选择题
+    score: 4
+    material_ref: C1
+    stem: 下列地区中，宜作为油纸伞重点推销市场的是
+    options:
+    - A. 欧洲西部
+    - B. 中亚
+    - C. 中东
+    - D. 撒哈拉以南非洲
+    answer: A
+    rubric: null
+    rubric_source: null
+    rubric_status: not_applicable
+    verified: true
+  - id: '3'
+    type: 单项选择题
+    score: 4
+    material_ref: C2
+    stem: 与县城相比，中心集镇以当地优势资源为基础的加工企业活力较强的主要原因是
+    options:
+    - A. 基础设施较完善
+    - B. 更接近消费市场
+    - C. 资金供应较充裕
+    - D. 更易招募劳动力
+    answer: D
+    rubric: null
+    rubric_source: null
+    rubric_status: not_applicable
+    verified: true
+  - id: '4'
+    type: 单项选择题
+    score: 4
+    material_ref: C2
+    stem: 面向某类型农民的需求，有专家建议在该县推进“村—中心集镇双栖”居住模式，这种模式旨在方便该类型农民
+    options:
+    - A. 从事商业活动
+    - B. 留守子女上学
+    - C. 兼顾务工务农
+    - D. 扩大种田规模
+    answer: C
+    rubric: null
+    rubric_source: null
+    rubric_status: not_applicable
+    verified: true
+  - id: '5'
+    type: 单项选择题
+    score: 4
+    material_ref: C2
+    stem: 为了实施乡村振兴战略，带领农民脱贫致富，该国家级贫困县可采取的有效措施是 ①推广大规模机械化种植 ②鼓励外出务工农民回乡创业 ③引导传统农民多种经营 ④推进中心集镇房地产开发
+    options:
+    - A. ①②
+    - B. ②③
+    - C. ③④
+    - D. ①④
+    answer: B
+    rubric: null
+    rubric_source: null
+    rubric_status: not_applicable
+    verified: true
+  - id: '6'
+    type: 单项选择题
+    score: 4
+    material_ref: C3
+    stem: 贝加尔湖形成于
+    options:
+    - A. 地壳断陷集水
+    - B. 火山口集水
+    - C. 河流改道
+    - D. 滑坡阻断河流
+    answer: A
+    rubric: null
+    rubric_source: null
+    rubric_status: not_applicable
+    verified: true
+  - id: '7'
+    type: 单项选择题
+    score: 4
+    material_ref: C3
+    stem: 贝加尔湖湖底沉积物巨厚，且湖水深度还在加大，说明
+    options:
+    - A. 湖区降水量加大
+    - B. 入湖径流增多
+    - C. 湖盆在加深
+    - D. 入湖泥沙增多
+    answer: C
+    rubric: null
+    rubric_source: null
+    rubric_status: not_applicable
+    verified: true
+  - id: '8'
+    type: 单项选择题
+    score: 4
+    material_ref: C3
+    stem: 贝加尔湖湖水更新缓慢的主要原因是
+    options:
+    - A. 湖面蒸发弱
+    - B. 湖泊面积大
+    - C. 湖水盐度低
+    - D. 湖水深度大
+    answer: D
+    rubric: null
+    rubric_source: null
+    rubric_status: not_applicable
+    verified: true
+  - id: '9'
+    type: 单项选择题
+    score: 4
+    material_ref: C4
+    stem: 该类地下住宅可能分布于图3所示的
+    options:
+    - A. ①地附近
+    - B. ②地附近
+    - C. ③地附近
+    - D. ④地附近
+    answer: B
+    rubric: null
+    rubric_source: null
+    rubric_status: not_applicable
+    verified: true
+  - id: '10'
+    type: 单项选择题
+    score: 4
+    material_ref: C4
+    stem: 该类地下住宅通天井的主要作用是
+    options:
+    - A. 收集雨水
+    - B. 方便通信
+    - C. 增加采光
+    - D. 通风换气
+    answer: D
+    rubric: null
+    rubric_source: null
+    rubric_status: not_applicable
+    verified: true
+  - id: '11'
+    type: 单项选择题
+    score: 4
+    material_ref: C4
+    stem: 推测该类地下住宅 ①室温不变 ②冬暖夏凉 ③类似黄土高原的窑洞 ④类似草原的蒙古包
+    options:
+    - A. ①③
+    - B. ②③
+    - C. ①④
+    - D. ②④
+    answer: B
+    rubric: null
+    rubric_source: null
+    rubric_status: not_applicable
+    verified: true
+- name: 非选择题（必考题）
+  note: 第36～37题为必考题，每个试题考生都必须作答，共46分。
+  questions:
+  - id: '36'
+    type: 综合题
+    score: 22
+    material: 1991年博茨瓦纳在索瓦（图8）建立纯碱厂，采盐沼地下卤水，入蒸发池，再用蒸发后的浓缩卤水生产纯碱，纯碱产品主要销往南非。近年来，由于采取环保新工艺和来自美国产品的竞争，纯碱厂常处于亏损状态。
+    stem: 阅读图文材料，完成下列要求。
+    sub_questions:
+    - id: 36(1)
+      type: 简答题
+      score: 8
+      stem: 指出索瓦附近利于卤水蒸发的地形和气候条件。
+      answer: 地形：位于（南非）高原上的低洼（盆）地，地表平坦。气候：（属于热带草原气候，全年高温，分干湿季）干季长，高温少雨，光照强，蒸发旺盛。
+      rubric: null
+      rubric_source: null
+      rubric_status: not_found
+      rubric_note: 已检索多个来源，未见官方评分细则原文；所录为网络整理参考答案，不冒充细则。
+      verified: true
+    - id: 36(2)
+      type: 简答题
+      score: 8
+      stem: 分析在索瓦建纯碱厂有利和不利的社会经济条件。
+      answer: 有利条件：接近原料地；可用地广（地价低）。不利条件：交通不便，距离市场远，基础设施不足（投入高）。
+      rubric: null
+      rubric_source: null
+      rubric_status: not_found
+      rubric_note: 已检索多个来源，未见官方评分细则原文；所录为网络整理参考答案，不冒充细则。
+      verified: true
+    - id: 36(3)
+      type: 简答题
+      score: 6
+      stem: 近年来，纯碱厂常处于亏损状态。当地对是否关闭纯碱厂有不同观点，表明你支持的观点并说明理由。
+      answer: 同意关闭：技术水平较低，生产成本高，运费高，竞争力弱，短期内难以改变亏损状态；国内资金不足；市场狭小（主要销往南非）。不同意关闭：保护民族工业，保障就业，带动当地相关产业的发展。
+      rubric: null
+      rubric_source: null
+      rubric_status: not_found
+      rubric_note: 已检索多个来源，未见官方评分细则原文；所录为网络整理参考答案，不冒充细则。
+      verified: true
+    rubric: null
+    rubric_source: null
+    rubric_status: not_found
+    rubric_note: '综合题按小问标注，各小问 rubric_status: not_found。'
+  - id: '37'
+    type: 综合题
+    score: 24
+    material: 图9为春季T时刻亚洲部分地区的海平面气压分布图。
+    stem: 阅读图文材料，完成下列要求。
+    sub_questions:
+    - id: 37(1)
+      type: 简答题
+      score: 4
+      stem: 指出控制图示区域的两个气压系统及位置关系。
+      answer: 高压；低压；高压位于低压西北。
+      rubric: null
+      rubric_source: null
+      rubric_status: not_found
+      rubric_note: 已检索多个来源，未见官方评分细则原文；所录为网络整理参考答案，不冒充细则。
+      verified: true
+    - id: 37(2)
+      type: 简答题
+      score: 8
+      stem: T时刻该区域的锋面数量发生了变化。推测T时刻前该区域锋面的数量，并分别说明锋面形成的原因。
+      answer: 3个。在低压（气旋）中，四周空气汇集，北上的暖空气与南下的冷空气之间形成锋面，气旋逆时针旋转，形成冷锋和暖锋两个锋面。（冷）高压内的冷空气东移南下，形成冷锋。
+      rubric: null
+      rubric_source: null
+      rubric_status: not_found
+      rubric_note: 已检索多个来源，未见官方评分细则原文；所录为网络整理参考答案，不冒充细则。
+      verified: true
+    - id: 37(3)
+      type: 简答题
+      score: 8
+      stem: 预测P点将要发生的天气变化。
+      answer: 暖锋过境，降水概率高，气温升高；暖空气控制，天气转好，气温较高；冷锋过境，气温下降，可能有降水，风力加强；冷空气控制，晴朗，气温低。
+      rubric: null
+      rubric_source: null
+      rubric_status: not_found
+      rubric_note: 已检索多个来源，未见官方评分细则原文；所录为网络整理参考答案，不冒充细则。
+      verified: true
+    - id: 37(4)
+      type: 简答题
+      score: 4
+      stem: 说明该区域春季天气系统活跃的原因。
+      answer: 中低纬度升温快，（高纬尚未明显增强，）南北温差大，气压梯度大，大气运动快（冬季风与夏季风转换期，天气系统交替控制）。
+      rubric: null
+      rubric_source: null
+      rubric_status: not_found
+      rubric_note: 已检索多个来源，未见官方评分细则原文；所录为网络整理参考答案，不冒充细则。
+      verified: true
+    rubric: null
+    rubric_source: null
+    rubric_status: not_found
+    rubric_note: '综合题按小问标注，各小问 rubric_status: not_found。'
+- name: 非选择题（选考题）
+  note: 共10分。请考生从2道地理选考题中任选一题作答，如果多做，则按所做的第一题计分。
+  questions:
+  - id: '43'
+    type: 选考题（旅游地理）
+    score: 10
+    material: 格陵兰岛（图10）是世界上最大的岛屿，在这里可以看到壮观的冰原，深邃的峡湾，珍稀的北极熊、北极狐、麝牛、鲸等动物，并能了解岛上因纽特人的生产生活方式。
+    stem: 说明格陵兰岛不宜进行大规模旅游开发的理由。
+    answer: 地处高纬，生态脆弱，一旦破坏，很难恢复，直接威胁珍稀动物的生存；适宜旅行的时间短，旅游设施维护费用高；格陵兰岛的居民少且分散，大多局限于沿海地区的小居民点，旅游接待能力有限；外来文化对当地传统文化造成冲击，干扰因纽特人独特的生产生活方式。
+    rubric: null
+    rubric_source: null
+    rubric_status: not_found
+    rubric_note: 已检索多个来源，未见官方评分细则原文。
+    answer_note: 开放性试题，所录为网络整理参考答案示例，非唯一答案。
+    verified: false
+  - id: '44'
+    type: 选考题（环境保护）
+    score: 10
+    material: “洪水一片天，枯水一条线”是鄱阳湖的真实写照。“堑秋湖”是鄱阳湖区一种传统的捕鱼作业模式。渔民在湖滩筑堤，形成一个个碟形湖，以便秋季鄱阳湖退水时截留更多的水和鱼。10月份一些以水生动物为食物的候鸟陆续迁入湖区越冬，渔民也开始在碟形湖放水捕鱼。至次年1月，碟形湖水干鱼尽，3月份候鸟陆续迁离。
+    stem: 分析“堑秋湖”捕鱼模式对鄱阳湖区候鸟越冬的积极和消极影响，并针对其消极影响提出改进建议。
+    answer: 积极影响：扩大了鄱阳湖区越冬候鸟觅食和栖息的范围。消极影响：碟形湖水干鱼尽的时间早于候鸟迁离的时间，减少候鸟食物来源和缩小栖息地范围。改进建议：采用分批次轮流放水，或延长放水时间，或只捕大鱼留下底水和小鱼等方式，以保证候鸟在迁离前有足够食物和栖息地。依法对湖区生态环境进行保护，对渔民为护鸟而产生的经济损失给予补偿。
+    rubric: null
+    rubric_source: null
+    rubric_status: not_found
+    rubric_note: 已检索多个来源，未见官方评分细则原文。
+    answer_note: 开放性试题，所录为网络整理参考答案示例，非唯一答案。
+    verified: false

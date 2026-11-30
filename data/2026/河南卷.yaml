@@ -333,10 +333,15 @@ sections:
             stem: 归纳闵行经济技术开发区产业转型升级的特征。
             answer: |
               产业由劳动密集型向技术导向型升级，研发实力提升；产业结构由以轻工业为主向轻、重工业并举，再到高端制造业发展；主导产业中生物医药逐渐明确，产业特色增强。
-            rubric: null
-            rubric_source: null
-            rubric_status: not_found
-            rubric_note: 已检索多个公开来源，未见官方评分细则原文，不以解析要点冒充细则。
+            rubric: |
+              1 劳动密集型产业转变为资金、技术密集型产业（可替换：从单一生产制造，向制造研发一体化转变）
+              2 轻工业转变为重工业再转变为高新技术产业
+              3 低附加值转变为高附加值产业
+              4 传统产业（工业）转变为新兴产业（工业）（可替换：传统制造业向战略性新兴产业转型）
+              细则补充：5 低端产业转为高端产业。（共4分，任答2点即可）
+            rubric_source: "二手：微信公众号「海豹智慧」《独家整理｜2026年河南省高考地理官方答案、评分细则与考试数据》第17/18/19题（URL见 papers/2026/河南卷/sources/mp.weixin.qq.com-haibao-rubric.txt）"
+            rubric_status: found
+            rubric_note: 已找到带逐点分值的评分细则原文，见 rubric_source。
             verified: true
           - id: "17(2)"
             type: 简答题
@@ -344,10 +349,15 @@ sections:
             stem: 分析 2010 年后闵行经济技术开发区积极布局研发中心的原因。
             answer: |
               上海打造全球科创中心，产业高端化转型对提升技术水平需求迫切；促进产学研结合，加快研发成果转化；延长产业链，聚焦高附加值环节；人才、交通、协作等基础条件良好。
-            rubric: null
-            rubric_source: null
-            rubric_status: not_found
-            rubric_note: 已检索多个公开来源，未见官方评分细则原文，不以解析要点冒充细则。
+            rubric: |
+              1 完善/延长产业链，或完善产业配套体系
+              2 完善/优化/升级/调整产业结构（布局）
+              3 优化/创新/改良/提高生产技术（创新），或推动技术创新，或强化核心技术自主能力
+              4 生产效率提高/生产工艺改良/改进/生产成本下降
+              5 提高产品附加值/经济效益/市场竞争力/影响力/提升单位用地效益。（共6分，任答3点）
+            rubric_source: "二手：微信公众号「海豹智慧」《独家整理｜2026年河南省高考地理官方答案、评分细则与考试数据》第17/18/19题（URL见 papers/2026/河南卷/sources/mp.weixin.qq.com-haibao-rubric.txt）"
+            rubric_status: found
+            rubric_note: 已找到带逐点分值的评分细则原文，见 rubric_source。
             verified: true
           - id: "17(3)"
             type: 简答题
@@ -355,10 +365,13 @@ sections:
             stem: 说明闵行经济技术开发区回购低效用地并精准招商的目的。
             answer: |
               盘活存量空间，提高土地利用效率；清理传统企业，为新兴产业腾出空间，优化产业结构；精准引进配套产业，完善产业链协同，促进产业集群合作。
-            rubric: null
-            rubric_source: null
-            rubric_status: not_found
-            rubric_note: 已检索多个公开来源，未见官方评分细则原文，不以解析要点冒充细则。
+            rubric: |
+              1 缓解土地供需矛盾/减少用地浪费/减少用地压力/用地不足/提高土地利用效率（效益）
+              2 淘汰劣势产业/发展优势产业/发展高端产业/发展高新技术产业/优化产业结构/推进产业升级/打造高端产业引领高地
+              3 优化产业空间布局/促进优势产业集聚（集群）。（共6分，任答3点）
+            rubric_source: "二手：微信公众号「海豹智慧」《独家整理｜2026年河南省高考地理官方答案、评分细则与考试数据》第17/18/19题（URL见 papers/2026/河南卷/sources/mp.weixin.qq.com-haibao-rubric.txt）"
+            rubric_status: found
+            rubric_note: 已找到带逐点分值的评分细则原文，见 rubric_source。
             verified: true
 
       - id: "18"
@@ -380,10 +393,12 @@ sections:
             answer: |
               出山口处建渠原因：地势较高且平坦开阔，便于大规模自流引水，水源充足。
               多渠首引水原因：适应地势落差，分散水流能量，扩大灌区面积，满足泄洪需求，分散泥沙输送路径。
-            rubric: null
-            rubric_source: null
-            rubric_status: not_found
-            rubric_note: 已检索多个公开来源，未见官方评分细则原文，不以解析要点冒充细则。
+            rubric: |
+              一、出山口（2分）以下任答一个：1 地势高/地势差异大/地势落差大，有利于自流引水（只答后半分也可给分，只写前半部分不给分）；2 河床稳定，不易损毁。
+              二、多渠首（2分）以下任答一个：1 多渠首，引水量大/灌溉面积大（广）/覆盖面积大（广）；2 多渠首，修建难度低；3 分散泥沙淤积风险，便于疏浚和修复。（共4分，任答两点即可）
+            rubric_source: "二手：微信公众号「海豹智慧」《独家整理｜2026年河南省高考地理官方答案、评分细则与考试数据》第17/18/19题（URL见 papers/2026/河南卷/sources/mp.weixin.qq.com-haibao-rubric.txt）"
+            rubric_status: found
+            rubric_note: 已找到带逐点分值的评分细则原文，见 rubric_source。
             verified: true
           - id: "18(2)"
             type: 简答题
@@ -391,10 +406,13 @@ sections:
             stem: 分析引漳十二渠建成后，“恶田”能够成为“膏腴之地”的原因。
             answer: |
               保障灌溉用水，改善墒情；雨季排涝，减轻洪水威胁；带来肥沃泥沙，提高土壤肥力；淋洗表土盐分，抑制盐碱化。
-            rubric: null
-            rubric_source: null
-            rubric_status: not_found
-            rubric_note: 已检索多个公开来源，未见官方评分细则原文，不以解析要点冒充细则。
+            rubric: |
+              1 减灾/灌溉2分：干旱时期引水灌溉减轻旱灾威胁（干旱时可以引水灌溉/减轻旱灾威胁/缓解旱情/水源充足，任答都可给分）。
+              2 肥力2分（注重因果）：漳河含沙量高，灌溉后可以落淤肥田（泥沙淤积/提高肥力/增加有机质/改善土壤结构）。
+              3 淋盐2分（注重因果）：漳河水能淋洗土壤表层盐分，改善盐碱地（淋洗/淋盐/冲刷/稀释盐分，降低土壤盐分）。（共6分，任答三点即可）
+            rubric_source: "二手：微信公众号「海豹智慧」《独家整理｜2026年河南省高考地理官方答案、评分细则与考试数据》第17/18/19题（URL见 papers/2026/河南卷/sources/mp.weixin.qq.com-haibao-rubric.txt）"
+            rubric_status: found
+            rubric_note: 已找到带逐点分值的评分细则原文，见 rubric_source。
             verified: true
           - id: "18(3)"
             type: 简答题
@@ -402,10 +420,12 @@ sections:
             stem: 简述数字孪生灌区建设对漳南灌区水资源利用与管理的意义。
             answer: |
               加强水文要素监测，提供数据支持；协调水量分配，统筹上下游用水；调整水沙下泄和清淤，延长灌渠寿命；精准调控闸门，防汛抗旱。
-            rubric: null
-            rubric_source: null
-            rubric_status: not_found
-            rubric_note: 已检索多个公开来源，未见官方评分细则原文，不以解析要点冒充细则。
+            rubric: |
+              一、利用（4分）：任答2点。1 有利于漳河灌区水资源的精准调配（高效/合理/充分利用水资源）；2 提高水资源的利用效率（节约用水）；3 监测河流的水位、水质、流量，保障供水安全。
+              二、管理（2分）：1 降低管理成本，人力成本；2 提高管理效率；3 减少人力投入/减少劳动力投入/减少成本/提高管理效率。（共6分）
+            rubric_source: "二手：微信公众号「海豹智慧」《独家整理｜2026年河南省高考地理官方答案、评分细则与考试数据》第17/18/19题（URL见 papers/2026/河南卷/sources/mp.weixin.qq.com-haibao-rubric.txt）"
+            rubric_status: found
+            rubric_note: 已找到带逐点分值的评分细则原文，见 rubric_source。
             verified: true
 
       - id: "19"
@@ -426,10 +446,13 @@ sections:
             stem: 说明气候变暖对多年冻土台地的影响。
             answer: |
               冻土消融，不饱和土壤减少，饱和土壤增加；连续平坦的多年冻土台地趋于破碎，出现低洼沼泽；多年冻土层变薄，融化层、土壤层变厚。
-            rubric: null
-            rubric_source: null
-            rubric_status: not_found
-            rubric_note: 已检索多个公开来源，未见官方评分细则原文，不以解析要点冒充细则。
+            rubric: |
+              1 台地/地面高度降低/下陷/塌陷/沉降（2分）
+              2 台地面积萎缩/减小/破碎/减少（2分）
+              3 台地消失/演变为沼泽（2分）。（共4分，三点任选两点；面积写变薄、变厚不给分）
+            rubric_source: "二手：微信公众号「海豹智慧」《独家整理｜2026年河南省高考地理官方答案、评分细则与考试数据》第17/18/19题（URL见 papers/2026/河南卷/sources/mp.weixin.qq.com-haibao-rubric.txt）"
+            rubric_status: found
+            rubric_note: 已找到带逐点分值的评分细则原文，见 rubric_source。
             verified: true
           - id: "19(2)"
             type: 简答题
@@ -437,10 +460,13 @@ sections:
             stem: 分析水分条件在森林消失和恢复过程中的作用。
             answer: |
               短期，冻土消融，土壤饱和渍水，沼泽化，影响根系生长，森林退化。长期，随着蒸发加剧、沼泽连通排水，水量收支逐渐平衡，且泥炭藓丘堆高，土壤透气性改善，满足乔木生长需要，森林逐渐恢复。
-            rubric: null
-            rubric_source: null
-            rubric_status: not_found
-            rubric_note: 已检索多个公开来源，未见官方评分细则原文，不以解析要点冒充细则。
+            rubric: |
+              分析水分条件在森林消失（2分）和恢复（4分）过程中的作用。
+              消失：体现因果，必须有森林消失。因：土壤水分条件（土壤饱和/土壤含水量多/变为沼泽）；果：必有森林消失/森林无法生长。
+              恢复：必有因果，必有森林恢复。因：2分 排水条件（排水条件好/蒸发强）；2分 土壤水分（水分变少/减少/变为不饱和土壤/沼泽连通，排水条件改善）；果：森林恢复。（共6分，任答3点）
+            rubric_source: "二手：微信公众号「海豹智慧」《独家整理｜2026年河南省高考地理官方答案、评分细则与考试数据》第17/18/19题（URL见 papers/2026/河南卷/sources/mp.weixin.qq.com-haibao-rubric.txt）"
+            rubric_status: found
+            rubric_note: 已找到带逐点分值的评分细则原文，见 rubric_source。
             verified: true
           - id: "19(3)"
             type: 简答题
@@ -449,10 +475,13 @@ sections:
             answer: |
               南部率先恢复。
               理由：纬度相对较低，热量条件最好；蒸发相对旺盛，沼泽率先排干；演替开始最早，已度过沼泽阶段。
-            rubric: null
-            rubric_source: null
-            rubric_status: not_found
-            rubric_note: 已检索多个公开来源，未见官方评分细则原文，不以解析要点冒充细则。
+            rubric: |
+              1 位置2分：南部地区/南方
+              2 纬度2分：纬度较低/热量较好/气温较高/光热条件好/距赤道较近/气候温暖
+              3 冻土2分：多年冻土较薄/分布少/规模小/多年冻土融化早。（共6分，任答3点）
+            rubric_source: "二手：微信公众号「海豹智慧」《独家整理｜2026年河南省高考地理官方答案、评分细则与考试数据》第17/18/19题（URL见 papers/2026/河南卷/sources/mp.weixin.qq.com-haibao-rubric.txt）"
+            rubric_status: found
+            rubric_note: 已找到带逐点分值的评分细则原文，见 rubric_source。
             verified: true
           - id: "19(4)"
             type: 简答题

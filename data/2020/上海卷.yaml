@@ -16,7 +16,9 @@ meta:
     上海考试院不公开该卷官方原件，所获均为第三方转载：zizzs.com 提供 6 页文字版 PDF（含图、表），
     ttzyw.com 提供逐题解析版，51jiaoxi.com 提供 Word 版。三站题干、题号、分值一致，但均非考试院原件；
     参考答案仅 ttzyw.com 一源，故题目级 verified 一律为 false，verification.status 定为 partial。
-    未检索到含得分点与分值的官方评分细则，综合题各小问一律 rubric_status: not_found。
+    deep-dive 阶段在 sina.com.cn（新浪博客转载的参考答案）与 wenku.baidu.com 找到23、25、26题
+    明确逐点分值（如“（2分）”“每点2分”），按协议以 found 收录并标“二手”；
+    其余小问来源仅给要点或总分，仍为 not_found，不以解析反推。
 verification:
   method: dual_domain
   status: partial
@@ -55,7 +57,11 @@ verification:
   rubric_note: |
     检索范围：zizzs.com、ttzyw.com、51jiaoxi.com、21cnjy.com、ksft.cn、book118.com。
     所获为第三方试卷转载与逐题解析，解析仅说明“为什么”，未逐点给出分值，不是官方评分细则。
-    未获得上海市教育考试院发布的含得分点与分值的评分细则，故综合题各小问 rubric_status: not_found，rubric: null。
+    检索 zizzs.com、ttzyw.com、51jiaoxi.com、sina.com.cn、wenku.baidu.com。
+    sina.com.cn 转载的《2020年上海市普通高中学业水平等级性考试 地理参考答案》仅对23、25、26题
+    给出明确逐点分值（“（2分）”“每点2分”“每点两分，共4分”），按协议以 found 收录并标二手来源；
+    22、24、27—32题来源仅给要点或“任答N点/共N分”的总分，无逐点分值，一律保持 not_found。
+    不以解析反推细则。原文见 papers/2020/上海卷/sources/sina.com.cn-rubric.txt。
 
 sections:
   - name: 选择题
@@ -304,10 +310,10 @@ sections:
             answer: |
               变化：湿地不断减少，已开发区域不断增加。
               影响：湿地减少，调洪蓄洪能力减弱，洪涝加剧；开发区域增加，地面硬化、下渗减少、地表径流增加，洪涝概率增加。
-            rubric: null
-            rubric_source: null
-            rubric_status: not_found
-            rubric_note: 仅获第三方解析版参考答案与解析，未获官方评分细则。
+            rubric: 湿地不断减少，已开发区域不断增加（2分）；湿地减少，调洪蓄洪能力减弱，洪涝加剧；开发区域增加，造成地面硬质化，下渗减少，地形径流增加，增加了洪涝灾害发生的概率（每点2分）
+            rubric_source: 二手：sina.com.cn（转载《地理参考答案》）
+            rubric_status: found
+            rubric_note: 二手转载参考答案的逐点分值原文，非考试院官网原件。见 papers/2020/上海卷/sources/sina.com.cn-rubric.txt。
             verified: false
           - id: "24"
             type: 简答题
@@ -334,20 +340,24 @@ sections:
             score: 6
             stem: 概述长三角PM2.5浓度南北差异并说明该差异主要原因。（6分）
             answer: 南北地域分异明显，北高南低。原因：北方工业和生活排放污染物较多，在冬季风影响下向南扩散；长三角北部工业烟尘排放量多于南部浙江；北部降水少，南部降水较多有利于PM2.5沉降（任答2点）。
-            rubric: null
-            rubric_source: null
-            rubric_status: not_found
-            rubric_note: 仅获第三方解析版参考答案与解析，未获官方评分细则。
+            rubric: |
+              差异：南北地域分异明显；北高南低（2分）
+              原因：北方地区工业和生活排放污染较多，在冬季风影响下不断向南扩散。长三角北部地区工业烟尘排放量多于南部浙江；北部地区降水少，南部地区降水较多有利于pm2.5污染物沉降（每点两分，共4分）
+            rubric_source: 二手：sina.com.cn（转载《地理参考答案》）
+            rubric_status: found
+            rubric_note: 二手转载参考答案的逐点分值原文，非考试院官网原件。见 papers/2020/上海卷/sources/sina.com.cn-rubric.txt。
             verified: false
           - id: "26"
             type: 简答题
             score: 6
             stem: 推测PM2.5浓度冬夏季节差异并用大气逆温原理解释其原因。（6分）
             answer: 冬季大于夏季。冬季受冬季风影响，地面降温快、气温低，容易出现逆温，大气处于静稳状态，污染物不易扩散；夏季地面气温高，空气对流显著，不容易形成逆温（任答2点）。
-            rubric: null
-            rubric_source: null
-            rubric_status: not_found
-            rubric_note: 仅获第三方解析版参考答案与解析，未获官方评分细则。
+            rubric: |
+              差异：冬季大于夏季（2分）
+              原因：冬季受冬季风影响，地面降温快，气温低，容易出现逆温现象，大气处于静稳状态，污染物不易扩散。夏季地面温度高，空气对流运动显著，不容易形成逆温。（每点两分，共4分）
+            rubric_source: 二手：sina.com.cn（转载《地理参考答案》）
+            rubric_status: found
+            rubric_note: 二手转载参考答案的逐点分值原文，非考试院官网原件。见 papers/2020/上海卷/sources/sina.com.cn-rubric.txt。
             verified: false
           - id: "27"
             type: 简答题

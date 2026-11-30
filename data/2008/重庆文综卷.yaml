@@ -1,0 +1,327 @@
+meta:
+  year: 2008
+  paper: 重庆文综卷
+  region: 重庆
+  subject: 地理
+  exam_type: 普通高考
+  total_score: 100
+  source:
+    name: 二一教育（2008重庆卷文综地理部分 word 版附答案）
+    url: https://zy.21cnjy.com/639043
+    accessed: 2026-11-30
+  completeness: partial
+  notes: |
+    仅收录 2008 年重庆卷文科综合中的地理部分：选择题第 1～11 题（11×4=44 分），
+    综合题第 36 题（36 分，5 小问）与第 39 题地理小问(1)(2)(3)（20 分），地理满分 100 分。
+    题号采用原卷文综地理题号，非网络重排版把政治题算入的 25～35 题号。
+    题干、题号、选项、分值、答案以 zy.21cnjy.com 地理部分 word 版为准，
+    经 max.book118.com、edu.newdu.com、renrendoc.com、doc88.com 等不同域名来源逐题核对一致。
+    未找到可直接下载的文字版原卷 PDF，故未生成页面图，原图以文字描述随材料保留，figures 留空，
+    completeness 记为 partial。综合题各小问仅找到答案要点，未找到含得分点与分值的官方评分细则，标 not_found。
+
+verification:
+  method: dual_domain
+  status: verified
+  checked_at: 2026-11-30
+  rule: 多个不同注册域名的同名试卷，题干、题号、选项、分值逐题一致，答案相互印证，即判定试卷真实。
+  sources:
+    - domain: zy.21cnjy.com
+      title: 2008年普通高等学校招生全国统一考试文科综合能力测试地理部分（重庆卷）（word版，附答案）
+      url: https://zy.21cnjy.com/639043
+      format: 网页文字版（含答案）
+      used_for: 题干、题号、选项、分值、参考答案
+    - domain: max.book118.com
+      title: 重庆高考地理试题目合集.pdf（2008年重庆卷地理）
+      url: https://max.book118.com/html/2021/0904/8001033030004000.shtm
+      format: 网页预览文字版
+      used_for: 第 1～11 题题干、选项独立复核
+    - domain: edu.newdu.com
+      title: 2008年高考试题：重庆2008年高考文科综合试题（答案）
+      url: http://edu.newdu.com/NECE/Arts/OldExam/200908/76191_3.html
+      format: 网页文字版
+      used_for: 地理答案要点复核
+    - domain: renrendoc.com
+      title: 2008年高考文综(重庆市)地理部分及答案
+      url: https://www.renrendoc.com/paper/311705979.html
+      format: 网页预览文字版
+      used_for: 选择题答案、36 题答案复核
+  question_text: |
+    逐题一致。第 1 题"从北京到洛杉矶铁路沿线，占绝对优势的自然景观是（A.针叶林 B.阔叶林 C.半荒漠 D.苔原）"、
+    第 3 题"降水量小于蒸发量的纬度范围是（A.南北纬 10°之间 B.南北纬 10°～40° C.南北纬 30°～60° D.南北纬 50°～80°）"、
+    第 5 题"图 3 中藏宝地及其相对于营地的方位是（A.甲，西北方 B.乙，东北方 C.丙，西南方 D.丁，东南方）"
+    在四源中题干、选项与分值完全相同；第 36 题天气图材料与小问分值亦一致。
+  answer_key: 1 A、2 B、3 B、4 C、5 D、6 C、7 D、8 B、9 B、10 A、11 A
+  discrepancies: |
+    各来源题干、题号、选项与分值总体一致。zy.21cnjy.com 转录存在个别 OCR 错字（如"洛极矶"应为"洛杉矶"），
+    按 max.book118.com 原文订正。
+    第 9 题选项 C：zy.21cnjy.com/639043 与 doc88.com 作"γ<β"，zy.21cnjy.com/703822 作"γ<δ"；
+    两版本均为错误选项（不影响答案 B），本库采用多数来源的"γ<β"。
+  rubric_note: |
+    已检索 zy.21cnjy.com、max.book118.com、edu.newdu.com、renrendoc.com、fx361.com 等来源，
+    仅见参考答案与解析，未找到含得分点与分值的官方评分细则原文。
+    第 36、39 题各小问一律标 rubric_status: not_found，不以解析或答案冒充评分细则。
+
+sections:
+  - name: 选择题
+    note: 本大题共 11 小题，每小题 4 分，共 44 分。在每题给出的四个选项中，只有一项是最符合题目要求的。
+    materials:
+      M1: |
+        白令海峡是亚欧大陆与北美大陆相距最近处，如果在这里修建一条铁路同原有铁路连通，可以为两大陆提供一条便捷的陆上交通通道。读图 1，回答 1～2 题。（原图见试卷，本库无页面图）
+      M2: |
+        读图 2，回答 3～4 题。（原图见试卷，本库无页面图）
+      M3: |
+        某次地理夏令营活动的主办者策划了一次"寻宝"活动。在活动前，每位营员均会获得一张地图（图 3）和一张瀑布照片（图 4）。据此回答 5～6 题。（原图见试卷，本库无页面图）
+      M4: |
+        甲、乙、丙、丁分别为 2008 年北京奥运会奥运圣火境外传递途径的 4 个城市。读表 1，回答 7～9 题。
+        表 1：甲 ① 37°45′N 122°27′W 4 月 9 日 α；乙 ② 34°40′S 58°30′W 4 月 11 日 β；
+        丙 ③ 23°37′N 58°35′E 4 月 14 日 γ；丁 ④ 35°17′S 149°08′E 4 月 24 日 δ。
+      M5: |
+        图 5 是 2004-2006 年世界各种谷物的产量变化图。读图回答 10～11 题。（原图见试卷，本库无页面图）
+    questions:
+      - id: "1"
+        type: 单项选择题
+        score: 4
+        material_ref: M1
+        stem: 从北京到洛杉矶铁路沿线，占绝对优势的自然景观是（ ）
+        options: ["A. 针叶林", "B. 阔叶林", "C. 半荒漠", "D. 苔原"]
+        answer: A
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "2"
+        type: 单项选择题
+        score: 4
+        material_ref: M1
+        stem: 一列时速为 189km 的火车，北京时间 3 月 8 日 20:00 从北京直发洛杉矶（两城市图上铁路线长约 12.6cm。不考虑途中停车时间），到达终点站时当地区时为 3 月（ ）
+        options: ["A. 11 日 16:00", "B. 12 日 8:00", "C. 12 日 16:00", "D. 13 日 8:00"]
+        answer: B
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "3"
+        type: 单项选择题
+        score: 4
+        material_ref: M2
+        stem: 降水量小于蒸发量的纬度范围是（ ）
+        options: ["A. 南北纬 10°之间", "B. 南北纬 10°～40°", "C. 南北纬 30°～60°", "D. 南北纬 50°～80°"]
+        answer: B
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "4"
+        type: 单项选择题
+        score: 4
+        material_ref: M2
+        stem: 设全球降水量、热带蒸发量、温带径流量最大值所在纬度范围分别为①、②、③，则海洋表层盐度（ ）
+        options: ["A. ①>②>③", "B. ①>③>②", "C. ②>①>③", "D. ②>③>①"]
+        answer: C
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "5"
+        type: 单项选择题
+        score: 4
+        material_ref: M3
+        stem: 图 3 中藏宝地及其相对于营地的方位是（ ）
+        options: ["A. 甲，西北方", "B. 乙，东北方", "C. 丙，西南方", "D. 丁，东南方"]
+        answer: D
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "6"
+        type: 单项选择题
+        score: 4
+        material_ref: M3
+        stem: 为更好地欣赏瀑布美景，拟修建一处观瀑台。最佳选址是（ ）
+        options: ["A. ①", "B. ②", "C. ③", "D. ④"]
+        answer: C
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "7"
+        type: 单项选择题
+        score: 4
+        material_ref: M4
+        stem: 流经四城市附近海域的洋流（ ）
+        options: ["A. ①为暖流", "B. ②为寒流", "C. ③为寒流", "D. ④为暖流"]
+        answer: D
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "8"
+        type: 单项选择题
+        score: 4
+        material_ref: M4
+        stem: 地处广阔平原之中的城市是（ ）
+        options: ["A. 甲", "B. 乙", "C. 丙", "D. 丁"]
+        answer: B
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "9"
+        type: 单项选择题
+        score: 4
+        material_ref: M4
+        stem: 火炬传递活动当日，四地正午太阳高度为（ ）
+        options: ["A. α<β", "B. β>δ", "C. γ<β", "D. δ>β"]
+        answer: B
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "10"
+        type: 单项选择题
+        score: 4
+        material_ref: M5
+        stem: 各种谷物产量变化表明世界（ ）
+        options: ["A. 谷物总产量下降", "B. 农业劳动力减少", "C. 谷物需求量减少", "D. 谷物单产下降"]
+        answer: A
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "11"
+        type: 单项选择题
+        score: 4
+        material_ref: M5
+        stem: 埃及是世界十大粮食进口国之一，保证该国粮食供需平衡的最佳措施是（ ）
+        options:
+          - "A. 提高粮食单产，加强国际合作"
+          - "B. 扩大耕地面积，提高人口素质"
+          - "C. 鼓励劳务输出，减少粮食消费"
+          - "D. 控制人口增长，调整饮食结构"
+        answer: A
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+  - name: 综合题
+    note: 本部分为原卷文综综合题中的地理部分：第 36 题 36 分 + 第 39 题地理小问(1)(2)(3)20 分，共 56 分。
+    questions:
+      - id: "36"
+        type: 综合题
+        score: 36
+        material: |
+          图 8 是 1 月某时地面天气图（单位：百帕）。图 9 阴影区域是我国 21 世纪重点建设的能源基地。图 10 为能源基地某产业链示意图。（原图见试卷，本库无页面图）
+        stem: 读图回答问题。
+        sub_questions:
+          - id: "36(1)"
+            type: 简答题
+            score: 10
+            stem: 此时控制 A 地的锋面类型是________。简析 A 地的天气特征及成因。
+            answer: |
+              冷锋。天气特征：降水、大风、降温等天气。成因：①暖空气沿锋面被迫抬升，成云致雨；②水平气压梯度大，风力大；③受冷空气影响，气温下降。
+            analysis: 1 月我国大部分地区受强冷高压控制，它南下与暖空气相遇形成冷锋，往往给我国带来大风、降温、降水等天气。（解析原文：fx361.com）
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索多个来源，仅见答案要点与解析，未见含得分点与分值的官方评分细则。
+            verified: true
+
+          - id: "36(2)"
+            type: 简答题
+            score: 4
+            stem: 此天气系统引起的主要灾害性天气对图 9 阴影区域的农业生产有何危害？
+            answer: 农作物遭受冻害，破坏牧场和基础设施。
+            analysis: 降水常以强降雪形式出现，导致农作物受低温冻害影响，牧区牧场遭冰雪掩埋，城市道路、管道等基础设施受到严重破坏。（解析原文：fx361.com）
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索多个来源，仅见答案要点与解析，未见含得分点与分值的官方评分细则。
+            verified: true
+
+          - id: "36(3)"
+            type: 简答题
+            score: 8
+            stem: 图 9 阴影区域是我国 21 世纪重点建设的能源基地，说明该能源基地建设的有利区位条件。
+            answer: 煤炭、天然气能源资源丰富；质量好，开采条件好；地形开阔平坦，靠近水源；交通便利，临近消费区。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索多个来源，仅见答案要点，未见含得分点与分值的官方评分细则。
+            verified: true
+
+          - id: "36(4)"
+            type: 简答题
+            score: 8
+            stem: 图 10 为能源基地某产业链示意图，填出 E、F 处的工业部门。此产业链体现了可持续发展思想，请说明理由。
+            answer: E：电力工业，F：建材工业。理由：充分利用废弃物；综合利用资源，提高资源利用率；减少污染物排放，保护环境。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索多个来源，仅见答案要点，未见含得分点与分值的官方评分细则。
+            verified: true
+
+          - id: "36(5)"
+            type: 简答题
+            score: 6
+            stem: 与 20 世纪初期的鲁尔区比较，该能源基地所在地区面临哪些不同的主要环境问题？简要回答导致这些环境问题的主要人为因素。
+            answer: 主要环境问题：水土流失、土地荒漠化。主要人为因素：不合理垦殖，超载放牧，过度砍伐，乱挖滥采矿产资源。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索多个来源，仅见答案要点，未见含得分点与分值的官方评分细则。
+            verified: true
+
+      - id: "39"
+        type: 综合题
+        score: 20
+        material: |
+          改革开放以来，中国发生了翻天覆地的变化。根据图 11 和材料回答问题。
+          图 11 为我国开放地区和开放城市分布图，标注了 A 开放地区及甲、乙、丙三城市。（原图见试卷，本库无页面图）
+        stem: 阅读图文材料，完成下列要求（地理部分为第(1)(2)(3)问）。
+        sub_questions:
+          - id: "39(1)"
+            type: 简答题
+            score: 4
+            stem: 我国的开放地区和开放城市主要沿________、________、________、________分布。
+            answer: 海岸、江河、铁路干线、边境。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索多个来源，仅见答案要点，未见含得分点与分值的官方评分细则。
+            verified: true
+
+          - id: "39(2)"
+            type: 简答题
+            score: 6
+            stem: A 开放地区大量出口农产品，简答该地发展农业的有利自然条件。
+            answer: 热量丰富、降水充足，雨热同期；地势较为低平，土壤肥沃；河川径流丰富（水源充足）；濒临海洋。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索多个来源，仅见答案要点，未见含得分点与分值的官方评分细则。
+            verified: true
+
+          - id: "39(3)"
+            type: 简答题
+            score: 10
+            stem: 从社会经济方面，简要分析甲、乙、丙三城市对外开放区位优势的主要差异。
+            answer: |
+              （甲城市）哈尔滨：陆上对外交通便捷，靠近能源基地，工业基础好。
+              （乙城市）广州：海运便利，经济技术实力雄厚，思想观念开放，著名侨乡、毗邻港澳。
+              （丙城市）拉萨：旅游资源独特，民族政策优惠，交通条件显著改善。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索多个来源，仅见答案要点，未见含得分点与分值的官方评分细则。
+            verified: true

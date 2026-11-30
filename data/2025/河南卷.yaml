@@ -324,7 +324,7 @@ sections:
             rubric: null
             rubric_source: null
             rubric_status: not_found
-            rubric_note: 已检索两份主来源及网络解析，未见官方评分细则原文，不以解析要点冒充细则。
+            rubric_note: 已检索 gaokao.cn、gaokaozhitongche.com 及微信公众号「海豹智慧」评分细则全文；本小问细则只列采分点与√/×给分标记，未写"每点X分"，按铁律不以解析反推，维持 not_found。
             verified: true
           - id: "17(2)"
             type: 简答题
@@ -335,7 +335,7 @@ sections:
             rubric: null
             rubric_source: null
             rubric_status: not_found
-            rubric_note: 已检索两份主来源及网络解析，未见官方评分细则原文，不以解析要点冒充细则。
+            rubric_note: 已检索 gaokao.cn、gaokaozhitongche.com 及微信公众号「海豹智慧」评分细则全文；本小问细则只列采分点与√/×给分标记，未写"每点X分"，按铁律不以解析反推，维持 not_found。
             verified: true
           - id: "17(3)"
             type: 简答题
@@ -344,11 +344,12 @@ sections:
             answer: |
               调整方向：从化工产业用地转为生态宜居、滨江综合服务型用地（如居住、商业、生态绿化等用地）。
               效益：改善区域生态环境，减少污染；发展多元产业，提升土地价值，促进经济发展；完善基础设施，提升居民生活质量，增加就业等。
-            rubric: null
-            rubric_source: null
-            rubric_status: not_found
-            rubric_note: 已检索两份主来源及网络解析，未见官方评分细则原文，不以解析要点冒充细则。
-            verified: true
+            rubric: |
+              方向4分(3选2)必有用地：①住宅/居住用地②商业用地③景观/生态/绿化用地。
+              效益4分(6选2)：①满足城市用地需求/缓解用地紧张②优化城市空间结构③促进城市土地资源集约高效利用/提高土地利用效率/有效利用土地（合理利用土地不给分）④改善城市生态环境/减轻环境污染⑤优化产业布局⑥推动产业转型升级/调整优化产业结构。
+            rubric_source: "二手：微信公众号「海豹智慧」《全网首发｜2025年河南高考地理官方答案+评分细则（精校版）》17(3)（http://mp.weixin.qq.com/s?__biz=Mzk4ODEyMTQ3OQ==&mid=2247487334&idx=2&sn=cd0978d839be629fb9288b0f0f47c506）"
+            rubric_status: found
+            verified: false
 
       - id: "18"
         type: 综合题
@@ -370,7 +371,7 @@ sections:
             rubric: null
             rubric_source: null
             rubric_status: not_found
-            rubric_note: 已检索两份主来源及网络解析，未见官方评分细则原文，不以解析要点冒充细则。
+            rubric_note: 已检索 gaokao.cn、gaokaozhitongche.com 及微信公众号「海豹智慧」评分细则全文；本小问细则只列采分点与√/×给分标记，未写"每点X分"，按铁律不以解析反推，维持 not_found。
             verified: true
           - id: "18(2)"
             type: 简答题
@@ -381,7 +382,7 @@ sections:
             rubric: null
             rubric_source: null
             rubric_status: not_found
-            rubric_note: 已检索两份主来源及网络解析，未见官方评分细则原文，不以解析要点冒充细则。
+            rubric_note: 已检索 gaokao.cn、gaokaozhitongche.com 及微信公众号「海豹智慧」评分细则全文；本小问细则只列采分点与√/×给分标记，未写"每点X分"，按铁律不以解析反推，维持 not_found。
             verified: true
           - id: "18(3)"
             type: 简答题
@@ -392,7 +393,7 @@ sections:
             rubric: null
             rubric_source: null
             rubric_status: not_found
-            rubric_note: 已检索两份主来源及网络解析，未见官方评分细则原文，不以解析要点冒充细则。
+            rubric_note: 已检索 gaokao.cn、gaokaozhitongche.com 及微信公众号「海豹智慧」评分细则全文；本小问细则只列采分点与√/×给分标记，未写"每点X分"，按铁律不以解析反推，维持 not_found。
             verified: true
 
       - id: "19"
@@ -415,7 +416,7 @@ sections:
             rubric: null
             rubric_source: null
             rubric_status: not_found
-            rubric_note: 已检索两份主来源及网络解析，未见官方评分细则原文，不以解析要点冒充细则。
+            rubric_note: 已检索 gaokao.cn、gaokaozhitongche.com 及微信公众号「海豹智慧」评分细则全文；本小问细则只列采分点与√/×给分标记，未写"每点X分"，按铁律不以解析反推，维持 not_found。
             verified: true
           - id: "19(2)"
             type: 简答题
@@ -426,7 +427,7 @@ sections:
             rubric: null
             rubric_source: null
             rubric_status: not_found
-            rubric_note: 已检索两份主来源及网络解析，未见官方评分细则原文，不以解析要点冒充细则。
+            rubric_note: 已检索 gaokao.cn、gaokaozhitongche.com 及微信公众号「海豹智慧」评分细则全文；本小问细则只列采分点与√/×给分标记，未写"每点X分"，按铁律不以解析反推，维持 not_found。
             verified: true
           - id: "19(3)"
             type: 简答题
@@ -434,19 +435,23 @@ sections:
             stem: 分析灌丛带向上坡缓慢移动的过程。
             answer: |
               灌丛带上部拦截面状水流及养分，有利于草本先锋植被萌发；草本先锋植被的生长继续改良土壤条件，逐渐向灌木演替；灌丛带下部因水分和养分条件不足，灌丛退化，幼苗难以更新。
-            rubric: null
-            rubric_source: null
-            rubric_status: not_found
-            rubric_note: 已检索两份主来源及网络解析，未见官方评分细则原文，不以解析要点冒充细则。
-            verified: true
+            rubric: |
+              (6分)(两点，每点3分)
+              【关键词】①向上扩张　②局部退化
+            rubric_source: "二手：微信公众号「海豹智慧」《全网首发｜2025年河南高考地理官方答案+评分细则（精校版）》19(3)（http://mp.weixin.qq.com/s?__biz=Mzk4ODEyMTQ3OQ==&mid=2247487334&idx=2&sn=cd0978d839be629fb9288b0f0f47c506）"
+            rubric_status: found
+            verified: false
           - id: "19(4)"
             type: 简答题
             score: 6
             stem: 假设该地区降水增多，推测虎纹灌丛可能发生的变化。
             answer: |
               灌丛带幅变宽，裸地带幅变窄；灌丛高度增高、郁闭度增大；灌丛种类增多，生物多样性增加。
-            rubric: null
-            rubric_source: null
-            rubric_status: not_found
-            rubric_note: 已检索两份主来源及网络解析，未见官方评分细则原文，不以解析要点冒充细则。
-            verified: true
+            rubric: |
+              (6分)(两点，每点3分)
+              ①面积变大，灌丛带逐渐变宽/面积增大/裸地面积减少/裸地植被覆盖率增加/范围扩大。
+              ②景观消失，交替排列的带状景观消失/虎纹灌丛消失/灌丛带之间的间距减小。
+              不给分：景观内部变化不给分，如上移、下移、由草本向灌木演化。
+            rubric_source: "二手：微信公众号「海豹智慧」《全网首发｜2025年河南高考地理官方答案+评分细则（精校版）》19(4)（http://mp.weixin.qq.com/s?__biz=Mzk4ODEyMTQ3OQ==&mid=2247487334&idx=2&sn=cd0978d839be629fb9288b0f0f47c506）"
+            rubric_status: found
+            verified: false

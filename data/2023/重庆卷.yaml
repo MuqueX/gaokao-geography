@@ -306,10 +306,11 @@ sections:
               完善交通路网，交通路线密度增大，增大运输能力；可缩短运输距离，节省运输时间。
             analysis: |
               交通网络织密形成多层次网络，出行条件便利、运输能力增大；有更合适的交通线路可供选择，缩短运输距离、节省时间。（解析原文：yeyulingfeng.com）
-            rubric: null
-            rubric_source: null
-            rubric_status: not_found
-            rubric_note: 已检索多个来源，仅见参考答案与解析，未见含得分点与分值的官方评分细则。
+            rubric: |
+              完善交通路网，交通路线密度增大，增大运输能力（2分）；可缩短运输距离，节省运输时间（2分）。
+            rubric_source: "二手：微信公众号《2023—2024年高考地理重庆卷参考答案》2023年重庆卷第16/17/18题含阅卷标准（URL见 papers/2023/重庆卷/sources/mp.weixin.qq.com-rubric-2023.txt）"
+            rubric_status: found
+            rubric_note: 已找到带逐点分值的评分细则原文，见 rubric_source。
             verified: true
 
           - id: "16(2)"
@@ -320,10 +321,13 @@ sections:
               示例 2：来源：县外高素质专业人才。理由：该县是农业大县，智能快递装备制造业专业人才相对不足。
             analysis: |
               该县近 15 万人在县外务工，新增就业机会可吸引回流；智能快递装备制造需要高素质劳动力，传统农业大县专业人才不足，需引进县外人才。（解析原文：yeyulingfeng.com）
-            rubric: null
-            rubric_source: null
-            rubric_status: not_found
-            rubric_note: 已检索多个来源，仅见参考答案与解析，未见含得分点与分值的官方评分细则。
+            rubric: |
+              示例1：来源：该县外出务工回流人员（2分）；理由：该县外出务工人口多，本地新增就业机会吸引回流（2分）。
+              示例2：来源：县外高素质专业人才（2分）；理由：该县是农业大县，智能快递装备制造业的专业人才相对不足（2分）。
+              【阅卷标准】新增来源3：该县务农人员；来源4：邻县（外来）务工人员。理由：新增就业机会、制造业收入高、距离近、本县专业人才相对不足。来源要讲清楚务工/务农，不能只答县外/县内人员。
+            rubric_source: "二手：微信公众号《2023—2024年高考地理重庆卷参考答案》2023年重庆卷第16/17/18题含阅卷标准（URL见 papers/2023/重庆卷/sources/mp.weixin.qq.com-rubric-2023.txt）"
+            rubric_status: found
+            rubric_note: 已找到带逐点分值的评分细则原文，见 rubric_source。
             verified: true
 
       - id: "17"
@@ -340,10 +344,11 @@ sections:
               自然原因：分布地区地形以河流（河漫滩）为主，相对平坦；分布地靠近河流水体，用水便捷。
             analysis: |
               图中水浇地主要集中在县城中部、沿河流与水库分布；河流两侧河漫滩地形平坦、靠近水体，水源充足、用水便捷。（解析原文：yeyulingfeng.com）
-            rubric: null
-            rubric_source: null
-            rubric_status: not_found
-            rubric_note: 已检索多个来源，仅见参考答案与解析，未见含得分点与分值的官方评分细则。
+            rubric: |
+              主要分布地区：主要集中在县域中部，沿河流、水库分布（2分）；自然原因：分布地区地形以河流为主，相对平坦（2分）；分布地靠近河流水体，用水便捷。
+            rubric_source: "二手：微信公众号《2023—2024年高考地理重庆卷参考答案》2023年重庆卷第16/17/18题含阅卷标准（URL见 papers/2023/重庆卷/sources/mp.weixin.qq.com-rubric-2023.txt）"
+            rubric_status: found
+            rubric_note: 已找到带逐点分值的评分细则原文，见 rubric_source。
             verified: true
 
           - id: "17(2)"
@@ -353,10 +358,11 @@ sections:
               该地农业发展水资源总量受控，大棚作物需水量大；大棚智能节水装备的应用可减少单位面积用水量，扩大设施农业用地规模。
             analysis: |
               甘肃降水较少，水源是农业限制因素；大棚作物需水量大，智能节水装备提高水资源利用率、减少单位面积用水量，从而扩大设施农业用地规模。（解析原文：yeyulingfeng.com）
-            rubric: null
-            rubric_source: null
-            rubric_status: not_found
-            rubric_note: 已检索多个来源，仅见参考答案与解析，未见含得分点与分值的官方评分细则。
+            rubric: |
+              该地农业发展水资源总量受控，大棚作物需水量大（2分）；大棚智能节水装备的应用可减少单位面积用水量，扩大设施农业用地规模（2分）。
+            rubric_source: "二手：微信公众号《2023—2024年高考地理重庆卷参考答案》2023年重庆卷第16/17/18题含阅卷标准（URL见 papers/2023/重庆卷/sources/mp.weixin.qq.com-rubric-2023.txt）"
+            rubric_status: found
+            rubric_note: 已找到带逐点分值的评分细则原文，见 rubric_source。
             verified: true
 
           - id: "17(3)"
@@ -367,10 +373,13 @@ sections:
               经济效益：提高复种指数，提高农作物单位面积产量和总产量；经济作物附加值高，提高单位面积作物产值和总产值。
             analysis: |
               大棚以反季节蔬菜、水果为主，经济作物比重上升、粮食作物比重下降；大棚保温改善热量条件、提高复种指数与单产，经济作物附加值高、产值更高。（解析原文：yeyulingfeng.com）
-            rubric: null
-            rubric_source: null
-            rubric_status: not_found
-            rubric_note: 已检索多个来源，仅见参考答案与解析，未见含得分点与分值的官方评分细则。
+            rubric: |
+              结构变化：扩大了蔬菜、水果等经济作物种植面积，经济作物比重上升（2分）；减少了玉米、小麦等经济农作物种植面积，粮食作物比重下降（2分）。
+              经济效益：提高复种指数，农作物单位面积产量和总产量（2分）；经济作物附加值高，提高单位面积作物产值和总产值（2分）。
+              【阅卷标准】由传统农作物/粮食作物为主转变为经济作物为主（2分）；复种指数、生长周期缩短、产量增加（任一关键词，2分）；附加值高、反季节、错峰上升、产值增加（任一关键词，2分）。
+            rubric_source: "二手：微信公众号《2023—2024年高考地理重庆卷参考答案》2023年重庆卷第16/17/18题含阅卷标准（URL见 papers/2023/重庆卷/sources/mp.weixin.qq.com-rubric-2023.txt）"
+            rubric_status: found
+            rubric_note: 已找到带逐点分值的评分细则原文，见 rubric_source。
             verified: true
 
       - id: "18"
@@ -386,10 +395,12 @@ sections:
               冬季。理由：甲谷地位于地中海气候区，降水量大且集中在冬季。
             analysis: |
               巴尔干半岛位于地中海沿岸，属地中海气候，夏季受副高控制降水少，冬季受盛行西风影响降水多，故冬季易发洪涝。（解析原文：yeyulingfeng.com）
-            rubric: null
-            rubric_source: null
-            rubric_status: not_found
-            rubric_note: 已检索多个来源，仅见参考答案与解析，未见含得分点与分值的官方评分细则。
+            rubric: |
+              冬季。理由：甲谷地位于地中海气候区（2分），降水量大且集中在冬季（2分）。
+              【改卷标准】季节答错不看理由，0分；地中海气候区或冬季受西风带控制，2分；冬季降水量大或集中，2分。
+            rubric_source: "二手：微信公众号《2023—2024年高考地理重庆卷参考答案》2023年重庆卷第16/17/18题含阅卷标准（URL见 papers/2023/重庆卷/sources/mp.weixin.qq.com-rubric-2023.txt）"
+            rubric_status: found
+            rubric_note: 已找到带逐点分值的评分细则原文，见 rubric_source。
             verified: true
 
           - id: "18(2)"
@@ -399,10 +410,12 @@ sections:
               地形平坦；河曲发育；河段中有峡谷；落水洞少。
             analysis: |
               溶蚀谷地地势低平，河曲发育使水流慢，下游峡谷不利于下泄，落水洞少不利于地表水下渗。（解析原文：yeyulingfeng.com）
-            rubric: null
-            rubric_source: null
-            rubric_status: not_found
-            rubric_note: 已检索多个来源，仅见参考答案与解析，未见含得分点与分值的官方评分细则。
+            rubric: |
+              地形平坦（2分）；河曲发育（2分）；河段中有峡谷（2分）；落水洞少（2分）。
+              【改卷标准】地形平坦、地势低平、四周高中间低-可得分；有峡谷、水流通道狭窄、河道狭窄-可得分；地形狭窄、谷地狭窄不得分；少设置落水洞、少洞穴、少溶洞不得分。
+            rubric_source: "二手：微信公众号《2023—2024年高考地理重庆卷参考答案》2023年重庆卷第16/17/18题含阅卷标准（URL见 papers/2023/重庆卷/sources/mp.weixin.qq.com-rubric-2023.txt）"
+            rubric_status: found
+            rubric_note: 已找到带逐点分值的评分细则原文，见 rubric_source。
             verified: true
 
           - id: "18(3)"
@@ -412,10 +425,11 @@ sections:
               人工河设置于城市上游，在洪水达到城镇前实现分洪；线路上设置两个分洪口分洪；与原有河道比，人工河道流程短（顺直），泄洪快。
             analysis: |
               人工河位于城镇上游，洪水到达城镇前即分流，减少城镇河段水量；两个分洪口调洪能力强；人工河道顺直、流程短，泄洪快。（解析原文：yeyulingfeng.com）
-            rubric: null
-            rubric_source: null
-            rubric_status: not_found
-            rubric_note: 已检索多个来源，仅见参考答案与解析，未见含得分点与分值的官方评分细则。
+            rubric: |
+              人工河设置于城市上游，在洪水达到城镇前实现分流洪（2分）；线路上设置两个分洪口分洪（2分）；与原有河道比，人工河道流程短（顺直），泄洪快（2分）。
+            rubric_source: "二手：微信公众号《2023—2024年高考地理重庆卷参考答案》2023年重庆卷第16/17/18题含阅卷标准（URL见 papers/2023/重庆卷/sources/mp.weixin.qq.com-rubric-2023.txt）"
+            rubric_status: found
+            rubric_note: 已找到带逐点分值的评分细则原文，见 rubric_source。
             verified: true
 
           - id: "18(4)"
@@ -425,8 +439,9 @@ sections:
               乙谷地落水洞大量分布，地表水进入落水洞；地表水减少，地表岩溶作用弱。
             analysis: |
               落水洞是地表通向地下暗河或溶洞的垂直通道，乙谷地落水洞大量分布使地表水转入地下，地表径流减少，对地表岩石的溶蚀作用减弱。（解析原文：yeyulingfeng.com）
-            rubric: null
-            rubric_source: null
-            rubric_status: not_found
-            rubric_note: 已检索多个来源，仅见参考答案与解析，未见含得分点与分值的官方评分细则。
+            rubric: |
+              乙谷地落水洞大量分布，地表水进入落水洞（2分）；地表水减少，地表岩溶作用弱（2分）。
+            rubric_source: "二手：微信公众号《2023—2024年高考地理重庆卷参考答案》2023年重庆卷第16/17/18题含阅卷标准（URL见 papers/2023/重庆卷/sources/mp.weixin.qq.com-rubric-2023.txt）"
+            rubric_status: found
+            rubric_note: 已找到带逐点分值的评分细则原文，见 rubric_source。
             verified: true

@@ -1,0 +1,342 @@
+meta:
+  year: 2013
+  paper: 四川文综卷
+  region: 四川
+  subject: 地理
+  exam_type: 普通高考
+  total_score: 100
+  source:
+    name: 二一教育（21世纪教育网）2013年高考真题解析四川卷文综地理
+    url: https://zy.21cnjy.com/1273785
+    accessed: 2026-11-30
+  completeness: full
+  notes: |
+    仅收录 2013 年四川卷文科综合中的地理部分。该年地理独立成卷时第Ⅰ卷为 12 题×4 分=48 分（题号 1～12），
+    第Ⅱ卷 13 题 26 分、14 题 26 分，共 52 分，满分 100 分。
+    题号按地理原卷（1～12、13、14）录入，不采用把政治、历史题合并计入的重排版编号。
+    题干、题号、选项、答案经 21cnjy.com 与微信公众号「樊勇地理工作室」高清解析版逐题核对一致。
+    13、14 题逐点分值来自微信解析版（二手，非四川省考试院官方《试题分析》原件）。
+    原始网页文本与页面图见 papers/2013/四川文综卷/。
+
+verification:
+  method: dual_domain
+  status: verified
+  checked_at: 2026-11-30
+  rule: 两个不同注册域名来源的同名试卷，题干、题号、选项逐题一致即判定试卷真实；答案另行多源比对。
+  sources:
+    - domain: 21cnjy.com
+      title: 2013年高考真题解析——四川卷（文综地理）纯word版
+      url: https://zy.21cnjy.com/1273785
+      format: 网页文字版（含答案与解析）
+      used_for: 题干、题号、选项、答案、解析
+    - domain: qq.com
+      title: 【地理题库】高考题汇编：2013年四川卷（高清解析版）
+      url: http://mp.weixin.qq.com/s?__biz=MzI1MzkxMzc0OA==&mid=2247537058&idx=6&sn=13cdf4adbed35d16d754aa801db57bb7
+      format: 网页文字版（含答案与逐点分值）
+      used_for: 题干复核、答案、13/14 题逐点分值
+    - domain: xdf.cn
+      title: 2013 四川高考地理试卷解析（新东方）
+      url: https://file.xdf.cn/uploads/130610/124_130610172253pOtoF4mRgNDn7zOk.pdf
+      format: PDF 文字版
+      used_for: 第 1～7 题答案复核
+  question_text: 逐题一致（21cnjy.com、微信公众号版、新东方版）
+  answer_key: 1 B、2 C、3 B、4 A、5 D、6 C、7 B、8 C、9 A、10 D、11 C、12 D
+  discrepancies: |
+    第 3 题：21cnjy 版选项 A 为「西北风」；微信解析版排版时把 B 项误写为「东北风」（与其解析「选 B 西南风」冲突），
+    本库以 21cnjy 原卷版选项（A 西北风、B 西南风、C 东北风、D 东南风）为准。
+    第 6 题：21cnjy 与微信版 C 项分别为「葡萄酿酒」「葡萄酿造」，语义一致，按 21cnjy 版著录。
+  rubric_note: |
+    未检索到四川省考试院官方评分细则原件。微信公众号「樊勇地理工作室」解析版对 13、14 题逐点列出分值，
+    按二手来源规则标 rubric_status: found，rubric_source 已注明二手。
+
+sections:
+  - name: 选择题
+    note: 本题共 12 小题，每小题 4 分，共 48 分。在每小题给出的四个选项中，只有一项是符合题目要求的。
+    materials:
+      M1: |
+        2013 年春我国部分地区发生了严重的干旱。读图 1 回答 1～2 题。
+      M2: |
+        读图 2，回答 3～4 题。
+      M3: |
+        图 3 是北半球亚热带某地降水量逐月累计曲线图。读图回答 5～6 题。
+      M4: |
+        图 4 示意我国黄土高原某地林木的分布状况，图中相邻等高线之间高差均为 30 米。读图回答 7～8 题。
+      M5: |
+        图 5 是亚洲中纬度地区一种适应环境、别具地方特色的民居，称为土拱。这种民居较高大，
+        屋顶为拱顶或平顶，墙体由土坯砌成，厚度很大。据此回答 9～10 题。
+      M6: |
+        表 1 是我国不同时期的城市用地年均增长率与城市人口年均增长率统计表。据表回答 11～12 题。
+        时期（年）：1985～1990、1990～2000、2000～2011；
+        城市用地年均增长率（%）：6.49、5.72、6.22；
+        城市人口年均增长率（%）：3.77、4.28、3.79。
+    questions:
+      - id: "1"
+        type: 单项选择题
+        score: 4
+        material_ref: M1
+        stem: 图示重旱的主要省（区）简称是
+        options: ["A. 陕、桂、湘", "B. 滇、黔、蜀", "C. 滇、黔、湘", "D. 陕、蜀、桂"]
+        answer: B
+        analysis: 由图可知重旱区主要分布在我国西南地区的云南、贵州、四川等地。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "2"
+        type: 单项选择题
+        score: 4
+        material_ref: M1
+        stem: 在发生重、特旱的地区，此时期最可能出现
+        options: ["A. 滑坡", "B. 沙尘暴", "C. 森林火险", "D. 土壤盐碱化"]
+        answer: C
+        analysis: 此期间（3 月）为春季，西南地区气候干旱，易引发森林火灾。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "3"
+        type: 单项选择题
+        score: 4
+        material_ref: M2
+        stem: 图示区域从沿海向内陆，陆地自然带依次为热带雨林带、热带草原带。给该区域带来降水的主导风是
+        options: ["A. 西北风", "B. 西南风", "C. 东北风", "D. 东南风"]
+        answer: B
+        analysis: 该区域主导风向为西南风，是南半球东南信风越过赤道受地转偏向力右偏而成。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "4"
+        type: 单项选择题
+        score: 4
+        material_ref: M2
+        stem: R 河段
+        options: ["A. 流量季节变化大", "B. 春汛明显", "C. 河流堆积作用强", "D. 河谷横剖面呈槽型"]
+        answer: A
+        analysis: R 河段位于河流上游，流经热带草原气候区，流量季节变化大；上游侵蚀作用强，河谷呈 V 形。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "5"
+        type: 单项选择题
+        score: 4
+        material_ref: M3
+        stem: 该地水循环最活跃的季节是
+        options: ["A. 春季", "B. 夏季", "C. 秋季", "D. 冬季"]
+        answer: D
+        analysis: 该地位于北半球亚热带，降水量冬季累计量最大，冬季降水最多，水循环最活跃。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "6"
+        type: 单项选择题
+        score: 4
+        material_ref: M3
+        stem: 利用该地的典型农产品，可发展的工业是
+        options: ["A. 棉花纺织", "B. 甘蔗制糖", "C. 葡萄酿酒", "D. 大豆加工"]
+        answer: C
+        analysis: 该地属地中海气候区，典型农产品为葡萄、柑橘、无花果等，适宜发展葡萄酿酒工业。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "7"
+        type: 单项选择题
+        score: 4
+        material_ref: M4
+        stem: 林木生长与土壤水分条件相关，图中林木密集区位于
+        options: ["A. 鞍部", "B. 山谷", "C. 山脊", "D. 山顶"]
+        answer: B
+        analysis: 山谷中土壤水分条件好于其他地形部位，林木密集。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "8"
+        type: 单项选择题
+        score: 4
+        material_ref: M4
+        stem: 图示区域内东、西两侧最大高差可能是
+        options: ["A. 156 米", "B. 178 米", "C. 220 米", "D. 255 米"]
+        answer: C
+        analysis: 由 (n－1)d≤H＜(n＋1)d 计算，高差在 180～240 米之间，故最大高差可能为 220 米。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "9"
+        type: 单项选择题
+        score: 4
+        material_ref: M5
+        stem: 这种民居所处环境的突出特点有
+        options: ["A. 昼夜温差大", "B. 秋雨绵绵", "C. 气候湿热", "D. 台风频繁"]
+        answer: A
+        analysis: 土拱为吐鲁番地区特色民居，平顶说明降水少，厚墙说明冬季寒冷、昼夜温差大。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "10"
+        type: 单项选择题
+        score: 4
+        material_ref: M5
+        stem: 6 月 8 日当地地方时 15 时，照射土拱的太阳光来自
+        options: ["A. 东北方向", "B. 东南方向", "C. 西北方向", "D. 西南方向"]
+        answer: D
+        analysis: 该地位于亚洲中纬度，正午太阳在偏南天空；地方时 15 时为下午，太阳位于西南天空。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "11"
+        type: 单项选择题
+        score: 4
+        material_ref: M6
+        stem: 1985～2011 年我国城市人口人均城市用地总体变化趋势为
+        options: ["A. 先增后减", "B. 先减后增", "C. 不断增加", "D. 逐渐减少"]
+        answer: C
+        analysis: 城市人口年均增长率低于城市用地年均增长率，人均城市用地总体呈增加趋势。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "12"
+        type: 单项选择题
+        score: 4
+        material_ref: M6
+        stem: 据表并结合相关知识可以判断，1985 年以来我国
+        options:
+          - "A. 城市新增用地以商业用地为主"
+          - "B. 乡村人口数量持续增长"
+          - "C. 城市人口增长以自然增长为主"
+          - "D. 农业用地面积有所减少"
+        answer: D
+        analysis: 城市人口与城市用地均增长，大量农业用地转为城市用地，农业用地面积减少。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+  - name: 非选择题
+    note: 第 13～14 题为必考题，共 52 分。
+    questions:
+      - id: "13"
+        type: 综合题
+        score: 26
+        stem: |
+          图 6（气温距平图）和图 7（降水距平百分率图）分别是我国东北部分地区 2012 年 12 月 1 日～2013 年 4 月 15 日
+          气温距平图和降水距平百分率图（图中距平是指该时段气温或降水的值与该地同期多年平均值的偏差）。读图回答下列问题。
+        sub_questions:
+          - id: "13(1)"
+            type: 简答题
+            score: 6
+            stem: 选择其中一幅图，描述气温或降水与常年同期比较的差异情况。
+            answer: |
+              图6：图示区域气温较常年同期偏低（或大部分地区偏低2～4℃）；偏低值大致由东南向西北（或由东向西）增大；
+              西部（或西部平原）偏低值最大，达4℃以上。
+              图7：大部分地区降水量较常年同期偏多；偏多量大致由东北向西南（或由东向西）增大；
+              西南部（或西部平原）偏多量最大，达1～2倍。
+            rubric: |
+              (6分)图6:图示地区域气温较常年同期偏低(或大部分地区偏低2-4℃)(2分);偏低值大致由东南向西北(或由东向西)增大(2分);西部(或西部平原)偏低值最大,达4℃以上(2分)。
+              图7:大部分地区降水量较常年同期偏多(2分);偏多量大致由东北向西南(或由东向西)增大(2分);西南部(或西部平原)偏多量最大,达1-2倍(2分)。
+            rubric_source: 二手：微信公众号「樊勇地理工作室」2013 四川卷高清解析版
+            rubric_status: found
+            verified: true
+
+          - id: "13(2)"
+            type: 简答题
+            score: 10
+            stem: 据图 6 和图 7，指出春季气温回升后图示区域涝灾最严重的地区，并说明理由。
+            answer: |
+              西部平原地区；该区域气温较常年偏低值最大；降雪（水）量较常年偏多量最大；积雪量大；
+              地势平坦，积雪融化后地表水流不畅。
+            rubric: |
+              (10分)西部平原地区(2分);该区域气温较常年偏低值最大(2分);降雪(水)量较常年偏多量最大(2分);积雪量大(2分);地势平坦,积雪融化后地表水流不畅(2分)。
+            rubric_source: 二手：微信公众号「樊勇地理工作室」2013 四川卷高清解析版
+            rubric_status: found
+            verified: true
+
+          - id: "13(3)"
+            type: 简答题
+            score: 10
+            stem: 结合东北地区的作物熟制和耕地类型，分析图示气温、降水状况对该地区农业生产的不利影响。
+            answer: |
+              东北地区作物一年一熟，春播秋收；春温较常年偏低，春播推迟；生长期缩短（或收获延迟，易受秋季低温冷害影响）。
+              东北地区以旱地为主；土壤中含水量过大，难于耕作，不利于作物生长。
+            rubric: |
+              (10分)东北地区作物一年一熟,春播秋收(2分);春温较常年偏低,春播推迟(2分);生长期缩短(或收获延迟,作物易受秋季低温冷害影响)(2分)。
+              东北地区以旱地为主(2分);土壤中含水量过大,难于耕作(2分);不利于作物生长。
+            rubric_source: 二手：微信公众号「樊勇地理工作室」2013 四川卷高清解析版
+            rubric_status: found
+            verified: true
+
+      - id: "14"
+        type: 综合题
+        score: 26
+        stem: |
+          材料一：图 8 是甲国地图。甲国是美国重要的服装进口国，服装生产中心在 A 城；
+          首都 B 城是该国重要的工业中心，纺织、食品、制糖是其主要工业部门。
+          材料二：2012 年 7 月甲国决定修建沟通太平洋与加勒比海的水闸式运河。图 9 为巴拿马运河通航原理示意图。
+          阅读上述材料，回答问题。
+        sub_questions:
+          - id: "14(1)"
+            type: 简答题
+            score: 6
+            stem: 简述甲国的地理位置。
+            answer: |
+              位于北半球、西半球，地处北美洲南部；位于低纬度地区（或位于热带）；东临加勒比海，西濒太平洋；
+              北接洪都拉斯，南连哥斯达黎加。
+            rubric: |
+              (2分)该国位于北半球、西半球,地处北美洲南部(2分);位于低纬度地区(或位于热带)(2分);东临加勒比海,西濒太平洋;北接洪都拉斯,南连哥斯达黎加(2分)。
+            rubric_source: 二手：微信公众号「樊勇地理工作室」2013 四川卷高清解析版
+            rubric_status: found
+            verified: true
+            rubric_note: 来源答案行标注「(1)(2分)」与其下三个各 2 分的给分点合计 6 分不一致，照录原文，以题干 6 分为准。
+
+          - id: "14(2)"
+            type: 简答题
+            score: 6
+            stem: 与甲国东部城市比较，指出该国西部城市分布的突出特点。
+            answer: 主要分布在铁路沿线（或湖、海沿岸及其附近）；城市分布较密集；多等级较高的城市。
+            rubric: |
+              (6分)主要分布在铁路沿线(或湖、海沿岸及其附近)(2分);城市分布较密集(2分);多等级较高的城市(2分)。
+            rubric_source: 二手：微信公众号「樊勇地理工作室」2013 四川卷高清解析版
+            rubric_status: found
+            verified: true
+
+          - id: "14(3)"
+            type: 简答题
+            score: 8
+            stem: 分析 A 城成为该国服装生产中心的主要区位因素。
+            answer: |
+              邻近纺织工业中心 B 城，接近原料地；A 城有铁路通往美国（或海港），交通便利；
+              距美国较近，接近消费市场；甲国是发展中国家，劳动力成本低。
+            rubric: |
+              (8分)邻近纺织工业中心B城,接近原料地(2分);A城有铁路通往美国(或海港),交通便利(2分);距美国较近,接近消费市场(2分);甲图是发展中国家,劳动力成本低(2分)。
+            rubric_source: 二手：微信公众号「樊勇地理工作室」2013 四川卷高清解析版
+            rubric_status: found
+            verified: true
+
+          - id: "14(4)"
+            type: 简答题
+            score: 6
+            stem: 依据巴拿马运河通航原理，分析 L 湖对甲国开凿水闸式运河提供的必要条件。
+            answer: 湖泊与外流河相连，湖面高于太平洋和加勒比海，湖水能自流注入水闸；降水丰沛，注入水闸的湖水充足。
+            rubric: |
+              (6分)湖泊与外流河相连(2分),湖面高于太平洋和加勒比海,湖水能自流注入水闸(2分);降水丰沛,注入水闸的湖水充足(2分)。
+            rubric_source: 二手：微信公众号「樊勇地理工作室」2013 四川卷高清解析版
+            rubric_status: found
+            verified: true

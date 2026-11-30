@@ -16,7 +16,8 @@ meta:
     任务简报中“综合 5 题 55 分”的概括与卷头不符，本卷按卷头录为 4 道非选择题。
     题干以 static-gkcx.gaokao.cn 文字版 PDF 为准，与 app.gaokaozhitongche.com 网页逐题核对；
     答案采用含逐题解析的官方解读转载版（qq.com），与网络答案页冲突处见 verification.discrepancies。
-    未检索到山东省教育招生考试院评分细则原件，综合题全部标 not_found。
+    综合题评分细则为网络整理版（二手：微信公众号「博思特学习吧」《2024山东卷解析-阅卷版》），
+    逐点标分原文已归档 papers/2024/山东卷/sources/mp.weixin.qq.com.txt，非省考试院原件。
 
 verification:
   method: dual_domain
@@ -54,8 +55,8 @@ verification:
        按卷头与正文更正。
     3. gaokao.cn 试题 PDF 第 11 题 A 选项 OCR 作“A 大气降水多”，按排版补全为“A. 大气降水多”。
   rubric_note: |
-    检索 gaokao.cn、gaokaozhitongche.com、qq.com、21cnjy.com 等来源，仅找到含分值的官方解析/参考答案转载，
-    按 VERIFICATION.md 属“解析”而非评分细则原件；未获得山东省教育招生考试院评分细则，故综合题全部 not_found。
+    检索 gaokao.cn、gaokaozhitongche.com、qq.com、21cnjy.com 等来源仅见解析/参考答案；另检索 mp.weixin.qq.com
+    找到 16—19 题逐点标分阅卷版细则（二手，非官方原件），已按 found 收录并注明二手来源。
 
 sections:
   - name: 选择题
@@ -376,10 +377,27 @@ sections:
               水汽聚集，形成并维持浓雾天气；冷锋过境，锋面降水使该区域的空气湿度较大；锋后东部海洋上空的暖湿
               气流将水汽源源不断地输送至冷下垫面上，水汽遇冷易凝结；偏东风风速较小，利于浓雾天气的形成和维持；
               长江和其他水体（洪泽湖、高邮湖等）的水汽对其周边区域的雾亦有增强作用。
-            rubric: null
-            rubric_source: null
-            rubric_status: not_found
-            rubric_note: 仅见官方解读转载的含分值参考答案，未取得省考试院评分细则原件。
+            rubric: |
+              (1) ①雾形成前，冷锋过境，锋后区域大范围降温，下垫面温度低；(2分)（答出冷锋过境气温低或冷气团控制温度低，得2分）
+
+              ②冷锋过境形成逆温层，大气层结稳定，有利于水汽聚集，形成并维持浓雾天气；(2分)
+
+              （答出逆温层或逆温现象或下冷上热或大气层结稳定，得2分）
+
+              ③锋后东部海洋上空的暖湿气流将水汽不断地输送到较冷下垫面上，水汽遇冷易凝结；(2分)
+
+              （答出海洋或黄海来的湿气流或者从海洋吹来，得2分）
+
+              ④偏东风风速较小，利于浓雾天气的形成和维持；(2分)
+
+              （答出风速小或风力小或风力弱或风力1-3级，得2分）
+
+              ⑤冷锋过境，锋面降水使区域的空气湿度较大，长江和其他水体（洪泽湖等）的水汽对其周边区域的湿度也有增强作用。(2分)
+
+              （答出冷锋降水多或者锋面降水多或者水体多或者含水量大，得2分）
+            rubric_source: 二手：微信公众号「博思特学习吧」《2024山东卷解析-阅卷版》
+            rubric_status: found
+            rubric_note: 已检索 mp.weixin.qq.com 找到逐点标分阅卷版细则（网络整理版，非省考试院原件）；原文见 papers/2024/山东卷/sources/mp.weixin.qq.com.txt。
             verified: false
 
           - id: "16(2)"
@@ -387,10 +405,17 @@ sections:
             score: 4
             stem: 夜间，该区域被厚厚的云层覆盖，低层的雾逐渐发展增强，形成了“上云下雾、云雾共存”的特征。说明在夜间，云对雾发展快慢的影响。（4 分）
             answer: 夜间，云层具有保温作用，使地表温度和近地面气温下降缓慢，雾发展缓慢。
-            rubric: null
-            rubric_source: null
-            rubric_status: not_found
-            rubric_note: 仅见官方解读转载的含分值参考答案，未取得省考试院评分细则原件。
+            rubric: |
+              (2)①夜间，云层具有保温作用，使地表温度和近地面气温下降缓慢；(2分)
+
+              〔答出云层的保温作用强/大气逆辐射强，得2分，只要有保温/逆辐射这个词就给分；答出气温下降慢也得分，强调慢。只回答气温下降不给分；答保温（逆辐射）弱或减弱保温（逆辐射）不给分；辐射的辐字写错不给分。云层减少地面热量的散失不给分
+
+              ②雾发展缓慢。(2分)
+
+              （答出不利于雾的发展/减缓或降低雾的发展速度，得2分）
+            rubric_source: 二手：微信公众号「博思特学习吧」《2024山东卷解析-阅卷版》
+            rubric_status: found
+            rubric_note: 已检索 mp.weixin.qq.com 找到逐点标分阅卷版细则（网络整理版，非省考试院原件）；原文见 papers/2024/山东卷/sources/mp.weixin.qq.com.txt。
             verified: false
 
       - id: "17"
@@ -406,10 +431,17 @@ sections:
             answer: |
               避免矿业公司短期内关停、企业工人大量下岗，延缓煤炭产业衰退过程，为辽源市产业转型提供过渡期；
               积累资金，以推进产业多样化，助力辽源市产业结构优化。
-            rubric: null
-            rubric_source: null
-            rubric_status: not_found
-            rubric_note: 仅见官方解读转载的含分值参考答案，未取得省考试院评分细则原件。
+            rubric: |
+              (1)①避免矿业公司短时间大量关停，企业工人大量下岗，延缓矿业企业衰退时间，为产业转型提供过渡期。
+
+              （答出避免矿业公司短时间大量关闭或避免企业工人大量下岗或延缓矿业企业衰退时间或延缓过渡期，得2分)
+
+              ②积累资金，以推进产业多元化，促进辽源市产业结构优化。
+
+              （答出积累资金或推进产业多元化/多样化，得2分）
+            rubric_source: 二手：微信公众号「博思特学习吧」《2024山东卷解析-阅卷版》
+            rubric_status: found
+            rubric_note: 已检索 mp.weixin.qq.com 找到逐点标分阅卷版细则（网络整理版，非省考试院原件）；原文见 papers/2024/山东卷/sources/mp.weixin.qq.com.txt。
             verified: false
 
           - id: "17(2)"
@@ -419,10 +451,13 @@ sections:
             answer: |
               辽源市纺织袜业发展历史长，有发展基础，所需投入相对较少；纺织袜业属于劳动密集型产业，能吸纳大量
               人员就业，对就业的带动作用明显。
-            rubric: null
-            rubric_source: null
-            rubric_status: not_found
-            rubric_note: 仅见官方解读转载的含分值参考答案，未取得省考试院评分细则原件。
+            rubric: |
+              (2)①纺织袜业历史长，有产业基础，所需资金相对少。(答出纺织袜业历史长/历史悠久或产业基础好/有产业基础或所需资金相对较少，得2分，回答历史背景、基础设施不得分）
+
+              ②纺织袜业属劳动密集型产业，能吸纳大量人员就业，对就业带动作用明显。（答出纺织袜业属劳动密集型或带动就业或促进就业或对就业带动作用明显，得2分，回答劳动力指向型不得分）
+            rubric_source: 二手：微信公众号「博思特学习吧」《2024山东卷解析-阅卷版》
+            rubric_status: found
+            rubric_note: 已检索 mp.weixin.qq.com 找到逐点标分阅卷版细则（网络整理版，非省考试院原件）；原文见 papers/2024/山东卷/sources/mp.weixin.qq.com.txt。
             verified: false
 
           - id: "17(3)"
@@ -432,10 +467,13 @@ sections:
             answer: |
               企业生产环节均在园区内完成，生产链条完整，各生产环节衔接紧密，能够缩短生产周期；园区内同类袜业
               生产企业数量众多，企业间可根据需要相互代工，缩短订单完成时间。
-            rubric: null
-            rubric_source: null
-            rubric_status: not_found
-            rubric_note: 仅见官方解读转载的含分值参考答案，未取得省考试院评分细则原件。
+            rubric: |
+              (3)①袜业生产环节均布局在园区内，生产链条/产业链完整，生产环节衔接紧密，可缩短生产周期。（答出生产链齐全/完整或生产环节衔接紧密，得2分，回答供应链、工序不得分）
+
+              ②袜业企业数量多，袜业企业可以根据需求相互代工，缩短生产时间。（答出袜业企业数量多或可以相互代工/分工合作/相互合作，得2分，只回答企业数量增多不得分）
+            rubric_source: 二手：微信公众号「博思特学习吧」《2024山东卷解析-阅卷版》
+            rubric_status: found
+            rubric_note: 已检索 mp.weixin.qq.com 找到逐点标分阅卷版细则（网络整理版，非省考试院原件）；原文见 papers/2024/山东卷/sources/mp.weixin.qq.com.txt。
             verified: false
 
       - id: "18"
@@ -451,10 +489,13 @@ sections:
             answer: |
               埃尔湖流域面积广，碳总量大，径流携带大量碳入湖；埃尔湖流域及其周边地区风力作用强，风力搬运大量碳
               沉降至湖区。
-            rubric: null
-            rubric_source: null
-            rubric_status: not_found
-            rubric_note: 仅见官方解读转载的含分值参考答案，未取得省考试院评分细则原件。
+            rubric: |
+              (1)①埃尔湖流域面积大，碳总量大，径流挟带大量碳入湖；(2分)
+
+              ②埃尔湖及其周围地区风力作用强劲，风力搬运大量碳沉降在湖底。(2分)
+            rubric_source: 二手：微信公众号「博思特学习吧」《2024山东卷解析-阅卷版》
+            rubric_status: found
+            rubric_note: 已检索 mp.weixin.qq.com 找到逐点标分阅卷版细则（网络整理版，非省考试院原件）；原文见 papers/2024/山东卷/sources/mp.weixin.qq.com.txt。
             verified: false
 
           - id: "18(2)"
@@ -464,10 +505,15 @@ sections:
             answer: |
               湖泊水面大时湖底被湖水覆盖，湖泊水面小时裸露的湖底被泥沙和盐壳覆盖、封闭；这两种情况均使得微生物
               对泥炭中的有机物分解缓慢，碳不易释放。
-            rubric: null
-            rubric_source: null
-            rubric_status: not_found
-            rubric_note: 仅见官方解读转载的含分值参考答案，未取得省考试院评分细则原件。
+            rubric: |
+              (2)①湖泊水面大时，湖底被湖水覆盖；(2分)
+
+              ②湖泊水面小时，裸露的湖底泥炭被泥沙或盐壳覆盖、封闭。(2分)
+
+              ③这两种情况都使得湖底微生物对泥炭层中有机物分解缓慢，碳不易释放。(2分)
+            rubric_source: 二手：微信公众号「博思特学习吧」《2024山东卷解析-阅卷版》
+            rubric_status: found
+            rubric_note: 已检索 mp.weixin.qq.com 找到逐点标分阅卷版细则（网络整理版，非省考试院原件）；原文见 papers/2024/山东卷/sources/mp.weixin.qq.com.txt。
             verified: false
 
           - id: "18(3)"
@@ -477,10 +523,13 @@ sections:
             answer: |
               利用地层中的软体动物化石，确定地层年代和顺序；识别不同地层中化石生物的种类，并根据其生活习性和
               特征，推断其生存时的湖水盐度状况，进而分析不同时期湖水盐度的变化。
-            rubric: null
-            rubric_source: null
-            rubric_status: not_found
-            rubric_note: 仅见官方解读转载的含分值参考答案，未取得省考试院评分细则原件。
+            rubric: |
+              (3)①利用地层中软体生物化石，确定地层年代或顺序；(2分)
+
+              ②识别地层中生物化石的种类，并依据其生活习性和特征，推测其生存时期湖水盐度状况，进而分析其湖水盐度的变化。(2分)
+            rubric_source: 二手：微信公众号「博思特学习吧」《2024山东卷解析-阅卷版》
+            rubric_status: found
+            rubric_note: 已检索 mp.weixin.qq.com 找到逐点标分阅卷版细则（网络整理版，非省考试院原件）；原文见 papers/2024/山东卷/sources/mp.weixin.qq.com.txt。
             verified: false
 
       - id: "19"
@@ -494,10 +543,13 @@ sections:
             score: 3
             stem: 分别指出防洪限制水位的高低与汛期水库蓄水量大小、预留防洪库容大小的关系。（3 分）
             answer: 防洪限制水位高，汛期水库蓄水量大；防洪限制水位高，汛期预留防洪库容小。
-            rubric: null
-            rubric_source: null
-            rubric_status: not_found
-            rubric_note: 仅见官方解读转载的含分值参考答案，未取得省考试院评分细则原件。
+            rubric: |
+              19.【答案及评分参考】
+
+              (1)防洪限制水位高，汛期水库蓄水量大：防洪限制水位高，预留防洪库容小。（答对1条得2分，答对2条得3分）
+            rubric_source: 二手：微信公众号「博思特学习吧」《2024山东卷解析-阅卷版》
+            rubric_status: found
+            rubric_note: 已检索 mp.weixin.qq.com 找到逐点标分阅卷版细则（网络整理版，非省考试院原件）；原文见 papers/2024/山东卷/sources/mp.weixin.qq.com.txt。
             verified: false
 
           - id: "19(2)"
@@ -507,10 +559,13 @@ sections:
             answer: |
               随着我国气象预报和水文监测等技术的提高，洪水的可靠预见期更长，防洪调度更为精准；流域内有多个水库，
               能够实施联合调度，提高汉江流域防洪安全保障能力。
-            rubric: null
-            rubric_source: null
-            rubric_status: not_found
-            rubric_note: 仅见官方解读转载的含分值参考答案，未取得省考试院评分细则原件。
+            rubric: |
+              (2)①随着气象预报和水文监测等技术的提高，洪水的可靠预报期更长，防洪调度更为精准；(2分)
+
+              ②流域内多个水库，能够实施联合调度，提高汉江流域的防洪安全保障能力。(2分)
+            rubric_source: 二手：微信公众号「博思特学习吧」《2024山东卷解析-阅卷版》
+            rubric_status: found
+            rubric_note: 已检索 mp.weixin.qq.com 找到逐点标分阅卷版细则（网络整理版，非省考试院原件）；原文见 papers/2024/山东卷/sources/mp.weixin.qq.com.txt。
             verified: false
 
           - id: "19(3)"
@@ -521,8 +576,13 @@ sections:
               汛前提前消落并加大消落深度，增加了汛前的供水量；汛期运行水位适度上浮，增加的汛期蓄水可用于加大
               水库汛期的供水量，也可为夏秋汛期过渡、汛末蓄水提供保障；汛末抓住来水有利时机提前蓄水，可有效提高
               汛后蓄水位，保障下一供水年度的供水安全。
-            rubric: null
-            rubric_source: null
-            rubric_status: not_found
-            rubric_note: 仅见官方解读转载的含分值参考答案，未取得省考试院评分细则原件。
+            rubric: |
+              (3)①汛前提前(早)消落并加大消落深度，增加汛前的供水量；(2分)
+
+              ②汛期运行水位适度上浮，增加的水量可用于加大水库汛期的供水量；(2分)也可为夏秋汛过渡增加水量，增加汛末蓄水提供保障；(2分)
+
+              ③汛末抓住提前放水的有利时机蓄水，可有效提高汛末蓄水位，保障下一供水年度的供水安全。(2分)
+            rubric_source: 二手：微信公众号「博思特学习吧」《2024山东卷解析-阅卷版》
+            rubric_status: found
+            rubric_note: 已检索 mp.weixin.qq.com 找到逐点标分阅卷版细则（网络整理版，非省考试院原件）；原文见 papers/2024/山东卷/sources/mp.weixin.qq.com.txt。
             verified: false

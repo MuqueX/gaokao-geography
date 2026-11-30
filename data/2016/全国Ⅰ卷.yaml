@@ -1,0 +1,355 @@
+meta:
+  year: 2016
+  paper: 全国Ⅰ卷
+  region: 全国
+  province:
+  - 河北
+  - 山西
+  - 安徽
+  - 福建
+  - 江西
+  - 山东
+  - 河南
+  - 湖北
+  - 湖南
+  - 广东
+  subject: 地理
+  exam_type: 普通高考
+  source:
+    name: 人人文库
+    url: https://m.renrendoc.com/d-104493987.html
+    accessed: '2026-11-30'
+  completeness: full
+  notes: '仅收录2016年全国课标Ⅰ卷（新课标Ⅰ卷）文综地理部分：选择题1～11题、必考题36（24分）/37（22分）、选考题42/43/44（三选一，原卷题号如此）。
+
+    选择题44分＋必考题46分＋选考题10分，地理满分100分。
+
+    题干、选项与分值由人人文库解析版与师梦圆网页版双源核对；网络版把题号区间误排为“13题”“46题”等，已按原卷恢复。
+
+    评分细则未找到官方原文，综合题与选考题一律 rubric_status: not_found。'
+verification:
+  method: dual_domain
+  status: verified
+  checked_at: '2026-11-30'
+  rule: 两个不同注册域名的同源试卷，逐题核对题干、题号、选项与分值一致；答案另行多源比对。
+  sources:
+  - domain: renrendoc.com
+    title: 2016年高考真题文综地理(新课标Ⅰ卷)word版高清配图【含答案与解析】
+    url: https://m.renrendoc.com/d-104493987.html
+    format: 网页文字版
+    used_for: 题干、题号、选项、分值、答案
+  - domain: shimengyuan.com
+    title: 2016年高考地理真题试卷及答案解析（新课标Ⅰ）
+    url: https://www.shimengyuan.com/shijuan/259.html
+    format: 网页摘录（WebFetch）
+    used_for: 第1～7题题干、选项、分值核对
+  question_text: 两源均为2016年新课标Ⅰ卷文综地理：第1～7题题干、四选项与每题4分逐题一致；人人文库两篇文档卷内题号1～11连续、36（24分）+37（22分）+选考10分自洽。
+  answer_key: 1 D、2 A、3 C、4 A、5 B、6 D、7 C、8 B、9 D、10 A、11 C；与解析版逐题一致。
+  discrepancies: 师梦圆网页在沙箱内 curl 返回403，经 WebFetch 读取正文摘录，仅覆盖第1～7题，已作为逐题核对证据归档；未用于补全其后的题目。
+  rubric_note: 检索两源及网络解析，未见官方评分细则原文；含分值的参考答案不等于评分细则，故一律 not_found。
+sections:
+- name: 选择题
+  note: 本题共11小题，每小题4分，共44分。在每小题给出的四个选项中，只有一项是符合题目要求的。
+  materials:
+    A1: 我国是世界闻名的陶瓷古国，明清时期，“瓷都”景德镇是全国的瓷业中心，产品远销海内外。20世纪80年代初，广东省佛山市率先引进国外现代化陶瓷生产线，逐步发展成为全国乃至世界最大的陶瓷生产基地。2003年，佛山陶瓷主产区被划入中心城区范围，陶瓷产业向景德镇等陶瓷产地转移。据此完成1～3题。
+    A2: 自20世纪50年代，荷兰的兰斯塔德地区经过多次空间规划，形成城市在外、郊区在内的空间特征：该区中间是一个接近3000平方千米的“绿心”——乡村地带；四个核心城市和其他城镇呈环状分布在“绿心”的周围，城镇之间设置不可侵占的绿地。四个核心城市各具特殊职能，各城市分工明确，通过快速交通系统连接成具有国际竞争力的城市群。近20年来，该地区城镇扩展程度小，基本维持稳定的城镇结构体系。据此完成4～6题。
+    A3: 贝壳堤由死亡的贝类生物在海岸带堆积而成，在沿海地区经常分布着多条贝壳堤，标志着海岸线位置的变化。图1示意渤海湾沿岸某地区贝壳堤的分布。据此完成7～9题。
+    A4: 磷是土壤有机质的重要组成元素，也是植物生长的营养元素。土壤水分增加有利于磷累积，气温升高和流水侵蚀会减少土壤中磷累积量。图2示意我国四川西部某山地东坡土壤中磷累积量的垂直变化。据此完成10～11题。
+  questions:
+  - id: '1'
+    type: 单项选择题
+    score: 4
+    material_ref: A1
+    stem: 与景德镇相比，20世纪80年代佛山瓷业迅速发展的主要原因是
+    options:
+    - A. 市场广阔
+    - B. 原材料充足
+    - C. 劳动力素质高
+    - D. 国家政策倾斜
+    answer: D
+    rubric: null
+    rubric_source: null
+    rubric_status: not_applicable
+    verified: true
+  - id: '2'
+    type: 单项选择题
+    score: 4
+    material_ref: A1
+    stem: 促使佛山陶瓷产业向外转移的主要原因是佛山
+    options:
+    - A. 产业结构调整
+    - B. 原材料枯竭
+    - C. 市场需求减小
+    - D. 企业竞争加剧
+    answer: A
+    rubric: null
+    rubric_source: null
+    rubric_status: not_applicable
+    verified: true
+  - id: '3'
+    type: 单项选择题
+    score: 4
+    material_ref: A1
+    stem: 景德镇吸引佛山陶瓷产业转移的主要优势是
+    options:
+    - A. 资金充足
+    - B. 劳动力成本低
+    - C. 产业基础好
+    - D. 交通运输便捷
+    answer: C
+    rubric: null
+    rubric_source: null
+    rubric_status: not_applicable
+    verified: true
+  - id: '4'
+    type: 单项选择题
+    score: 4
+    material_ref: A2
+    stem: 兰斯塔德地区通过空间规划，限制了该地区各核心城市的
+    options:
+    - A. 服务种类
+    - B. 服务等级
+    - C. 服务范围
+    - D. 服务人口
+    answer: A
+    rubric: null
+    rubric_source: null
+    rubric_status: not_applicable
+    verified: true
+  - id: '5'
+    type: 单项选择题
+    score: 4
+    material_ref: A2
+    stem: 兰斯塔德空间规划的实施，显著促进该地区同类产业活动的
+    options:
+    - A. 技术创新
+    - B. 空间集聚
+    - C. 市场拓展
+    - D. 产品升级
+    answer: B
+    rubric: null
+    rubric_source: null
+    rubric_status: not_applicable
+    verified: true
+  - id: '6'
+    type: 单项选择题
+    score: 4
+    material_ref: A2
+    stem: 兰斯塔德空间规划的实施，可以
+    options:
+    - A. 提高乡村人口比重
+    - B. 降低人口密度
+    - C. 促进城市竞争
+    - D. 优化城乡用地结构
+    answer: D
+    rubric: null
+    rubric_source: null
+    rubric_status: not_applicable
+    verified: true
+  - id: '7'
+    type: 单项选择题
+    score: 4
+    material_ref: A3
+    stem: 在任一条贝壳堤的形成过程中，海岸线
+    options:
+    - A. 向陆地方向推进
+    - B. 向海洋方向推进
+    - C. 位置稳定
+    - D. 反复进退
+    answer: C
+    rubric: null
+    rubric_source: null
+    rubric_status: not_applicable
+    verified: true
+  - id: '8'
+    type: 单项选择题
+    score: 4
+    material_ref: A3
+    stem: 沿岸流动的海水搬运河流入海口处的泥沙，并在贝壳堤外堆积。由此
+    options:
+    - A. 形成新的贝壳堤
+    - B. 加大贝壳堤距海岸线的距离
+    - C. 形成河口三角洲
+    - D. 迫使河流改道
+    answer: B
+    rubric: null
+    rubric_source: null
+    rubric_status: not_applicable
+    verified: true
+  - id: '9'
+    type: 单项选择题
+    score: 4
+    material_ref: A3
+    stem: 河流冲积物是该地海岸线变动的物质来源。多条贝壳堤的形成说明河流入海口
+    options:
+    - A. 位置稳定，泥沙沉积量小
+    - B. 位置稳定，泥沙沉积量大
+    - C. 位置多次变动，泥沙沉积量小
+    - D. 位置多次变动，泥沙沉积量大
+    answer: D
+    rubric: null
+    rubric_source: null
+    rubric_status: not_applicable
+    verified: true
+  - id: '10'
+    type: 单项选择题
+    score: 4
+    material_ref: A4
+    stem: 磷高累积区是
+    options:
+    - A. 高山草甸带
+    - B. 高山冰雪带
+    - C. 山地针阔叶混交林带
+    - D. 常绿阔叶林带
+    answer: A
+    rubric: null
+    rubric_source: null
+    rubric_status: not_applicable
+    verified: true
+  - id: '11'
+    type: 单项选择题
+    score: 4
+    material_ref: A4
+    stem: 与磷高累积区相比，该山坡2000～3000米处
+    options:
+    - A. 大气温度较低
+    - B. 生物生产量较低
+    - C. 土壤含水量较低
+    - D. 地表径流量较小
+    answer: C
+    rubric: null
+    rubric_source: null
+    rubric_status: not_applicable
+    verified: true
+- name: 非选择题（必考题）
+  note: 第36～37题为必考题，每个试题考生都必须作答，共46分。
+  questions:
+  - id: '36'
+    type: 综合题
+    score: 24
+    material: 茉莉喜高温，抗寒性差，25℃以上才能孕育花蕾，32～37℃是花蕾成熟开放的最适温度。喜光，根系发达。生长旺季要求水分充足，但土壤过湿不利于其根系发育。开花季节，于天黑之前采成熟花蕾，花蕾开放吐香时间从20时左右至次日10时左右，是将茶叶染上花香、制作茉莉花茶的最佳时间。广西横县种植茉莉花历史悠久。改革开放后，茉莉花茶市场需求旺，横县开始扩大茉莉种植规模。1983年，在广西首次举办的茉莉花茶评比中，横县茉莉花茶一举夺魁。至20世纪90年代，我国茉莉花茶生产重心开始从东南沿海地区向横县转移。2000年，横县获“中国茉莉之乡”的称号。目前，横县的茉莉鲜花和茉莉花茶产量占全国总产量80%以上，占世界总产量60%以上。图5示意横县在广西的位置和范围。
+    stem: 阅读图文材料，完成下列要求。
+    sub_questions:
+    - id: 36(1)
+      type: 简答题
+      score: 6
+      stem: 与江苏、浙江相比，说明横县有利于茉莉生长的气候条件。
+      answer: 横县位于北回归线以南，高温期较长；高温期湿度较高（降水较多），而江浙一带或梅雨期过湿，或伏旱期过旱且时有超过37℃的高温；冬季受寒潮影响较小，气温较高。
+      rubric: null
+      rubric_source: null
+      rubric_status: not_found
+      rubric_note: 已检索多个来源，未见官方评分细则原文；所录为网络整理参考答案，不冒充细则。
+      verified: true
+    - id: 36(2)
+      type: 简答题
+      score: 8
+      stem: 横县地形以河流冲积平原为主，茉莉主要种植在平原地势较高的旱地上。试解释冲积平原地势较高的旱地有利于茉莉种植的原因。
+      answer: （冲积平原地势较高的旱地）平坦便于种植；排水良好，土壤不会过湿；离河较近，便于灌溉，且不易受洪水侵袭；土层深厚且疏松，利于茉莉根系发育；冲积平原土壤肥沃。
+      rubric: null
+      rubric_source: null
+      rubric_status: not_found
+      rubric_note: 已检索多个来源，未见官方评分细则原文；所录为网络整理参考答案，不冒充细则。
+      verified: true
+    - id: 36(3)
+      type: 简答题
+      score: 6
+      stem: 目前横县县城集聚了100多家茉莉花茶厂。分析横县县城集聚众多茉莉花茶厂的原因。
+      answer: （茉莉花茶生产应接近茉莉花产地。）横县茉莉花生产规模大，花源供应充足且品质佳；县城交通便利，便于收集茉莉花（蕾）；县城基础设施较好，便于生产组织；离南宁较近，便于产品销售。
+      rubric: null
+      rubric_source: null
+      rubric_status: not_found
+      rubric_note: 已检索多个来源，未见官方评分细则原文；所录为网络整理参考答案，不冒充细则。
+      verified: true
+    - id: 36(4)
+      type: 简答题
+      score: 4
+      stem: 请在下列两个问题中，选择其中一个问题作答。问题①：说明横县茉莉花茶产业的发展经验对我国一些贫困县脱贫致富的启示。问题②：为以茉莉种植为基础的横县经济进一步发展提出建议。
+      answer: 问题①：因地制宜，发挥特色农产品优势；扩大生产规模以达到规模效益和影响（实行专业化生产）；推进农产品的加工业，延长产业链，增加附加值。问题②：加强茉莉种植和茉莉花茶生产的科研投入，确保茉莉花茶的品牌优势；加大茉莉花其他产业化应用的研发；开发新产品；拓展旅游、文化市场，实现经营多元化。
+      rubric: null
+      rubric_source: null
+      rubric_status: not_found
+      rubric_note: 已检索多个来源，未见官方评分细则原文；所录为网络整理参考答案，不冒充细则。
+      verified: true
+    rubric: null
+    rubric_source: null
+    rubric_status: not_found
+    rubric_note: '综合题按小问标注，各小问 rubric_status: not_found。'
+  - id: '37'
+    type: 综合题
+    score: 22
+    material: 某科考队8月考察堪察加半岛，考察中发现，堪察加半岛北部发育苔原，南部生长森林；东西向气候区域差异显著；大型植食性和肉食性野生动物数量较少，但冬眠杂食性且善捕鱼的熊的数量较多；大量来自海洋的鲑鱼溯河流而上，成为熊的重要食物。图6示意堪察加半岛的地形。
+    stem: 阅读图文材料，完成下列要求。
+    sub_questions:
+    - id: 37(1)
+      type: 简答题
+      score: 6
+      stem: 说明堪察加半岛地形对气候区域差异的影响。
+      answer: 山脉大致呈南北向，阻挡季风，形成多雨区和雨影区；地形高差大，形成气候垂直差异。
+      rubric: null
+      rubric_source: null
+      rubric_status: not_found
+      rubric_note: 已检索多个来源，未见官方评分细则原文；所录为网络整理参考答案，不冒充细则。
+      verified: true
+    - id: 37(2)
+      type: 简答题
+      score: 10
+      stem: 分析堪察加半岛大型植食性和肉食性野生动物数量较少的原因。
+      answer: 纬度高，植物生长缓慢，食物供应量少；环境空间差别大，适宜生存的空间小；冬季寒冷漫长，生存条件恶劣。
+      rubric: null
+      rubric_source: null
+      rubric_status: not_found
+      rubric_note: 已检索多个来源，未见官方评分细则原文；所录为网络整理参考答案，不冒充细则。
+      verified: true
+    - id: 37(3)
+      type: 简答题
+      score: 6
+      stem: 某科考队员欲近距离拍摄熊，推测他在甲地选择拍摄点的理由。
+      answer: 河流附近，熊出没的几率大；山地地形，且有森林，便于隐蔽；降水较少，晴天较多，利于拍摄。
+      rubric: null
+      rubric_source: null
+      rubric_status: not_found
+      rubric_note: 已检索多个来源，未见官方评分细则原文；所录为网络整理参考答案，不冒充细则。
+      verified: true
+    rubric: null
+    rubric_source: null
+    rubric_status: not_found
+    rubric_note: '综合题按小问标注，各小问 rubric_status: not_found。'
+- name: 非选择题（选考题）
+  note: 共10分。请考生在第42、43、44三道地理题中任选一题作答，如果多做，则按所做的第一题计分。
+  questions:
+  - id: '42'
+    type: 选考题（旅游地理）
+    score: 10
+    material: 莫干山近年以“民宿”开发而蜚声中外。“民宿”是指利用农民空闲房屋，为消费者提供配套乡野休闲、养生的新型酒店模式。莫干山民宿旅游起步于2007年，受政府政策鼓励，逐步形成了以吸引高消费人群为主体的旅游目的地。某民宿经营者说：“目前来乡里居住及游玩的多数来自大城市，以家庭及情侣为主，他们不仅来吃农家饭，还喜欢和我们聊天，喜欢下田上山体验农活。”2015年，莫干山已有民宿200多家，年营业收入达1.7亿元，图7示意莫干山的位置。
+    stem: 分析莫干山民宿旅游快速发展的原因。
+    answer: 莫干山高质量的民宿旅游产品迎合了高消费人群回归自然、体验乡野田园生活的心理需求；长三角高消费人群规模大；离主要客源市场（长江三角洲地区）近，交通便利；地方政府政策鼓励；民宿旅游产品组合好，知名度高。
+    rubric: null
+    rubric_source: null
+    rubric_status: not_found
+    rubric_note: 已检索多个来源，未见官方评分细则原文。
+    answer_note: 开放性试题，所录为网络整理参考答案示例，非唯一答案。
+    verified: false
+  - id: '43'
+    type: 选考题（自然灾害与防治）
+    score: 10
+    material: 古乡沟位于青藏高原东南部，上游地区有6条冰川，沟谷有厚度达300多米的堆积物。中游河谷狭窄。冰川末端深入森林带。每年夏秋季常有冰川泥石流暴发，其破坏力在世界上是罕见的。
+    stem: 分析古乡沟夏秋季节冰川泥石流破坏力巨大的原因。
+    answer: 深厚的松散堆积物提供了异常丰富的物质条件；夏秋气温高，冰川强烈消融，此时降水较为丰沛，冰川融水与降水叠加，提供了极为丰沛的水源；狭窄的河谷，巨大的落差，积累了巨大的能量。
+    rubric: null
+    rubric_source: null
+    rubric_status: not_found
+    rubric_note: 已检索多个来源，未见官方评分细则原文。
+    answer_note: 开放性试题，所录为网络整理参考答案示例，非唯一答案。
+    verified: false
+  - id: '44'
+    type: 选考题（环境保护）
+    score: 10
+    material: 我国部分沿海地区人们为了追求更大的经济效益，在陆上修建高位养虾池（图8）。高位虾池底部铺设隔水层，引海水养虾，养虾过程中要投饵料、换海水，废水多经地表流入海洋。引水、蓄水、排水过程都有渗漏。
+    stem: 分析高位虾池对当地环境的不利影响。
+    answer: 养殖过程海水渗漏，导致地下淡水咸化、附近表土盐碱化，影响农作物和地表植物的生长，影响当地居民的生活；废水造成附近海域污染、海水富营养化。
+    rubric: null
+    rubric_source: null
+    rubric_status: not_found
+    rubric_note: 已检索多个来源，未见官方评分细则原文。
+    answer_note: 开放性试题，所录为网络整理参考答案示例，非唯一答案。
+    verified: false

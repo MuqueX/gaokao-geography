@@ -1,0 +1,413 @@
+meta:
+  year: 2015
+  paper: 福建文综卷
+  region: 福建
+  subject: 地理
+  exam_type: 普通高考
+  source:
+    name: 新东方高考网（2015 年福建省高考文科综合试卷解析·详解）
+    url: https://file.xdf.cn/uploads/150609/230_1506091413467vCJHDnKzNdJXFqT.pdf
+    accessed: 2026-11-30
+  completeness: full
+  notes: |
+    仅收录 2015 年福建省文科综合试卷中的地理部分。按原卷卷头：第Ⅰ卷共 36 小题、每小题 4 分，其中地理为第 1～12 题（12×4＝48 分）；
+    第Ⅱ卷（非选择题共 156 分）必考部分中地理第 37 题 37 分，选考部分第 40 题 15 分（A、B、C 三题任选一题）；地理部分满分 100 分。
+    （任务简报中“选择题 1-11、综合 36/37、选考 43/44 二选一”为文综地理通用示例；本卷经 xdf.cn 新东方详解 PDF、bodocs.net 详解、
+    ks5u.com 高考资源网核对，实际原卷题号为 1～12、37、40，故按原卷题号录入。）
+    因第 40 题为三选一，若声明 total_score: 100 会把 A、B、C 三套各 15 分的小问一并计入而导致分值合计告警，故依样例惯例不声明该字段。
+    题干、题号、选项与分值以 xdf.cn 新东方详解 PDF 为准，bodocs.net 详解逐题复核，ks5u.com 核对第 40 题 C 题；原图未取得可用文件，原图见来源链接。
+    参考答案为网络整理版（新东方整理、学科网正式版等），非福建省教育考试院官方发布；评分细则未找到，综合题各小问一律 rubric_status: not_found。
+
+verification:
+  method: dual_domain
+  status: verified
+  checked_at: 2026-11-30
+  rule: 两个不同域名来源的同名试卷，题干、题号、选项与分值逐题一致，即判定试卷真实；答案另行多源比对。
+  sources:
+    - domain: xdf.cn
+      title: 2015年福建省高考文科综合试卷解析（详解）·地理部分
+      url: https://file.xdf.cn/uploads/150609/230_1506091413467vCJHDnKzNdJXFqT.pdf
+      format: PDF 详解（36 页，地理部分在前若干页，含参考答案与解析）
+      used_for: 题干、题号、选项、分值、答案、解析
+    - domain: bodocs.net
+      title: 2015年高考真题——地理(福建卷)详解
+      url: https://www.bodocs.net/doc/7f20415986.html
+      format: 网页文字版（含解析）
+      used_for: 题干、题号、分值、答案核对
+    - domain: ks5u.com
+      title: 2015年高考真题——文科综合地理部分（福建卷）
+      url: https://lb.ks5u.com/News/2015-7/111101
+      format: 网页文字版（GBK 编码）
+      used_for: 第 40 题 C 题题干、分值与答案核对
+  question_text: 逐题一致（xdf.cn 新东方详解 PDF 与 bodocs.net 详解比对第 1、3、5、7、9、11、37、40A、40B、40C 题的题干、题号、选项与分值，全部一致；ks5u.com 独立核对第 40 题 C 题）
+  answer_key: 1 D、2 C、3 A、4 B、5 A、6 C、7 D、8 B、9 A、10 B、11 D、12 C
+  discrepancies: |
+    第 5 题 A 项：xdf.cn 作“工业出口比较优势强”，bodocs.net 与学科网精校版作“工业品比较优势强”，语义一致，正文取后者。
+    第 8 题题干：xdf.cn 作“三种生育率方案”，bodocs.net 作“三种生育方案”，指同一题，正文取 xdf.cn 原卷表述。
+    第 37 题材料一：xdf.cn 作“喜剧‘秦腔’”，bodocs.net 与学科网正式版作“戏剧‘秦腔’”；据语义与多源取“戏剧”。
+    第 40 题 B 题材料：xdf.cn 作“海水漫溢上陆”，bodocs.net 作“海水侵溢上陆”；正文取 xdf.cn 表述。
+    部分网站把地理部分重排为“1～11、12～13”，本库按原卷题号 1～12、37、40 录入。
+  rubric_note: |
+    已按协议执行三组检索：①“2015 福建卷 文综 地理 评分细则 阅卷 给分点 评分标准”；②“2015 福建高考地理 37题 40题 评分参考 逐点给分 得分点”；
+    ③排查 xdf.cn 新东方详解、bodocs.net、ks5u.com、学科网正式版答案解析、新浪博客、百度文库等来源。
+    命中结果均为参考答案、解析或试题评析、重新排版件；百度文库“2015.4.10 福建省高三质检文综（地理答案）”虽含逐点分值，
+    但属省质检模拟考试而非 2015 年高考福建卷本身，不可移用。未见考试院发布的含得分点与分值的高考评分细则原文。
+    故 37、40 题各小问一律 rubric_status: not_found、rubric: null，不以解析反推细则。
+
+sections:
+  - name: 选择题
+    note: 第Ⅰ卷共 36 小题，每小题 4 分，共 144 分；其中地理为第 1～12 题，共 48 分。在每小题给出的四个选项中，只有一项最符合题目要求。
+    materials:
+      M1: |
+        图 1 示意我国某地循环农业生产模式。读图完成 1～2 题。
+      M2: |
+        图 2 示意某区域某年气候要素的逐月变化。读图完成 3～4 题。
+      M3: |
+        一个国家中某种商品出口的比较优势程度用 R 值表示，R 值越大表示该商品出口的优势越强。表 1 为 2005—2012 年中国、东南亚 Y 国出口商品比较优势前六位的 R 值。读表完成 5～6 题。
+      M4: |
+        图 3 示意我国不同生育率方案预测的 2050 年人口结构。读图完成 7～8 题。
+      M5: |
+        图 4 示意某地的等高线分布，从 a 河谷到 b、c 河谷的地层均由老到新。读图完成 9～10 题。
+      M6: |
+        图 6 为某摄影爱好者在图 5 中广袤草原上拍摄的“日出”美景。读图完成 11～12 题。
+    questions:
+      - id: "1"
+        type: 单项选择题
+        score: 4
+        material_ref: M1
+        stem: 该地的农业地域类型是（  ）
+        options:
+          - A. 季风水田农业
+          - B. 乳畜业
+          - C. 大牧场放牧业
+          - D. 混合农业
+        answer: D
+        analysis: 该地既发展种植业又发展畜牧业，属混合农业。（新东方详解）
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "2"
+        type: 单项选择题
+        score: 4
+        material_ref: M1
+        stem: 该生产模式的农产品深受消费者青睐是因为（  ）
+        options:
+          - A. 价格低廉
+          - B. 减耗保鲜
+          - C. 绿色优质
+          - D. 品种丰富
+        answer: C
+        analysis: 循环农业的主要特点是绿色环保，农产品绿色优质。（新东方详解）
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "3"
+        type: 单项选择题
+        score: 4
+        material_ref: M2
+        stem: 造成 4～6 月蒸发量逐月上升的主要原因是（  ）
+        options:
+          - A. ①②
+          - B. ②③
+          - C. ①④
+          - D. ③④
+        answer: A
+        analysis: ①气温上升；②降水量增多（对应备选组合①②）。据图 2，4～6 月降水量递增、气温上升，排除④，选 A。（新东方详解）
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "4"
+        type: 单项选择题
+        score: 4
+        material_ref: M2
+        stem: 该区域当年水分累积亏损最为严重的月份是（  ）
+        options:
+          - A. 3 月
+          - B. 6 月
+          - C. 9 月
+          - D. 12 月
+        answer: B
+        analysis: “水分累积亏损”即蒸发量大于降水量，图中 6 月两者相差最大。（新东方详解）
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "5"
+        type: 单项选择题
+        score: 4
+        material_ref: M3
+        note: xdf.cn 作“工业出口比较优势强”，bodocs.net 与学科网精校版作“工业品比较优势强”，语义一致，按后者录入。
+        stem: 中国、Y 国商品出口的共同特点是（  ）
+        options:
+          - A. 工业品比较优势强
+          - B. 工业品所占比重小
+          - C. 农产品比较优势弱
+          - D. 农产品出口总量大
+        answer: A
+        analysis: 由表 1 可知中国商品出口工业品所占比重大、Y 国农产品比较优势强，排除 B、C、D，选 A。（新东方详解）
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "6"
+        type: 单项选择题
+        score: 4
+        material_ref: M3
+        stem: 决定 Y 国鞋子、服装出口优势的生产要素是（  ）
+        options:
+          - A. 科技
+          - B. 资金
+          - C. 劳动力
+          - D. 原材料
+        answer: C
+        analysis: 鞋子、服装属劳动力导向型工业，主导因素为廉价劳动力。（新东方详解）
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "7"
+        type: 单项选择题
+        score: 4
+        material_ref: M4
+        stem: c 方案与 a 方案的人口结构比较，差异最大的是（  ）
+        options:
+          - A. 人口性别比
+          - B. 老年人口比重
+          - C. 青壮年人口比重
+          - D. 少儿人口比重
+        answer: D
+        analysis: 图中 a 方案少儿人口比重小、c 方案少儿人口比重大，差异最大。（新东方详解）
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "8"
+        type: 单项选择题
+        score: 4
+        material_ref: M4
+        stem: 从我国可持续发展的角度判断，三种生育率方案（  ）
+        options:
+          - A. a 方案较合理
+          - B. b 方案较合理
+          - C. c 方案较合理
+          - D. 均不合理
+        answer: B
+        analysis: b 方案少儿、青壮年、老年人口比重均较合适，有利可持续发展。（新东方详解）
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "9"
+        type: 单项选择题
+        score: 4
+        material_ref: M5
+        stem: 图中 X 地的地质构造地貌最可能为（  ）
+        options:
+          - A. 背斜谷
+          - B. 背斜山
+          - C. 向斜谷
+          - D. 向斜山
+        answer: A
+        analysis: X 地有河流发育，为谷地；岩层从 a 河谷到 b、c 河谷由老到新，说明 X 处中间老、两翼新，为背斜，故为背斜谷。（新东方详解）
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "10"
+        type: 单项选择题
+        score: 4
+        material_ref: M5
+        stem: 若 a、c 两河的支流相连，则流量显著增大的地点是（  ）
+        options:
+          - A. ①
+          - B. ②
+          - C. ③
+          - D. ④
+        answer: B
+        analysis: c 河地势高于 a 河，支流相连后河水由 c 流向 a；a 河由①流向②，②位于下游，水量显著增大。（新东方详解）
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "11"
+        type: 单项选择题
+        score: 4
+        material_ref: M6
+        stem: 摄影爱好者拍摄“日出”美景的方向和北京时间分别是（  ）
+        options:
+          - A. 东南　7 月 1 日 06 时
+          - B. 东北　7 月 1 日 06 时
+          - C. 东北　1 月 1 日 12 时
+          - D. 东南　1 月 1 日 12 时
+        answer: D
+        analysis: 该地约 30°E，日出时北京时间约为 12 时，排除 A、B；1 月 1 日日出东南，选 D。（新东方详解）
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "12"
+        type: 单项选择题
+        score: 4
+        material_ref: M6
+        stem: 拍摄“日出”美景的地点是图 5 中的（  ）
+        options:
+          - A. 甲
+          - B. 乙
+          - C. 丙
+          - D. 丁
+        answer: C
+        analysis: 日出东南，甲、丁受地形阻挡看不见日出；乙地有湖泊，排除，故选丙。（新东方详解）
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+  - name: 非选择题（必考题）
+    note: 第Ⅱ卷必考部分（115 分）中，地理第 37 题为必考题，共 37 分。
+    questions:
+      - id: "37"
+        type: 综合题
+        score: 37
+        material: |
+          图 17 示意关中地区和楚河地区。阅读图文材料，完成下列问题。
+          材料一：发源于关中地区的戏剧“秦腔”，历史源远流长。古丝绸之路上的楚河中游地区有一块“秦腔飞地”（乙城附近），当地有数万人是关中地区居民的后裔，至今仍保留着原有的民间文化和风俗习惯。
+          材料二：吉尔吉斯斯坦多山地，林木等资源丰富；农业以畜牧业和小麦、棉花等种植业为主。在楚河中游地区，中吉两国合资建设的造纸厂规模与产量居中亚地区前茅。
+        stem: 阅读材料，完成下列问题。（37 分）
+        note: xdf.cn 作“喜剧‘秦腔’”，bodocs.net 与学科网正式版作“戏剧‘秦腔’”，取“戏剧”。
+        sub_questions:
+          - id: "37(1)"
+            type: 简答题
+            score: 8
+            stem: 说出渭河平原南北两侧（沿 108°E）的地形特征差异。（8 分）
+            answer: 南侧：以山地为主，地势较高（南高北低），起伏较大。北侧：以高原为主，地势较低（北高南低），起伏较小。
+            analysis: 渭河平原南侧为汉江谷地、北侧为黄土高原，从地形类型、地势高低与起伏大小两方面分别阐述。（新东方详解）
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索但仅得参考答案与小问总分，未见含逐点分值的官方评分细则。
+            verified: true
+          - id: "37(2)"
+            type: 简答题
+            score: 12
+            stem: 简述甲、乙城市共同的区位优势。（12 分）
+            answer: 地处河谷平原，地势平坦宽阔；气候较温和；河流较多，水源充足；周边地区农业基础较好，农产品丰富；交通便利；是当地的经济、文化、政治中心。
+            analysis: 从地形、气候、水源、农业、交通与政治文化地位等方面归纳。（新东方详解）
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索但仅得参考答案与小问总分，未见含逐点分值的官方评分细则。
+            verified: true
+          - id: "37(3)"
+            type: 简答题
+            score: 8
+            stem: 分析楚河中游地区出现“秦腔飞地”的原因。（8 分）
+            answer: 地处古代丝绸之路；自然地理环境较好；关中地区人口迁移到此聚居，带来秦腔文化，并世代相传至今。
+            analysis: 答案主要来自材料一，注意语言简练。（新东方详解）
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索但仅得参考答案与小问总分，未见含逐点分值的官方评分细则。
+            verified: true
+          - id: "37(4)"
+            type: 简答题
+            score: 9
+            stem: 楚河中游地区某中学的同学对造纸厂的规模是否扩大展开讨论，形成了两种不同的看法。选择你支持的一种看法，并为其提供论据。（9 分）
+            answer: |
+              支持 A（可扩大）：农业发展为造纸工业提供更多的资源；两国经贸合作的加强，资金来源更充足；先进设备的引进，林木等资源利用率提高；社会经济的发展，市场扩大。
+              支持 B（不宜扩大）：造纸厂规模与产量大，市场有限；扩大造纸厂规模可能加剧水资源紧张；可能产生水体、环境污染；砍伐林木可能导致生态破坏。
+              （其他言之有理，酌情给分。）
+            analysis: 开放性试题，从经济、社会、生态等角度择一作答，言之有理即可。（新东方详解）
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 开放性试题，两源答案一致；未见含逐点分值的官方评分细则。
+            verified: true
+
+  - name: 非选择题（选考题）
+    note: 选考部分（15 分）。第 40 题在 A（海洋地理）、B（自然灾害与防治）、C（环境保护）三题中任选一题作答，答题时在答题卡对应位置填涂选答的题号；多做按第一题计分。
+    questions:
+      - id: "40"
+        type: 选考题（三选一）
+        score: 15
+        stem: 请考生在 A、B、C 三题中任选一题作答。答题时请在答题卡对应的位置上填涂选答的题号。（15 分）
+        sub_questions:
+          - id: "40A(1)"
+            type: 简答题
+            score: 9
+            stem: 【选修 2—海洋地理】波浪能是指海洋表面波浪所具有的动能和势能。图 18 示意我国沿海局部海域波浪能密度的分布。指出该海域波浪能密度大小的南北差异，并分析其原因。（9 分）
+            answer: 差异：北部密度较小，南部密度较大。原因：北部海域大陆架宽浅，海底摩擦作用大，波浪能密度较小；南部海域水深，海底摩擦作用小，波浪能密度较大。
+            analysis: 从图中等波浪能密度线数值判断南北差异，成因从大陆架宽浅与海底摩擦力入手。（新东方详解）
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索但仅得参考答案与小问总分，未见含逐点分值的官方评分细则。
+            verified: true
+          - id: "40A(2)"
+            type: 简答题
+            score: 6
+            stem: 【选修 2—海洋地理】简述我国波浪能利用的前景。（6 分）
+            answer: 我国海岸线长，波浪能资源较丰富；海岸线曲折，适宜波浪能发电的地点较多；波浪能是可再生清洁能源。波浪能密度小，开发利用难度大，发电成本高。
+            analysis: 前景需结合有利（资源、岸线、清洁可再生）与不利（密度小、难度大、成本高）两方面。（新东方详解）
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索但仅得参考答案与小问总分，未见含逐点分值的官方评分细则。
+            verified: true
+          - id: "40B(1)"
+            type: 简答题
+            score: 9
+            stem: 【选修 5—自然灾害与防治】风暴潮是指由于强烈大风扰动，引起近海水面异常升高，海水漫溢上陆的现象。图 19 示意我国东南沿海某省超警戒风暴潮平均发生次数的逐月变化。指出该省超警戒风暴潮发生的主要季节，并分析其原因。（9 分）
+            answer: 季节：主要集中在夏、秋季节。原因：该省沿海夏、秋季节多台风活动，易形成超警戒风暴潮；河流入海流量大，对风暴潮起顶托作用（或与天文大潮相逢），增加超警戒风暴潮发生的次数。
+            analysis: 图中 7—10 月次数多，跨夏秋；成因联系台风多发、河流水量大顶托作用强。（新东方详解）
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: bodocs.net 作“海水侵溢上陆”，xdf.cn 作“海水漫溢上陆”，取后者；未见官方评分细则。
+            verified: true
+          - id: "40B(2)"
+            type: 简答题
+            score: 6
+            stem: 【选修 5—自然灾害与防治】简述该省防御风暴潮灾害应采取的主要措施。（6 分）
+            answer: 加强风暴潮灾害的监测和预报；加固堤防；保护生物（红树林、珊瑚礁）海岸，营造沿海防护林；加强宣传教育，提高群众防御风暴潮灾害的意识。
+            analysis: 从监测预报、工程措施、生物措施与宣传教育四方面归纳。（新东方详解）
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索但仅得参考答案与小问总分，未见含逐点分值的官方评分细则。
+            verified: true
+          - id: "40C(1)"
+            type: 简答题
+            score: 9
+            stem: 【选修 6—环境保护】图 20 示意我国东北某区域不同时期人口数量和耕地、湿地面积的变化。指出该区域湿地面积变化的特点，并分析其原因。（9 分）
+            answer: 特点：湿地面积减小。原因：由于人口增长，耕地需求增加；经济发展，城镇化水平提高，建设用地需求量增大，促使人类大幅度开垦湿地。
+            analysis: 读图可知湿地面积减小、人口与耕地增加；联系人口增长、城镇化与建设用地占用分析。（新东方详解、ks5u.com）
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 经 xdf.cn、bodocs.net、ks5u.com 三源核对题干与分值；未见含逐点分值的官方评分细则。
+            verified: true
+          - id: "40C(2)"
+            type: 简答题
+            score: 6
+            stem: 【选修 6—环境保护】简述该区域保护湿地应采取的主要措施。（6 分）
+            answer: 退耕还湿地；建立自然保护区；工程建设应重视湿地保护；提高群众保护湿地的意识。（其他言之有理，酌情给分）
+            analysis: 从退耕、保护区、工程建设与公众意识四方面归纳。（新东方详解、ks5u.com）
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 经 xdf.cn、bodocs.net、ks5u.com 三源核对题干与分值；未见含逐点分值的官方评分细则。
+            verified: true

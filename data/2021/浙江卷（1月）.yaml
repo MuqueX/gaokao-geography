@@ -530,11 +530,12 @@ sections:
             stem: 疏勒河补给类型主要有________、________和地下水等，该河中下游位于我国三大自然区中的________区。（3 分）
             answer: |
               大气降水、冰雪（川）融水；西北干旱半干旱区。
-            rubric: null
-            rubric_source: null
-            rubric_status: not_found
-            rubric_note: 三源仅参考答案与解析，无含分值的评分细则。
-            verified: false
+            rubric: |
+              (1)小题(3分)：①大气降水(1分)；②冰雪(川)融水(1分)；③西北干旱半干旱(1分)。
+              说明：(1)关于①，若答降水降雪/雨水，即给1分。(2)关于②，若答积雪融水/季节性积雪融水，不给分。(3)关于③，若答西北干旱半干旱区/西北内陆干旱半干旱，即给1分；西北/西北地区/干旱半干旱，不给分。(4)关于①②，先后顺序可以调换。
+            rubric_source: "官方：原创力文档《2021年1月浙江选考地理试卷评分指南.pdf》（阅卷评分指南，https://max.book118.com/html/2021/0901/5321210014003344.shtm）；微信公众号「高中学考选考地理」民间说明互证"
+            rubric_status: found
+            verified: true
 
           - id: "26(2)"
             type: 简答题
@@ -542,11 +543,12 @@ sections:
             stem: 简述甲地河道多分汊的主要原因。（3 分）
             answer: |
               径流季节变化大；河流含沙量较大；山前地形平坦。
-            rubric: null
-            rubric_source: null
-            rubric_status: not_found
-            rubric_note: 同上。
-            verified: false
+            rubric: |
+              (2)小题(3分)：①径流季节变化大(1分)；②河流含沙量较大(1分)；③山前地形平坦(1分)。
+              说明：(1)关于①，若答夏季径流量大/季节性河流，即给1分。(2)关于②，若答含沙量大/泥沙淤积多，即给1分。(3)关于③，若答地形平坦/冲积平原/流速慢，即给1分。(4)关于①②③，先后顺序可以调换。
+            rubric_source: "官方：原创力文档《2021年1月浙江选考地理试卷评分指南.pdf》（阅卷评分指南，https://max.book118.com/html/2021/0901/5321210014003344.shtm）；微信公众号「高中学考选考地理」民间说明互证"
+            rubric_status: found
+            verified: true
 
           - id: "26(3)"
             type: 简答题
@@ -554,10 +556,14 @@ sections:
             stem: 说出疏勒河上游径流量增多对中下游生态环境的有利影响。（4 分）
             answer: |
               缓解水资源紧缺；补充地下水；减缓土地荒漠化；增加生物多样性。
-            rubric: null
-            rubric_source: null
-            rubric_status: not_found
-            rubric_note: 同上。
+            rubric: |
+              ①缓解水资源短缺；②补充地下水；③缓解土地荒漠化；④增加生物多样性。
+              关于①缓解水资源短缺/增加水资源（水源）/增加湿地，1分；提供水量、水库蓄水量不给分。
+              关于②补充地下水/地下水位抬升/增加土壤含水量（湿度）/增加泉水，1分，农业用水不给分；强调水资源（生态环境）、地下径流不给分。
+              关于③缓解土地荒漠化/沙漠化/减轻风沙，1分，缓解盐碱化/缓解干旱不给分。
+              关于④维护生物多样性/恢复植被/提高植被覆盖率，1分。
+            rubric_source: "二手：微信公众号「高中学考选考地理」《品高考真题，知答题技巧之五》26(3)民间说明（http://mp.weixin.qq.com/s?__biz=MzI5NjQ3MjAyMA==&mid=2247732515&idx=2&sn=da9fa0ad78d0a63d0789391b72fd62a3）"
+            rubric_status: found
             verified: false
 
       - id: "27"
@@ -575,7 +581,7 @@ sections:
             rubric: null
             rubric_source: null
             rubric_status: not_found
-            rubric_note: 同上。
+            rubric_note: 微信公众号「高中学考选考地理」民间说明仅给答案"山地东南或偏南"，未拆分到每个采分点的分值；其余来源亦无逐点给分，按铁律维持 not_found。
             verified: false
 
           - id: "27(2)"
@@ -585,10 +591,14 @@ sections:
             answer: |
               规律：自南向北推迟。
               原因：降水集中，季节变化明显，年际变化较大；暴雨出现概率高。
-            rubric: null
-            rubric_source: null
-            rubric_status: not_found
-            rubric_note: 同上。
+            rubric: |
+              ①规律：自南向北推迟；②降水集中，季节变化明显；③年际变化大；④暴雨出现概率高。
+              关于①由南向北推迟（由北向南提前）/由高纬向低纬提前/低纬向高纬推迟，推迟/延迟/移动/推移等也行。（2分）另：描述性语言给1分，必须点到华南6月，长江中下游6、7月，华北东北7、8月或8月，月份写错或地点没写全均不给分。
+              关于②乙地降水季节变化大或变率大/降水集中或夏季降水大/夏季降水强度大，1分，没写夏季不给分。
+              关于③乙地降水年际变化大1分。
+              关于④乙地多暴雨或暴雨频率大1分，暴雨集中不给分。
+            rubric_source: "二手：微信公众号「高中学考选考地理」《品高考真题，知答题技巧之五》27(2)民间说明（http://mp.weixin.qq.com/s?__biz=MzI5NjQ3MjAyMA==&mid=2247732515&idx=2&sn=da9fa0ad78d0a63d0789391b72fd62a3）"
+            rubric_status: found
             verified: false
 
           - id: "27(3)"
@@ -597,10 +607,13 @@ sections:
             stem: 从地形影响角度，分析丙岛东部易发山洪的原因。（3 分）
             answer: |
               中部有山脉，东部迎风坡降水量大；东部地形陡峭，河流短，汇流时间短。
-            rubric: null
-            rubric_source: null
-            rubric_status: not_found
-            rubric_note: 同上。
+            rubric: |
+              ①中部有山脉，东部迎风坡，降水量大；②东部地形陡峭，河流短；③汇流时间短。
+              关于①迎风坡或地形雨（1分），风向错误或逻辑错误不给分，如：西南季风、迎风坡气流下沉等。
+              关于②坡度大、陡、地形起伏大、比降大、落差大（1分），其余不给分。
+              关于③流速快、急、时间短等（1分），排水速度快不给分。
+            rubric_source: "二手：微信公众号「高中学考选考地理」《品高考真题，知答题技巧之五》27(3)民间说明（http://mp.weixin.qq.com/s?__biz=MzI5NjQ3MjAyMA==&mid=2247732515&idx=2&sn=da9fa0ad78d0a63d0789391b72fd62a3）"
+            rubric_status: found
             verified: false
 
       - id: "28"

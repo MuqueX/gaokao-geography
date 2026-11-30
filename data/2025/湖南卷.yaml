@@ -308,10 +308,11 @@ sections:
             analysis: |
               依据三种脊田的形态与距河流远近，分别推断其排水、减缓洪峰冲击与蓄滞雨水的功能。
             answer_note: 网络整理版参考答案（非官方发布）。
-            rubric: null
-            rubric_source: null
-            rubric_status: not_found
-            rubric_note: 已检索 gaokao.cn、gaokaozhitongche.com、mp.weixin.qq.com、21cnjy.com、cdn.gaokzx.com，未见官方评分细则。
+            rubric: |
+              (1)垂直脊田:在雨季后期快速排走农田积水,避免渍涝。(2分)平行脊田:减缓雨季河流洪水的冲击,保持水土。(2分)棋盘脊田:在雨季拦截水分,满足雨季后的蓄水灌溉需求。(2分)
+            rubric_source: "二手：微信公众号「讲地又讲理」《官方答案 | 2025湖南卷》第17题"
+            rubric_status: found
+            rubric_note: 二手来源逐点给分，非考试院官方评分细则原件。
             verified: true
           - id: "17(2)"
             type: 简答题
@@ -322,10 +323,11 @@ sections:
             analysis: |
               从现代水利设施替代脊田调蓄功能、脊田不利于机械化规模经营、生产效率与效益低三方面说明。
             answer_note: 网络整理版参考答案（非官方发布）。
-            rubric: null
-            rubric_source: null
-            rubric_status: not_found
-            rubric_note: 已检索上述来源，未见官方评分细则。
+            rubric: |
+              (2)脊田对耕地的分割,阻碍机械化的推广,影响农业生产效率:(2分)现代农田水利设施的完善,对脊田的需求减弱;(2分)湿地和湖泊被排空,脊田水系难以发挥调蓄功能。(2分)
+            rubric_source: "二手：微信公众号「讲地又讲理」《官方答案 | 2025湖南卷》第17题"
+            rubric_status: found
+            rubric_note: 二手来源逐点给分，非考试院官方评分细则原件。注意：来源列3个采分点各2分（合计6分），与小问标称4分存在出入，照录原文不改。
             verified: true
           - id: "17(3)"
             type: 简答题
@@ -336,10 +338,11 @@ sections:
             analysis: |
               从海绵城市调蓄雨洪、历史文化传承与城市特色、生态景观与生态效益三个方面作答。
             answer_note: 网络整理版参考答案（非官方发布）。
-            rubric: null
-            rubric_source: null
-            rubric_status: not_found
-            rubric_note: 已检索上述来源，未见官方评分细则。
+            rubric: |
+              (3)建设海绵城市,调控雨洪,减轻内涝;(2分)提高水资源利用率,满足旱季的用水:(2分)传承地域特色的农业文化,保护文化遗产;(2分)调节小气候,缓解热岛效应;(2分);营造绿色景观,增加休闲空间。(2分)(答对3点得6分)
+            rubric_source: "二手：微信公众号「讲地又讲理」《官方答案 | 2025湖南卷》第17题"
+            rubric_status: found
+            rubric_note: 二手来源逐点给分，非考试院官方评分细则原件。
             verified: true
       - id: "18"
         type: 综合题
@@ -360,7 +363,7 @@ sections:
             rubric: null
             rubric_source: null
             rubric_status: not_found
-            rubric_note: 已检索上述来源，未见官方评分细则。
+            rubric_note: 已检索微信公众号讲地又讲理官方答案版、static-gkcx.gaokao.cn 官方PDF、gaokaozhitongche.com、mp.weixin.qq.com 简洁版：该小问仅列答案要点无逐点分值，维持 not_found。
             verified: true
           - id: "18(2)"
             type: 简答题
@@ -374,7 +377,7 @@ sections:
             rubric: null
             rubric_source: null
             rubric_status: not_found
-            rubric_note: 已检索上述来源，未见官方评分细则。
+            rubric_note: 已检索微信公众号讲地又讲理官方答案版、static-gkcx.gaokao.cn 官方PDF、gaokaozhitongche.com、mp.weixin.qq.com 简洁版：该小问仅列答案要点无逐点分值，维持 not_found。
             verified: true
           - id: "18(3)"
             type: 简答题
@@ -388,7 +391,7 @@ sections:
             rubric: null
             rubric_source: null
             rubric_status: not_found
-            rubric_note: 已检索上述来源，未见官方评分细则。
+            rubric_note: 已检索微信公众号讲地又讲理官方答案版、static-gkcx.gaokao.cn 官方PDF、gaokaozhitongche.com、mp.weixin.qq.com 简洁版：该小问仅列答案要点无逐点分值，维持 not_found。
             verified: true
       - id: "19"
         type: 综合题
@@ -407,10 +410,11 @@ sections:
             analysis: |
               原图中 A 样地上述四个日期的覆盖度描点约为真实值的 10 倍，与表中数据不符。
             answer_note: 网络整理版参考答案（非官方发布）。
-            rubric: null
-            rubric_source: null
-            rubric_status: not_found
-            rubric_note: 已检索上述来源，未见官方评分细则。
+            rubric: |
+              (1)植被覆盖度折线有误,(2分)4月25日-6月13日所有数据为真实值的10倍。(2分)
+            rubric_source: "二手：微信公众号「讲地又讲理」《官方答案 | 2025湖南卷》第19题"
+            rubric_status: found
+            rubric_note: 二手来源逐点给分，非考试院官方评分细则原件。
             verified: true
           - id: "19(2)"
             type: 简答题
@@ -421,10 +425,11 @@ sections:
             analysis: |
               时间上 4—7 月先升后降，5 月前后最大；空间上由垄顶经垄坡到垄间逐渐增大。
             answer_note: 网络整理版参考答案（非官方发布）。
-            rubric: null
-            rubric_source: null
-            rubric_status: not_found
-            rubric_note: 已检索上述来源，未见官方评分细则。
+            rubric: |
+              (2)时间变化:从4月到7月,植被覆盖度先增后减,5月中旬达到最大。(2分)空间变化:从垄顶到垄间,植被覆盖度总体增大,垄顶最小,间最大。(2分)
+            rubric_source: "二手：微信公众号「讲地又讲理」《官方答案 | 2025湖南卷》第19题"
+            rubric_status: found
+            rubric_note: 二手来源逐点给分，非考试院官方评分细则原件。
             verified: true
           - id: "19(3)"
             type: 简答题
@@ -435,10 +440,11 @@ sections:
             analysis: |
               积雪融水补给使初期含水量高；随气温回升蒸发增强与植被耗水增加，含水量快速下降；植被枯萎后耗水减少，下降趋缓。
             answer_note: 网络整理版参考答案（非官方发布）。
-            rubric: null
-            rubric_source: null
-            rubric_status: not_found
-            rubric_note: 已检索上述来源，未见官方评分细则。
+            rubric: |
+              (3)4月6日-4月13日,随着积雪消融及沙垄来水向垄间汇集,土壤含水量增长。(2分)4月13日之后,积雪消融殆尽,随着气温回升,蒸发加剧,(2分)且植被覆盖度增大,根系吸水增加,土壤含水量逐渐下降。(2分)
+            rubric_source: "二手：微信公众号「讲地又讲理」《官方答案 | 2025湖南卷》第19题"
+            rubric_status: found
+            rubric_note: 二手来源逐点给分，非考试院官方评分细则原件。
             verified: true
           - id: "19(4)"
             type: 简答题
@@ -449,8 +455,9 @@ sections:
             analysis: |
               从增加样地与采样点、采样深度匹配根系、增加采样频次与采用精确测量技术等方面优化。
             answer_note: 网络整理版参考答案（非官方发布）。
-            rubric: null
-            rubric_source: null
-            rubric_status: not_found
-            rubric_note: 已检索上述来源，未见官方评分细则。
+            rubric: |
+              (4)增加多条典型沙垄作为样方;(2分)对迎风坡、背风坡分开调查;(2分)通过遥感影像或垂直投影测算等方式获取准确的植被覆盖度;(2分)加入降水量、蒸发量等气象数据(2分)增大采样土层的厚度。(2分)(答对2点得4分)
+            rubric_source: "二手：微信公众号「讲地又讲理」《官方答案 | 2025湖南卷》第19题"
+            rubric_status: found
+            rubric_note: 二手来源逐点给分，非考试院官方评分细则原件。
             verified: true

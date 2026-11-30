@@ -1,0 +1,541 @@
+meta:
+  year: 2015
+  paper: 浙江卷（10月）
+  region: 浙江
+  subject: 地理
+  exam_type: 新高考
+  total_score: 100
+  source:
+    name: 甬学地理（微信公众平台）转载原卷与参考答案；考神附题；学科网组卷网
+    url: http://mp.weixin.qq.com/s?__biz=MzI5NjQ3MjAyMA==&mid=2247483712&idx=1&sn=2f36582dfb8cbfa3f3ae3fbc7735eb62
+    accessed: 2026-11-30
+  completeness: full
+  notes: |
+    试卷为 2015 年 10 月浙江省普通高校招生选考科目考试地理卷，系浙江新高考首场选考。
+    卷头：必考题 70 分＋加试题 30 分＝满分 100 分；选择题 25×2＝50 分；
+    非选择题（必考）26、27 各 10 分；加试题 28、29 各 15 分。
+    题干以微信公众平台转载的整页原卷文字为主，考神附题（ksft.cn）第 1—12 题、
+    学科网组卷网（zujuan.xkw.com）试卷分析互校，题号、题干、选项、分值一致。
+    答案键两篇微信转载一致。原卷配图（漫画、地质剖面、产业转移表、区域略图等）未取得可用图件，
+    figures 留空，材料文字中保留“下图/右图/下表”提示，不臆造图形内容。
+    评分细则：微信转载的“参考答案和评分标准”对 26、27 题逐空/逐点标 1—2 分，
+    按二手来源 found 收录；28、29 题仅给参考答案要点、无逐点分值，按 not_found 处理。
+
+verification:
+  method: dual_domain
+  status: verified
+  checked_at: 2026-11-30
+  rule: 三个不同注册域名的同名同场次试卷，题干、题号、选项与分值逐题一致，即判定试卷真实；答案另行多源比对。
+  sources:
+    - domain: mp.weixin.qq.com
+      title: 2015年10月浙江省普通高校招生选考科目地理试卷（含答案）
+      url: http://mp.weixin.qq.com/s?__biz=MzI5NjQ3MjAyMA==&mid=2247483712&idx=1&sn=2f36582dfb8cbfa3f3ae3fbc7735eb62
+      format: 网页文本（整页原卷＋参考答案和评分标准）
+      used_for: 题干、题号、选项、分值、答案键、部分采分点
+    - domain: ksft.cn
+      title: 2015年10月浙江省高考地理试卷（含答案）
+      url: https://www.ksft.cn/article/d0n2
+      format: 网页文本
+      used_for: 题干、题号、选项（第 1—12 题）核对
+    - domain: zujuan.xkw.com
+      title: 2015年10月浙江省普通高校招生选考科目 地理试题
+      url: https://zujuan.xkw.com/18p428544.html
+      format: 网页文本（试卷分析、细目表）
+      used_for: 试卷题型结构、分值核对
+  question_text: |
+    三源指向同一场“2015年10月浙江省普通高校招生选考科目考试 地理”。
+    微信转载和考神附题的第 1—12 题（驱动水循环的能量、霜冻、热岛效应、漫画水污染、垂直自然带、
+    GIS 污水处理厂选址、生态移民、人口迁移根本原因、青藏高原内陆湖、新城区区位）逐字一致；
+    学科网组卷网细目表显示单选题 18 组、综合题 4 题，与原卷 25 道选择题、26—29 四道非选择题对应。
+  answer_key: 1 B、2 C、3 B、4 B、5 B、6 C、7 A、8 D、9 B、10 A、11 C、12 A、13 D、14 D、15 A、16 D、17 A、18 B、19 C、20 D、21 C、22 B、23 B、24 C、25 A
+  discrepancies: |
+    两篇微信转载存在个别排印差异：第 7 题 D 项“上山下乡/上山下山”、第 9 题 A 项“地壳抬升/地壳上升”、
+    第 24 题 A 项“土地成本”表述一致；按多数版本与通行表述录入，不涉及答案。
+    ksft.cn 页面仅显示前 12 题文字，其余需登录下载 PDF，未作为后半卷依据。
+  rubric_note: |
+    检索 mp.weixin.qq.com、ksft.cn、zujuan.xkw.com 及网络转载，所得为“参考答案和评分标准”，
+    26、27 题逐空/逐点带 1—2 分分值（二手），据此 found；28、29 题仅列答案要点、无逐点分值，not_found。
+
+sections:
+  - name: 选择题（必考题）
+    note: 本大题共25小题，每小题2分，共50分。每小题列出的四个备选项中只有一个符合题目要求，不选、多选、错选均不得分。
+    materials:
+      M9: 中国科学院某研究所遥感与地面监测表明，过去20年间，青藏高原内陆湖面积由2.56×104平方千米增至3.23×104平方千米。完成9、10题。
+      M11: 2015年7月14日“新视野号”飞船经过9年多的太空飞行，到达最接近冥王星的位置。完成13—15题。
+      M15: 某中学地理兴趣小组对学校附近地区进行考察，记录结果如下（东北方向：石灰岩①、石灰岩①、页岩②、砂岩③；东南方向：砾岩④、砂岩③、花岗岩⑤、页岩②、石灰岩①）。完成19、20题。
+      M16: 近年来，浙江许多工业镇发展了工业品贸易、工业品设计和文化创意等产业，工业镇正向特色小镇迈进。完成21、22题。
+      M17: 下表为我国2007—2010年四大地区之间通讯设备、计算机及其他电子设备、仪器仪表等制造业转移规模（单位：亿元）表。完成23、24题。
+    questions:
+      - id: "1"
+        type: 单项选择题
+        score: 2
+        stem: 驱动水循环的能量主要来自（ ）
+        options: ["A. 地球内能", "B. 太阳辐射", "C. 地表径流", "D. 大气环流"]
+        answer: B
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "2"
+        type: 单项选择题
+        score: 2
+        stem: 霜冻往往出现于深秋至第二年早春晴朗的夜晚，因为此时（ ）
+        options: ["A. 地面辐射强，地表降温慢", "B. 空气中水汽多，地表降温快", "C. 大气逆辐射弱，地表降温快", "D. 大气保温作用强，地表降温慢"]
+        answer: C
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "3"
+        type: 单项选择题
+        score: 2
+        stem: 我国东部地区不少城市出现了“热岛效应”，其主要原因有（ ）①城市郊区化 ②绿地面积增大 ③能源消耗加大 ④城市人口剧增
+        options: ["A. ①②", "B. ③④", "C. ②④", "D. ①③"]
+        answer: B
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "4"
+        type: 单项选择题
+        score: 2
+        note: 原卷为漫画题，漫画图未取得，仅保留文字设问。
+        stem: 解决漫画中反映的环境问题，合理的措施是（ ）
+        options: ["A. 生产纯净水", "B. 治理水体污染", "C. 修建水利工程", "D. 节约生产用水"]
+        answer: B
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "5"
+        type: 单项选择题
+        score: 2
+        stem: 下列山地中，垂直方向自然带类型最多的是（ ）
+        options: ["A. 秦岭", "B. 喜马拉雅山", "C. 阿尔卑斯山", "D. 阿巴拉契亚山"]
+        answer: B
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "6"
+        type: 单项选择题
+        score: 2
+        stem: GIS的数据存储采用分层技术，叠加不同图层后可以分析地理事物的相互关系。现已有某城市交通线路分布图层、地形图层等，若在该城市进行污水处理厂选址，还应增加（ ）①大气污染图层 ②土地利用图层 ③水系分布图层 ④土壤类型图层
+        options: ["A. ①②", "B. ①③", "C. ②③", "D. ②④"]
+        answer: C
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "7"
+        type: 单项选择题
+        score: 2
+        stem: 下列人口迁移属于生态移民的是（ ）
+        options: ["A. 三江源牧民迁入城镇", "B. 三峡工程库区居民外迁", "C. 农村人口进城务工", "D. 知识青年“上山下乡”"]
+        answer: A
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "8"
+        type: 单项选择题
+        score: 2
+        stem: 20世纪80年代以来，我国人口发生了大规模迁移，其根本原因是（ ）
+        options: ["A. 地理环境的差异", "B. 交通运输的发展", "C. 建设项目的布局", "D. 经济发展水平差距"]
+        answer: D
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "9"
+        type: 单项选择题
+        score: 2
+        material_ref: M9
+        stem: 内陆湖面积增大的最主要原因是（ ）
+        options: ["A. 地壳抬升", "B. 气候变暖", "C. 下渗减弱", "D. 河道淤积"]
+        answer: B
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "10"
+        type: 单项选择题
+        score: 2
+        material_ref: M9
+        stem: 内陆湖面积增大会带来（ ）
+        options: ["A. 生物多样性增加", "B. 蓄洪功能减弱", "C. 湖水盐分浓度增加", "D. 通航能力减弱"]
+        answer: A
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "11"
+        type: 单项选择题
+        score: 2
+        note: 原卷配图为我国中部地区某城市示意图（新城区以电子信息产业为支柱）。
+        stem: 影响新城区区位选择的主要因素是（ ）
+        options: ["A. 公路", "B. 铁路", "C. 航空", "D. 水运"]
+        answer: C
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "12"
+        type: 单项选择题
+        score: 2
+        stem: 新城区建设对老城区的积极影响有（ ）①缓解交通拥堵 ②优化空间结构 ③引发人口集聚 ④摊大饼式扩张
+        options: ["A. ①②", "B. ②③", "C. ①④", "D. ③④"]
+        answer: A
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "13"
+        type: 单项选择题
+        score: 2
+        material_ref: M11
+        stem: “新视野号”飞船在飞向冥王星的过程中，接触到太阳系中天体最多的是（ ）
+        options: ["A. 恒星", "B. 行星", "C. 流星体", "D. 行星际物质"]
+        answer: D
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "14"
+        type: 单项选择题
+        score: 2
+        material_ref: M11
+        stem: 威胁“新视野号”飞船在太空安全运行的太阳活动是（ ）①黑子 ②耀斑 ③日珥 ④太阳风
+        options: ["A. ①③", "B. ②③", "C. ③④", "D. ②④"]
+        answer: D
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "15"
+        type: 单项选择题
+        score: 2
+        material_ref: M11
+        stem: 获取“新视野号”飞船传输的数据并输出专题图像，运用的地理信息技术是（ ）①地理信息系统 ②卫星遥感技术 ③全球定位系统 ④航空遥感技术
+        options: ["A. ①②", "B. ②③", "C. ①④", "D. ③④"]
+        answer: A
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "16"
+        type: 单项选择题
+        score: 2
+        note: 原卷配图为2006—2012年全球生物燃料产量图，图未取得。
+        stem: 生物燃料是指利用生物资源生产的乙醇燃料和生物柴油等。促使全球生物燃料产量变化的主要原因有（ ）①全球粮食供应充足 ②环境保护意识增强 ③森林面积持续增加 ④化石能源污染环境
+        options: ["A. ①②", "B. ③④", "C. ①③", "D. ②④"]
+        answer: D
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "17"
+        type: 单项选择题
+        score: 2
+        note: 原卷为精确农业示意图，图未取得。
+        stem: 为实现农业的可持续发展，美国等国家尝试了许多现代化农业生产方式。图示示意的是（ ）
+        options: ["A. 精确农业", "B. 有机农业", "C. 节水农业", "D. 生态农业"]
+        answer: A
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "18"
+        type: 单项选择题
+        score: 2
+        stem: 与亚寒带针叶林带相比，热带雨林带发育的土壤（ ）
+        options: ["A. 微生物活动弱", "B. 生物风化强", "C. 有机质含量高", "D. 化学风化弱"]
+        answer: B
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "19"
+        type: 单项选择题
+        score: 2
+        material_ref: M15
+        stem: 花岗岩形成过程中，与其两侧接触的沉积岩可能会变成（ ）
+        options: ["A. 大理岩、板岩", "B. 片麻岩、大理岩", "C. 石英岩、板岩", "D. 石英岩、片麻岩"]
+        answer: C
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "20"
+        type: 单项选择题
+        score: 2
+        material_ref: M15
+        note: 本题四个选项为地质构造剖面图，图未取得，无法以文字还原。
+        stem: 符合学生往东南方向行进时观察到的岩石的地质构造剖面是（ ）
+        options: ["A", "B", "C", "D"]
+        answer: D
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "21"
+        type: 单项选择题
+        score: 2
+        material_ref: M16
+        stem: 工业镇产业链向工业品贸易和工业品设计延伸的方向分别是（ ）
+        options: ["A. 上游、下游", "B. 上游、上游", "C. 下游、上游", "D. 下游、下游"]
+        answer: C
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "22"
+        type: 单项选择题
+        score: 2
+        material_ref: M16
+        stem: 特色小镇发展创意设计产业可（ ）
+        options: ["A. 降低资源利用效率", "B. 缓解低水平竞争", "C. 加大环境保护压力", "D. 提高制造业比重"]
+        answer: B
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "23"
+        type: 单项选择题
+        score: 2
+        material_ref: M17
+        stem: 该类产业转移的主要方向是（ ）
+        options: ["A. 中部向西部地区", "B. 中、西部向东部地区", "C. 东北向中部地区", "D. 东部向其他三个地区"]
+        answer: B
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "24"
+        type: 单项选择题
+        score: 2
+        material_ref: M17
+        stem: 影响该类产业转移的主要因素是（ ）
+        options: ["A. 土地成本", "B. 自然资源", "C. 集聚效应", "D. 劳动力成本"]
+        answer: C
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "25"
+        type: 单项选择题
+        score: 2
+        note: 原卷配图为我国某区域略图（A、B、C 三地区），图未取得。
+        stem: 下图为我国某区域略图。A与B、C地区相比（ ）
+        options: ["A. 城市化水平较高", "B. 农业生产水平较低", "C. 民营企业比重较低", "D. 人口自然增长率较高"]
+        answer: A
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+  - name: 非选择题（必考题）
+    note: 本大题共2小题，共20分。
+    materials:
+      M26: |
+        材料一  北极航道是指穿过北冰洋，连接大西洋和太平洋的海上航道。利用北极航道，可以开辟我国大部分港口到欧洲港口的新航线。
+        材料二  下图为从中国大连至荷兰鹿特丹传统航道和北极航道示意图。
+      M27: |
+        材料一  为解决城市问题、协调京津冀发展，北京加快了产业和人口向河北、天津转移。
+        材料二  图1为2011年辽、吉、黑三省和全国单位地区生产总值（GDP）能耗图。图2为我国某区域某时刻海平面等压线分布图。
+    questions:
+      - id: "26"
+        type: 综合题
+        score: 10
+        material_ref: M26
+        stem: 阅读材料，完成下列问题。（10分）
+        sub_questions:
+          - id: "26(1)"
+            type: 简答题
+            score: 2
+            stem: 从大连到鹿特丹的新航线，可以通航的季节是____，原因是该季节____。（2分）
+            answer: 夏季；气温高，海冰融化。
+            rubric: 每空1分：夏季（1分）；海冰融化（1分）。
+            rubric_source: 二手：mp.weixin.qq.com 转载《参考答案和评分标准》
+            rubric_status: found
+            rubric_note: 二手转载标注“每空1分”，逐空给出分值。
+            verified: true
+          - id: "26(2)"
+            type: 简答题
+            score: 2
+            stem: 从大连经北极航道到鹿特丹，在A海域因受____（填寒或暖）流影响船舶逆水航行，经过B海峡向东侧可远眺____（填国家）领土。（2分）
+            answer: 寒；美国。
+            rubric: 每空1分：寒（1分）；美国（1分）。
+            rubric_source: 二手：mp.weixin.qq.com 转载《参考答案和评分标准》
+            rubric_status: found
+            rubric_note: 二手转载标注“每空1分”。
+            verified: true
+          - id: "26(3)"
+            type: 简答题
+            score: 2
+            stem: 冬季，从大连经传统航道到鹿特丹，船舶经过洲界C____（填运河）后，受到盛行风的影响，在D海域____（填顺或逆）风航行。（2分）
+            answer: 苏伊士运河；逆。
+            rubric: 每空1分：苏伊士运河（1分）；逆（1分）。
+            rubric_source: 二手：mp.weixin.qq.com 转载《参考答案和评分标准》
+            rubric_status: found
+            rubric_note: 二手转载标注“每空1分”。
+            verified: true
+          - id: "26(4)"
+            type: 简答题
+            score: 1
+            stem: 从自然带类型看，大连和鹿特丹同属____。（1分）
+            answer: 温带落叶阔叶林带。
+            rubric: 每空1分：温带落叶阔叶林带（1分）。
+            rubric_source: 二手：mp.weixin.qq.com 转载《参考答案和评分标准》
+            rubric_status: found
+            rubric_note: 二手转载标注“每空1分”。
+            verified: true
+          - id: "26(5)"
+            type: 简答题
+            score: 3
+            stem: 从地形和气候角度，说明荷兰盛产鲜花的主要自然条件。（3分）
+            answer: 地形平坦（地势低平）；气候温和，降水丰富（湿润）。
+            rubric: 地势低平（1分）；气候温和，降水丰富（湿润）（2分）。
+            rubric_source: 二手：mp.weixin.qq.com 转载《参考答案和评分标准》
+            rubric_status: found
+            rubric_note: 二手转载逐点标注分值。
+            verified: true
+      - id: "27"
+        type: 综合题
+        score: 10
+        material_ref: M27
+        stem: 阅读材料，完成下列问题。（10分）
+        sub_questions:
+          - id: "27(1)"
+            type: 简答题
+            score: 2
+            stem: 北京此时的风向是____，该季节的气候特征是____。（2分）
+            answer: 西北（偏北）；寒冷干燥。
+            rubric: 每空1分：西北（1分）；寒冷干燥（1分）。
+            rubric_source: 二手：mp.weixin.qq.com 转载《参考答案和评分标准》
+            rubric_status: found
+            rubric_note: 二手转载标注“每空1分”。
+            verified: true
+          - id: "27(2)"
+            type: 简答题
+            score: 2
+            stem: 从区域发展阶段看，北京处于高效益的综合发展阶段。在该阶段，三次产业中增长速度最快、产值比重最高的是____，区域发展的主导力量是____。（2分）
+            answer: 第三产业；高科技（科技）。
+            rubric: 每空1分：第三产业（1分）；科技（1分）。
+            rubric_source: 二手：mp.weixin.qq.com 转载《参考答案和评分标准》
+            rubric_status: found
+            rubric_note: 二手转载标注“每空1分”。
+            verified: true
+          - id: "27(3)"
+            type: 简答题
+            score: 2
+            stem: 与全国相比，辽、吉、黑三省的单位GDP能耗的共同特点是____，这和三省的产业结构偏重于____有关。（2分）
+            answer: 较高（高于全国）；重工业（重型工业）。
+            rubric: 每空1分：高于全国（1分）；重工业（1分）。
+            rubric_source: 二手：mp.weixin.qq.com 转载《参考答案和评分标准》
+            rubric_status: found
+            rubric_note: 二手转载标注“每空1分”。
+            verified: true
+          - id: "27(4)"
+            type: 简答题
+            score: 1
+            stem: 北京产业和人口的外迁，反映出城市化进程所处的阶段是____。（1分）
+            answer: 逆城市化。
+            rubric: 每空1分：逆城市化（1分）。
+            rubric_source: 二手：mp.weixin.qq.com 转载《参考答案和评分标准》
+            rubric_status: found
+            rubric_note: 二手转载标注“每空1分”。
+            verified: true
+          - id: "27(5)"
+            type: 简答题
+            score: 3
+            stem: 与河北相比，天津作为北京产业转入地的优势条件有哪些？（3分）
+            answer: 技术水平较高；对外开放程度高；基础配套设施更完善；海运便利；与北京联系紧密。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 二手转载仅给答案要点，未逐点标注分值。
+            verified: true
+
+  - name: 加试题
+    note: 本大题共2小题，每题15分，共30分。
+    materials:
+      M28: |
+        材料一  图1为非洲某区域略图。
+        材料二  图2为图1中①地（海拔380米）和②地（海拔457米）气候资料统计图。
+      M29: |
+        材料一  2015年6月，甘肃至湖南特高压直流输电工程在湖南湘潭正式开建，建成后甘肃电力将源源不断输送到湖南。近年来，甘肃与电商巨头建立战略合作关系，通过电商平台销售特色农产品。目前甘肃已成为全国重要的能源基地和特色农产品基地。
+        材料二  下图为我国甘肃和某农业生产基地略图。下表为甘肃2012年和2014年电力装机容量构成表（单位%）。
+    questions:
+      - id: "28"
+        type: 综合题
+        score: 15
+        material_ref: M28
+        stem: 阅读材料，完成下列问题。（15分）
+        sub_questions:
+          - id: "28(1)"
+            type: 简答题
+            score: 5
+            stem: 近年来，非洲东部不少国家遭受严重旱灾，简析其大旱的自然原因。应对干旱，这些国家在发展农业中可采取哪些措施？（5分）
+            answer: 原因：热带草原气候，降水变率大；气温高，蒸发量大；近年来气候异常，降水偏少。措施：修建水库等水利工程，提高区域用水协作协调能力；培育抗旱农作物等。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 仅找到参考答案与解析，未找到含得分点的评分细则原文。
+            verified: true
+          - id: "28(2)"
+            type: 简答题
+            score: 6
+            stem: 比较①地和②地气候特征差异，并分析其成因。（6分）
+            answer: ①地年降水量较小，主要受干燥的东北信风影响时日长；②地年降水量较大，主要受赤道低气压带影响大；②地年均温低于①地，因其靠近赤道，雨天多，对太阳辐射的削弱作用较强。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 同上，仅参考答案。
+            verified: true
+          - id: "28(3)"
+            type: 简答题
+            score: 4
+            stem: 当乞力马扎罗山迎来一年内日出最早的那天，请计算③地（12°N）的正午太阳高度角，并比较①、②两地日落时的地方时差异。（4分）
+            answer: 54.5°；①地日落地方时数值比②地小，两地日落地方时数值差距最大。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 同上，仅参考答案。
+            verified: true
+      - id: "29"
+        type: 综合题
+        score: 15
+        material_ref: M29
+        stem: 阅读材料，完成下列问题。（15分）
+        sub_questions:
+          - id: "29(1)"
+            type: 简答题
+            score: 5
+            stem: 分析甘肃能够向湖南输电的主要原因。（5分）
+            answer: 甘肃能源资源丰富，大力开发风能、太阳能等，电力供大于求；湖南能源资源缺乏。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 仅找到参考答案，未找到含得分点的评分细则原文。
+            verified: true
+          - id: "29(2)"
+            type: 简答题
+            score: 5
+            stem: 甲所在农业生产基地建设的有利自然条件有____、____。利用电商平台销售特色农产品，可以弥补传统贸易方式的哪些不足？（5分）
+            answer: 有利自然条件：灌溉水源有保障、光照充足、土地资源丰富等。不足：远离市场，信息闭塞；市场规模较小，农产品收益较低；贸易环节较多，运输成本较高等。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 同上，仅参考答案。
+            verified: true
+          - id: "29(3)"
+            type: 简答题
+            score: 5
+            stem: 该农业生产基地在土地资源保护方面应采取哪些主要措施？（5分）
+            answer: 植树种草，防沙治沙；因地制宜，发展农林牧业生产；合理灌溉，防治土壤盐碱化；严禁非法占用耕地，土地整理，增加农用土地面积。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 同上，仅参考答案。
+            verified: true

@@ -1,0 +1,344 @@
+meta:
+  year: 2017
+  paper: 全国Ⅱ卷
+  region: 全国
+  province:
+  - 内蒙古
+  - 吉林
+  - 黑龙江
+  - 辽宁
+  - 宁夏
+  - 陕西
+  - 甘肃
+  - 新疆
+  - 青海
+  - 西藏
+  - 重庆
+  subject: 地理
+  exam_type: 普通高考
+  source:
+    name: 北斗学习网（728地理工作室）
+    url: http://www.beidoustudy.com/Item/Show.asp?d=362&m=122
+    accessed: '2026-11-30'
+  completeness: full
+  notes: '仅收录2017年全国卷Ⅱ（新课标Ⅱ卷，原甲卷）文综地理部分：选择题1～11题、必考题36（24分）/37（22分）、选考题43/44（二选一，原卷题号如此）。
+
+    选择题44分＋必考题46分＋选考题10分，满分100分。
+
+    北斗学习网称本卷为“第Ⅱ套卷（甲卷）”，即通行称呼的2017全国Ⅱ卷。
+
+    评分细则未找到官方原文，综合题与选考题一律 rubric_status: not_found。'
+verification:
+  method: dual_domain
+  status: verified
+  checked_at: '2026-11-30'
+  rule: 两个不同注册域名的同源试卷，逐题核对题干、题号、选项与分值一致；答案另行多源比对。
+  sources:
+  - domain: beidoustudy.com
+    title: 2017年高考文科综合能力测试(全国卷Ⅱ)地理试题答案及解析
+    url: http://www.beidoustudy.com/Item/Show.asp?d=362&m=122
+    format: 网页文字版
+    used_for: 题干、题号、选项、分值、答案、解析
+  - domain: xdf.cn
+    title: 2017年高考全国新课标二卷——文科综合地理试卷分析
+    url: https://jl.xdf.cn/zhonggaokao/gaozhong/201706/138343971.html
+    format: 网页文字版
+    used_for: 题干、选项、答案核对
+  question_text: 两源均为2017年新课标Ⅱ卷文综地理：1～11题题干与四选项、36（8/6/4/6）与37（8/4/10）各小问分值、43/44题设问逐题一致。
+  answer_key: 1 C、2 D、3 D、4 A、5 B、6 D、7 A、8 B、9 C、10 B、11 B；两源答案一致。
+  discrepancies: 吉林新东方版对第10题选项写作“1.降水较少 2.山地相对高度较小 3.河流较长 4.风化物粒径较小”，与北斗版“①②③④”实质相同；题干“烁石”按北斗版订正为“砾石”。
+  rubric_note: 检索两源，未见官方评分细则原文；含分值参考答案不等于细则，故一律 not_found。
+sections:
+- name: 选择题
+  note: 本题共11小题，每小题4分，共44分。在每小题给出的四个选项中，只有一项是符合题目要求的。
+  materials:
+    E1: 19世纪50年代，淮河自洪泽湖向南经长江入海；黄河结束夺淮历史，改从山东入海。1968年，南京长江大桥建成通车；自1999年，江苏境内又陆续建成了多座长江大桥。江苏习惯上以长江为界分为苏南和苏北两部分（图1）。据此完成1～3题。
+    E2: 汽车轮胎性能测试需在不同路面上进行。芬兰伊瓦洛（位置见图2）吸引了多家轮胎企业在此建设轮胎测试场，最佳测试期为每年11月至次年4月。据此完成4～5题。
+    E3: 热带沙漠中的尼罗河泛滥区孕育了古埃及农耕文明。尼罗河在每年6～10月泛滥，从上游带来的类似肥沃土壤的沉积物，与上游来水和周边区域的植物资源，都对农耕文明的形成意义重大。据此完成6～8题。
+    E4: 洪积扇是河流、沟谷的洪水流出山口进入平坦地区后，因坡度骤减，水流搬运能力降低，碎屑物质堆积而形成的扇形堆积体。图3示意贺兰山东麓洪积扇的分布，除甲地洪积扇外，其余洪积扇堆积物均以砾石为主。贺兰山东麓南部大多数洪积扇耕地较少，且耕地主要分布在洪积扇边缘。据此完成9～11题。
+  questions:
+  - id: '1'
+    type: 单项选择题
+    score: 4
+    material_ref: E1
+    stem: 目前，在洪泽湖以东地区，秦岭—淮河线
+    options:
+    - A. 无划分指标依据
+    - B. 与自然河道一致
+    - C. 无对应的自然标志
+    - D. 两侧地理差异显著
+    answer: C
+    rubric: null
+    rubric_source: null
+    rubric_status: not_applicable
+    verified: true
+  - id: '2'
+    type: 单项选择题
+    score: 4
+    material_ref: E1
+    stem: 习惯上苏南、苏北的划分突出体现了长江对两岸地区
+    options:
+    - A. 自然地理分异的影响
+    - B. 人文地理分异的影响
+    - C. 互相联系的促进作用
+    - D. 相互联系的阻隔作用
+    answer: D
+    rubric: null
+    rubric_source: null
+    rubric_status: not_applicable
+    verified: true
+  - id: '3'
+    type: 单项选择题
+    score: 4
+    material_ref: E1
+    stem: 进入21世纪，促使苏南、苏北经济合作更加广泛的主导因素是
+    options:
+    - A. 市场
+    - B. 技术
+    - C. 资金
+    - D. 交通
+    answer: D
+    rubric: null
+    rubric_source: null
+    rubric_status: not_applicable
+    verified: true
+  - id: '4'
+    type: 单项选择题
+    score: 4
+    material_ref: E2
+    stem: 推测该地轮胎测试场供轮胎测试的路面是
+    options:
+    - A. 冰雪路面
+    - B. 湿滑路面
+    - C. 松软路面
+    - D. 干燥路面
+    answer: A
+    rubric: null
+    rubric_source: null
+    rubric_status: not_applicable
+    verified: true
+  - id: '5'
+    type: 单项选择题
+    score: 4
+    material_ref: E2
+    stem: 在最佳测试期内，该地轮胎测试场
+    options:
+    - A. 每天太阳从东南方升起
+    - B. 有些日子只能夜间进行测试
+    - C. 经常遭受东方寒潮侵袭
+    - D. 白昼时长最大差值小于12时
+    answer: B
+    rubric: null
+    rubric_source: null
+    rubric_status: not_applicable
+    verified: true
+  - id: '6'
+    type: 单项选择题
+    score: 4
+    material_ref: E3
+    stem: 热带地区原始的耕种方式多为刀耕火种。古埃及人在刀耕火种方式出现之前，能够在沉积物上直接耕种，是因为尼罗河泛滥区
+    options:
+    - A. 用水便利
+    - B. 土壤肥沃
+    - C. 地势平坦
+    - D. 植被缺失
+    answer: D
+    rubric: null
+    rubric_source: null
+    rubric_status: not_applicable
+    verified: true
+  - id: '7'
+    type: 单项选择题
+    score: 4
+    material_ref: E3
+    stem: 尼罗河下游泛滥区沉积物主要来源地的降水特点为
+    options:
+    - A. 降水季节性强，年降水量大
+    - B. 降水季节性强，年降水量小
+    - C. 降水季节分配均匀，年降水量大
+    - D. 降水季节分配均匀，年降水量小
+    answer: A
+    rubric: null
+    rubric_source: null
+    rubric_status: not_applicable
+    verified: true
+  - id: '8'
+    type: 单项选择题
+    score: 4
+    material_ref: E3
+    stem: 古埃及人从周边区域引入植物用于种植，引入植物的生长期必须与尼罗河泛滥区的耕种期一致。由此判断这些植物最可能来自于
+    options:
+    - A. 热带雨林气候区
+    - B. 地中海气候区
+    - C. 热带草原气候区
+    - D. 热带季风气候区
+    answer: B
+    rubric: null
+    rubric_source: null
+    rubric_status: not_applicable
+    verified: true
+  - id: '9'
+    type: 单项选择题
+    score: 4
+    material_ref: E4
+    stem: 贺兰山东麓洪积扇集中连片分布的主要原因是贺兰山东坡
+    options:
+    - A. 坡度和缓
+    - B. 岩石裸露
+    - C. 河流、沟谷众多
+    - D. 降水集中
+    answer: C
+    rubric: null
+    rubric_source: null
+    rubric_status: not_applicable
+    verified: true
+  - id: '10'
+    type: 单项选择题
+    score: 4
+    material_ref: E4
+    stem: 与其他洪积扇相比，甲地洪积扇堆积物中砾石较少的主要原因是　①降水较少　②山地相对高度较小　③河流较长　④风化物粒径较小
+    options:
+    - A. ①②
+    - B. ②③
+    - C. ③④
+    - D. ①④
+    answer: B
+    rubric: null
+    rubric_source: null
+    rubric_status: not_applicable
+    verified: true
+  - id: '11'
+    type: 单项选择题
+    score: 4
+    material_ref: E4
+    stem: 贺兰山东麓南部大多数洪积扇耕地较少的主要原因是
+    options:
+    - A. 海拔较高
+    - B. 土层浅薄
+    - C. 光照不足
+    - D. 水源缺乏
+    answer: B
+    rubric: null
+    rubric_source: null
+    rubric_status: not_applicable
+    verified: true
+- name: 非选择题（必考题）
+  note: 第36～37题为必考题，每个试题考生都必须作答，共46分。
+  questions:
+  - id: '36'
+    type: 综合题
+    score: 24
+    material: 山西省焦煤资源丰富，其灰分和硫分含量较低，所生产的冶金焦供应全国并出口。据调查，1998年山西省有1800余家小焦化企业。随着国家相关政策和法规的实施，山西省逐步关停这些小焦化企业，至2014年已形成4个千万吨级焦化园区和14个500万吨级焦化园区，极大地改变了该产业污染严重的状况。图6示意1994年和2014年山西省焦化厂布局的变化。
+    stem: 阅读图文材料，完成下列要求。
+    sub_questions:
+    - id: 36(1)
+      type: 简答题
+      score: 8
+      stem: 说明20世纪90年代山西省焦化企业规模小、数量多的存在条件。
+      answer: 焦炭分布广泛，煤矿众多。小企业投资少（技术门槛低），临近煤矿，运输费较低。我国钢铁工业规模大，对冶金焦需求量大（市场需求大）。增加当地就业，有经济效益，地方政府有积极性。
+      rubric: null
+      rubric_source: null
+      rubric_status: not_found
+      rubric_note: 已检索多个来源，未见官方评分细则原文；所录为网络整理参考答案，不冒充细则。
+      verified: true
+    - id: 36(2)
+      type: 简答题
+      score: 6
+      stem: 分析20世纪90年代山西省焦化产业生产过程中污染严重的原因。
+      answer: （企业规模小、数量众多，）技术水平低，设备落后，（生产过程中）能耗大，废弃物排放量大，污染点多面大。
+      rubric: null
+      rubric_source: null
+      rubric_status: not_found
+      rubric_note: 已检索多个来源，未见官方评分细则原文；所录为网络整理参考答案，不冒充细则。
+      verified: true
+    - id: 36(3)
+      type: 简答题
+      score: 4
+      stem: 指出20世纪90年代山西省焦化产业运输过程中存在的污染问题。
+      answer: （企业分散，单厂原料和产品的量较少，采用公路运输，在运输过程中，）汽车（卡车）数量多，尾气排放量大，原料和产品装卸、运输过程中存在煤炭散落、煤粉漂浮等问题。
+      rubric: null
+      rubric_source: null
+      rubric_status: not_found
+      rubric_note: 已检索多个来源，未见官方评分细则原文；所录为网络整理参考答案，不冒充细则。
+      verified: true
+    - id: 36(4)
+      type: 简答题
+      score: 6
+      stem: 推测山西省建立大型焦化产业园区后，在生产过程和运输过程中，对减少环境污染可采取的措施。
+      answer: 生产过程：（由于规模大、实力强，）可以采用清洁技术和设备，减少能耗，提高资源利用率；可以采用控制排放或回收再利用等技术和设备，减少废弃物排放量，降低废弃物对环境的危害。运输过程：（由于生产集中，）可以修建铁路专用线，采用封闭运输。
+      rubric: null
+      rubric_source: null
+      rubric_status: not_found
+      rubric_note: 已检索多个来源，未见官方评分细则原文；所录为网络整理参考答案，不冒充细则。
+      verified: true
+    rubric: null
+    rubric_source: null
+    rubric_status: not_found
+    rubric_note: '综合题按小问标注，各小问 rubric_status: not_found。'
+  - id: '37'
+    type: 综合题
+    score: 22
+    material: 白令海峡（图7）宽35～86千米，平均水深42米，最大水深52米，海峡两侧为山地。在第四纪冰期全盛时，亚欧大陆与美洲大陆相连，印第安人祖先由此进入美洲。冰后期，温度上升，海平面升高，白令海峡形成，亚欧大陆与美洲大陆间联系受到阻碍。即使在冬季白令海峡封冻时，人们仍难以徒步跨越。
+    stem: 阅读图文材料，完成下列要求。
+    sub_questions:
+    - id: 37(1)
+      type: 简答题
+      score: 8
+      stem: 分析目前在封冻时，人们难以徒步跨越白令海峡的自然原因。
+      answer: 白昼短（或近极夜），极为寒冷，（受低压控制）多暴雪，（海峡狭管效应）风速快。
+      rubric: null
+      rubric_source: null
+      rubric_status: not_found
+      rubric_note: 已检索多个来源，未见官方评分细则原文；所录为网络整理参考答案，不冒充细则。
+      verified: true
+    - id: 37(2)
+      type: 简答题
+      score: 4
+      stem: 推测冰期全盛时印第安人祖先从亚欧大陆进入美洲大陆的季节，并说明理由。
+      answer: 夏季（暖季）。（当时亚欧大陆与美洲大陆）陆地相连，夏季（暖季）较温和，利于通行。
+      rubric: null
+      rubric_source: null
+      rubric_status: not_found
+      rubric_note: 已检索多个来源，未见官方评分细则原文；所录为网络整理参考答案，不冒充细则。
+      verified: true
+    - id: 37(3)
+      type: 简答题
+      score: 10
+      stem: 有人提议在白令海峡建设跨海大桥，但由于建桥成本高等原因，未获支持。分析在白令海峡建设跨海大桥成本高的原因。
+      answer: （位于环太平洋地震带附近，）对桥梁防震要求高；海冰影响强，对桥梁结构要求高；大桥长度（跨度）大，施工难度大；（建筑材料等）运输距离长，基础设施差，运输费用高；气候极端，施工条件差，施工期短，对材料性能要求高，人工费用高。
+      rubric: null
+      rubric_source: null
+      rubric_status: not_found
+      rubric_note: 已检索多个来源，未见官方评分细则原文；所录为网络整理参考答案，不冒充细则。
+      verified: true
+    rubric: null
+    rubric_source: null
+    rubric_status: not_found
+    rubric_note: '综合题按小问标注，各小问 rubric_status: not_found。'
+- name: 非选择题（选考题）
+  note: 共10分。请考生从2道地理选考题中任选一题作答，如果多做，则按所做的第一题计分。
+  questions:
+  - id: '43'
+    type: 选考题（旅游地理）
+    score: 10
+    material: 茶马古道是以茶、马为主要商品，以马帮为主要运输方式的古代商道。该商道分布在滇、川、藏等地区，沿途穿越高山、峡谷、密林。暑期一群旅游爱好者计划沿茶马古道，靠站徒步古道游，体验马帮文化。
+    stem: 从文化体验角度，指出他们应做的前期准备。
+    answer: 需收集茶马古道相关资料，了解马帮文化的历史；了解古道所经地区的自然与人文环境；确定茶马古道体验游的地点，设计体验游路线；准备与设计路线自然环境相适应的装备、生活用品；聘请向导等。
+    rubric: null
+    rubric_source: null
+    rubric_status: not_found
+    rubric_note: 已检索多个来源，未见官方评分细则原文。
+    answer_note: 开放性试题，所录为网络整理参考答案示例，非唯一答案。
+    verified: false
+  - id: '44'
+    type: 选考题（环境保护）
+    score: 10
+    material: 我国南方红壤丘陵地区因受人为干扰，地表植被遭到破坏，土壤侵蚀严重，出现“红色荒漠”（图8）。为治理这一环境问题，20世纪80年代，当地采用人工种植松树和自然恢复等方式造林育林，形成了不同的植被景观。
+    stem: 分析自然恢复的次生林比人工松林防水土流失效果更好的原因。
+    answer: 植被结构更复杂，截留降水效果更好；地表植被更丰富，延缓地表径流汇流速度，地表水下渗作用更强，涵养水源效果更好；地下根系更发达，固土能力更强；植被多样性更好，水土保持更稳定。
+    rubric: null
+    rubric_source: null
+    rubric_status: not_found
+    rubric_note: 已检索多个来源，未见官方评分细则原文。
+    answer_note: 开放性试题，所录为网络整理参考答案示例，非唯一答案。
+    verified: false

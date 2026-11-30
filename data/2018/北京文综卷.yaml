@@ -1,0 +1,125 @@
+meta:
+  year: 2018
+  paper: 北京文综卷
+  region: 北京
+  subject: 地理
+  exam_type: 普通高考
+  total_score: 100
+  source:
+    name: 博档网（2018 北京卷地理 PDF 文字版含答案）
+    url: http://www.bodocs.net/doc/2115965641.html
+    accessed: 2026-11-30
+  completeness: full
+  notes: |
+    仅收录 2018 年文科综合（北京卷）地理部分：选择题 1～11（每题 4 分，共 44 分），
+    综合题 36（36 分）、40 题第（1）问（10 分）、41 题第（1）问（10 分），合计 100 分。
+    双源为 bodocs.net（原卷 PDF 文字版含答案页）与 21cnjy.com（解析版），题干、题号、选项、答案一致；
+    21cnjy 将同一材料下的多个小题合并编号，已按原卷还原为 1—11。无官方评分细则。
+
+verification:
+  method: dual_domain
+  status: verified
+  checked_at: 2026-11-30
+  rule: 两个不同域名来源的同一份试卷，逐题核对题干、题号、选项、分值一致；答案另行多源核对。
+  sources:
+    - domain: bodocs.net
+      title: 2018年高考地理北京卷（含答案）
+      url: http://www.bodocs.net/doc/2115965641.html
+      format: PDF 文字版（含答案页）
+      used_for: 题干、题号、分值、答案
+    - domain: 21cnjy.com
+      title: 2018年高考文综地理真题试卷（北京卷）
+      url: https://zy.21cnjy.com/9639685
+      format: 网页文字版（含解析、答案）
+      used_for: 题干核对、答案核对
+  question_text: 第 1～3 题、8～11 题题干与选项两源逐题一致；bodocs 原卷答案页给出完整答案键。
+  answer_key: 1 C、2 D、3 B、4 C、5 C、6 B、7 A、8 B、9 A、10 A、11 D
+  rubric_note: 已检索两源，仅得参考答案与解析，未见含得分点与分值的官方评分细则；综合题小问一律 not_found。
+
+sections:
+  - name: 选择题
+    note: 本部分共 11 小题（文综第 1～11 题），每小题 4 分，共 44 分。在每小题列出的四个选项中，选出最符合题目要求的一项。
+    materials:
+      M1: 2018 年 4 月，川藏铁路成都至雅安段开始铺轨。读图 1，回答第 1～3 题。（图见来源 PDF）
+      M2: 图 2 为某地的地质剖面示意图。读图，回答第 4 题。（图见来源 PDF）
+      M3: 读图 3（四大洲轮廓图），回答第 5 题。（图见来源 PDF）
+      M4: 图 4 为北半球某日 02 时海平面气压分布图（单位：百帕）。读图，回答第 6、7 题。（图见来源 PDF）
+      M5: 随着汽车等工业产品的废弃量增加，主要利用废钢冶炼的电炉炼钢技术日渐普及。图 5 示意国外某流域的钢铁厂分布。读图，回答第 8 题。（图见来源 PDF）
+      M6: 在乡村振兴计划中，某行政村拟修建的村史馆和培训中心分别位于该村西南部和东北部。该村东西宽 2 千米，南北长 1 千米，主干道从南向北穿过，河流自东向西流经该村。读图 6，回答第 9 题。（图见来源 PDF）
+      M7: 城市某区域土地利用强度，可以用建设用地面积占该区域土地面积的比值表示。读图 7，回答第 10、11 题。（图见来源 PDF）
+    questions:
+      - {id: "1", type: 单项选择题, score: 4, material_ref: M1, stem: 与成都相比，拉萨, options: ["A. 日出早，白昼长", "B. 正午太阳高度角小", "C. 海拔高，日照强", "D. 大气逆辐射强"], answer: C, rubric: null, rubric_source: null, rubric_status: not_applicable, verified: true}
+      - {id: "2", type: 单项选择题, score: 4, material_ref: M1, stem: 图示区域, options: ["A. 地处板块的生长边界", "B. 河流的流向自西向东", "C. 自然景观为高寒荒漠", "D. 跨地势第一、二级阶梯"], answer: D, rubric: null, rubric_source: null, rubric_status: not_applicable, verified: true}
+      - {id: "3", type: 单项选择题, score: 4, material_ref: M1, stem: 川藏铁路开通后，能够, options: ["A. ①②③", "B. ①②④", "C. ①③④", "D. ②③④"], answer: B, note: ①缓解青藏铁路运输压力；②改善西藏物资供应；③消除区域内灾害的影响；④促进地域文化交流。, rubric: null, rubric_source: null, rubric_status: not_applicable, verified: true}
+      - {id: "4", type: 单项选择题, score: 4, material_ref: M2, stem: 图中, options: ["A. 甲处的物质主要来源于地壳", "B. 断层发生在花岗岩形成之后", "C. 岩浆侵入可能导致乙处岩石变质", "D. 丙处的溶洞景观由岩浆活动造成"], answer: C, rubric: null, rubric_source: null, rubric_status: not_applicable, verified: true}
+      - {id: "5", type: 单项选择题, score: 4, material_ref: M3, stem: 四个大洲中，, options: ["A. 甲地形复杂多样，中低产田多，农业生产技术落后", "B. 乙平原广，高纬地区受寒流影响强，港口封冻期长", "C. 丙纬度跨度大，地形中部高四周低，是水稻主产区", "D. 丁为高原大陆，人口自然增长率低，城市化水平高"], answer: C, rubric: null, rubric_source: null, rubric_status: not_applicable, verified: true}
+      - {id: "6", type: 单项选择题, score: 4, material_ref: M4, stem: 据图推断, options: ["A. 北京风速大，风向偏东南", "B. 甲地可能出现强降水天气", "C. 极地气温低，气压值最高", "D. 热带太平洋洋面生成台风"], answer: B, rubric: null, rubric_source: null, rubric_status: not_applicable, verified: true}
+      - {id: "7", type: 单项选择题, score: 4, material_ref: M4, stem: 依据气压分布，该日最接近, options: ["A. 冬至", "B. 小满", "C. 夏至", "D. 立秋"], answer: A, rubric: null, rubric_source: null, rubric_status: not_applicable, verified: true}
+      - {id: "8", type: 单项选择题, score: 4, material_ref: M5, stem: 甲、乙两类钢铁厂在区位选择上均靠近, options: ["A. ①②", "B. ③④", "C. ①③", "D. ②④"], answer: B, note: ①铁矿；②大城市；③交通线路；④钢铁消费地。, rubric: null, rubric_source: null, rubric_status: not_applicable, verified: true}
+      - {id: "9", type: 单项选择题, score: 4, material_ref: M6, stem: 与上述信息相符的是（选项为村庄平面图，见图 6） , options: ["A. 甲", "B. 乙", "C. 丙", "D. 丁"], answer: A, note: 选项为图形，文字无法可靠还原，仅保留 A—D 标号，原图见来源链接。, rubric: null, rubric_source: null, rubric_status: not_applicable, verified: true}
+      - {id: "10", type: 单项选择题, score: 4, material_ref: M7, stem: 该城市, options: ["A. Ⅰ区高档写字楼密度大", "B. Ⅱ区适宜建垃圾填埋场", "C. Ⅲ区商业网点最为密集", "D. Ⅳ区城市热岛效应最强"], answer: A, rubric: null, rubric_source: null, rubric_status: not_applicable, verified: true}
+      - {id: "11", type: 单项选择题, score: 4, material_ref: M7, stem: 甲处土地利用强度增大，最可能的原因是, options: ["A. 建设民俗博物馆", "B. 划定耕地保护区", "C. 增加种植业投入", "D. 扩大卫星城规模"], answer: D, rubric: null, rubric_source: null, rubric_status: not_applicable, verified: true}
+
+  - name: 非选择题（必考题）
+    note: 北京卷地理综合题按原卷题号录入；第 36 题 36 分，第 40 题第（1）问 10 分，第 41 题第（1）问 10 分，合计 56 分。
+    questions:
+      - id: "36"
+        type: 综合题
+        score: 36
+        material: |
+          在全球化背景下，中国与多米尼加等拉丁美洲国家的经济交流合作不断深化。读图 16，回答下列问题。
+          多米尼加动植物种类丰富，东北部海域为大西洋座头鲸的洄游区。中部山区的植物达数千种，西南部湖泊是世界著名鳄鱼保护区。
+          希马尼东北的恩里基约湖为咸水湖。
+          多米尼加自然环境优美，经济以农业为主，全国半数人口从事农业生产。为满足全球对有机农产品的需求，该国增加有机香蕉的种植面积，设立环境监测、质量保障等管理机构，加大投入，提高有机香蕉的产量和品质。（图见来源 PDF）
+        stem: 36.（36 分）读图文材料，回答下列问题。
+        sub_questions:
+          - id: "36(1)"
+            type: 简答题
+            score: 8
+            stem: 列举该国主要交通运输方式，任选其一概述分布特点。
+            answer: |
+              主要交通运输方式：公路运输、航空运输、水路运输和铁路运输。
+              分布特点（任选其一）：公路——密度平原大于山区，呈网状分布；航空——机场主要分布于沿海，靠近城市；水路——港口沿海分布，靠近大城市；铁路——分布稀疏，主要在北部和南部平原地区。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 未见官方评分细则。
+            verified: true
+          - {id: "36(2)", type: 简答题, score: 8, stem: 说明多米尼加生物多样性丰富的原因。 , answer: 海陆兼备；地处低纬，以热带气候为主；地形复杂，山区面积广；山地垂直地带性明显。, rubric: null, rubric_source: null, rubric_status: not_found, rubric_note: 未见官方评分细则。, verified: true}
+          - {id: "36(3)", type: 简答题, score: 10, stem: 分析气候对该湖泊水位和盐度季节变化的影响。 , answer: "全年高温，蒸发强；湖泊补给主要源于大气降水；1 月和 7 月降水少，湖泊水位降低，盐度较高；5 月和 10 月降水多，水位升高，盐度较低。", rubric: null, rubric_source: null, rubric_status: not_found, rubric_note: 未见官方评分细则。, verified: true}
+          - {id: "36(4)", type: 简答题, score: 10, stem: 概括该国生产有机香蕉的社会经济条件。 , answer: 市场需求广阔；劳动力丰富；政策支持；资金、技术投入大；环境污染小。, rubric: null, rubric_source: null, rubric_status: not_found, rubric_note: 未见官方评分细则。, verified: true}
+      - id: "40"
+        type: 综合题
+        score: 10
+        material: 中国和意大利都有悠久的历史，两国文化交往源远流长。中国原创歌剧《运之河》在意大利罗马、米兰等地演出，引起当地民众广泛关注。（图 18 见来源 PDF）
+        stem: 40.（18 分）本题为文综共用题，仅录其中的地理设问第（1）问（10 分）。
+        sub_questions:
+          - id: "40(1)"
+            type: 简答题
+            score: 10
+            stem: 为进一步向意大利民众介绍京杭运河，运用所学地理知识，据图 18 简述京杭运河沿线区域的自然地理特征。
+            answer: |
+              地处我国东部沿海，位于北纬 30°—40°之间，季风气候显著，淮河南北分属亚热带和温带季风气候；地形以平原、丘陵为主；主要河流自西向东流，河湖南多北少，水量季节变化大；淮河南北分属亚热带常绿阔叶林带和温带落叶阔叶林带。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 未见官方评分细则。
+            verified: true
+      - id: "41"
+        type: 综合题
+        score: 10
+        material: |
+          坭兴陶、宜兴陶、建水陶和荣昌陶并称中国四大名陶。随着全域旅游的兴起，“坭兴陶文化”成为广西钦州市旅游业发展的重要品牌之一。（图 19 见来源 PDF）
+        stem: 41.（26 分）本题为文综共用题，仅录其中的地理设问第（1）问（10 分）。
+        sub_questions:
+          - id: "41(1)"
+            type: 简答题
+            score: 10
+            stem: 读图 19，简述钦州市“坭兴陶文化”主题旅游开发的有利条件。
+            answer: |
+              历史文化价值、美学价值等突出，已建有相关文化设施；旅游资源丰富，地域组合好；临近珠江三角洲等发达地区，客源市场广阔，文化旅游需求潜力大；交通可进入性好；基础设施较为完善。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 未见官方评分细则。
+            verified: true

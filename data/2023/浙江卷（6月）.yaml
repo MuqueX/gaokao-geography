@@ -541,10 +541,12 @@ sections:
             stem: 简述产业转移对该城市带产业升级的积极作用。（2 分）
             answer: |
               促进产业结构的调整和优化；推动产业技术升级和自主创新。
-            rubric: null
-            rubric_source: null
-            rubric_status: not_found
-            rubric_note: 检索 21cnjy.com 解析版、jiaoyuwu.com、gk100.com、gaokaozhitongche.com，仅得参考答案，未找到含得分点的评分细则原文。
+            rubric: |
+              ①腾出发展空间，促进生产要素向新兴产业集中。（1分）
+              ②提高环境质量，促进新兴产业发展。（1分）
+            rubric_source: "二手：微信公众号「新浙考地理」《【逐题解析及赋分标准】2023年6月浙江省普通高校招生选考科目考试地理解析版》第26/27/28题赋分标准（URL见 papers/2023/浙江卷（6月）/sources/mp.weixin.qq.com-fubiao.txt）"
+            rubric_status: found
+            rubric_note: 已找到逐点赋分标准原文，见 rubric_source。
             verified: true
 
           - id: "26(2)"
@@ -555,10 +557,13 @@ sections:
               受海洋运输影响，城市的产业主要位于沿海地区；具备航空运输的综合性枢纽城市大多发展金融、商贸等产业；
               巴尔的摩无航空运输，具备铁路公路等，因此发展国防工业和有色冶金产业；费城作为铁路干线与沿海交通线的
               交通枢纽，发展健康服务和制药产业，利于联系内陆地区。
-            rubric: null
-            rubric_source: null
-            rubric_status: not_found
-            rubric_note: 检索 21cnjy.com 解析版等来源，仅得参考答案，未找到含得分点的评分细则原文。
+            rubric: |
+              ①促进生产要素的流动，产业间的交流。（2分）
+              ②促进产业集聚。（1分）
+              ③促进产业分工协作。（1分）
+            rubric_source: "二手：微信公众号「新浙考地理」《【逐题解析及赋分标准】2023年6月浙江省普通高校招生选考科目考试地理解析版》第26/27/28题赋分标准（URL见 papers/2023/浙江卷（6月）/sources/mp.weixin.qq.com-fubiao.txt）"
+            rubric_status: found
+            rubric_note: 已找到逐点赋分标准原文，见 rubric_source。
             verified: true
 
           - id: "26(3)"
@@ -568,10 +573,14 @@ sections:
             answer: |
               经济发达，资金充足；区域内人口密集，劳动力充足；沿线城市产业基础等雄厚，交通客货需求量大；
               城市带内科技发达，修建高铁技术高；沿线交通通达度好，运输建设材料便利。
-            rubric: null
-            rubric_source: null
-            rubric_status: not_found
-            rubric_note: 检索 21cnjy.com 解析版等来源，仅得参考答案，未找到含得分点的评分细则原文。
+            rubric: |
+              ①城市带内城镇密集。（1分）
+              ②城市间距离适宜。（1分）
+              ③各城镇经济发达，分工协作。（2分）
+              ④经贸往来频繁，职住分离，客流量大。（2分）
+            rubric_source: "二手：微信公众号「新浙考地理」《【逐题解析及赋分标准】2023年6月浙江省普通高校招生选考科目考试地理解析版》第26/27/28题赋分标准（URL见 papers/2023/浙江卷（6月）/sources/mp.weixin.qq.com-fubiao.txt）"
+            rubric_status: found
+            rubric_note: 已找到逐点赋分标准原文，见 rubric_source。
             verified: true
 
       - id: "27"
@@ -591,10 +600,14 @@ sections:
               黄河中游地区两个时期径流深度空间分布的共同特点是____________，并指出造成径流深度变化的主要人类活动。（4 分）
             answer: |
               共同特点：南深北浅。主要人类活动：生产生活用水。
-            rubric: null
-            rubric_source: null
-            rubric_status: not_found
-            rubric_note: 检索 21cnjy.com 解析版等来源，仅得参考答案，未找到含得分点的评分细则原文。
+            rubric: |
+              ①大致自南向北减少/自北向南增加/南多北少（1分）
+              ②修建水利工程（1分）
+              ③工农业生产用水（1分）
+              ④生态修复（1分）
+            rubric_source: "二手：微信公众号「新浙考地理」《【逐题解析及赋分标准】2023年6月浙江省普通高校招生选考科目考试地理解析版》第26/27/28题赋分标准（URL见 papers/2023/浙江卷（6月）/sources/mp.weixin.qq.com-fubiao.txt）"
+            rubric_status: found
+            rubric_note: 已找到逐点赋分标准原文，见 rubric_source。
             verified: true
 
           - id: "27(2)"
@@ -604,10 +617,12 @@ sections:
             answer: |
               太行山西侧受西北风影响，黄河中上游蒸发的水汽受太行山地形抬升的作用，属于迎风坡的位置，降水量较多；
               而黄土高原受边缘海拔阻挡的影响，导致内部降水量少，且距海较远，气候较干旱，降水量较少。
-            rubric: null
-            rubric_source: null
-            rubric_status: not_found
-            rubric_note: 检索 21cnjy.com 解析版等来源，仅得参考答案，未找到含得分点的评分细则原文。
+            rubric: |
+              ①上、中游蒸发的水汽向偏东方向输送（1分）
+              ②受太行山脉阻挡抬升，易形成地形雨（2分）
+            rubric_source: "二手：微信公众号「新浙考地理」《【逐题解析及赋分标准】2023年6月浙江省普通高校招生选考科目考试地理解析版》第26/27/28题赋分标准（URL见 papers/2023/浙江卷（6月）/sources/mp.weixin.qq.com-fubiao.txt）"
+            rubric_status: found
+            rubric_note: 已找到逐点赋分标准原文，见 rubric_source。
             verified: true
 
           - id: "27(3)"
@@ -617,10 +632,13 @@ sections:
             answer: |
               赞同。“南水北调”西线引水，增加黄河中上游水量，进而增加中游流域内的地表径流，有利于区域内的种植业的灌溉；
               中上游河流流量增大，蒸发量加强，区域内水汽增加，降水量增加，有利于种植业的发展。
-            rubric: null
-            rubric_source: null
-            rubric_status: not_found
-            rubric_note: 本题为开放性试题，答案为参考示例；检索各来源未找到含得分点的评分细则原文。
+            rubric: |
+              可从赞同与不赞同中选择其一并从水循环角度作答。
+              赞同（1分）理由：①黄河上游径流量得以补充（1分）②沿黄灌区引水量增加，下渗导致土壤水分增加，有利于耕作区范围扩大（2分）③中上游流域蒸发量增加，更好满足种植业用水需求（2分）。
+              不赞同（1分）理由：①径流增多，水土流失加剧（2分）②下渗增多，地下水升高，易产生土壤盐碱化（2分）③沿途蒸发量增加，暴雨、洪水频率增加（1分）。
+            rubric_source: "二手：微信公众号「新浙考地理」《【逐题解析及赋分标准】2023年6月浙江省普通高校招生选考科目考试地理解析版》第26/27/28题赋分标准（URL见 papers/2023/浙江卷（6月）/sources/mp.weixin.qq.com-fubiao.txt）"
+            rubric_status: found
+            rubric_note: 已找到逐点赋分标准原文，见 rubric_source。
             verified: false
 
       - id: "28"
@@ -639,10 +657,14 @@ sections:
             stem: 制约天然绿洲分布的主要因素是____________，说出山前倾斜平原上天然绿洲的分布特点。（4 分）
             answer: |
               主要因素：水源。分布特点：沿河流分布。
-            rubric: null
-            rubric_source: null
-            rubric_status: not_found
-            rubric_note: 检索 21cnjy.com 解析版等来源，仅得参考答案，未找到含得分点的评分细则原文。
+            rubric: |
+              ①水源（1分）
+              ②位于倾斜平原中下部（1分）
+              ③沿河流/河道分布或地下水出露地表（1分）
+              ④呈点状或块状（1分）
+            rubric_source: "二手：微信公众号「新浙考地理」《【逐题解析及赋分标准】2023年6月浙江省普通高校招生选考科目考试地理解析版》第26/27/28题赋分标准（URL见 papers/2023/浙江卷（6月）/sources/mp.weixin.qq.com-fubiao.txt）"
+            rubric_status: found
+            rubric_note: 已找到逐点赋分标准原文，见 rubric_source。
             verified: true
 
           - id: "28(2)"
@@ -653,10 +675,14 @@ sections:
               ① 干旱，水源稀少，沙土为主；
               ② 植被覆盖率很低，固土能力弱；
               ③ 距离沙漠近，更易受到风沙的侵蚀。
-            rubric: null
-            rubric_source: null
-            rubric_status: not_found
-            rubric_note: 检索 21cnjy.com 解析版等来源，仅得参考答案，未找到含得分点的评分细则原文。
+            rubric: |
+              ①地形有一定坡度（1分）
+              ②地表植被覆盖少/裸露面积大（1分）
+              ③降水强度大/风力大（1分）
+              ④土壤疏松（1分）
+            rubric_source: "二手：微信公众号「新浙考地理」《【逐题解析及赋分标准】2023年6月浙江省普通高校招生选考科目考试地理解析版》第26/27/28题赋分标准（URL见 papers/2023/浙江卷（6月）/sources/mp.weixin.qq.com-fubiao.txt）"
+            rubric_status: found
+            rubric_note: 已找到逐点赋分标准原文，见 rubric_source。
             verified: true
 
           - id: "28(3)"
@@ -668,10 +694,13 @@ sections:
               中部：地形坡度和缓，土壤间隙适中，透水性较强，气体流通好，且土壤较肥沃，开垦农用地种植，
               利于农作物的生长；
               下部：土壤最为肥沃，地下水河地表水充足，灌溉便利，地形较为平坦。
-            rubric: null
-            rubric_source: null
-            rubric_status: not_found
-            rubric_note: 检索 21cnjy.com 解析版等来源，仅得参考答案，未找到含得分点的评分细则原文。
+            rubric: |
+              ①上部以砾石为主，不适宜开垦。但水源充足，可横向挖沟或填入客土（2分）
+              ②中部地下水丰富，土质细腻，适宜开垦（2分）
+              ③下部土地盐碱化，不适宜开垦。可种植耐盐牧草或发展畜牧业（2分）
+            rubric_source: "二手：微信公众号「新浙考地理」《【逐题解析及赋分标准】2023年6月浙江省普通高校招生选考科目考试地理解析版》第26/27/28题赋分标准（URL见 papers/2023/浙江卷（6月）/sources/mp.weixin.qq.com-fubiao.txt）"
+            rubric_status: found
+            rubric_note: 已找到逐点赋分标准原文，见 rubric_source。
             verified: true
 
           - id: "28(4)"
@@ -684,8 +713,12 @@ sections:
               ③ 灌溉工程的修建，水源是制约该区域发展的重要因素，因此人工灌溉工程的修建也将影响人工绿洲的
               扩展速度和方向；
               ④ 防护林的建设也会影响绿洲的扩展和方向。
-            rubric: null
-            rubric_source: null
-            rubric_status: not_found
-            rubric_note: 检索 21cnjy.com 解析版等来源，仅得参考答案，未找到含得分点的评分细则原文。
+            rubric: |
+              ①鼓励移民等政策，人口增长（1分）
+              ②聚落形成与发展，产业活动等影响人工绿洲扩展速度（2分）
+              ③交通基础设施建设（1分）
+              ④修建渠道等水利工程，影响人工绿洲扩展方向（2分）
+            rubric_source: "二手：微信公众号「新浙考地理」《【逐题解析及赋分标准】2023年6月浙江省普通高校招生选考科目考试地理解析版》第26/27/28题赋分标准（URL见 papers/2023/浙江卷（6月）/sources/mp.weixin.qq.com-fubiao.txt）"
+            rubric_status: found
+            rubric_note: 已找到逐点赋分标准原文，见 rubric_source。
             verified: true

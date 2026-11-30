@@ -1,0 +1,359 @@
+meta:
+  year: 2016
+  paper: 全国Ⅱ卷
+  region: 全国
+  province:
+  - 内蒙古
+  - 吉林
+  - 黑龙江
+  - 辽宁
+  - 贵州
+  - 云南
+  - 广西
+  - 西藏
+  - 陕西
+  - 青海
+  - 宁夏
+  - 甘肃
+  - 新疆
+  - 海南
+  subject: 地理
+  exam_type: 普通高考
+  source:
+    name: 金课件题库
+    url: https://kimooc.com/moni-show-6185.html
+    accessed: '2026-11-30'
+  completeness: full
+  notes: '仅收录2016年全国课标Ⅱ卷（新课标Ⅱ卷）文综地理部分：选择题1～11题、必考题36（24分）/37（22分）、选考题42/43/44（三选一，原卷题号如此）。
+
+    选择题44分＋必考题46分＋选考题10分，满分100分。
+
+    题干、选项、分值由金课件题库页与21世纪教育网解析版双源核对；网络版将37题标为“37、”，已按原卷恢复。
+
+    评分细则未找到官方原文，综合题与选考题一律 rubric_status: not_found。'
+verification:
+  method: dual_domain
+  status: verified
+  checked_at: '2026-11-30'
+  rule: 两个不同注册域名的同源试卷，逐题核对题干、题号、选项与分值一致；答案另行多源比对。
+  sources:
+  - domain: kimooc.com
+    title: 2016年高考真题 地理 (全国Ⅱ卷)
+    url: https://kimooc.com/moni-show-6185.html
+    format: 网页文字版
+    used_for: 题干、答案
+  - domain: 21cnjy.com
+    title: 2016年高考新课标Ⅱ卷文综地理试题解析（正式版）
+    url: https://zy.21cnjy.com/2299457
+    format: 网页摘录（WebFetch）
+    used_for: 题干、题号、选项、分值、答案
+  question_text: 两源均为2016年新课标Ⅱ卷文综地理：第9～11题（河床断面、水库、水闸）与36题四小问及分值逐题一致；21cnjy 卷内题号1～11连续、36（24分）+37（22分）自洽。
+  answer_key: 1 B、2 C、3 B、4 A、5 D、6 C、7 D、8 C、9 D、10 B、11 A；两源答案一致。
+  discrepancies: 21cnjy 原页 curl 返回500，经 WebFetch 读取正文摘录并归档；部分网页把37题标成“37、”，仅标点差异。
+  rubric_note: 检索两源及解析，未见官方评分细则原文；含分值参考答案不等于细则，故一律 not_found。
+sections:
+- name: 选择题
+  note: 本题共11小题，每小题4分，共44分。在每小题给出的四个选项中，只有一项是符合题目要求的。
+  materials:
+    B1: 庄园经济是一种实现农业资源聚集化、生产规模化、经营多元化、管理企业化、建设生态化的经营组织模式。某县生产的优质铁观音茶获得“中国地理标志”认证。该县茶企业通过整合特色山水，建设集茶种植、茶叶加工储存、旅游和文化为一体的现代茶庄园。据此完成1～2题。
+    B2: 自20世纪70年代开始，日本家电企业将组装工厂向某国外转移，图1示意日资家电组装工厂转移目的地随时间的变化。据此完成3～5题。
+    B3: 在全球气候变暖的背景下，我国长白山高山苔原带矮小灌木的冻害反而加剧，调查发现，长白山雪期缩短；冻害与坡度密切相关，而与海拔基本无关；西北坡为冻害高发区。据此完成6～8题。
+    B4: 某河流位于浙江东部，下游河床受径流与潮汐共同影响：枯水期，以潮流带来的泥沙淤积为主；汛期，上游下泄的径流冲刷河床。图2示意该河下游某地1962年两个时期河床断面形态，其中，甲是河床最低时期的河床断面。1964年在该河上游建成水库；2000年，在该河河口建成大型水闸。据此完成9～11题。
+  questions:
+  - id: '1'
+    type: 单项选择题
+    score: 4
+    material_ref: B1
+    stem: 发展庄园经济的前提条件是当地拥有
+    options:
+    - A. 丰富廉价的劳动力
+    - B. 知名品牌的农产品
+    - C. 发达便捷的交通网
+    - D. 高精尖的技术水平
+    answer: B
+    rubric: null
+    rubric_source: null
+    rubric_status: not_applicable
+    verified: true
+  - id: '2'
+    type: 单项选择题
+    score: 4
+    material_ref: B1
+    stem: 与传统的茶园相比，现代茶庄园的突出优势是
+    options:
+    - A. 品牌更多，环境更优
+    - B. 市场更广，产品价格更低
+    - C. 产品更多，效益更高
+    - D. 投入更少，生产成本更低
+    answer: C
+    rubric: null
+    rubric_source: null
+    rubric_status: not_applicable
+    verified: true
+  - id: '3'
+    type: 单项选择题
+    score: 4
+    material_ref: B2
+    stem: 影响日资家电组装工厂不断转移的主要因素是
+    options:
+    - A. 市场规模
+    - B. 劳动力成本
+    - C. 原材料成本
+    - D. 技术水平
+    answer: B
+    rubric: null
+    rubric_source: null
+    rubric_status: not_applicable
+    verified: true
+  - id: '4'
+    type: 单项选择题
+    score: 4
+    material_ref: B2
+    stem: 20世纪90年代末，越南对日资家电组装工厂的投资吸引力已超过中国，但其日资家电组装工厂数量却远少于中国，主要原因是中国
+    options:
+    - A. 市场规模大
+    - B. 技术水平高
+    - C. 劳动力素质高
+    - D. 基础设施水平高
+    answer: A
+    rubric: null
+    rubric_source: null
+    rubric_status: not_applicable
+    verified: true
+  - id: '5'
+    type: 单项选择题
+    score: 4
+    material_ref: B2
+    stem: 在日资家电组装工厂向越南等国家转移的背景下，中国家电产业发展的战略是
+    options:
+    - A. 加大政策支持，吸引日资回归
+    - B. 进口越南产品，替代国内生产
+    - C. 扩大生产规模，保持价格优势
+    - D. 加强技术研发，培育竞争优势
+    answer: D
+    rubric: null
+    rubric_source: null
+    rubric_status: not_applicable
+    verified: true
+  - id: '6'
+    type: 单项选择题
+    score: 4
+    material_ref: B3
+    stem: 在高山苔原带，与坡度密切相关，而与海拔基本无关的指标是
+    options:
+    - A. 大气温度
+    - B. 降水量
+    - C. 积雪厚度
+    - D. 植被覆盖度
+    answer: C
+    rubric: null
+    rubric_source: null
+    rubric_status: not_applicable
+    verified: true
+  - id: '7'
+    type: 单项选择题
+    score: 4
+    material_ref: B3
+    stem: 长白山西北坡比其他坡向冻害高发，是因为该坡
+    options:
+    - A. 年降水量最少
+    - B. 冬季气温最低
+    - C. 年日照最少
+    - D. 冬季风力最大
+    answer: D
+    rubric: null
+    rubric_source: null
+    rubric_status: not_applicable
+    verified: true
+  - id: '8'
+    type: 单项选择题
+    score: 4
+    material_ref: B3
+    stem: 气候变暖但冻害加剧的原因可能是
+    options:
+    - A. 蒸腾加剧
+    - B. 低温更低
+    - C. 降雪期推后
+    - D. 太阳辐射减弱
+    answer: C
+    rubric: null
+    rubric_source: null
+    rubric_status: not_applicable
+    verified: true
+  - id: '9'
+    type: 单项选择题
+    score: 4
+    material_ref: B4
+    stem: 河床断面形态从甲至乙的变化过程发生在
+    options:
+    - A. 1～3月
+    - B. 3～6月
+    - C. 6～9月
+    - D. 9～12月
+    answer: D
+    rubric: null
+    rubric_source: null
+    rubric_status: not_applicable
+    verified: true
+  - id: '10'
+    type: 单项选择题
+    score: 4
+    material_ref: B4
+    stem: 水库竣工后，水库下游河流
+    options:
+    - A. 径流量增大
+    - B. 河道淤积
+    - C. 流速加快
+    - D. 河床展宽
+    answer: B
+    rubric: null
+    rubric_source: null
+    rubric_status: not_applicable
+    verified: true
+  - id: '11'
+    type: 单项选择题
+    score: 4
+    material_ref: B4
+    stem: 在该河河口修建大型水闸的主要作用是
+    options:
+    - A. 切断潮流泥沙补给
+    - B. 加速汛期洪水下泄
+    - C. 提高潮流冲淤能力
+    - D. 拦截河流入海泥沙
+    answer: A
+    rubric: null
+    rubric_source: null
+    rubric_status: not_applicable
+    verified: true
+- name: 非选择题（必考题）
+  note: 第36～37题为必考题，每个试题考生都必须作答，共46分。
+  questions:
+  - id: '36'
+    type: 综合题
+    score: 24
+    material: 罗讷河发源于瑞士境内的冰川，在法国境内的流域面积占总面积的94%，历史上曾是一条“野性”河流，经常洪水泛滥。19世纪以来，法国对罗讷河进行多次整治，并于1931年成立“国立罗讷河公司”，作为罗讷河综合整治和开发的唯一授权机构。图4示意罗纳河流域的地形。
+    stem: 阅读图文材料，完成下列要求。
+    sub_questions:
+    - id: 36(1)
+      type: 简答题
+      score: 9
+      stem: 分别指出罗讷河上游（瑞士境内）、北部支流（索恩河）和地中海沿岸支流径流量的季节变化。
+      answer: 上游（瑞士境内）：有春汛，夏季径流量大，冬季为枯水期。北部支流（索恩河）：全年径流量比较稳定，无明显枯水期。地中海沿岸支流：夏季为枯水期，冬季为丰水期。
+      rubric: null
+      rubric_source: null
+      rubric_status: not_found
+      rubric_note: 已检索多个来源，未见官方评分细则原文；所录为网络整理参考答案，不冒充细则。
+      verified: true
+    - id: 36(2)
+      type: 简答题
+      score: 5
+      stem: 表1列出罗讷河整治不同阶段的主要措施。请在下列整治和开发目标中进行选择，完成表1。整治和开发目标：防洪、改善水质、发电、增加生物多样性、土地开发、开采河沙、改善航运条件。
+      answer: ①改善航运条件、防洪；②发电、改善航运条件、土地开发（防洪）。
+      rubric: null
+      rubric_source: null
+      rubric_status: not_found
+      rubric_note: 已检索多个来源，未见官方评分细则原文；所录为网络整理参考答案，不冒充细则。
+      verified: true
+    - id: 36(3)
+      type: 简答题
+      score: 4
+      stem: 说明法国为整治和开发罗讷河而设立“国立罗讷河公司”的原因。
+      answer: 因为河流跨多个行政区，涉及水资源利用、航运、防洪、发电、土地利用等多方面的利益，由国家唯一授权机构才能协调各行政区、各部门的利益，并从河流整体进行综合整治，以实现整治效益最大化。
+      rubric: null
+      rubric_source: null
+      rubric_status: not_found
+      rubric_note: 已检索多个来源，未见官方评分细则原文；所录为网络整理参考答案，不冒充细则。
+      verified: true
+    - id: 36(4)
+      type: 简答题
+      score: 6
+      stem: 说明“恢复弯曲河道及河道分汊”对恢复河流生态的作用。
+      answer: 恢复河流的自然状态（自然河道、沿岸湿地等），扩展河道宽度，延长河流长度，降低河流流速和洪水峰值；恢复河流生态系统，增加生物多样性；增强河流的自然生产力和对污染的净化能力。
+      rubric: null
+      rubric_source: null
+      rubric_status: not_found
+      rubric_note: 已检索多个来源，未见官方评分细则原文；所录为网络整理参考答案，不冒充细则。
+      verified: true
+    rubric: null
+    rubric_source: null
+    rubric_status: not_found
+    rubric_note: '综合题按小问标注，各小问 rubric_status: not_found。'
+  - id: '37'
+    type: 综合题
+    score: 22
+    material: 陕西南部的秦岭地区是我国大熊猫分布的重点区域。该地区曾经是重要的林木采伐区，20世纪70年代开始先后有多家森工企业在该区内进行采伐作业，1998年后全面停止采伐天然林。图5示意1976年、1987年和2000年该地区大熊猫栖息地范围的变化。
+    stem: 阅读图文材料，完成下列要求。
+    sub_questions:
+    - id: 37(1)
+      type: 简答题
+      score: 7
+      stem: 描述该地区大熊猫栖息地范围的变化。
+      answer: 20世纪70年代（1976年），栖息地连成一片；到80年代后期（1987年）面积退缩，碎片化严重；90年代至21世纪初（2000年），栖息地面积碎片化趋势减弱，分布范围有向北、向西扩展的趋势。
+      rubric: null
+      rubric_source: null
+      rubric_status: not_found
+      rubric_note: 已检索多个来源，未见官方评分细则原文；所录为网络整理参考答案，不冒充细则。
+      verified: true
+    - id: 37(2)
+      type: 简答题
+      score: 9
+      stem: 分析导致该地区大熊猫栖息地范围变化的人为原因。
+      answer: 大规模采伐森林（对植被破坏大），导致栖息地缩小；修建道路（国道林区采伐道路），导致栖息地碎片化；人类干扰活动大幅度减少（全面停伐，108国道秦岭隧道通车等），植被得到了较快恢复，促进大熊猫栖息地扩展。
+      rubric: null
+      rubric_source: null
+      rubric_status: not_found
+      rubric_note: 已检索多个来源，未见官方评分细则原文；所录为网络整理参考答案，不冒充细则。
+      verified: true
+    - id: 37(3)
+      type: 简答题
+      score: 6
+      stem: 说明协调道路建设与野生动物栖息地保护的主要途径。
+      answer: 合理规划，道路选线尽量避开野生动物栖息地；在经过野生动物栖息地时建设野生动物穿越道路的生态廊道；修建道路时尽量减少周边植被的破坏，保护道路施工遭破坏的植被。
+      rubric: null
+      rubric_source: null
+      rubric_status: not_found
+      rubric_note: 已检索多个来源，未见官方评分细则原文；所录为网络整理参考答案，不冒充细则。
+      verified: true
+    rubric: null
+    rubric_source: null
+    rubric_status: not_found
+    rubric_note: '综合题按小问标注，各小问 rubric_status: not_found。'
+- name: 非选择题（选考题）
+  note: 共10分。请考生在第42、43、44三道地理题中任选一题作答，如果多做，则按所做的第一题计分。
+  questions:
+  - id: '42'
+    type: 选考题（旅游地理）
+    score: 10
+    material: 篁岭（图7）是美丽的山居村落，位于婺源东北部，篁岭因“晒秋”闻名遐迩。当秋日的阳光把晒楼唤醒的时候，一家家晒楼把鲜红的辣椒，翠绿的豆角，金黄的玉米、稻谷、黄豆……晒起来，让整个山村变成色彩斑斓的画卷。篁岭人家“晒秋”没什么讲究，赶上什么就晒什么，恨不得把整个秋天的收获都晒起来。
+    stem: 分析“篁岭晒秋”的旅游价值及开发的有利条件。
+    answer: 旅游价值：篁岭晒秋是独特的民俗文化现象，民俗文化产品价值高；具有较高的观赏价值、体验价值、购物和农家乐开发价值等。有利条件：旅游产品独特，与附近旅游景点的旅游产品差异明显，可以实现产品互补；接近著名旅游景点（婺源、景德镇等），客源有保障。
+    rubric: null
+    rubric_source: null
+    rubric_status: not_found
+    rubric_note: 已检索多个来源，未见官方评分细则原文。
+    answer_note: 开放性试题，所录为网络整理参考答案示例，非唯一答案。
+    verified: false
+  - id: '43'
+    type: 选考题（自然灾害与防治）
+    score: 10
+    material: 江苏省里下河地区总面积1.35万平方千米，平均海拔2～3米，其东面的通榆运河比里下河地区高1～2米，北面的黄河故道比里下河地区高5米，南面是新通扬运河和沿江高沙地，西面是高耸的京杭运河大堤，因此里下河地区易发洪涝灾害，图8示意里下河地区位置和河网分布。
+    stem: 提出里下河地区防治洪涝灾害的措施。
+    answer: 开挖入海新河，改造河网，分散水流；建设水利枢纽工程，洪涝期间排水；修筑蓄洪（水库），加强湖泊对洪水的调节能力；退耕还湖；加强预报监测；加强宣传教育，提高防灾、减灾意识。
+    rubric: null
+    rubric_source: null
+    rubric_status: not_found
+    rubric_note: 已检索多个来源，未见官方评分细则原文。
+    answer_note: 开放性试题，所录为网络整理参考答案示例，非唯一答案。
+    verified: false
+  - id: '44'
+    type: 选考题（环境保护）
+    score: 10
+    material: 随着电子商务的快速发展，我国快递业保持高速发展的趋势。2015年我国快递业务量完成206亿件，同比增长48%，快递业务收入完成2760亿元。与此同时，由快递业带来的环境污染问题也日益突出。
+    stem: 说明废弃的快递外包装可能带来的主要环境污染问题，并提出解决措施。
+    answer: 环境污染问题：快递外包装会产生大量的包装盒（袋）、胶带等固体废弃物；不可降解的包装塑料袋和胶带等会对环境造成污染。解决措施：推广使用环保的外包装材料，实行绿色包装；实行适度包装；对外包装中的纸张（纸盒）等可利用废弃品，实行分类回收。
+    rubric: null
+    rubric_source: null
+    rubric_status: not_found
+    rubric_note: 已检索多个来源，未见官方评分细则原文。
+    answer_note: 开放性试题，所录为网络整理参考答案示例，非唯一答案。
+    verified: false

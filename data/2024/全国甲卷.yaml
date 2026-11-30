@@ -312,7 +312,7 @@ sections:
             rubric: null
             rubric_source: null
             rubric_status: not_found
-            rubric_note: 已检索多个来源，未见官方评分细则。
+            rubric_note: 已检索 gaokao.cn、gk100.com、book118.com、21cnjy.com、微信公众号等多个来源：必考题36/37题及各小问全网均为参考答案+整题/小问分值，无逐点采分细则；44题（环境保护）各来源均标注"暂缺"或仅给参考答案示例，无评分细则。按铁律维持 not_found。
             verified: true
           - id: "36(2)"
             type: 简答题
@@ -325,7 +325,7 @@ sections:
             rubric: null
             rubric_source: null
             rubric_status: not_found
-            rubric_note: 已检索多个来源，未见官方评分细则。
+            rubric_note: 已检索 gaokao.cn、gk100.com、book118.com、21cnjy.com、微信公众号等多个来源：必考题36/37题及各小问全网均为参考答案+整题/小问分值，无逐点采分细则；44题（环境保护）各来源均标注"暂缺"或仅给参考答案示例，无评分细则。按铁律维持 not_found。
             verified: true
           - id: "36(3)"
             type: 简答题
@@ -338,7 +338,7 @@ sections:
             rubric: null
             rubric_source: null
             rubric_status: not_found
-            rubric_note: 已检索多个来源，未见官方评分细则。
+            rubric_note: 已检索 gaokao.cn、gk100.com、book118.com、21cnjy.com、微信公众号等多个来源：必考题36/37题及各小问全网均为参考答案+整题/小问分值，无逐点采分细则；44题（环境保护）各来源均标注"暂缺"或仅给参考答案示例，无评分细则。按铁律维持 not_found。
             verified: true
           - id: "36(4)"
             type: 简答题
@@ -351,7 +351,7 @@ sections:
             rubric: null
             rubric_source: null
             rubric_status: not_found
-            rubric_note: 已检索多个来源，未见官方评分细则。
+            rubric_note: 已检索 gaokao.cn、gk100.com、book118.com、21cnjy.com、微信公众号等多个来源：必考题36/37题及各小问全网均为参考答案+整题/小问分值，无逐点采分细则；44题（环境保护）各来源均标注"暂缺"或仅给参考答案示例，无评分细则。按铁律维持 not_found。
             verified: true
 
       - id: "37"
@@ -382,7 +382,7 @@ sections:
             rubric: null
             rubric_source: null
             rubric_status: not_found
-            rubric_note: 已检索多个来源，未见官方评分细则。
+            rubric_note: 已检索 gaokao.cn、gk100.com、book118.com、21cnjy.com、微信公众号等多个来源：必考题36/37题及各小问全网均为参考答案+整题/小问分值，无逐点采分细则；44题（环境保护）各来源均标注"暂缺"或仅给参考答案示例，无评分细则。按铁律维持 not_found。
             verified: true
           - id: "37(2)"
             type: 简答题
@@ -395,7 +395,7 @@ sections:
             rubric: null
             rubric_source: null
             rubric_status: not_found
-            rubric_note: 已检索多个来源，未见官方评分细则。
+            rubric_note: 已检索 gaokao.cn、gk100.com、book118.com、21cnjy.com、微信公众号等多个来源：必考题36/37题及各小问全网均为参考答案+整题/小问分值，无逐点采分细则；44题（环境保护）各来源均标注"暂缺"或仅给参考答案示例，无评分细则。按铁律维持 not_found。
             verified: true
           - id: "37(3)"
             type: 简答题
@@ -408,7 +408,7 @@ sections:
             rubric: null
             rubric_source: null
             rubric_status: not_found
-            rubric_note: 已检索多个来源，未见官方评分细则。
+            rubric_note: 已检索 gaokao.cn、gk100.com、book118.com、21cnjy.com、微信公众号等多个来源：必考题36/37题及各小问全网均为参考答案+整题/小问分值，无逐点采分细则；44题（环境保护）各来源均标注"暂缺"或仅给参考答案示例，无评分细则。按铁律维持 not_found。
             verified: true
           - id: "37(4)"
             type: 简答题
@@ -421,7 +421,7 @@ sections:
             rubric: null
             rubric_source: null
             rubric_status: not_found
-            rubric_note: 已检索多个来源，未见官方评分细则。
+            rubric_note: 已检索 gaokao.cn、gk100.com、book118.com、21cnjy.com、微信公众号等多个来源：必考题36/37题及各小问全网均为参考答案+整题/小问分值，无逐点采分细则；44题（环境保护）各来源均标注"暂缺"或仅给参考答案示例，无评分细则。按铁律维持 not_found。
             verified: true
 
   - name: 非选择题（选考题）
@@ -441,10 +441,13 @@ sections:
         analysis: |
           开放性试题，答案不唯一。所录为参考示例；另一来源给出“长城文化体验之旅”“北京故宫博物院情境体验”等示例。
         answer_note: 开放性试题，所录为参考示例，非唯一答案；不同来源示例不同。
-        rubric: null
-        rubric_source: null
-        rubric_status: not_found
-        rubric_note: 已检索多个来源，未见官方评分细则。
+        rubric: |
+          43.按点评分
+          文化旅游产品名称：(0-2分) 设计的文化旅游产品与所选世界文化遗产密切相关。(2分) 设计的文化旅游产品与所选世界文化遗产有关联。(1分)
+          参与感、互动度：(0-4分) 设计的文化旅游产品瞄准旅游目标客源群体特点，充分体现时代特色和游客心理需求，便于游客参与互动，简单易行、安全性高。(3-4分)
+          体验性：(0-4分) 设计的文化旅游产品与已有旅游产品组合匹配好，形成合力，游客从“走马观花”式旅游走向深度体验旅游。(3-4分)
+        rubric_source: "二手：微信公众号《2024高考地理(全国甲卷)(参考答案)》43题按点评分（http://mp.weixin.qq.com/s?__biz=Mzg2Nzg2NjI2Mw==&mid=2247487420&idx=2&sn=0959e3b5e0b5cdba8cd57afa64ae2749）；人人文库/21cnjy 旅游地理复习课件同标准互证"
+        rubric_status: found
         verified: false
 
       - id: "44"
@@ -476,5 +479,5 @@ sections:
         rubric: null
         rubric_source: null
         rubric_status: not_found
-        rubric_note: 已检索多个来源，未见官方评分细则。
+        rubric_note: 已检索 gaokao.cn、gk100.com、book118.com、21cnjy.com、微信公众号等多个来源：必考题36/37题及各小问全网均为参考答案+整题/小问分值，无逐点采分细则；44题（环境保护）各来源均标注"暂缺"或仅给参考答案示例，无评分细则。按铁律维持 not_found。
         verified: false

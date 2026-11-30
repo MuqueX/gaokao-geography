@@ -1,0 +1,267 @@
+meta:
+  year: 2015
+  paper: 北京文综卷
+  region: 北京
+  subject: 地理
+  exam_type: 普通高考
+  total_score: 100
+  source:
+    name: sinomaps（试卷 PDF 文字版）
+    url: https://www.sinomaps.com/files/head/3-151116103602.pdf
+    accessed: 2026-11-30
+  completeness: full
+  notes: |
+    仅收录 2015 年文科综合（北京卷）中的地理部分：选择题第 1～11 题（44 分），
+    综合题第 36 题（36 分）、第 40 题第（2）问（12 分）、第 41 题第（1）问（8 分），合计 100 分。
+    北京卷地理综合题不采用全国卷 36/37/43/44 编号，按原卷题号录入；40、41 题为文综共用题，仅录地理设问。
+    双源为 sinomaps PDF 文字版与 mp.weixin.qq.com 图书汇编页，题干、题号、选项、分值逐题一致。
+    参考答案为非官方网络整理版，已与两源核对，无官方评分细则。
+
+verification:
+  method: dual_domain
+  status: verified
+  checked_at: 2026-11-30
+  rule: 两个不同域名来源的同一份试卷，逐题核对题干、题号、选项、分值一致；答案另行多源核对。
+  sources:
+    - domain: sinomaps.com
+      title: 2015年普通高等学校招生全国统一考试 文科综合（北京卷）
+      url: https://www.sinomaps.com/files/head/3-151116103602.pdf
+      format: PDF 文字版（含答案页）
+      used_for: 题干、题号、分值、答案
+    - domain: mp.weixin.qq.com
+      title: 【高考地理真题汇编】2015年北京卷（高清解析版）
+      url: http://mp.weixin.qq.com/s?__biz=MzI1NzQzNTQxMA==&mid=2247498987&idx=1&sn=529cd3b146f8c7413941b00df903a355
+      format: 网页文本（含解析、答案）
+      used_for: 题干、题号、选项、答案核对
+  question_text: 第 1～11 题、36、40(2)、41(1) 题干与选项两源逐题一致；sinomaps 含原卷答案页。
+  answer_key: 1 C、2 D、3 B、4 C、5 D、6 A、7 B、8 A、9 B、10 D、11 C
+  rubric_note: 已检索 sinomaps、微信汇编页等来源，仅得参考答案与解析，未见含得分点与分值的官方评分细则；综合题小问一律 not_found。
+
+sections:
+  - name: 选择题
+    note: 本部分共 11 小题（文综第 1～11 题），每小题 4 分，共 44 分。在每小题列出的四个选项中，选出最符合题目要求的一项。
+    materials:
+      M1: |
+        从太白山的北麓往上，越上树木越密越高，上到山的中腰再往上，树木则越稀越矮。待到大稀大矮的境界，繁衍着狼的族类，也居住了一户猎狼的人家（引自贾平凹《太白山记》。太白山为秦岭主峰，海拔 3 767 米）。据此，回答第 1、2 题。
+      M2: 图 1 为某地公共设施的服务范围示意图。读图，回答第 3 题。（原图见来源 PDF）
+      M3: 图 2 为华北某地局部示意图。读图，回答第 4、5 题。（原图见来源 PDF）
+      M4: 2014 年 11 月 7 日至 12 日 APEC 北京会议放假期间，河南省针对北京游客实行景区门票减免优惠。据此，回答第 6～8 题。
+      M5: 图 3 示意 2015 年 3 月 9 日～22 日气旋“帕姆”的移动路径。读图，回答第 9、10 题。（原图见来源 PDF）
+      M6: 图 4 为某网上商城通过大数据分析绘制的“城市牵挂”示意图。由于迁出人口比例较高，甲地网购收货量中，从异地下订单的寄达商品所占比例最高，从而成为 2014 年全国最受异地牵挂的城市。读图，回答第 11 题。（原图见来源 PDF）
+    questions:
+      - id: "1"
+        type: 单项选择题
+        score: 4
+        material_ref: M1
+        stem: 太白山
+        options: ["A. 北麓为亚热带常绿阔叶林带", "B. 北坡山中腰降水量比山麓少", "C. 又密又高的树木在针叶林带", "D. 树木大稀大矮处为稀树草原"]
+        answer: C
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "2"
+        type: 单项选择题
+        score: 4
+        material_ref: M1
+        stem: 如果过度猎狼，将会
+        options: ["A. ①②", "B. ②③", "C. ③④", "D. ①④"]
+        answer: D
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "3"
+        type: 单项选择题
+        score: 4
+        material_ref: M2
+        stem: 图中最有可能为博物馆、乡（镇）行政机构、集贸市场的依次是
+        options: ["A. ⑥①②", "B. ⑤③⑥", "C. ③②④", "D. ①④⑤"]
+        answer: B
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "4"
+        type: 单项选择题
+        score: 4
+        material_ref: M3
+        stem: 图中
+        options: ["A. 甲地陡峻，喀斯特地貌典型", "B. 乙地低平，泥石流灾害频发", "C. 丙村比丁村土层深厚", "D. 丁村比丙村地下水埋藏浅"]
+        answer: C
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "5"
+        type: 单项选择题
+        score: 4
+        material_ref: M3
+        stem: 图示地区
+        options: ["A. 地势西高东低、南高北低", "B. 山前平原受外力侵蚀作用明显", "C. 洪积扇面积差异取决于降水量", "D. 渠水通过蒸发环节参与水循环"]
+        answer: D
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "6"
+        type: 单项选择题
+        score: 4
+        material_ref: M4
+        stem: 该优惠政策有助于
+        options: ["A. 游客对旅游目的地进行选择", "B. 提升当地旅游资源价值", "C. 降低游客交通与游览用时的比值", "D. 提高旅游服务设施等级"]
+        answer: A
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "7"
+        type: 单项选择题
+        score: 4
+        material_ref: M4
+        stem: 下述景区组合中，旅游资源多样性最丰富的是
+        options: ["A. 大相国寺、清明上河园、禹王台、铁塔公园", "B. 太行大峡谷、红旗渠、殷墟、马氏庄园", "C. 老君山、鸡冠洞、龙峪湾、抱犊寨", "D. 八里沟、万仙山、秋沟、齐王寨"]
+        answer: B
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "8"
+        type: 单项选择题
+        score: 4
+        material_ref: M4
+        stem: 放假期间，
+        options: ["A. 时值我国立冬到小雪之间", "B. 太阳直射点向赤道移动", "C. 黄山 6 点前日出东北方向", "D. 南极大陆极夜范围扩大"]
+        answer: A
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "9"
+        type: 单项选择题
+        score: 4
+        material_ref: M5
+        stem: “帕姆”
+        options: ["A. 生成于西北太平洋热带洋面", "B. 气流呈顺时针方向旋转", "C. 移动路径受控于西风漂流", "D. 自东向西穿过日界线"]
+        answer: B
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "10"
+        type: 单项选择题
+        score: 4
+        material_ref: M5
+        stem: 该气旋
+        options: ["A. 标志当地进入台风多发季节", "B. 引发滑坡、赤潮等次生灾害", "C. 造成的灾情可以用 GPS 监测", "D. 对瓦努阿图的危害最大"]
+        answer: D
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "11"
+        type: 单项选择题
+        score: 4
+        material_ref: M6
+        stem: 据图可以推断，甲地人口迁出比例
+        options: ["A. 北方地区比南方地区高", "B. 直辖市比省级行政中心高", "C. 珠江三角洲比四川盆地高", "D. 内陆城市比沿海城市高"]
+        answer: C
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+  - name: 非选择题（必考题）
+    note: 北京卷地理综合题按原卷题号录入；第 36 题 36 分，第 40 题第（2）问 12 分，第 41 题第（1）问 8 分，合计 56 分。
+    questions:
+      - id: "36"
+        type: 综合题
+        score: 36
+        material: |
+          北京与河北张家口相邻，地域联系密切。读图 10，回答下列问题。
+          （原图见来源 PDF；图中含 1905 年与现代交通示意图、年积雪日数与年平均风速等值线等信息。）
+        stem: 36.（36 分）读图文材料，回答下列问题。
+        sub_questions:
+          - id: "36(1)"
+            type: 简答题
+            score: 10
+            stem: 说明百余年来北京至张家口之间交通运输的变化，并分析此变化对聚落兴衰的影响。
+            answer: |
+              运输方式变化大；出现铁路、公路、高速公路；交通线路增多，路网密度变大。古驿站衰落；部分聚落（张家口、崇礼等）等级提升。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索两源，未见官方评分细则。
+            verified: true
+          - id: "36(2)"
+            type: 简答题
+            score: 10
+            stem: 2014 年 7 月，在北京市延庆县召开的第 11 届世界葡萄大会上，延庆与张家口市怀来县签订了葡萄产区合作协议，打造“延怀河谷·葡萄酒乡”品牌，促进区域协同发展。简述“延怀河谷”协同发展葡萄产业对区域经济的影响。
+            answer: |
+              利用各自优势，实现资源优化配置；有助于扩大生产规模，延长产业链；增加劳动力就业，提高收入；缩小区域差异。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索两源，未见官方评分细则。
+            verified: true
+          - id: "36(3)"
+            type: 简答题
+            score: 8
+            stem: 北京市与张家口市联合申办 2022 年冬奥会。概述崇礼作为雪上项目主赛场的气候条件。
+            answer: |
+              与周边地区相比较，崇礼冬季积雪时间较长，在 75 天以上；平均风速较小，在 2 米/秒以下。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索两源，未见官方评分细则。
+            verified: true
+          - id: "36(4)"
+            type: 简答题
+            score: 8
+            stem: 为了改善区域环境质量，张家口市积极推进能源生产结构调整。举例说明张家口市能源生产结构调整的方向和地理条件。
+            answer: |
+              推进可再生能源和清洁能源产业发展；如风速较大，开发风能；日照较充足，开发太阳能；生物质能资源较丰富，开发生物能。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索两源，未见官方评分细则。
+            verified: true
+
+      - id: "40"
+        type: 综合题
+        score: 12
+        material: |
+          丝绸之路东起中国西安，西至埃及亚历山大。陆上丝绸之路是东西方交往的重要通道，分为东西两段，东段主要在今中国境内，其正式开通源自张骞通西域，汉与西域的交往主要通过河西走廊；南北朝时期，由于河西走廊被割据政权占领，南朝与西域的交往主要通过今青海境内的青海道；唐朝统一后，河西走廊又恢复了在丝绸之路中的主导地位；11 世纪西夏崛起，青海道和河西走廊被切断，北宋只能向北渡过黄河，再由河套地区向西进入西域。从元朝起，河西走廊成为中西方交往的稳定通道。（图 12 古代陆上丝绸之路示意图见来源 PDF）
+        stem: 40.（24 分）本题为文综共用题，仅录其中的地理设问第（2）问（12 分）。
+        sub_questions:
+          - id: "40(2)"
+            type: 简答题
+            score: 12
+            stem: 在上图的甲、乙两地中任选其一，说明主要农作物及其分布，并阐述农业发展的自然地理条件。
+            answer: |
+              甲地：盛产棉花、水稻、小麦等；农业集中分布在地中海沿岸、尼罗河沿岸及三角洲，土壤肥沃，灌溉水源充足；主要为热带沙漠气候，日照充足，热量丰富，温差大。
+              乙地：盛产棉花、水稻、小麦等；农业集中分布在盆地边缘的绿洲，土壤肥沃，灌溉水源充足；主要为温带大陆性气候，日照充足，热量丰富，温差大。
+            answer_note: 开放性二选一题，两源均给出两种作答示例；所录为原卷答案页原文。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索两源，未见官方评分细则。
+            verified: true
+
+      - id: "41"
+        type: 综合题
+        score: 8
+        material: |
+          世界博览会通过展示科学技术成果，预示世界发展方向。1962 年世博会在美国西雅图举行。随着产业的不断升级，人类生活发生着巨大变化。图 13 是西雅图主导产业变化过程示意图。（原图见来源 PDF）
+        stem: 41.（18 分）本题为文综共用题，仅录其中的地理设问第（1）问（8 分）。
+        sub_questions:
+          - id: "41(1)"
+            type: 简答题
+            score: 8
+            stem: 归纳西雅图产业转型过程中主导区位因素的变化。
+            answer: 从资源、劳动力密集型向资金密集型转型，再向知识和技术密集型转型。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索两源，未见官方评分细则。
+            verified: true

@@ -311,7 +311,7 @@ sections:
             rubric: null
             rubric_source: null
             rubric_status: not_found
-            rubric_note: 已检索 renrendoc.com、985ks.com、gaokaozhitongche.com、mip.21cnjy.com、mp.weixin.qq.com，未见官方评分细则。
+            rubric_note: 已检索 renrendoc.com、985ks.com、gaokaozhitongche.com、mip.21cnjy.com、mp.weixin.qq.com，未见官方评分细则。2026-11-30复检sjds.net、down.jiaoyuwu.com、mip.21cnjy.com及中考卷/模拟卷检索结果，均无逐点分值评分细则。
             verified: true
           - id: "17(2)"
             type: 简答题
@@ -325,7 +325,7 @@ sections:
             rubric: null
             rubric_source: null
             rubric_status: not_found
-            rubric_note: 已检索上述来源，未见官方评分细则。
+            rubric_note: 已检索上述来源，未见官方评分细则。2026-11-30复检sjds.net、down.jiaoyuwu.com、mip.21cnjy.com及中考卷/模拟卷检索结果，均无逐点分值评分细则。
             verified: true
           - id: "17(3)"
             type: 简答题
@@ -339,7 +339,7 @@ sections:
             rubric: null
             rubric_source: null
             rubric_status: not_found
-            rubric_note: 已检索上述来源，未见官方评分细则。
+            rubric_note: 已检索上述来源，未见官方评分细则。2026-11-30复检sjds.net、down.jiaoyuwu.com、mip.21cnjy.com及中考卷/模拟卷检索结果，均无逐点分值评分细则。
             verified: true
       - id: "18"
         type: 综合题
@@ -360,7 +360,7 @@ sections:
             rubric: null
             rubric_source: null
             rubric_status: not_found
-            rubric_note: 已检索上述来源，未见官方评分细则。
+            rubric_note: 已检索上述来源，未见官方评分细则。2026-11-30复检sjds.net、down.jiaoyuwu.com、mip.21cnjy.com及中考卷/模拟卷检索结果，均无逐点分值评分细则。
             verified: true
           - id: "18(2)"
             type: 简答题
@@ -374,7 +374,7 @@ sections:
             rubric: null
             rubric_source: null
             rubric_status: not_found
-            rubric_note: 已检索上述来源，未见官方评分细则。
+            rubric_note: 已检索上述来源，未见官方评分细则。2026-11-30复检sjds.net、down.jiaoyuwu.com、mip.21cnjy.com及中考卷/模拟卷检索结果，均无逐点分值评分细则。
             verified: true
           - id: "18(3)"
             type: 简答题
@@ -388,7 +388,7 @@ sections:
             rubric: null
             rubric_source: null
             rubric_status: not_found
-            rubric_note: 已检索上述来源，未见官方评分细则。
+            rubric_note: 已检索上述来源，未见官方评分细则。2026-11-30复检sjds.net、down.jiaoyuwu.com、mip.21cnjy.com及中考卷/模拟卷检索结果，均无逐点分值评分细则。
             verified: true
       - id: "19"
         type: 综合题
@@ -409,7 +409,7 @@ sections:
             rubric: null
             rubric_source: null
             rubric_status: not_found
-            rubric_note: 已检索上述来源，未见官方评分细则。
+            rubric_note: 已检索上述来源，未见官方评分细则。2026-11-30复检sjds.net、down.jiaoyuwu.com、mip.21cnjy.com及中考卷/模拟卷检索结果，均无逐点分值评分细则。
             verified: true
           - id: "19(2)"
             type: 简答题
@@ -423,7 +423,7 @@ sections:
             rubric: null
             rubric_source: null
             rubric_status: not_found
-            rubric_note: 已检索上述来源，未见官方评分细则。
+            rubric_note: 已检索上述来源，未见官方评分细则。2026-11-30复检sjds.net、down.jiaoyuwu.com、mip.21cnjy.com及中考卷/模拟卷检索结果，均无逐点分值评分细则。
             verified: true
           - id: "19(3)"
             type: 简答题
@@ -437,7 +437,7 @@ sections:
             rubric: null
             rubric_source: null
             rubric_status: not_found
-            rubric_note: 已检索上述来源，未见官方评分细则。
+            rubric_note: 已检索上述来源，未见官方评分细则。2026-11-30复检sjds.net、down.jiaoyuwu.com、mip.21cnjy.com及中考卷/模拟卷检索结果，均无逐点分值评分细则。
             verified: true
           - id: "19(4)"
             type: 简答题
@@ -451,5 +451,5 @@ sections:
             rubric: null
             rubric_source: null
             rubric_status: not_found
-            rubric_note: 已检索上述来源，未见官方评分细则。
+            rubric_note: 已检索上述来源，未见官方评分细则。2026-11-30复检sjds.net、down.jiaoyuwu.com、mip.21cnjy.com及中考卷/模拟卷检索结果，均无逐点分值评分细则。
             verified: true

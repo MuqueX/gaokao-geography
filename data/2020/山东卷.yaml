@@ -17,7 +17,8 @@ meta:
     选择题答案键两源完全一致；非选择题参考答案两源逐字一致。
     另下载 cdn.gaokzx.com 试题+答案 PDF 作旁证，但该 PDF 为扫描图片版（pdftotext 无法抽取），
     未用作机器可读比对，仅经搜索引擎文本摘录核对第 19 题小问分值 6/4/4 分。
-    未检索到山东省教育招生考试院评分细则原件，综合题全部标 not_found。
+    未检索到山东省教育招生考试院评分细则原件；仅 16(1) 找到网络整理版逐点标分评分参考
+    （二手：21cnjy.com 课件），原文已归档 papers/2020/山东卷/sources/21cnjy.com.txt；其余小问仍 not_found。
 
 verification:
   method: dual_domain
@@ -52,9 +53,8 @@ verification:
        yeyulingfeng.com 解析卷文本摘录未保留小问分值，但题干与设问完全一致，按 newdu.com 录入分值。
     2. newdu.com 第 9—10 题材料中“奧赫里德湖”与 yeyulingfeng.com 同（均用“奧”异体），原样保留。
   rubric_note: |
-    检索 gaokzx.com、yeyulingfeng.com、newdu.com、21cnjy.com 等来源，仅找到参考答案与逐题解析，
-    按 VERIFICATION.md 属“解析/答案”而非评分细则原件；未获得山东省教育招生考试院评分细则，
-    故综合题全部 not_found。
+    检索 gaokzx.com、yeyulingfeng.com、newdu.com、book118.com 等来源仅见参考答案与解析；另在 mip.21cnjy.com
+    课件中找到 16(1) 逐点标分评分参考（二手，非官方原件），已按 found 收录；17—19 题及 16(2) 仍 not_found。
 
 sections:
   - name: 选择题
@@ -371,10 +371,14 @@ sections:
             answer: |
               地势西南高东北低，地表水自西南向东北流动，补给湿地；盆地内有断层分布，地下水沿断层出露；
               位于永昌盆地低洼处，易于积水。
-            rubric: null
-            rubric_source: null
-            rubric_status: not_found
-            rubric_note: 仅见参考答案与解析转载，未取得省考试院评分细则原件。
+            rubric: |
+              【评分参考】
+              要点一:地势西南高东北低,地表水自西南向东北流动,补给湿地。(2分)下列情况也可得2分:①地表水/河流/地表径流/水流等自西南向东北流动。②地势西高东低,地表水/河流/地表径流/水流等流入湿地。要求必须答出:河流十方向。
+              要点二:盆地内有断层分布,地下水沿断层出露。(2 分)下列情况可得2分:地下水沿断层出露。要求必须答出:"断层十地下水";其中"断层"写成"断裂/裂隙"不得分。
+              要点三:位于永昌盆地低洼处,易于积水。(2分)下列情况可得2分:盆地+低/洼+积水/集水/储水/存水/蓄水/排水不畅/不易排水。
+            rubric_source: 二手：21世纪教育网 21cnjy.com《专题4 水循环和水平衡原理》课件评分参考
+            rubric_status: found
+            rubric_note: 已检索 mip.21cnjy.com 找到 16(1) 逐点标分评分参考（网络整理版，非省考试院原件）；原文见 papers/2020/山东卷/sources/21cnjy.com.txt。
             verified: false
 
           - id: "16(2)"

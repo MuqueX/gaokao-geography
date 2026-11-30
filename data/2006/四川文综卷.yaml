@@ -1,0 +1,300 @@
+meta:
+  year: 2006
+  paper: 四川文综卷
+  region: 四川
+  subject: 地理
+  exam_type: 普通高考
+  total_score: 100
+  source:
+    name: 二一教育（21世纪教育网）
+    url: https://zy.21cnjy.com/699868
+    accessed: 2026-11-30
+  completeness: partial
+  notes: |
+    仅收录 2006 年四川卷文科综合中的地理部分。按原卷文综题号：选择题第 1～11 题（每题 4 分，共 44 分）；
+    综合题第 36 题（36 分）与第 39 题中属地理的 (1)(2)(3) 小问（4+6+10=20 分），共 56 分，满分 100 分。
+    第 39 题在文综原卷为 60 分（(4)～(7) 属历史、政治），本库只收录其地理部分。
+    本卷为四川自主命题首年（文综委托考试中心代命）的边界卷。
+    题干、题号、选项、答案经 zy.21cnjy.com、yeyulingfeng.com、blog.sina.com.cn 三个不同域名逐题核对一致。
+    未找到可直接下载的原卷 PDF，故未生成页面图；图中信息以文字随材料保留，figures 留空。
+    综合题各小问仅见参考答案，未见含得分点与分值的官方评分细则，一律标 not_found。
+
+verification:
+  method: dual_domain
+  status: verified
+  checked_at: 2026-11-30
+  rule: 三个不同注册域名的同名试卷文本，题干、题号、选项、分值逐题一致，答案相互印证，即判定试卷真实。
+  sources:
+    - domain: zy.21cnjy.com
+      title: 2006年普通高等学校招生全国统一考试(四川卷)文科综合[下学期]
+      url: https://zy.21cnjy.com/699868
+      format: 网页文本
+      used_for: 题干、题号、选项、分值、参考答案（主源）
+    - domain: yeyulingfeng.com
+      title: 2006年四川高考文综真题及答案
+      url: https://www.yeyulingfeng.com/wendang/279230.html
+      format: 网页文本（11 页文档预览全文）
+      used_for: 题干、选项、参考答案的独立比对
+    - domain: blog.sina.com.cn
+      title: 2006年普通高等学校招生全国统一考试(四川卷)文科综合能力测试(地理部分评分标准)
+      url: https://blog.sina.com.cn/s/blog_56bce12501000b2g.html
+      format: 网页文本
+      used_for: 第 1～11 题答案独立复核
+  question_text: |
+    逐题一致。第 1～3 题北纬 35°～40° 大陆四地气候资料表、第 4～6 题人口再生产类型转变图、
+    第 7～9 题太阳年辐射总量等值线图、第 10～11 题工业区位与等运费线图，三源题干、选项、答案完全相同；
+    综合题 36（36 分，7+10+8+11）与 39(1)(2)(3)（4+6+10=20 分）的小问与分值一致。
+  answer_key: 1 B、2 C、3 A、4 D、5 C、6 A、7 B、8 C、9 A、10 D、11 B
+  discrepancies: |
+    1. 表 1、图 1～图 3、图 6、图 10 等原图在三源中均为图片/报纸版，文本仅保留图题与设问，
+       故材料以文字说明替代，figures 留空，不以文字臆造图中数据。
+    2. 新浪博客页面标题含"评分标准"，但正文仅列答案字母与参考答案要点，未逐点给出分值，
+       不能据此标 rubric_status: found。
+  rubric_note: |
+    已检索 zy.21cnjy.com、yeyulingfeng.com、blog.sina.com.cn、1010jiajiao.com 等来源，
+    仅见参考答案与解析，未找到含得分点与分值的官方评分细则原文。
+    第 36、39 题各小问一律标 rubric_status: not_found。
+
+sections:
+  - name: 选择题
+    note: 本大题为文综第一部分选择题中的地理部分，共 11 小题，每小题 4 分，共 44 分。
+    materials:
+      M1: |
+        表 1 为我国北纬 35°～40° 之间大陆上四地（①、②、③、④）的气候资料（原表见试卷，本库无页面图，表内具体数据未取得）。据此回答 1～3 题。
+      M2: |
+        图 1 为甲、乙两国人口再生产类型转变图。据此回答 4～6 题。（原图见试卷，本库无页面图）
+      M3: |
+        图 2 是某区域太阳年辐射总量等值线（单位：百万焦耳/平方米·年）图，图中标注①、②、③地。据此回答 7～9 题。（原图见试卷，本库无页面图）
+      M4: |
+        图 3 中 M1 为能源地，M2 为原料地，M3 为市场，P1、P2 分别为甲、乙两企业所在地。据此回答 10～11 题。（原图见试卷，本库无页面图）
+    questions:
+      - id: "1"
+        type: 单项选择题
+        score: 4
+        material_ref: M1
+        stem: 导致四地气候差异的主要因素是（ ）
+        options: ["A. 纬度位置", "B. 海陆位置", "C. 海拔高度", "D. 洋流性质"]
+        answer: B
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "2"
+        type: 单项选择题
+        score: 4
+        material_ref: M1
+        stem: 关于四地说法正确的是（ ）
+        options:
+          - A. ①、③两地河流都有春汛
+          - B. ①、④两地位于青藏高寒区
+          - C. ②、③两地位于季风区
+          - D. ②、④两地位于半干旱区
+        answer: C
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "3"
+        type: 单项选择题
+        score: 4
+        material_ref: M1
+        stem: 关于四地所在区域农业的叙述，正确的是（ ）
+        options:
+          - A. ①以冰雪融水灌溉为主
+          - B. ②畜牧业比重高于种植业
+          - C. ③以水田农业为主
+          - D. ④农作物以小麦和青稞为主
+        answer: A
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "4"
+        type: 单项选择题
+        score: 4
+        material_ref: M2
+        stem: 目前与甲国 1890—1920 年人口再生产类型相同的国家是（ ）
+        options: ["A. 韩国", "B. 古巴", "C. 新西兰", "D. 埃及"]
+        answer: D
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "5"
+        type: 单项选择题
+        score: 4
+        material_ref: M2
+        stem: 乙国 1970 年以后人口出生率迅速下降的主要原因可能是（ ）
+        options:
+          - A. 自然灾害频繁，饥荒严重
+          - B. 政局动荡，长期战乱
+          - C. 政府宏观调控力度大
+          - D. 抚养孩子成本上升，夫妇不愿多生孩子
+        answer: C
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "6"
+        type: 单项选择题
+        score: 4
+        material_ref: M2
+        stem: 由图 1 可作出的正确判断是（ ）
+        options:
+          - A. 目前甲国城市化水平高
+          - B. 乙国可能分布在撒哈拉以南的非洲
+          - C. 目前甲国为人口净迁出国
+          - D. 目前乙国劳动力短缺
+        answer: A
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "7"
+        type: 单项选择题
+        score: 4
+        material_ref: M3
+        stem: ①、②两地太阳年辐射总量的最大差值 R 可能是（ ）
+        options:
+          - A. 2900＜R＜3000
+          - B. 3400＜R＜3500
+          - C. 3900＜R＜4000
+          - D. 4400＜R＜4500
+        answer: B
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "8"
+        type: 单项选择题
+        score: 4
+        material_ref: M3
+        stem: 导致①、②两地太阳年辐射总量差异的主要因素是（ ）
+        options: ["A. 副热带高压", "B. 纬度位置", "C. 地形地势", "D. 西南季风"]
+        answer: C
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "9"
+        type: 单项选择题
+        score: 4
+        material_ref: M3
+        stem: ③所在地区的地带性土壤是（ ）
+        options: ["A. 黄壤", "B. 紫色土", "C. 棕壤", "D. 水稻土"]
+        answer: A
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "10"
+        type: 单项选择题
+        score: 4
+        material_ref: M4
+        stem: 当企业甲选择在 P1 时，则该企业可能是（ ）
+        options: ["A. 印刷工业", "B. 电解铝工业", "C. 电子工业", "D. 制糖工业"]
+        answer: D
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - id: "11"
+        type: 单项选择题
+        score: 4
+        material_ref: M4
+        stem: P2 是企业乙的运费最低点，以 P2 点为圆心的同心圆是企业乙的等运费线。假设劳动力费用从 P2 点向周围降低，生产单位产品所需劳动力费用在 P2 点为 50 元，L1 点为 42 元，L2 点为 28 元，L3 点为 20 元，L4 点为 15 元。当综合考虑运费和劳动力费用时，企业乙将从 P2 点移向（ ）
+        options: ["A. L1 点", "B. L2 点", "C. L3 点", "D. L4 点"]
+        answer: B
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+  - name: 综合题
+    note: 本大题收录文综原卷第 36 题（36 分）与第 39 题中属地理的 (1)(2)(3) 小问（共 20 分），合计 56 分。
+    questions:
+      - id: "36"
+        type: 综合题
+        score: 36
+        material: |
+          图 6 为我国某区域图（华北地区，含北部平原、黄河水利枢纽 A、甲与乙两工业区、古都 B 与旅游热线区丙）。图示 A 为黄河上争议最少的水利枢纽工程。（原图见试卷，本库无页面图）
+        stem: 读我国某区域图，回答下列问题。
+        sub_questions:
+          - id: "36(1)"
+            type: 简答题
+            score: 7
+            stem: 图示北部平原地区春季土壤旱情严重，试分析其主要原因。
+            answer: 冬春季节降水少；春季气温回升快，多大风，蒸发强烈；农作物需水量大。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索三来源，仅见参考答案，未见含得分点与分值的官方评分细则。
+            verified: true
+          - id: "36(2)"
+            type: 简答题
+            score: 10
+            stem: 图中 A 是所在河流上迄今争议最少的水利枢纽工程，其名称是______。该水利枢纽工程以下河段径流量沿途变化的趋势是______，试分析其原因。
+            answer: 小浪底；逐渐减少。原因：地上河，流域面积小，支流汇入少；沙质土壤，沿途河水下渗严重；沿途工农业及生活取水量大。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索三来源，仅见参考答案，未见含得分点与分值的官方评分细则。
+            verified: true
+          - id: "36(3)"
+            type: 简答题
+            score: 8
+            stem: 图中甲、乙两阴影区均是著名工业区。乙工业区与甲工业区相比，工业发展的条件有何差异？
+            answer: 能源和矿产资源缺乏；水资源丰富；农业基础较好；河运发达。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索三来源，仅见参考答案，未见含得分点与分值的官方评分细则。
+            verified: true
+          - id: "36(4)"
+            type: 简答题
+            score: 11
+            stem: 东南亚华侨对中华文化心仪已久。一华侨旅游团参加了某旅行社组织的历史文化七日游。入境后，首先乘飞机到达著名古都城市 B 游览，该城市位于______文化副区。然后前往旅游热线区丙浏览，该旅游区有"一山一城一圣人"的说法。据此说法并结合图示分析丙区游览价值高的原因。
+            answer: 中原文化副区。泰山（断块山，为五岳之首）具有美学、科学和历史文化价值，泉城济南具有美学、科学和历史文化价值，曲阜"三孔"具有历史文化价值；3 个旅游地分布集中（距离较近），连成一线，旅游资源集群状况好；自然与人文景观配合好，景观特征具有独特性。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索三来源，仅见参考答案，未见含得分点与分值的官方评分细则。
+            verified: true
+      - id: "39"
+        type: 综合题
+        score: 20
+        note: 原卷文综第 39 题共 60 分；(4)～(7) 属历史、政治学科，本库仅收录地理部分 (1)(2)(3)，共 20 分。
+        material: |
+          材料一：在人类社会近现代发展史上，出现过世界科技与经济中心的转移。图 9 为 A 国与 B 国位置图（A 国为美国、B 国为英国），图中标注港口城市①、②；图 10 为美国东北部大西洋沿岸城市带示意图。（原图见试卷，本库无页面图）
+        stem: 阅读下列材料，回答问题（仅收录原卷地理小问）。
+        sub_questions:
+          - id: "39(1)"
+            type: 简答题
+            score: 4
+            stem: 一艘海轮于 2006 年 1 月 5 日上午 8 时（当地区时）从 B 国港口城市②起航，经过 28 天 13 小时到达 A 国港口城市①，到达时当地区时为______月______日______时。该海轮起航时，阳光洒满海面，海轮的影子朝向______方向。
+            answer: 2 月 3 日 5 时；西北。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索三来源，仅见参考答案，未见含得分点与分值的官方评分细则。
+            verified: true
+          - id: "39(2)"
+            type: 简答题
+            score: 6
+            stem: 为节省燃料，海轮一路上尽可能顺洋流沿最短航线航行，在 B 国沿海航行时助航的洋流名称是______。假定海轮旗帜的飘向只受盛行风向影响，则整个航程中旗帜飘向的变化依次为______。
+            answer: 加利福尼亚寒流、墨西哥湾暖流；偏东（东北）→西南→偏东（东北）。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索三来源，仅见参考答案，未见含得分点与分值的官方评分细则。
+            verified: true
+          - id: "39(3)"
+            type: 简答题
+            score: 10
+            stem: 试分析图 10 中阴影区所示城市带形成的主要区位因素。
+            answer: 沿海平原，地势平坦；气候条件优越（降水适度，气温适中）；完善发达的（海、陆、空）交通运输（港口优良，海运发达；有铁路、公路与东、中部地区联系；航空运输发达）；科技水平高；工业和第三产业发达。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索三来源，仅见参考答案，未见含得分点与分值的官方评分细则。
+            verified: true

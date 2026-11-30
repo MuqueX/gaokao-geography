@@ -314,10 +314,11 @@ sections:
             type: 简答题
             stem: 说明开凿比斯顿运河的必要性。
             answer: 煤、铁、农具五金等产品运输需求大；特伦斯河局部河段水流湍急，影响整条河流水运价值；陆路运输受季节影响大，运输效率低。
-            rubric: null
-            rubric_source: null
-            rubric_status: not_found
-            rubric_note: 已检索微信解析版、高考直通车 PDF、21cnjy，仅见参考答案与解析，未找到逐点分值的评分细则。
+            rubric: |
+              17（1）（6分）煤、铁、农具五金等产品运输需求大；（2分）特伦斯河局部河段水流湍急，影响整条河流水运价值；（2分）陆路运输受季节影响大，运输效率低；（2分）
+            rubric_source: 二手：微信公众号「经纬之间地理探秘」《2025年云南高考地理真题官方答案及评分细则》第17题(1)
+            rubric_status: found
+            rubric_note: 二手网络整理的官方答案及评分细则，3个给分点各2分，与本题6分吻合。
             verified: true
           - id: "17(2)"
             type: 简答题
@@ -326,7 +327,7 @@ sections:
             rubric: null
             rubric_source: null
             rubric_status: not_found
-            rubric_note: 同上，未找到逐点分值的评分细则。
+            rubric_note: 已检索微信"官方答案及评分细则"版、高考直通车 PDF、21cnjy；本小问仅列要点无逐点分值，维持 not_found。
             verified: true
           - id: "17(3)"
             type: 简答题
@@ -335,7 +336,7 @@ sections:
             rubric: null
             rubric_source: null
             rubric_status: not_found
-            rubric_note: 同上，未找到逐点分值的评分细则。
+            rubric_note: 已检索微信"官方答案及评分细则"版、高考直通车 PDF、21cnjy；本小问仅列要点无逐点分值，维持 not_found。
             verified: true
 
       - id: "18"
@@ -355,25 +356,27 @@ sections:
             rubric: null
             rubric_source: null
             rubric_status: not_found
-            rubric_note: 未找到逐点分值的评分细则。
+            rubric_note: 已检索微信"官方答案及评分细则"版、高考直通车 PDF、21cnjy；本小问仅列要点无逐点分值，维持 not_found。
             verified: true
           - id: "18(2)"
             type: 简答题
             stem: 说明 7 月两半球陆—陆间的热力差异对北半球夏季风的驱动过程。
             answer: 7 月，太阳直射北半球，冈瓦纳大陆降温形成高压；劳亚大陆升温形成低压；气流从冈瓦纳大陆吹向劳亚大陆越过特提斯洋，水汽充足，形成湿润的夏季风。
-            rubric: null
-            rubric_source: null
-            rubric_status: not_found
-            rubric_note: 未找到逐点分值的评分细则。
+            rubric: |
+              18（2）（6分）7月，太阳直射北半球，冈瓦纳大陆降温形成高压；（2分）劳亚大陆升温形成低压；（2分）气流从冈瓦纳大陆吹响劳亚大陆越过特提斯洋，水汽充足，形成湿润的夏季风。
+            rubric_source: 二手：微信公众号「经纬之间地理探秘」《2025年云南高考地理真题官方答案及评分细则》第18题(2)
+            rubric_status: found
+            rubric_note: 二手网络整理的官方答案及评分细则，前两个给分点各标注2分；原文照录，第三点未标分未补写。
             verified: true
           - id: "18(3)"
             type: 简答题
             stem: 根据古地理环境解释我国山西（属华北陆块）古生代晚期地层中存在大量煤炭的现象。
             answer: 古生代晚期，山西所在华北陆块处低纬度地区，受赤道低气压带、信风和暖流作用；高温多雨；树木生长繁茂，泥炭沉积，为煤炭的形成提供了重要的物质基础。
-            rubric: null
-            rubric_source: null
-            rubric_status: not_found
-            rubric_note: 未找到逐点分值的评分细则。
+            rubric: |
+              18（3）（6分）古生代晚期，山西所在华北陆块处低纬度地区，受赤道低气压带、信风和暖流作用；（2分）高温多雨（2分）；树木生长繁茂，泥炭沉积，为煤炭的形成提供了重要的物质基础。
+            rubric_source: 二手：微信公众号「经纬之间地理探秘」《2025年云南高考地理真题官方答案及评分细则》第18题(3)
+            rubric_status: found
+            rubric_note: 二手网络整理的官方答案及评分细则，前两个给分点各标注2分；原文照录，第三点未标分未补写。
             verified: true
 
       - id: "19"
@@ -390,10 +393,11 @@ sections:
             type: 简答题
             stem: 分析明、清时期自然因素对榆林古城空间拓展的影响。
             answer: 初期军事防御，陡峭地形至关重要，后期城市功能变化，地形平坦河谷地区重要性上升；温带大陆性季风区，以水(泉、河流)之城，毛乌素沙地限制城市北拓。
-            rubric: null
-            rubric_source: null
-            rubric_status: not_found
-            rubric_note: 未找到逐点分值的评分细则。
+            rubric: |
+              19（1）（6分）初期军事防御，陡峭地形至关重要，后期城市功能变化，地形平坦的河谷地区重要性上升（3分）；温带大陆性季风区，以水（泉、河流）定城（2），毛乌素沙地限制城市北拓。
+            rubric_source: 二手：微信公众号「经纬之间地理探秘」《2025年云南高考地理真题官方答案及评分细则》第19题(1)
+            rubric_status: found
+            rubric_note: 二手网络整理的官方答案及评分细则，前两个给分点分别标注3分、2分；原文照录（"（2）"为原文标记），第三点未标分未补写。
             verified: true
           - id: "19(2)"
             type: 简答题
@@ -402,15 +406,19 @@ sections:
             rubric: null
             rubric_source: null
             rubric_status: not_found
-            rubric_note: 未找到逐点分值的评分细则。
+            rubric_note: 已检索微信"官方答案及评分细则"版、高考直通车 PDF、21cnjy；本小问仅列要点无逐点分值，维持 not_found。
             verified: true
           - id: "19(3)"
             type: 简答题
             stem: 为延续文化记忆并促进社区经济发展，提出合理规划和利用普惠泉社区空间的策略。
             answer: 示例：建立文化保护区，加强窑洞的修复，修复民宿，发展旅游业。
             answer_note: 开放性试题，所录为参考示例，非唯一答案。
-            rubric: null
-            rubric_source: null
-            rubric_status: not_found
-            rubric_note: 未找到逐点分值的评分细则；本题为开放性试题。
+            rubric: |
+              19（3）（6分）示例：建立文化保护区，加强窑洞的修复，修复民宿，发展旅游业。
+              水平1：1-2分——从点（单一地点）、线（规划线路）、面（功能区、带）的单一视角提出延续文化记忆或促进社区经济发展的部分规划策略。
+              水平2：3-4分——能够从点、线、面（两个及以上）视角，提出延续文化记忆和促进经济发展的规划策略。
+              水平3：4-6分——基于点、线、面视角从延续文化记忆和促进经济发展两个维度，提出综合性的规划策略。
+            rubric_source: 二手：微信公众号「经纬之间地理探秘」《2025年云南高考地理真题官方答案及评分细则》第19题(3)分档水平表
+            rubric_status: found
+            rubric_note: 二手网络整理的官方答案及评分细则，采用其开放题分档水平表（各档带分值）。
             verified: true

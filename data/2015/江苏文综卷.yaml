@@ -1,0 +1,200 @@
+meta:
+  year: 2015
+  paper: 江苏文综卷
+  region: 江苏
+  subject: 地理
+  exam_type: 普通高考
+  source:
+    name: 二一教育（21 世纪教育网）
+    url: https://zy.21cnjy.com/1868564
+    accessed: 2026-11-30
+  completeness: full
+  notes: |
+    江苏卷为地理单科自主命题卷（非文综合卷），卷头题号与原卷一致：选择题 60 分（单项选择 18×2、双项选择 8×3），
+    综合题 60 分（必做 27～29 共 40 分、选做 30 题 A/B/C/D 四选二共 20 分），卷面满分 120 分，按卷头录入，未套用全国卷 100 分结构。
+    因选做四选二，meta 不声明 total_score（各题分值合计 140 含四道选做题，实际计分只取其中两题）。
+    文件名沿用任务分配的“江苏文综卷.yaml”。配图（图 1～图 22）未能取得可用图片文件，材料中标“图见来源”。
+    双源为 21cnjy.com 与 renrendoc.com，题干、题号、选项、分值逐题一致；答案为网络整理版，无官方评分细则。
+
+verification:
+  method: dual_domain
+  status: verified
+  checked_at: 2026-11-30
+  rule: 两个不同域名来源的同一份试卷，逐题核对题干、题号、选项、分值一致；答案另行多源核对。
+  sources:
+    - domain: 21cnjy.com
+      title: 2015年高考真题——地理（江苏卷） Word版含答案
+      url: https://zy.21cnjy.com/1868564
+      format: 网页文字版（含答案）
+      used_for: 题干、题号、选项、分值、答案
+    - domain: renrendoc.com
+      title: 新编高考真题：江苏高考地理试卷（含答案）
+      url: https://renrendoc.com/paper/327290252.html
+      format: 网页文字版（含答案）
+      used_for: 题干、题号、答案核对
+  question_text: 单项选择题第 1/3/17 题、双项选择题第 19 题、综合题第 27 题等题干、选项、分值两源逐题一致。
+  answer_key: |
+    单项选择：1 D、2 A、3 A、4 D、5 C、6 B、7 C、8 A、9 B、10 B、11 C、12 A、13 B、14 B、15 D、16 C、17 A、18 D。
+    双项选择：19 AC、20 CD、21 AB、22 BD、23 BD、24 BC、25 CD、26 BC。
+  rubric_note: 已检索两源，仅得参考答案与解析，未见含得分点与分值的官方评分细则；综合题各小问一律 not_found。
+
+sections:
+  - name: 选择题（单项选择题）
+    note: 本大题共 18 小题，每小题 2 分，共计 36 分。在每小题给出的四个选项中，只有一项是符合题目要求的。
+    materials:
+      S1: 图 1 为《清明上河图》（局部），反映了北宋都城东京（今河南开封）繁华的城市风貌。读图回答 1～2 题。（图见来源）
+      S2: 北京时间 2015 年 2 月 19 日零点钟声敲响时，某工程师在南极长城站参与了中央电视台春节联欢晚会微信抢红包活动。图 2 为长城站位置示意图。读图回答 3～4 题。（图见来源）
+      S3: 图 3 为安第斯山脉地理位置示意图。读图回答 5～6 题。（图见来源）
+      S4: 图 4 为历史上客家人南迁部分路线及客家民居——土楼景观图。读图回答 7～8 题。（图见来源）
+      S5: 图 5 为 2015 年 5 月 1 日 14 时亚洲部分地区海平面气压形势图。读图回答 9～10 题。（图见来源）
+      S6: 新疆牧民季节性地转场在冬、夏牧场之间。图 6 为新疆某地冬、夏牧场分布示意图。读图回答 11～12 题。（图见来源）
+      S7: 2015 年是“一带一路”国家战略积极推进年。图 7 为“一带一路”主要线路示意图。读图回答 13～14 题。（图见来源）
+      S8: 林线是指高海拔山地的森林分布上限。图 8 为根据我国各地山地监测数据以及气象资料模拟的林线高度分布示意图。读图回答 15～16 题。（图见来源）
+      S9: 图 9 为某冰川所在区域遥感影像，图 10 为根据 1973、2009 年遥感影像提取的该冰川分布图层（局部），图中每个方格面积表示 900 平方米。读图回答 17～18 题。（图见来源）
+    questions:
+      - {id: "1", type: 单项选择题, score: 2, material_ref: S1, stem: 东京城形成的最有利条件是, options: ["A. 文化底蕴深厚", "B. 商业繁荣发达", "C. 人口高度集聚", "D. 水陆交通便利"], answer: D, rubric: null, rubric_source: null, rubric_status: not_applicable, verified: true}
+      - {id: "2", type: 单项选择题, score: 2, material_ref: S1, stem: 东京的城市功能主要以, options: ["A. 行政功能为主", "B. 军事功能为主", "C. 文化功能为主", "D. 经济功能为主"], answer: A, rubric: null, rubric_source: null, rubric_status: not_applicable, verified: true}
+      - {id: "3", type: 单项选择题, score: 2, material_ref: S2, stem: 工程师微信抢红包的当地时间是, options: ["A. 2月18日12时", "B. 2月18日20时", "C. 2月19日4时", "D. 2月19日12时"], answer: A, rubric: null, rubric_source: null, rubric_status: not_applicable, verified: true}
+      - {id: "4", type: 单项选择题, score: 2, material_ref: S2, stem: 春节假期期间, options: ["A. 南京太阳从东北方升起", "B. 南京昼夜长短变化幅度增大", "C. 长城站日落时间推迟", "D. 长城站正午太阳高度角减小"], answer: D, rubric: null, rubric_source: null, rubric_status: not_applicable, verified: true}
+      - {id: "5", type: 单项选择题, score: 2, material_ref: S3, stem: 安第斯山脉南北狭长的原因是, options: ["A. 沿经线方向发育", "B. 沿火山地震带发育", "C. 沿板块作用边界发育", "D. 沿海陆作用边界发育"], answer: C, rubric: null, rubric_source: null, rubric_status: not_applicable, verified: true}
+      - {id: "6", type: 单项选择题, score: 2, material_ref: S3, stem: 下列地理现象成因与安第斯山脉密切相关的是, options: ["A. 巴西高原煤炭资源丰富", "B. 南美大陆地表径流主要流入大西洋", "C. 南美大陆西部沿海形成大渔场", "D. 巴西东南沿海有热带雨林气候分布"], answer: B, rubric: null, rubric_source: null, rubric_status: not_applicable, verified: true}
+      - {id: "7", type: 单项选择题, score: 2, material_ref: S4, stem: 沿客家人南迁路线依次呈现的自然景观是, options: ["A. 针叶林—落叶阔叶林—常绿阔叶林", "B. 落叶阔叶林—常绿硬叶林—热带雨林", "C. 落叶阔叶林—常绿阔叶林—热带雨林", "D. 针阔混交林—落叶阔叶林—常绿阔叶林"], answer: C, rubric: null, rubric_source: null, rubric_status: not_applicable, verified: true}
+      - {id: "8", type: 单项选择题, score: 2, material_ref: S4, stem: 客家人选择土楼这种独特房屋形态最主要的原因是, options: ["A. 安全防御", "B. 节约耕地", "C. 防雨保温", "D. 就地取材"], answer: A, rubric: null, rubric_source: null, rubric_status: not_applicable, verified: true}
+      - {id: "9", type: 单项选择题, score: 2, material_ref: S5, stem: 该日，下列地区可能, options: ["A. 江苏大部分地区遭受冻害", "B. 重庆发生滑坡泥石流", "C. 青海大部分地区普降暴雨", "D. 浙江沿海受台风袭击"], answer: B, rubric: null, rubric_source: null, rubric_status: not_applicable, verified: true}
+      - id: "10"
+        type: 单项选择题
+        score: 2
+        material_ref: S5
+        stem: 图中锋面系统过境前后，江苏天气变化与下列图示相符的是（选项为气温、气压变化曲线图，见图 5 所在页；A/B/C/D 四图见来源）
+        options: ["A. 图 A", "B. 图 B", "C. 图 C", "D. 图 D"]
+        answer: B
+        note: 选项原为图形，文字无法可靠还原，仅保留 A—D 标号，原图见来源链接。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - {id: "11", type: 单项选择题, score: 2, material_ref: S6, stem: 图中四条转场线路最合理的是, options: ["A. ①", "B. ②", "C. ③", "D. ④"], answer: C, rubric: null, rubric_source: null, rubric_status: not_applicable, verified: true}
+      - {id: "12", type: 单项选择题, score: 2, material_ref: S6, stem: 牧民转场主要受, options: ["A. 草场垂直分布影响", "B. 山前绿洲规模影响", "C. 草场水平分布影响", "D. 聚落分布的影响"], answer: A, rubric: null, rubric_source: null, rubric_status: not_applicable, verified: true}
+      - {id: "13", type: 单项选择题, score: 2, material_ref: S7, stem: 关于“丝绸之路经济带”东、西部沿海地区差异的描述，正确的是, options: ["A. 东部人口稠密，西部地广人稀", "B. 东部城市化进程快，西部城市化水平高", "C. 东部产业结构层次高，西部资源密集型产业发达", "D. 东部农业机械化程度高，西部农牧业发达"], answer: B, rubric: null, rubric_source: null, rubric_status: not_applicable, verified: true}
+      - {id: "14", type: 单项选择题, score: 2, material_ref: S7, stem: 某年 6 月至 8 月，一艘邮轮沿“21 世纪海上丝绸之路”，从福州出发，经孟买到威尼斯，下列对沿途地理现象的描述可信的是, options: ["A. 经南海时，遭遇梅雨阴雨连绵", "B. 经阿拉伯海时，多逆风逆水", "C. 经红海时，可见沿岸大片森林", "D. 经地中海时，遭遇连日狂风暴雨"], answer: B, rubric: null, rubric_source: null, rubric_status: not_applicable, verified: true}
+      - {id: "15", type: 单项选择题, score: 2, material_ref: S8, stem: 甲地位于喜马拉雅山东端，林线高于青藏高原其它地区。其主要原因是, options: ["A. 纬度低，气温较高", "B. 太阳辐射强，气温高", "C. 地势高，气温低、降水少", "D. 西南季风影响显著，水热条件好"], answer: D, rubric: null, rubric_source: null, rubric_status: not_applicable, verified: true}
+      - {id: "16", type: 单项选择题, score: 2, material_ref: S8, stem: 乙地森林多生长在地势较高的区域，而河谷和平地却少有分布，其主要原因是, options: ["A. 冷空气下沉，河谷气温低", "B. 地势低平，降水较少", "C. 冻土发育，排水不畅", "D. 位于背风坡，气候干燥"], answer: C, rubric: null, rubric_source: null, rubric_status: not_applicable, verified: true}
+      - {id: "17", type: 单项选择题, score: 2, material_ref: S9, stem: 图 9 中甲点所处的地形是, options: ["A. 山谷", "B. 山脊", "C. 冲积扇", "D. 盆地"], answer: A, rubric: null, rubric_source: null, rubric_status: not_applicable, verified: true}
+      - {id: "18", type: 单项选择题, score: 2, material_ref: S9, stem: 图 10 所示区域冰川面积变化的情况是, options: ["A. 减少了1800平方米", "B. 增加了1800平方米", "C. 增加了2700平方米", "D. 减少了2700平方米"], answer: D, rubric: null, rubric_source: null, rubric_status: not_applicable, verified: true}
+
+  - name: 选择题（双项选择题）
+    note: 本大题共 8 小题，每小题 3 分，共计 24 分。每小题有两个选项符合要求；全选对得 3 分，选错、少选或不选均不得分。
+    materials:
+      D1: 2011 年日本大地震导致的核泄漏已经影响到多个国家。据此回答 19～20 题。
+      D2: “国际慢城”是一种具有独特地方感的宜居城镇模式，要求人口在 5 万人以下、环境质量好、提倡传统手工业、无快餐区和大型超市等。图 11 为“国际慢城”桠溪镇的大山村土地利用今昔对比图。读图回答 21～22 题。（图见来源）
+      D3: 图 12 为 2011 年中国农业现代化发展水平类型分布格局图。读图回答 23～24 题。（图见来源）
+      D4: 图 13 为 1971—2008 年世界及部分国家人均碳排放与人均 GDP 变化率，图 14 为 1971、2008 年世界及部分国家单位 GDP 碳排放。读图回答 25～26 题。（图见来源）
+    questions:
+      - {id: "19", type: 双项选择题, score: 3, material_ref: D1, stem: 核泄漏物质随洋流扩散，下列国家受其影响较大的可能是, options: ["A. 加拿大", "B. 马来西亚", "C. 墨西哥", "D. 阿根廷"], answer: AC, rubric: null, rubric_source: null, rubric_status: not_applicable, verified: true}
+      - id: "20"
+        type: 双项选择题
+        score: 3
+        material_ref: D1
+        stem: 上述国家受影响海域，夏季表层海水等温线与下列示意图相符的是（选项为等温线示意图，见来源）
+        options: ["A. 图 A", "B. 图 B", "C. 图 C", "D. 图 D"]
+        answer: CD
+        note: 选项为图形，文字无法可靠还原，仅保留 A—D 标号，原图见来源链接。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+      - {id: "21", type: 双项选择题, score: 3, material_ref: D2, stem: 与“国际慢城”要求相符合的生产、生活方式是, options: ["A. 骑单车出行", "B. 经营手工业作坊", "C. 去速食店就餐", "D. 建大型游乐场"], answer: AB, rubric: null, rubric_source: null, rubric_status: not_applicable, verified: true}
+      - {id: "22", type: 双项选择题, score: 3, material_ref: D2, stem: 大山村在成为“国际慢城”前后，产业结构的变化是, options: ["A. 从传统农业到现代农业", "B. 从种植业到种植业与服务业相结合", "C. 从水稻种植业到商品谷物农业", "D. 从较单一的农作物到多种经济作物"], answer: BD, rubric: null, rubric_source: null, rubric_status: not_applicable, verified: true}
+      - {id: "23", type: 双项选择题, score: 3, material_ref: D3, stem: 下列叙述正确的是, options: ["A. Ⅱ区人口稠密是其农业现代化的重要推动力", "B. Ⅲ区内部不同省区间农业机械化水平差异大", "C. Ⅳ区具有耕地面积大、土地后备资源多的优势", "D. Ⅴ区自然条件差是限制其农业发展的重要因素"], answer: BD, rubric: null, rubric_source: null, rubric_status: not_applicable, verified: true}
+      - {id: "24", type: 双项选择题, score: 3, material_ref: D3, stem: 在现代农业发展规划中，可定位为粮食生产型农业区的省份主要位于, options: ["A. Ⅰ区", "B. Ⅲ区", "C. Ⅳ区", "D. Ⅴ区"], answer: BC, rubric: null, rubric_source: null, rubric_status: not_applicable, verified: true}
+      - {id: "25", type: 双项选择题, score: 3, material_ref: D4, stem: 下列说法正确的是, options: ["A. 美、日、德三国人均 GDP 变化率均低于人均碳排放变化率", "B. 美、日、德三国人均 GDP 与人均碳排放同步增长", "C. 美、日、德三国单位 GDP 碳排放最大的是美国", "D. 1971—2008 年单位 GDP 碳排放下降量最大的是中国"], answer: CD, rubric: null, rubric_source: null, rubric_status: not_applicable, verified: true}
+      - {id: "26", type: 双项选择题, score: 3, material_ref: D4, stem: 下列措施中能有效降低单位 GDP 碳排放的是, options: ["A. 控制人口数量", "B. 加快发展新能源", "C. 加强科技创新", "D. 缩减生产规模"], answer: BC, rubric: null, rubric_source: null, rubric_status: not_applicable, verified: true}
+
+  - name: 综合题（必做题）
+    note: 本大题共 3 题（第 27～29 题），共 40 分。
+    questions:
+      - id: "27"
+        type: 综合题
+        score: 14
+        material: |
+          材料一 即将修建的“中巴铁路”北起新疆喀什，南至巴基斯坦瓜达尔港。图 15 为“中巴铁路”规划线路及周边地区示意图。
+          材料二 图 16 为喀什和瓜达尔气候资料图。（图见来源）
+        stem: 27．阅读材料，回答下列问题。（14 分）
+        sub_questions:
+          - {id: "27(1)", type: 简答题, score: 2, stem: 瓜达尔港最主要的区位优势是______。 , answer: 邻近波斯湾和霍尔木兹海峡（邻近印度洋主航线和世界主要石油产地）, rubric: null, rubric_source: null, rubric_status: not_found, rubric_note: 未见官方评分细则。, verified: true}
+          - {id: "27(2)", type: 简答题, score: 4, stem: 喀什和瓜达尔两地气候的不同点是：______、______；喀什终年干燥少雨的原因是：______、______。 , answer: "喀什冬冷夏热，瓜达尔终年炎热；喀什夏季降水偏多，瓜达尔冬季降水偏多。深居内陆、地形闭塞。", rubric: null, rubric_source: null, rubric_status: not_found, rubric_note: 未见官方评分细则。, verified: true}
+          - {id: "27(3)", type: 简答题, score: 3, stem: 中巴铁路建设难度较大的主要自然原因是______、______、______。 , answer: 地势起伏大；地质条件复杂；部分路段气候高寒、冻土广布；部分路段沿线沙漠广布（任答 3 点）, rubric: null, rubric_source: null, rubric_status: not_found, rubric_note: 未见官方评分细则；答案页“任答 3 点”为答案原文，非评分细则。, verified: true}
+          - {id: "27(4)", type: 简答题, score: 2, stem: 印度河的主要补给类型是______、______。 , answer: 雨水、冰川融水, rubric: null, rubric_source: null, rubric_status: not_found, rubric_note: 未见官方评分细则。, verified: true}
+          - {id: "27(5)", type: 简答题, score: 3, stem: 印度河流域是人类古代文明发祥地之一。随着人类活动的加剧，许多繁华的古代城市不断受到沙漠的蚕食。该区域地理环境的变化对我国绿洲地区发展的启示是______。 , answer: 合理开发利用水资源，节约用水；控制人口数量；调整产业结构；保护生态环境等（任答 3 点）, rubric: null, rubric_source: null, rubric_status: not_found, rubric_note: 未见官方评分细则。, verified: true}
+
+      - id: "28"
+        type: 综合题
+        score: 13
+        material: |
+          材料一 2013 年，河北省粗钢产量占全球总产量的 11.6%，占全国产量的 23.9%。钢铁产业成为河北第一支柱产业。其中，唐山和张家口分别占全省产量近 50% 和 4%。
+          材料二 图 17 为河北省煤铁资源分布与水系图。（图见来源）
+        stem: 28．阅读材料，回答下列问题。（13 分）
+        sub_questions:
+          - {id: "28(1)", type: 简答题, score: 3, stem: 河北省成为我国主要钢铁工业基地的条件是______。 , answer: 煤、铁资源丰富；市场广阔；交通便利；工业基础好（任答 3 点）, rubric: null, rubric_source: null, rubric_status: not_found, rubric_note: 未见官方评分细则。, verified: true}
+          - {id: "28(2)", type: 简答题, score: 2, stem: 张家口发展钢铁工业对京津地区环境的影响是______。 , answer: 位于冬季风的上风向，易造成京津地区大气污染；位于水源地的上游，易造成京津地区水源污染, rubric: null, rubric_source: null, rubric_status: not_found, rubric_note: 未见官方评分细则。, verified: true}
+          - {id: "28(3)", type: 简答题, score: 4, stem: 分析河北省发展钢铁工业的利弊。利______；弊______。 , answer: "利：促进区域经济发展，增加就业机会，带动相关产业发展（任答 2 点）；弊：加剧水资源短缺，造成环境污染和生态破坏，加大能源、交通压力（任答 2 点）。", rubric: null, rubric_source: null, rubric_status: not_found, rubric_note: 未见官方评分细则。, verified: true}
+          - {id: "28(4)", type: 简答题, score: 4, stem: 河北省钢铁工业可持续发展的途径是______。 , answer: 调整钢铁工业布局；加大科技投入；优化钢铁产业结构（延长产业链，提高产品附加值）；加强环境保护, rubric: null, rubric_source: null, rubric_status: not_found, rubric_note: 未见官方评分细则。, verified: true}
+
+      - id: "29"
+        type: 综合题
+        score: 13
+        material: |
+          材料一 2014 年 10 月 29 日，国务院印发《关于调整城市规模划分标准的通知》。新的城市规模划分标准以城区常住人口为统计口径，将城市划分为五类七档（表 1）。
+          材料二 图 18 为某年江苏省城市地价及省辖市中心城市常住人口示意图。（图表见来源）
+        stem: 29．阅读材料，回答下列问题。（13 分）
+        sub_questions:
+          - {id: "29(1)", type: 简答题, score: 3, stem: 按新的城市规模划分标准，江苏省 13 个省辖市可分为______类______档，其中特大城市有______个。 , answer: "2 类 3 档；2 个。", rubric: null, rubric_source: null, rubric_status: not_found, rubric_note: 未见官方评分细则。, verified: true}
+          - {id: "29(2)", type: 简答题, score: 2, stem: 苏州的常住人口远大于户籍人口，主要由于______、______。 , answer: 经济发达；工业化、城市化水平高；外来务工人员多（任答 2 点）, rubric: null, rubric_source: null, rubric_status: not_found, rubric_note: 未见官方评分细则。, verified: true}
+          - {id: "29(3)", type: 简答题, score: 4, stem: 江苏省各城市地价空间分布的大致趋势是______，高地价带的城市主要沿______、______分布。对苏州和南通地价影响最大的城市是______。 , answer: 从南向北逐渐降低；京沪线、沪宁线、宁启线（任答 1 点）、长江；上海, rubric: null, rubric_source: null, rubric_status: not_found, rubric_note: 未见官方评分细则。, verified: true}
+          - {id: "29(4)", type: 简答题, score: 4, stem: 影响江苏省内各城市地价差异的主要因素有______、______。地价差异对低地价区产业发展的影响是______，对高地价区产业发展的影响是______。 , answer: 经济发展水平；城市人口规模；有利于承接产业转移；优化产业结构, rubric: null, rubric_source: null, rubric_status: not_found, rubric_note: 未见官方评分细则。, verified: true}
+
+  - name: 综合题（选做题）
+    note: 本题包括 A、B、C、D 四小题，请选定其中两题作答；若多做，按作答的前两题评分。每题 10 分，四选二计 20 分（本库不声明选考题合计满分）。
+    questions:
+      - id: "30A"
+        type: 选考题（海洋地理）
+        score: 10
+        material: 中国在夏威夷东南方海底区域（东北太平洋 C-C 海区）拥有一块多金属锰结核资源采矿区。图 19 为夏威夷群岛部分岛屿岩石年龄及东北太平洋海区位置示意图。（图见来源）
+        stem: 30.A [海洋地理] 读图回答下列问题。（10 分）
+        sub_questions:
+          - {id: "30A(1)", type: 简答题, score: 1, stem: 按照成因分类，夏威夷群岛是______岛。 , answer: 火山, rubric: null, rubric_source: null, rubric_status: not_found, rubric_note: 未见官方评分细则。, verified: true}
+          - {id: "30A(2)", type: 简答题, score: 3, stem: 夏威夷群岛位于______板块，该群岛所在地区板块运动方向是______，判断理由是______。 , answer: 太平洋；由东南向西北（自东向西）；岛屿岩石年龄由东南向西北逐渐变老, rubric: null, rubric_source: null, rubric_status: not_found, rubric_note: 未见官方评分细则。, verified: true}
+          - {id: "30A(3)", type: 简答题, score: 2, stem: 夏季，与夏威夷群岛所在海域相比，太平洋西岸同纬度海区海水盐度较低，原因是______、______。 , answer: 太平洋西岸正值雨季，河流淡水注入多；夏威夷群岛夏季受副热带高压控制，降水较少，蒸发旺盛（任答 2 点）, rubric: null, rubric_source: null, rubric_status: not_found, rubric_note: 未见官方评分细则。, verified: true}
+          - {id: "30A(4)", type: 简答题, score: 4, stem: 东北太平洋 C-C 海区海底地形为______，该海底地形特点是______。对我国而言，该海域属于______（①领海 ②毗连区 ③专属经济区 ④公海）。 , answer: 洋盆；地形平坦；④, rubric: null, rubric_source: null, rubric_status: not_found, rubric_note: 未见官方评分细则。, verified: true}
+      - id: "30B"
+        type: 选考题（城乡规划）
+        score: 10
+        material: 图 20 为某城市现状图。在河流水文站 50 年的观测记录中，两次大洪水水位分别达到 96m、93m。（图见来源）
+        stem: 30.B [城乡规划] 读图回答下列问题。（10 分）
+        sub_questions:
+          - {id: "30B(1)", type: 简答题, score: 1, stem: 该城市若规划合理，则盛行风向最可能是______。 , answer: 西风（西南风）, rubric: null, rubric_source: null, rubric_status: not_found, rubric_note: 未见官方评分细则。, verified: true}
+          - {id: "30B(2)", type: 简答题, score: 1, stem: M 地作为商业中心的优势是______。 , answer: 通达度高；位于商业活动集聚区（任答 1 点）, rubric: null, rubric_source: null, rubric_status: not_found, rubric_note: 未见官方评分细则。, verified: true}
+          - {id: "30B(3)", type: 简答题, score: 3, stem: 在甲、乙、丙、丁 4 地中，应优先选择______进行房地产开发，利用是______、______。 , answer: 甲；地势较高；可用地面积广；远离工业区（任答 2 点）, rubric: null, rubric_source: null, rubric_status: not_found, rubric_note: 未见官方评分细则。, verified: true}
+          - {id: "30B(4)", type: 简答题, score: 2, stem: 拟在 B 处修建一座大桥，其对城市的影响是______。 , answer: 加强河流上游两岸联系；缓解市区交通运输压力；促进桥北发展（任答 2 点）, rubric: null, rubric_source: null, rubric_status: not_found, rubric_note: 未见官方评分细则。, verified: true}
+          - {id: "30B(5)", type: 简答题, score: 3, stem: 拟在 S 处建一大型仓储物流中心，有利条件是______，不利条件是______、______。 , answer: 铁路运输便利；距离商业区近（任答 1 点）。地势较低，受洪水威胁；与工业区联系不便, rubric: null, rubric_source: null, rubric_status: not_found, rubric_note: 未见官方评分细则。, verified: true}
+      - id: "30C"
+        type: 选考题（旅游地理）
+        score: 10
+        material: 图 21 是京沪高铁及沿线主要旅游城市示意图。（图见来源）
+        stem: 30.C [旅游地理] 读图回答下列问题。（10 分）
+        sub_questions:
+          - {id: "30C(1)", type: 简答题, score: 2, stem: 按世界遗产分类，甲属于______，其最核心的旅游资源价值是______。 , answer: 世界文化遗产；历史文化价值, rubric: null, rubric_source: null, rubric_status: not_found, rubric_note: 未见官方评分细则。, verified: true}
+          - {id: "30C(2)", type: 简答题, score: 3, stem: 在高铁沿线景区中，游客倾向于选择世界遗产主要考虑的因素是______、______、______。 , answer: 知名度高；旅游资源质量好；旅游接待能力强, rubric: null, rubric_source: null, rubric_status: not_found, rubric_note: 未见官方评分细则。, verified: true}
+          - {id: "30C(3)", type: 简答题, score: 2, stem: 游客为获得泰山日出的最佳观赏效果，应注意选择______、______。 , answer: 最佳观赏位置；最佳观赏时机（时间、天气状况等）, rubric: null, rubric_source: null, rubric_status: not_found, rubric_note: 未见官方评分细则。, verified: true}
+          - {id: "30C(4)", type: 简答题, score: 3, stem: 节假日期间，泰山景区游客众多，形成“爆棚”现象，可能产生的主要问题是______。 , answer: 破坏旅游资源；造成环境污染；产生安全隐患；破坏旅游基础设施；扰乱社会秩序（任答 3 点）, rubric: null, rubric_source: null, rubric_status: not_found, rubric_note: 未见官方评分细则。, verified: true}
+      - id: "30D"
+        type: 选考题（环境保护）
+        score: 10
+        material: |
+          美国先后出台过多部有关土地利用的法规，如 1934 年出台“泰勒放牧法”，1935 年出台了“水土保持法”等，这些法规对美国资源与环境产生了深远影响。图 22 是美国过去 200 年来草地面积变化图。（图见来源）
+        stem: 30.D [环境保护] 阅读材料，回答下列问题。（10 分）
+        sub_questions:
+          - {id: "30D(1)", type: 简答题, score: 2, stem: 过去 200 年美国草地面积变化特点是______。 , answer: 总体呈下降趋势（先缓慢下降，后快速下降，再缓慢下降）, rubric: null, rubric_source: null, rubric_status: not_found, rubric_note: 未见官方评分细则。, verified: true}
+          - {id: "30D(2)", type: 简答题, score: 2, stem: 20 世纪 30 年代，美国中西部春季“黑风暴”频发，其产生的自然条件是______、______。 , answer: 春季多大风；天气干燥；生态环境脆弱（任答 2 点）, rubric: null, rubric_source: null, rubric_status: not_found, rubric_note: 未见官方评分细则。, verified: true}
+          - {id: "30D(3)", type: 简答题, score: 3, stem: “泰勒放牧法”和“水土保持法”对美国资源与环境产生的影响是______。 , answer: 限制土地过度开垦；缓解水土流失和土地荒漠化；有效保护草地资源, rubric: null, rubric_source: null, rubric_status: not_found, rubric_note: 未见官方评分细则。, verified: true}
+          - {id: "30D(4)", type: 简答题, score: 3, stem: 历史时期美国土地资源开发利用对我国的启示有______，针对我国国情，保护和合理利用草场资源还可以采取______等措施。 , answer: 建立健全土地利用政策；完善生态环境保护法规（任答 1 点）。行政手段、经济手段、技术手段、宣传教育（任答 2 点）, rubric: null, rubric_source: null, rubric_status: not_found, rubric_note: 未见官方评分细则。, verified: true}
