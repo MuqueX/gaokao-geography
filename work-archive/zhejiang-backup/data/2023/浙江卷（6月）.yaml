@@ -1,0 +1,668 @@
+meta:
+  year: 2023
+  paper: 浙江卷（6月）
+  region: 浙江
+  subject: 地理
+  exam_type: 新高考
+  total_score: 100
+  source:
+    name: 教习网（m.51jiaoxi.com）；微信公众号「中学地理课」；zizzs 答案 PDF
+    url: https://m.51jiaoxi.com/doc-14434626.html
+    accessed: 2026-11-29
+  completeness: full
+  notes: |
+    卷头原文：2023 年 6 月浙江省普通高校招生选考科目考试 地理。本试题卷分选择题和非选择题两部分，共 8 页，满分 100 分，考试时间 90 分钟。
+    结构：选择题Ⅰ 20×2＝40 分，选择题Ⅱ 5×3＝15 分，非选择题 26（12）、27（13）、28（20）共 45 分。
+    选择题Ⅰ、Ⅱ 与 26—28 题题干、题号、选项、分值由 51jiaoxi.com 与 mp.weixin.qq.com 两个不同域名逐题核对；参考答案取自 zizzs.com 答案 PDF（含第 28 题第 4 问），并由 51jiaoxi.com、21cnjy.com、gk100.com 交叉比对。
+    答案均为网络整理版/参考版，非浙江省教育考试院原件；第 4 题存在来源冲突，详见 verification.discrepancies 与该题 answer_note。
+    教习网 OCR 文本有明显讹字（如「相五融合」应为「相互融合」、「跟踪大阳」应为「跟踪太阳」、「甲、乙丙、丁」应为「甲、乙、丙、丁」），已据另一来源更正；「气候加干旱」「将扩大使用的面积」等疑似讹字保留原文并在 answer_note 说明。
+    原卷配图（共 29 幅）未取得可归档的真实图片文件，故不写 figures 字段；原图见各来源链接。
+    第 26 题三个小问的评分细则来自 ima.qq.com 知识库分享文档（网络整理版、含逐点分值），按 DATA_SPEC 标 found 并在 rubric_source 注明「二手」；第 27、28 题未找到含分值的细则，标 not_found。解析为可选字段，仅对有可查证来源的部分题目录入。
+
+verification:
+  method: dual_domain
+  status: verified
+  checked_at: 2026-11-29
+  rule: 两个及以上不同注册域名来源的同名试卷，题干、题号、选项与分值逐题一致，即判定试卷真实；答案另行多源比对，冲突记录不静默修改。
+  sources:
+    - domain: 51jiaoxi.com
+      title: 2023年高考真题——地理（浙江卷）（Word版附答案）
+      url: https://m.51jiaoxi.com/doc-14434626.html
+      format: 网页文字版（共 9 页）
+      used_for: 题干、选项、非选择题设问、参考答案
+    - domain: mp.weixin.qq.com
+      title: 高考真题2023年6月浙江省选考地理试题、答案及评析
+      url: http://mp.weixin.qq.com/s?__biz=MzI0MzY3Nzc0Mw==&mid=2247537566&idx=2&sn=6f9bacb9bb264ea125e46397310279a6
+      format: 网页文字版（公众号，来源标注「浙江考试、匠心地理」）
+      used_for: 题干、题号、各小问分值、选择题答案键
+    - domain: zizzs.com
+      title: 2023 年 6 月浙江省普通高校招生选考科目考试 地理 参考答案
+      url: https://cdn.zizzs.com/zixunzhan/202310/ce78ec4b-fcf2-4298-8694-b7da776cfe07.pdf
+      format: PDF（2 页）
+      used_for: 参考答案全文（含第 28 题第 4 问）、选择题答案键
+    - domain: 21cnjy.com
+      title: 2023年浙江省地理高考真题（含选择题答案）
+      url: https://zy.21cnjy.com/16276050
+      format: 网页文字快照
+      used_for: 选择题答案键、各小问分值、第 4 题解析旁证
+    - domain: gk100.com
+      title: 2023浙江高考地理真题及答案汇总
+      url: https://gk100.com/read_10918325.htm
+      format: 网页文字快照
+      used_for: 选择题答案键旁证
+    - domain: ima.qq.com
+      title: 2023年浙江6月高考地理选考试题评分细则（知识库分享文档）
+      url: https://ima.qq.com/wiki/?shareId=c2ed401d1ff90782ee77dabcfaa6c51c99e16393463ad7df3526f9024c111d46
+      format: 网页文字快照
+      used_for: 第 26 题评分细则（含得分点与分值）
+  question_text: |
+    逐题核对一致：第 1—2 题（稻鱼生态系统）、第 3—4 题（丹霞地貌）、第 5—6 题（钨矿产业链）、第 11—12 题（澳大利亚西部野外考察）、第 21 题（麦兹巴赫湖）、第 24—25 题（贵州锋面雨雾）题干与选项在 51jiaoxi.com 与 mp.weixin.qq.com 完全一致；第 26—28 题材料与设问一致，分值 12/13/20 分与公众号版一致。
+    51jiaoxi.com 的个别 OCR 讹字由 mp.weixin.qq.com 校正（相五→相互、大阳→太阳、乙丙→乙、丙），未改动题意。
+  answer_key: 1 B、2 A、3 A、4 D、5 D、6 A、7 A、8 C、9 D、10 C、11 B、12 C、13 C、14 A、15 A、16 B、17 C、18 D、19 D、20 C、21 B、22 C、23 D、24 B、25 A
+  discrepancies: |
+    第 4 题答案冲突：21cnjy.com（16276050、16820335）、gk100.com、mp.weixin.qq.com「中学地理课／地理李」等来源为 D（暖干），其解析以材料给出的「信风、副高控制→晴朗少雨、气温较高」为依据，逻辑自洽；zizzs.com 答案 PDF、51jiaoxi.com、985ks.com、ytowin.com 为 B（暖湿），其解析以「砂砾岩为流水沉积→气候湿润」为依据，但与材料给出的副高控制线索相悖。本库采用 D，并在此完整记录冲突；该题 verified 设为 false。
+    另一公众号转载（mp.weixin.qq.com，sn=3c0371b23084c2aef...）答案串作「11-15 DCCAA」，其第 11 题 D 与 51jiaoxi.com、zizzs.com、21cnjy.com、gk100.com 及多数解析版（B：①④⑤罗盘、放大镜、手持卫星定位仪）冲突，判为转录错误，未采用。
+    51jiaoxi.com 答案页缺第 28 题第(4)问，已由 zizzs.com 答案 PDF 补全。
+  rubric_note: |
+    已执行三组检索：(1)「2023 浙江 6月 选考 地理 评分细则 评分标准 参考答案 得分点」；(2)「2023年6月浙江选考地理 阅卷 给分点 26题 27题 28题 评分细则」；(3)「2023 高考地理 浙江卷 28题 评分标准 人工绿洲 扩展速度 方向 给分」。
+    结果：ima.qq.com 知识库分享文档《2023年浙江6月高考地理选考试题评分细则》给出第 26 题三个小问的逐点分值（二手、非省考试院原件），按 found 收录；zizzs.com、51jiaoxi.com、21cnjy.com、985ks.com、docin.com 仅给出参考答案与解析，无得分点与分值。第 27、28 题共 6 个小问一律 not_found、rubric 为 null，未以解析反推细则。
+
+sections:
+  - name: 选择题Ⅰ、Ⅱ
+    note: |
+      选择题Ⅰ（1—20 题）每小题 2 分，共 40 分；选择题Ⅱ（21—25 题）每小题 3 分，共 15 分。每小题列出的四个备选项中只有一个符合题目要求，不选、多选、错选均不得分。原图见来源链接。
+    materials:
+      M1: |
+        某城市公园引入稻鱼生态系统，将原来分割稻田的田埂用架空的木栈道修建成鱼道，取得了良好效益。下图为改造前后田埂和鱼道的示意图。（原图见来源链接）
+      M2: |
+        下图为广东某丹霞地貌景观图，该地貌主要发育于白垩纪的红色地层。该地质时期，当地主要受信风、副高控制。（原图见来源链接）
+      M3: |
+        战略性矿产资源的安全稳定是国内经济循环畅通的保障，也是国内国际相互融合的关键。我国钨矿资源丰富，却将其列入战略性矿产资源。下图为某企业钨全产业链内涵框架示意图。（原图见来源链接）
+      M4: |
+        城镇空间形态演变具有明显的动态特征。下图为我国某县级市不同时期城镇空间形态演变示意图。（原图见来源链接）
+      M5: |
+        下图为南半球部分海域水温分布和海水运动示意图。（原图见来源链接）
+      M6: |
+        某研学小组计划在澳大利亚西部开展一次旅行并做野外考察。下图 1 为该团队初拟的四条活动线路，图 2 为澳大利亚三种典型自然植被的景观图。（原图见来源链接）
+      M7: |
+        黄河三角洲海岸线始终在不断变化。1996 年黄河经人工改道朝东北方向入海。下图为 1996—2020 年黄河河口区汛期陆地面积变化统计图。（原图见来源链接）
+      M8: |
+        塔式光热发电是利用成千上万个独立跟踪太阳的定日镜，将阳光聚集到镜场中心的集热塔，通过能量转换来发电。下图 1 为青海某地塔式光热发电场景观图，图 2 为定日镜工作原理示意图。（原图见来源链接）
+      M9: |
+        在“双碳”目标背景下，湖泊湿地的生态修复是个重要的固碳举措。下图为湖泊湿地碳循环示意图。（原图见来源链接）
+      M10: |
+        一天内电力网络的供电量应与实际需求相匹配。下图为美国东部时间（西五区）一周每日不同时刻，平均发电量按来源划分的统计图，其中①②③表示三种不同类型的可再生能源发电量。（原图见来源链接）
+      M11: |
+        麦兹巴赫湖是典型的冰川堰塞湖。2022 年 6 月，湖泊不断接纳上游冰川融水，并于 7 月中旬发生溃决。下图示意四种冰水沉积物总量变化曲线。（原图见来源链接）
+      M12: |
+        2020 年，我国流动人口达 3.76 亿，比 2010 年增长约 70%，其中省际流动人口为 1.25 亿，占比为 33.2%（比 2010 年下降 5.6%）。流入（出）率为流入（出）人口占本省人口的比重。下表为 2020 年浙江、新疆、安徽、吉林四省区流入和流出人口统计表。
+        省（区）｜流入人口（万人）｜流入率（%）｜流出人口（万人）｜流出率（%）
+        甲｜1551｜2.5｜1152.1｜18.9
+        乙｜1618.7｜25.1｜236.2｜3.7
+        丙｜339.1｜13.1｜60.3｜2.3
+        丁｜100.2｜4.2｜241.4｜10.0
+      M13: |
+        贵州中西部地区冬季多出现水平能见度小于 1 千米的锋面雨雾，雾区位于锋线附近。下图为贵州某次锋面雨雾发生过程中，大致呈纬向分布的三个测站测得的能见度变化图。这次雨雾形成的气象条件是西南气流沿锋后弱冷平流爬升，形成弱降水。雨雾随锋面缓慢东移消亡。（原图见来源链接）
+    questions:
+      - id: "1"
+        type: 单项选择题
+        score: 2
+        material_ref: M1
+        stem: 修建鱼道的主要生态作用是（ ）
+        options: ["A. 扩大水稻播种", "B. 拓展生物通道", "C. 保障游客安全", "D. 增加雨水下渗"]
+        answer: B
+        analysis: |
+          架空的木栈道修建成鱼道，使原本被田埂分割的稻田连在一起，拓展了鱼类生长空间即生物通道，B 正确；未种植水稻，也未明显增加下渗或保障游客安全。（来源：微信「地理李」2023 浙江 6 月卷解析）
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "2"
+        type: 单项选择题
+        score: 2
+        material_ref: M1
+        stem: 下列地区最适合引进稻鱼生态系统的是（ ）
+        options: ["A. 江南丘陵", "B. 黄土高原", "C. 河西走廊", "D. 华北平原"]
+        answer: A
+        analysis: |
+          秦岭—淮河以南土地类型以水田为主，粮食作物以水稻为主；江南丘陵位于南方，水源充足，水稻种植面积大，适合引进稻鱼生态系统。（来源：微信「地理李」解析）
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "3"
+        type: 单项选择题
+        score: 2
+        material_ref: M2
+        stem: 该地貌景观的物质组成是（ ）
+        options: ["A. 砂砾岩", "B. 石灰岩", "C. 石英岩", "D. 花岗岩"]
+        answer: A
+        analysis: |
+          景观地层有明显层理结构，属沉积岩，石英岩为变质岩、花岗岩为岩浆岩，排除 C、D；图中有颗粒较大的砾石夹杂在砂岩中，属砂砾岩，A 正确。（来源：21cnjy 分类解析版）
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "4"
+        type: 单项选择题
+        score: 2
+        material_ref: M2
+        answer: D
+        answer_note: |
+          来源冲突题。21cnjy.com、gk100.com、微信「中学地理课」（来源标注浙江考试）及 21cnjy 分类解析版均为 D（暖干）；zizzs.com 答案 PDF、51jiaoxi.com 等为 B（暖湿）。本库采用 D，理由与全部冲突见 verification.discrepancies。
+        analysis: |
+          该红色地层发育于白垩纪，材料指出当时当地主要受信风、副高控制，晴朗天气为主、降水较少，且白垩纪气温较高，气候特征为暖干，D 正确。（来源：21cnjy 分类解析版、微信「地理李」解析）
+        stem: 该红色地层形成时期的气候特征为（ ）
+        options: ["A. 冷湿", "B. 暖湿", "C. 冷干", "D. 暖干"]
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: false
+
+      - id: "5"
+        type: 单项选择题
+        score: 2
+        material_ref: M3
+        stem: 将钨列入战略性矿产资源的主要原因是（ ）
+        options:
+          - "A. 防止钨矿供应链发生中断"
+          - "B. 主导钨矿上游产业链发展"
+          - "C. 推进钨矿产业链绿色发展"
+          - "D. 实现钨资源领域安全可控"
+        answer: D
+        analysis: |
+          钨可制造枪械、火箭喷嘴、穿甲弹等，具有战略意义，列入战略性矿产资源的主要目的是实现钨资源领域安全可控，D 正确。（来源：微信「地理李」解析）
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "6"
+        type: 单项选择题
+        score: 2
+        material_ref: M3
+        stem: 位于该企业钨全产业链下游的是（ ）
+        options: ["A. 钨制品的回收", "B. 钨矿石的贸易", "C. 钨矿勘探采掘", "D. 钨矿冶炼加工"]
+        answer: A
+        analysis: |
+          对钨矿工业废物回收利用、实现钨矿循环利用属于下游产业链；勘探采掘属上游，冶炼加工属中游，矿石贸易为出口原料。（来源：微信「地理李」解析）
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "7"
+        type: 单项选择题
+        score: 2
+        material_ref: M4
+        stem: 影响该城市空间形态变化的主要因素是（ ）
+        options: ["A. 地形地貌", "B. 环境保护", "C. 开发成本", "D. 防灾安全"]
+        answer: A
+        analysis: |
+          四幅图显示该县级市城镇空间形态主要沿河谷延伸，主要影响因素为地形地貌，A 正确。（来源：微信「地理李」解析）
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "8"
+        type: 单项选择题
+        score: 2
+        material_ref: M4
+        stem: 2015 年后，该城市的建设用地（ ）
+        options:
+          - "A. 沿交通线蔓延式快速发展"
+          - "B. 以周边卫星城镇用地为主"
+          - "C. 以城市更新改造利用为主"
+          - "D. 以城市中心工业用地为主"
+        answer: C
+        analysis: |
+          2015 年后城市用地规模无明显扩展，县级城市周边不可能有卫星城镇，故以城市更新改造利用为主，C 正确。（来源：微信「地理李」解析）
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "9"
+        type: 单项选择题
+        score: 2
+        material_ref: M5
+        stem: 图中甲、乙、丙、丁四处海域表层海水性质的比较，正确的是（ ）
+        options:
+          - "A. 甲密度最低"
+          - "B. 丁盐度最小"
+          - "C. 甲盐度大于丁"
+          - "D. 乙密度大于丙"
+        answer: D
+        analysis: |
+          甲纬度高、水温最低、密度最高，A 错；丁水温最高、盐度最高，B 错；甲水温低于丁故盐度小于丁，C 错；乙水温低于丙故密度高于丙，D 正确。（来源：微信「地理李」解析）
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "10"
+        type: 单项选择题
+        score: 2
+        material_ref: M5
+        stem: |
+          磷虾主要分布在约 50°S 以南的环南极洲海域，其栖息海域的营养物质主要来自于（ ）
+          ①大陆冰川融化 ②暖寒流的交汇 ③深层海水上升 ④西风漂流携带
+        options: ["A. ①②", "B. ①④", "C. ②③", "D. ③④"]
+        answer: C
+        analysis: |
+          南下的暖流与环绕南极大陆下沉的寒流相遇形成上升流，把深层海水丰富营养物质带至表层，②③正确；冰川融化与西风漂流携带营养物质有限，①④错。（来源：微信「地理李」解析）
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "11"
+        type: 单项选择题
+        score: 2
+        material_ref: M6
+        stem: |
+          本次野外地质考察应准备的工具是（ ）
+          ①罗盘 ②雨具 ③冲锋衣 ④放大镜 ⑤手持卫星定位仪
+        options: ["A. ①②④", "B. ①④⑤", "C. ②③⑤", "D. ③④⑤"]
+        answer: B
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "12"
+        type: 单项选择题
+        score: 2
+        material_ref: M6
+        stem: 若想在沿途欣赏到三种典型自然植被景观，则应选择线路（ ）
+        options: ["A. ①", "B. ②", "C. ③", "D. ④"]
+        answer: C
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "13"
+        type: 单项选择题
+        score: 2
+        material_ref: M7
+        stem: 下列遥感影像，能正确反映不同年份河口区汛期陆地形态变化先后顺序的是（ ）
+        options:
+          - "A. ①②④③"
+          - "B. ②①④③"
+          - "C. ②③④①"
+          - "D. ③②①④"
+        answer: C
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "14"
+        type: 单项选择题
+        score: 2
+        material_ref: M7
+        stem: 1996 年后，造成老河口陆地面积变化的主要原因是（ ）
+        options:
+          - "A. 海水运动的作用"
+          - "B. 黄土高原植被的恢复"
+          - "C. 上游水库的冲淤"
+          - "D. 汛期流域降水的变化"
+        answer: A
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "15"
+        type: 单项选择题
+        score: 2
+        material_ref: M8
+        stem: |
+          与浙江省相比，当地布局光热发电场的优势区位因素有（ ）
+          ①土地 ②太阳辐射 ③劳动力 ④电网分布
+        options: ["A. ①②", "B. ①③", "C. ②③", "D. ③④"]
+        answer: A
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "16"
+        type: 单项选择题
+        score: 2
+        material_ref: M8
+        stem: 定日镜工作期间，镜面朝向（图 2 所示）的水平和垂直转动方向分别是（ ）
+        options:
+          - "A. 顺时针 先逆时针后顺时针"
+          - "B. 顺时针 先顺时针后逆时针"
+          - "C. 逆时针 先顺时针后逆时针"
+          - "D. 逆时针 先逆时针后顺时针"
+        answer: B
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "17"
+        type: 单项选择题
+        score: 2
+        material_ref: M9
+        stem: 植物多样性增加对湖泊湿地固碳作用的影响是（ ）
+        options:
+          - "A. 土壤碳含量降低"
+          - "B. 根系吸碳量减少"
+          - "C. 碳净排放量降低"
+          - "D. 微生物活性减弱"
+        answer: C
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "18"
+        type: 单项选择题
+        score: 2
+        material_ref: M9
+        stem: 下列对湖泊湿地生态修复的措施，合理的是（ ）
+        options:
+          - "A. 减少湖滨植物，清除入湖污染物"
+          - "B. 放生外来物种，增加生物多样性"
+          - "C. 降低湖面水位，重建微生物群落"
+          - "D. 改变湿地地形，建设生态缓冲岛"
+        answer: D
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "19"
+        type: 单项选择题
+        score: 2
+        material_ref: M10
+        stem: 该国为平衡日内供电量与需求量，采取的主要措施是（ ）
+        options:
+          - "A. 增加原子能发电量"
+          - "B. 调整能源消费结构"
+          - "C. 拓宽电能进口渠道"
+          - "D. 调节燃气火力发电"
+        answer: D
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "20"
+        type: 单项选择题
+        score: 2
+        material_ref: M10
+        stem: 当太阳能发电量在 7 日达到最大值时，北京时间约为（ ）
+        options:
+          - "A. 7 日 1—2 时左右"
+          - "B. 7 日 7—8 时左右"
+          - "C. 8 日 3—4 时左右"
+          - "D. 8 日 8—9 时左右"
+        answer: C
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "21"
+        type: 单项选择题
+        score: 3
+        material_ref: M11
+        stem: 6—7 月期间，能反映湖泊冰水沉积物总量变化过程的曲线是（ ）
+        options: ["A. ①", "B. ②", "C. ③", "D. ④"]
+        answer: B
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "22"
+        type: 单项选择题
+        score: 3
+        material_ref: M12
+        stem: 我国省际流动人口占比下降主要原因是（ ）
+        options:
+          - "A. 沿海产业升级放缓"
+          - "B. 沿海经济增速下降"
+          - "C. 省际产业转移增加"
+          - "D. 省际交通条件改善"
+        answer: C
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "23"
+        type: 单项选择题
+        score: 3
+        material_ref: M12
+        stem: 表中甲、乙、丙、丁与各省区流动人口状况的对应关系，正确的是（ ）
+        options:
+          - "A. 甲——新疆"
+          - "B. 乙——安徽"
+          - "C. 丙——浙江"
+          - "D. 丁——吉林"
+        answer: D
+        analysis: |
+          乙流入率远高于流出率，为经济发达的浙江；丙流入率高于流出率且总量较小，为资源开发吸引人口的新疆；甲、丁为人口迁出区，吉林地处中部、气候寒冷、重工业衰退，人口迁出更明显，故丁为吉林，甲为安徽。（来源：21cnjy 分类解析版）
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "24"
+        type: 单项选择题
+        score: 3
+        material_ref: M13
+        stem: 三个测站的地理位置，自西向东依次排序正确的是（ ）
+        options: ["A. ①②③", "B. ①③②", "C. ②③①", "D. ③①②"]
+        answer: B
+        analysis: |
+          雨雾随锋面缓慢东移消亡，第一天①能见度最低、②最高，说明雨雾自东向西减弱，三站自西向东为①③②。（来源：21cnjy 分类解析版）
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "25"
+        type: 单项选择题
+        score: 3
+        material_ref: M13
+        stem: 本次锋面雨雾出现时，雾区地面以上气温垂直变化最接近的是（ ）
+        options: ["A. ①", "B. ②", "C. ③", "D. ④"]
+        answer: A
+        analysis: |
+          近地面为锋后弱冷平流、其上为西南暖气流，形成下冷上热的逆温层，随海拔升高气温略有升高，A 图符合。（来源：21cnjy 分类解析版）
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+  - name: 非选择题
+    note: 本大题共 3 小题，共 45 分。第 26 题 12 分、第 27 题 13 分、第 28 题 20 分。原图见来源链接。
+    materials:
+      M26: |
+        材料一 波士华城市带是美国工业化的重要发源地。20 世纪 60 年代以来，随着传统工业向外转移，该区域逐步发展成为世界重要金融、贸易中心和高科技产业基地。
+        材料二 图 1 为北美部分地区略图。图 2 为波士华城市带主要城市的支柱产业。（原图见来源链接）
+      M27: |
+        材料一 黄河上、中游蒸发的水汽会随大气环流输送，并在沿途形成降水。径流深度是单位流域面积上的径流总量。近年来，人类活动对黄河流域径流深度变化影响显著。
+        材料二 图 1 为黄河中上游流域略图。图 2 为黄河中游两个时期径流深度空间分布示意图。（原图见来源链接）
+      M28: |
+        材料一 绿洲是干旱气候区的特有景观，经过人类活动长期影响，部分天然绿洲和荒漠演变为人工绿洲。人工绿洲主要由农田、人工水域、村镇和绿洲城市等组成。天山北麓洪积、冲积作用形成山前倾斜平原，其上堆积的巨厚第四纪沉积物为地下水的储存、运移提供了良好的空间，是新疆人工绿洲分布较集中的区域。
+        材料二 图 1 为天山北麓部分地区略图。图 2 为洪积—冲积扇示意图。图 3 为天山北麓—古尔班通古特沙漠某剖面示意图。（原图见来源链接）
+    questions:
+      - id: "26"
+        type: 综合题
+        score: 12
+        material_ref: M26
+        stem: 阅读材料，完成下列问题。（12 分）
+        sub_questions:
+          - id: "26(1)"
+            type: 简答题
+            score: 2
+            stem: 简述产业转移对该城市带产业升级的积极作用。（2 分）
+            answer: |
+              促进产业结构的调整和优化；推动产业技术升级和自主创新。
+            answer_note: 参考答案来自 zizzs.com 答案 PDF（网络整理版），非省考试院原件。
+            rubric: |
+              ①腾出发展空间，促进生产要素向新兴产业集中（1分，前后半句都给分，最多一分）
+              ②提高环境质量，促进新兴产业发展（1分，前后半句都给分，最多一分）
+              补充：
+              ①腾笼换鸟，提供土地，腾出土地给分；用增加两字不给分。
+              ②环境相关正向描述都给分；新型，高端，新兴，高科技产业都给分（具体的产业）。
+            rubric_source: 二手：ima.qq.com 知识库分享文档《2023年浙江6月高考地理选考试题评分细则》（网络整理版，非省考试院原件）
+            rubric_status: found
+            rubric_note: 二手来源逐点给出分值，按 DATA_SPEC 以 found 收录；平台正文需客户端打开，所录为 WebSearch 页面文字快照。
+            verified: false
+
+          - id: "26(2)"
+            type: 简答题
+            score: 4
+            stem: 分析交通对该城市带产业分工格局形成的影响。（4 分）
+            answer: |
+              受海洋运输的影响，城市的产业主要位于沿海地区；具备航空运输的综合性枢纽城市大多发展金融、商贸等产业；巴尔的摩无航空运输，具备铁路公路等，因此发展国防工业和有色冶金产业；费城作为铁路干线与沿海交通线的交通枢纽，发展健康服务和制药产业，利于联系内陆地区。
+            answer_note: 参考答案来自 zizzs.com 答案 PDF（网络整理版），非省考试院原件。
+            rubric: |
+              ①促进生产要素的流动，产业间的交流（2分）
+              ②促进产业集聚（1分）
+              ③促进产业分工协作（1分）
+              补充：
+              ①要素，产业（具体的也行），流通，流动，交流，来往都给分，对外交流不给分。
+              ②集聚，集中，产业集群等都给分。
+              ③分工，协作，联系等都给分。
+            rubric_source: 二手：ima.qq.com 知识库分享文档《2023年浙江6月高考地理选考试题评分细则》（网络整理版，非省考试院原件）
+            rubric_status: found
+            rubric_note: 二手来源逐点给出分值，按 DATA_SPEC 以 found 收录。
+            verified: false
+
+          - id: "26(3)"
+            type: 简答题
+            score: 6
+            stem: 该城市带计划建设高铁，分析其有利的社会经济条件。（6 分）
+            answer: |
+              经济发达，资金充足；区域内人口密集，劳动力充足；沿线城市产业基础等雄厚，交通客货需求量大；城市带内科技发达，修建高铁技术高；沿线交通通达度好，运输建设材料便利。
+            answer_note: 参考答案来自 zizzs.com 答案 PDF（网络整理版），非省考试院原件。
+            rubric: |
+              ①城市带内城镇密集（1分）
+              ②城市间距离适宜（1分）
+              ③各城镇经济发达，分工协作（2分）
+              ④经贸往来频繁，职住分离，客流量大（2分）
+              关于①，写出城镇密集/大城市多，即给1分。
+              关于②，写出城市间距离适中/远近皆宜/城市间距离较近，即给1分。
+              关于③，写出经济发达/资金充足，即给1分，分工协作/技术力量强，即给1分。
+              关于④，写出经贸往来频繁/职住分离，即给1分，客流量大/市场需求大，即给1分。
+            rubric_source: 二手：ima.qq.com 知识库分享文档《2023年浙江6月高考地理选考试题评分细则》（网络整理版，非省考试院原件）
+            rubric_status: found
+            rubric_note: 二手来源逐点给出分值，按 DATA_SPEC 以 found 收录。
+            verified: false
+
+      - id: "27"
+        type: 综合题
+        score: 13
+        material_ref: M27
+        stem: 阅读材料，完成下列问题。（13 分）
+        sub_questions:
+          - id: "27(1)"
+            type: 简答题
+            score: 4
+            stem: 黄河中游地区两个时期径流深度空间分布的共同特点是________，并指出造成径流深度变化的主要人类活动。（4 分）
+            answer: |
+              ①南深北浅；②生产生活用水。
+            answer_note: 参考答案来自 zizzs.com 答案 PDF（网络整理版），非省考试院原件。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索 zizzs、51jiaoxi、21cnjy、ima.qq.com、985ks 等，仅得参考答案，无含分值的评分细则。
+            verified: false
+
+          - id: "27(2)"
+            type: 简答题
+            score: 3
+            stem: 黄河中上游流域蒸发后的再降水，太行山西侧明显多于黄土高原，分析其原因。（3 分）
+            answer: |
+              太行山西侧受西北风影响，黄河中上游蒸发的水汽受太行山地形抬升的作用，属于迎风坡的位置，降水量较多；而黄土高原受边缘海拔阻挡的影响，导致内部降水量少，且距海较远，气候加干旱，降水量较少。
+            answer_note: 参考答案来自 zizzs.com 答案 PDF（网络整理版），非省考试院原件；原文「气候加干旱」疑为「气候较干旱」之讹，保留原文。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 同上，未找到含分值的评分细则。
+            verified: false
+
+          - id: "27(3)"
+            type: 简答题
+            score: 6
+            stem: 有专家认为，“南水北调”西线引水有利于黄河中上游流域种植业发展。你是否赞同？试从水循环角度，说明你的理由。（6 分）
+            answer: |
+              赞同。“南水北调”西线引水，增加黄河中上游水量，进而增加中游流域内的地表径流，有利于区域内的种植业的灌溉；中上游河流流量增大，蒸发量加强，区域内水汽增加，降水量增加，有利于种植业的发展。
+            answer_note: 开放性试题，所录为网络整理版参考答案示例，非唯一答案。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 同上，未找到含分值的评分细则。
+            verified: false
+
+      - id: "28"
+        type: 综合题
+        score: 20
+        material_ref: M28
+        stem: 阅读材料，完成下列问题。（20 分）
+        sub_questions:
+          - id: "28(1)"
+            type: 简答题
+            score: 4
+            stem: 制约天然绿洲分布的主要因素是________，说出山前倾斜平原上天然绿洲的分布特点。（4 分）
+            answer: |
+              ①水源；②沿河流分布。
+            answer_note: 参考答案来自 zizzs.com 答案 PDF（网络整理版），非省考试院原件。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索 zizzs、51jiaoxi、21cnjy、ima.qq.com、985ks、book118 等，仅得参考答案/解析，无含分值的评分细则。
+            verified: false
+
+          - id: "28(2)"
+            type: 简答题
+            score: 4
+            stem: 指出人工绿洲土壤易受侵蚀的主要自然条件。（4 分）
+            answer: |
+              ①干旱，水源稀少，沙土为主；②植被覆盖率很低，固土能力弱；③距离沙漠近，更易受到风沙的侵蚀。
+            answer_note: 参考答案来自 zizzs.com 答案 PDF（网络整理版），非省考试院原件。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 同上，未找到含分值的评分细则。
+            verified: false
+
+          - id: "28(3)"
+            type: 简答题
+            score: 6
+            stem: 简析山前倾斜平原上、中、下部分别开垦农用地的适宜性。（6 分）
+            answer: |
+              上部：水源充足，且地下水位较浅，引水灌溉便利，且土层最为深厚；中部：地形坡度和缓，土壤间隙适中，透水性较强，气体流通好，且土壤较肥沃，开垦农用地种植，利于农作物的生长；下部：土壤最为肥沃，地下水河地表水充足，灌溉便利地形较为平坦。
+            answer_note: 参考答案来自 zizzs.com 答案 PDF（网络整理版），非省考试院原件；原文「地下水河地表水」疑为「地下水与地表水」之讹，保留原文。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 同上，未找到含分值的评分细则。
+            verified: false
+
+          - id: "28(4)"
+            type: 简答题
+            score: 6
+            stem: 分析影响人工绿洲扩展速度和方向的人类活动。（6 分）
+            answer: |
+              ①农业活动，灌溉农业的发展，将扩大使用的面积，增加人工绿洲扩展速度和方向；②城镇化的速度，城镇建设用地的快慢，将影响人工绿洲的进程；③灌溉工程的修建，水源是制约该区域发展的重要因素，因此人工灌溉工程的修建也将影响人工绿洲的扩展速度和方向；④防护林的建设也会影响绿洲的扩展和方向。
+            answer_note: 教习网答案页缺此问，本题答案由 zizzs.com 答案 PDF 补全（网络整理版，非省考试院原件）；原文「将扩大使用的面积」疑有讹字，保留原文。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 同上，未找到含分值的评分细则。
+            verified: false

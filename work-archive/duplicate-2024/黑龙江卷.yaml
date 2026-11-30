@@ -1,0 +1,606 @@
+meta:
+  year: 2024
+  paper: 黑龙江卷
+  region: 黑龙江
+  province: [黑龙江, 吉林, 辽宁]
+  subject: 地理
+  exam_type: 新高考
+  total_score: 100
+  source:
+    name: 中国教育在线·掌上高考（static-gkcx.gaokao.cn）
+    url: https://static-gkcx.gaokao.cn/upload/zhenti/20240613/1718250264_6379.pdf
+    accessed: 2026-11-29
+  completeness: full
+  notes: |
+    2024 年黑龙江省首次新高考，地理为普通高等学校招生选择性考试单科卷，满分 100 分，
+    不是全国卷（当年黑龙江语数外使用新课标Ⅱ卷，选择性考试科目为黑龙江卷）。原卷题名为
+    《2024 年黑龙江省普通高等学校招生选择性考试 地理》；该卷实为黑、吉、辽三省共用卷，
+    21 世纪教育网题录为《2024 年黑、吉、辽普通高等学校招生选择性考试地理试卷》。
+    选择题 16 题 × 3 分 = 48 分，非选择题 17—19 题共 52 分（17: 6+6+6；18: 4+6+6；19: 6+4+8）。
+    题干与题号以 gaokao.cn PDF 及 21cnjy 组卷网、985ks、微信原卷版逐题交叉核对；
+    参考答案以 gaokao.cn PDF 所附答案为准，均为网络整理版/解析版，非省级考试院发布的官方答案文件。
+    题图取自 21cnjy 题图服务器（tikupic.21cnjy.com），原始网页与文本见 papers/2024/黑龙江卷/。
+    评分细则未获可信原件，17—19 题各小问一律标记 not_found，见 verification.rubric_note。
+
+verification:
+  method: dual_domain
+  status: verified
+  checked_at: 2026-11-29
+  rule: 两个及以上不同注册域名的同一份试卷，题干、题号、选项与分值逐题一致即判定试卷真实；答案另以多源比对裁定，冲突写入 discrepancies。
+  sources:
+    - domain: gaokao.cn
+      title: 2024年黑吉辽地理高考真题（含2024年黑吉辽地理高考答案）
+      url: https://static-gkcx.gaokao.cn/upload/zhenti/20240613/1718250264_6379.pdf
+      format: PDF
+      used_for: 题干、题号、选项、分值、答案
+    - domain: 985ks.com
+      title: 2024年黑龙江高考地理试题及答案
+      url: http://www.985ks.com/show/172959.html
+      format: 网页文字版
+      used_for: 题干、答案、解析
+    - domain: qq.com
+      title: 2024年高考地理（黑、吉、辽卷）
+      url: http://mp.weixin.qq.com/s?__biz=MzU4OTcyMjA3MA==&mid=2247543424&idx=1&sn=78fa6314e52eb1f5254d2ac2dc90ac8f
+      format: 微信公众号文章（原卷全文，含各小问分值）
+      used_for: 题干、小问分值、参考答案
+    - domain: zujuan.21cnjy.com
+      title: 【高考真题】2024年黑、吉、辽普通高等学校招生选择性考试地理试卷
+      url: https://zujuan.21cnjy.com/paper/view/5313945
+      format: 网页题库
+      used_for: 题干、题号、选项、题图
+    - domain: zy.21cnjy.com
+      title: 2024年黑吉辽卷普通高等学校招生选择性考试--地理(解析版)
+      url: https://zy.21cnjy.com/23405964
+      format: 网页文字版（解析版）
+      used_for: 答案、解析
+    - domain: renrendoc.com
+      title: 2024年黑龙江省普通高等学校招生选择性考试 地理
+      url: https://www.renrendoc.com/paper/342377326.html
+      format: 网页预览
+      used_for: 题干、答案
+    - domain: book118.com
+      title: 2024年高考地理试题与评分.pdf（声称含2024年黑吉辽地理及评分细则）
+      url: https://max.book118.com/html/2026/0916/5134123003013322.shtm
+      format: 网页预览（仅2页）
+      used_for: 评分细则检索（答案串冲突，未采用）
+  question_text: |
+    逐题一致：gaokao.cn PDF、21cnjy 组卷网、985ks、微信原卷版四源的 16 道选择题题干、题号、
+    选项与分值完全一致；17—19 题的材料与小问设置一致；各小问分值取自微信原卷版
+    （17: 6/6/6；18: 4/6/6；19: 6/4/8，合计 52 分）。
+  answer_key: |
+    1.B  2.D  3.D  4.C  5.D  6.A  7.C  8.D  9.B  10.C  11.A  12.A  13.B  14.D  15.B  16.A
+    （与 gaokao.cn PDF 所附答案、21cnjy 解析版 23405964、985ks、renrendoc 342377326、微信原卷版一致）
+  discrepancies: |
+    1. 微信公众号《2024年黑龙江高考地理真题详细解析》给出 1.C、2.B、12.C，与 gaokao.cn PDF 及多数来源冲突，未采用。
+    2. 21cnjy 解析版（zy.21cnjy.com/23405964）第 11 题给出 B，而同站精品解析（zy.21cnjy.com/20632027）给出 A，站内自相矛盾；本库采用 gaokao.cn PDF 的 11.A。
+    3. 人人文库 336304987 第 16 题给出 D，与其余来源的 16.A 冲突，未采用。
+    4. 微信公众号"爱折腾的小霞啊哈"详细解答第 9 题给出 A，与 gaokao.cn PDF 及多数来源的 9.B 冲突，未采用。
+    5. book118《2024年高考地理试题与评分.pdf》选择题答案串为 CBDCDACDACADBDBA，与 gaokao.cn PDF 严重冲突，判定为不可靠版本，未采用其答案与细则。
+    6. 第 13 题选项 B 在个别来源写作"水位涨落挟带"，本库从多数来源写作"水位涨落携带"。
+    7. 第 19(3) 题：21cnjy 解析版称 4 月沙尘传输强度更强、路径偏南；gaokao.cn PDF 所附答案与微信原卷版称"强度有所降低，路径由向东转变为向东和向东南方向"。本库以 gaokao.cn PDF 答案为准，异说见该题 answer_note。
+  rubric_note: |
+    已执行三组检索：①"2024 黑吉辽 地理 评分细则 选择性考试 官方 阅卷"；②"2024 黑龙江 高考地理 阅卷 给分点 评分标准 17 18 19"；③"2024年黑吉辽卷地理 参考答案 评分参考 得分点 分值 省考试院"。
+    仅在 book118.com 找到《2024年高考地理试题与评分.pdf》（2026-09-17 上传，二手），标题声称含"2024年黑吉辽普通高等学校选择性考试 地理及评分细则"，但：
+    (a) 其选择题答案串 CBDCDACDACADBDBA 与 gaokao.cn PDF 及多数来源严重冲突；
+    (b) 2 页预览中仅第 17(1) 题逐点给出分值（每点 2 分），第 17(2) 题只列要点、未标分值，第 17(3)、18、19 题细则未在预览中出现；
+    (c) 未见省考试院发布的官方评分细则原件。
+    按"找不到就留空、禁止用解析反推细则"的铁律，17、18、19 题各小问一律 rubric_status: not_found、rubric: null。
+
+sections:
+  - name: 选择题
+    note: 本题共 16 小题，每小题 3 分，共 48 分。在每小题给出的四个选项中，只有一项是符合题目要求的。
+    materials:
+      M1: |
+        液化天然气接收站是接卸和存储船运液化天然气的能源基础设施，通过管道等方式将天然气外输到消费地，具有调峰保供的功能。江苏盐城接收站建在滨海港区内的滩涂上，是全球一次性建成的规模最大接收站，2022 年 9 月开始运营。该站包括专用泊位、管网和 10 座大型储罐等，占地面积较大。接收站还规划建设冷能利用、燃气发电和制氢等附属设施。据此完成 1～3 题。
+      M2: |
+        塿土主要分布于陕西关中盆地，是自然土壤在数千年耕作过程中经粪土堆垫改良形成的人为土。在剖面上覆盖层与原土壤层叠置，形似"楼层"（如图）。其中，黏化层质地黏重、呈褐色或红褐色。据此完成 4～5 题。
+      M3: |
+        埃森登机场曾是墨尔本近郊的综合性国际机场。1971 年，墨尔本新机场投入运营，埃森登机场转变为以公务、商务、紧急救援等职能为主的专用机场。随着机场职能的改变，埃森登机场区域利用自身区位优势，将航空与城市商业融合，成为墨尔本西北部新兴商业中心，逐步发展为"空港城市"。据此完成 6～7 题。
+      M4: |
+        河谷演化过程中，受坡度、地下水位、地表组成物质等因素的影响，植被会发生地方性分异，各地貌位置的植被处于向地带性植被（与气候相适应的稳定性植被）演替的不同阶段。如图示意暖温带湿润季风气候区某河谷地貌形态。据此完成 8～9 题。
+      M5: |
+        专业服务在美国属于高技术产业部门，为其他部门或消费者提供（咨询、法律、计算机等）专业知识与技术服务。通常，专业服务集聚分布于中央商务区。如图示意部分高技术产业部门在纳什维尔大都市区的集聚分布状况。据此完成 10～11 题。
+      M6: |
+        水体性质、运动和库区环境等因素影响水库浮游动物生物量及其分布。恰甫其海是位于新疆伊犁谷地特克斯河上的水库，周边植被以草原为主。水库消落区主要分布在南岸。如图为 2019 年 6 月和 9 月恰甫其海表层浮游动物生物量等值线图。据此完成 12～13 题。
+      M7: |
+        黄河三角洲村落空间形态具有明显的水适应性特征。在"河、塘、田、路、居"五因子的数量、分布等长期影响下，黄河三角洲的村落表现出团状、带状、指状 3 种典型空间形态。图 1 为黄河三角洲典型村落分布图。图 2 示意黄河三角洲村落空间形态。据此完成 14～16 题。
+    questions:
+      - id: "1"
+        type: 单项选择题
+        score: 3
+        material_ref: M1
+        stem: 盐城接收站高效运营的必要条件是（　　）
+        options:
+          - "A. 本地能源消费增长"
+          - "B. 能源消费峰谷差大"
+          - "C. 航道防淤清淤保障"
+          - "D. 港区外可用地充足"
+        answer: B
+        analysis: |
+          接收站具有调峰保供功能，只有能源消费峰谷差大、调峰保供需求量大，才能高效运营；本地消费增长反而减少外运量，管道运输无需航道防淤清淤，港区外用地不是必要条件。
+        answer_note: 网络整理版答案（gaokao.cn PDF 所附答案 + 多源解析版），非官方评分文件。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "2"
+        type: 单项选择题
+        score: 3
+        material_ref: M1
+        stem: 盐城接收站将建设附属设施是为了（　　）
+        options:
+          - "A. 保障区域能源供给"
+          - "B. 提高能源利用效率"
+          - "C. 减少温室气体排放"
+          - "D. 优化一次能源结构"
+        answer: D
+        analysis: |
+          冷能利用、燃气发电、制氢拓展了天然气应用领域，优化了以天然气为主的一次能源结构；附属设施本身并不直接保障区域能源供给。
+        answer_note: 网络整理版答案；个别来源标 B，已按 gaokao.cn PDF 裁定为 D。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "3"
+        type: 单项选择题
+        score: 3
+        material_ref: M1
+        stem: 能够提升盐城接收站天然气调峰保供能力的是（　　）
+        options:
+          - "A. 扩建专用泊位"
+          - "B. 接入干线管网"
+          - "C. 扩展外输方式"
+          - "D. 增加存储规模"
+        answer: D
+        analysis: |
+          调峰保供的核心在于储存规模，增加存储规模、加大储气库建设可直接提升调峰能力；扩建泊位、接入管网、扩展外输方式主要影响接卸与输送能力。
+        answer_note: 网络整理版答案（gaokao.cn PDF 所附答案 + 多源解析版），非官方评分文件。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "4"
+        type: 单项选择题
+        score: 3
+        material_ref: M2
+        stem: |
+          粪土堆垫的主要目的是增加土壤（　　）
+          ①水分　②孔隙　③矿物质　④腐殖质
+        options:
+          - "A. ①②"
+          - "B. ①③"
+          - "C. ②④"
+          - "D. ③④"
+        answer: C
+        analysis: |
+          粪土含有机质，分解后增加腐殖质（④）并形成孔隙、改善通气透水（②）；当地降水可满足作物需求，矿物质主要来自成土母质，①③错误。
+        answer_note: 网络整理版答案（gaokao.cn PDF 所附答案 + 多源解析版），非官方评分文件。
+        figures:
+          - id: "塿土剖面图"
+            image: papers/2024/黑龙江卷/pages/q4-5_soil.png
+            note: 第 4～5 题共用，黏化层质地黏重、呈褐色或红褐色
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "5"
+        type: 单项选择题
+        score: 3
+        material_ref: M2
+        stem: 黏化层形成时期的气候特征是（　　）
+        options:
+          - "A. 冷干"
+          - "B. 冷湿"
+          - "C. 暖干"
+          - "D. 暖湿"
+        answer: D
+        analysis: |
+          黏化层质地黏重、呈褐色或红褐色，指示温暖湿润气候下有机质积累与土壤胶体形成、铁铝氧化物富集。
+        answer_note: 网络整理版答案（gaokao.cn PDF 所附答案 + 多源解析版），非官方评分文件。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "6"
+        type: 单项选择题
+        score: 3
+        material_ref: M3
+        stem: 埃森登机场作为专用机场，以下最可能成为其客源的行业是（　　）
+        options:
+          - "A. 金融服务业"
+          - "B. 仓储物流业"
+          - "C. 批发零售业"
+          - "D. 休闲旅游业"
+        answer: A
+        analysis: |
+          该机场以公务、商务、紧急救援为主，金融服务业商务出行频繁，最可能成为其客源；仓储物流、批发零售与休闲旅游对专用公务机场需求小。
+        answer_note: 网络整理版答案（gaokao.cn PDF 所附答案 + 多源解析版），非官方评分文件。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "7"
+        type: 单项选择题
+        score: 3
+        material_ref: M3
+        stem: |
+          埃森登机场区域发展成为墨尔本西北部新兴商业中心的有利条件是（　　）
+          ①市场规模较大　②基础设施完备　③劳动力价格低　④空陆交通便捷
+        options:
+          - "A. ①②"
+          - "B. ①③"
+          - "C. ②④"
+          - "D. ③④"
+        answer: C
+        analysis: |
+          原国际机场基础设施完备（②）、空陆交通便捷（④）；近郊市场规模相对较小，业务以商务为主对劳动力价格不敏感。
+        answer_note: 网络整理版答案（gaokao.cn PDF 所附答案 + 多源解析版），非官方评分文件。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "8"
+        type: 单项选择题
+        score: 3
+        material_ref: M4
+        stem: 图中现存植被最接近地带性植被的地貌位置是（　　）
+        options:
+          - "A. 甲"
+          - "B. 乙"
+          - "C. 丙"
+          - "D. 丁"
+        answer: D
+        analysis: |
+          丁为河谷中坡度较大的坡地，地下水位适中，发育与当地暖温带湿润季风气候相适应的温带落叶阔叶林，最接近地带性植被。
+        answer_note: 网络整理版答案（gaokao.cn PDF 所附答案 + 多源解析版），非官方评分文件。
+        figures:
+          - id: "河谷地貌形态图"
+            image: papers/2024/黑龙江卷/pages/q8-9_valley.png
+            note: 第 8～9 题共用
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "9"
+        type: 单项选择题
+        score: 3
+        material_ref: M4
+        stem: 如果流域整体构造抬升，最早演替为地带性植被的是（　　）
+        options:
+          - "A. 河漫滩草甸"
+          - "B. 洪积扇灌丛"
+          - "C. 沟谷沼泽林"
+          - "D. 分水岭疏林"
+        answer: B
+        analysis: |
+          构造抬升后河谷与坡地的水分输入、输出差异缩小，距已有地带性植被的坡地最近的洪积扇灌丛最早演替为温带落叶阔叶林。
+        answer_note: 以 gaokao.cn PDF 的 9.B 为准；个别来源标 A，已记入 verification.discrepancies。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "10"
+        type: 单项选择题
+        score: 3
+        material_ref: M5
+        stem: 与集聚在中央商务区相比，纳什维尔的专业服务集聚地（　　）
+        options:
+          - "A. 人才更充裕"
+          - "B. 交通更便利"
+          - "C. 租金成本更低"
+          - "D. 服务对象更多"
+        answer: C
+        analysis: |
+          中央商务区人才、交通与服务对象占优；专业服务集聚地远离中央商务区，地价与租金成本更低。
+        answer_note: 网络整理版答案（gaokao.cn PDF 所附答案 + 多源解析版），非官方评分文件。
+        figures:
+          - id: "纳什维尔高技术产业集聚分布图"
+            image: papers/2024/黑龙江卷/pages/q10-11_nashville.png
+            note: 第 10～11 题共用
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "11"
+        type: 单项选择题
+        score: 3
+        material_ref: M5
+        stem: 纳什维尔专业服务的集聚能够（　　）
+        options:
+          - "A. 带动新的商务中心形成"
+          - "B. 促使生物技术公司集聚地北移"
+          - "C. 带动新的人口核心形成"
+          - "D. 促使通信技术公司集聚地南移"
+        answer: A
+        analysis: |
+          专业服务集聚吸引相关企业与人员，可带动新的商务中心形成；与生物技术、通信技术公司集聚地的南北移动无必然联系，也不直接形成人口核心。
+        answer_note: 以 gaokao.cn PDF 的 11.A 为准；21cnjy 一解析版标 B，已记入 verification.discrepancies。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "12"
+        type: 单项选择题
+        score: 3
+        material_ref: M6
+        stem: 影响 6 月恰甫其海表层浮游动物生物量分布的主要因素是（　　）
+        options:
+          - "A. 透明度"
+          - "B. 流量"
+          - "C. 营养盐"
+          - "D. 流向"
+        answer: A
+        analysis: |
+          6 月丰水期入库泥沙沉降使离库尾越远水体透明度越高，光照条件改善、浮游植物繁殖，浮游动物生物量随之增大。
+        answer_note: 以 gaokao.cn PDF 的 12.A 为准；个别来源标 C 或 D，已记入 verification.discrepancies。
+        figures:
+          - id: "恰甫其海浮游动物生物量等值线图"
+            image: papers/2024/黑龙江卷/pages/q12-13_reservoir.png
+            note: 第 12～13 题共用，2019 年 6 月和 9 月
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "13"
+        type: 单项选择题
+        score: 3
+        material_ref: M6
+        stem: 9 月恰甫其海南岸丰富的碎屑食物吸引浮游动物聚集，这些碎屑食物主要来源于（　　）
+        options:
+          - "A. 底泥扰动上浮"
+          - "B. 水位涨落携带"
+          - "C. 表层水流汇集"
+          - "D. 河川径流输入"
+        answer: B
+        analysis: |
+          南岸消落区在水位涨落中反复出露、淹没，草原植被残体形成碎屑并被携带入水体；9 月平水期径流与底泥扰动均较弱。
+        answer_note: 选项 B 个别来源作"水位涨落挟带"，语义相同；网络整理版答案，非官方评分文件。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "14"
+        type: 单项选择题
+        score: 3
+        material_ref: M7
+        stem: 团状村落的主要特征是（　　）
+        options:
+          - "A. 前邻农田，后依河堤"
+          - "B. 塘路环绕，结构分散"
+          - "C. 塘田较多，零散分布"
+          - "D. 塘田包围，居路规整"
+        answer: D
+        analysis: |
+          团状村落集中于中心，外围被塘田包围，民居与道路布局规整有序；"前邻农田、后依河堤"为带状村落特征。
+        answer_note: 网络整理版答案（gaokao.cn PDF 所附答案 + 多源解析版），非官方评分文件。
+        figures:
+          - id: "黄河三角洲典型村落分布图（图1）"
+            image: papers/2024/黑龙江卷/pages/q14-16_village1.png
+            note: 第 14～16 题共用图 1
+          - id: "黄河三角洲村落空间形态示意图（图2）"
+            image: papers/2024/黑龙江卷/pages/q14-16_village2.png
+            note: 第 14～16 题共用图 2，含团状、带状、指状
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "15"
+        type: 单项选择题
+        score: 3
+        material_ref: M7
+        stem: 影响带状村落主轴线和骨架形成的主导因子是（　　）
+        options:
+          - "A. 河和田"
+          - "B. 河和路"
+          - "C. 路和居"
+          - "D. 路和田"
+        answer: B
+        analysis: |
+          带状村落主街道与黄河河道平行，线性轴线顺河延伸、民居多沿河与道路分布，主导因子为河与路。
+        answer_note: 网络整理版答案（gaokao.cn PDF 所附答案 + 多源解析版），非官方评分文件。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+      - id: "16"
+        type: 单项选择题
+        score: 3
+        material_ref: M7
+        stem: 指状村落集中分布在（　　）
+        options:
+          - "A. 远离黄河的耕种区"
+          - "B. 临近黄河的耕种区"
+          - "C. 远离黄河的盐荒区"
+          - "D. 临近黄河的盐荒区"
+        answer: A
+        analysis: |
+          指状村落沿道路伸展，受黄河河道影响较小，周边农田广布，故集中于远离黄河的耕种区。
+        answer_note: 以 gaokao.cn PDF 的 16.A 为准；人人文库 336304987 标 D，已记入 verification.discrepancies。
+        rubric: null
+        rubric_source: null
+        rubric_status: not_applicable
+        verified: true
+
+  - name: 非选择题
+    note: 本题共 3 小题，共 52 分。17 题 18 分、18 题 16 分、19 题 18 分。
+    questions:
+      - id: "17"
+        type: 综合题
+        score: 18
+        material: |
+          山西省偏关县地处黄土高原沟壑丘陵区，沟壑占全县总面积的 47.8%。经近 50 年综合治理，全县绿化率由 4% 增加到 40%。2019 年，国家实施黄河流域生态保护和高质量发展战略，偏关县坚持生态优先、绿色发展，推广优质杂粮种植，建设"非笼养"蛋鸡养殖基地，不断扩大养殖规模，并积极开拓国际市场。"非笼养"蛋鸡养殖采用清洁化生产方式和国际先进的健康养殖技术，创造优良的养殖环境，满足消费者对产品质量和安全的需求。产品健康、安全、可追溯，主要供给知名餐饮企业，现已获得"非笼养"国际标识许可和出口备案审核。
+        stem: 阅读文字材料，完成下列要求。
+        sub_questions:
+          - id: "17(1)"
+            type: 简答题
+            score: 6
+            stem: 简述偏关县发展"非笼养"蛋鸡养殖的优势条件。
+            answer: |
+              地处高原丘陵地形，面积广，适合发展养殖；生态环境优良；养殖技术先进；国家政策支持。
+            analysis: |
+              从高原丘陵区土地广阔、近 50 年治理使绿化率大幅提高、采用国际先进健康养殖技术、黄河流域生态保护和高质量发展战略政策支持等方面作答。
+            answer_note: 网络整理版参考答案（gaokao.cn PDF 附答案 + 微信原卷版），非官方评分文件。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索三组关键词，仅见 book118 二手文档声称含细则，但其答案串与 gaokao.cn PDF 冲突且预览不全，未采用；未见省考试院原件。
+            verified: false
+
+          - id: "17(2)"
+            type: 简答题
+            score: 6
+            stem: 分析市场因素对偏关县"非笼养"蛋鸡养殖发展的影响。
+            answer: |
+              随着消费水平提高，人们对农产品质量和安全的要求提高，促使"非笼养"养殖向高质量、专业化、规模化、标准化生产发展；产品可追溯，加强市场监督体系，保证产品品质，提高市场竞争力；促进蛋鸡养殖不断加大科技投入，提高产品品质，建立自己的品牌，满足高端市场的需求。
+            analysis: |
+              围绕消费升级对高质量安全食品的需求、产品可追溯与品牌建设、开拓国际市场等市场因素作答。
+            answer_note: 网络整理版参考答案（gaokao.cn PDF 附答案 + 微信原卷版），非官方评分文件。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索三组关键词；book118 二手文档对该问只列要点未给分值，按规则不得标 found；未见省考试院原件。
+            verified: false
+
+          - id: "17(3)"
+            type: 简答题
+            score: 6
+            stem: 说明"非笼养"蛋鸡养殖对偏关县绿色发展的积极作用。
+            answer: |
+              促进农业向高质量发展、绿色无污染转型；带动旅游业的发展；增加政府税收，完善当地基础设施，开发利用促进当地绿色能源；加强环境污染的防治。
+            analysis: |
+              从产业结构绿色转型、生态环境改善、带动相关产业与基础设施、防治污染等角度作答。
+            answer_note: 网络整理版参考答案（gaokao.cn PDF 附答案 + 微信原卷版），非官方评分文件。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索三组关键词，未见可信的含得分点与分值的评分细则原件。
+            verified: false
+
+      - id: "18"
+        type: 综合题
+        score: 16
+        material: |
+          乌波卢岛位于太平洋板块向印度洋板块俯冲带。第四纪以来，岩浆沿西北—东南向断裂间歇性喷出，形成多期火山岩。其中，Q1 火山岩抗蚀能力较弱，Q2、Q4 火山岩垂直节理和裂缝发育。各期火山岩表面土层厚度分别约为 900 cm、90 cm、35 cm。岛屿西部局部地方 Q1 火山岩出露，构成高岗。岛屿年平均降水量超过 3000 mm，但水资源较贫乏，其分布受岩性和地貌影响较大。如图示意乌波卢岛地形及不同时期火山岩空间分布。
+        stem: 阅读图文材料，完成下列要求。
+        figures:
+          - id: "乌波卢岛地形及火山岩分布图"
+            image: papers/2024/黑龙江卷/pages/q18_upolu.png
+            note: 第 18 题配图，原卷称"图7"
+        sub_questions:
+          - id: "18(1)"
+            type: 简答题
+            score: 4
+            stem: 说明乌波卢岛脊线的形成过程。
+            answer: |
+              岩浆沿西北—东南向断裂间歇性喷出，形成东北、西南较低，中间较高的地形；东北、西南断裂发育，外力作用较强，地势降低，形成中间脊线。
+            analysis: |
+              内力：多期岩浆沿断裂间歇喷出，形成中间高、两侧低的地形基础；外力：东北、西南断裂发育处受侵蚀较强而降低，残留中部形成脊线。
+            answer_note: 网络整理版参考答案（gaokao.cn PDF 附答案 + 微信原卷版），非官方评分文件。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索三组关键词，未见可信的含得分点与分值的评分细则原件。
+            verified: false
+
+          - id: "18(2)"
+            type: 简答题
+            score: 6
+            stem: 从岩性和地貌角度，分析乌波卢岛地表水资源东部多于西部的原因。
+            answer: |
+              西部以 Q4 火山岩为主，垂直节理和裂缝发育，地表水易下渗；东部以 Q1、Q2 火山岩为主，垂直节理和裂缝较少，地表水不易下渗；Q1 火山岩抗侵蚀能力较弱，易被侵蚀形成洼地，利于储水。
+            analysis: |
+              岩性上比较节理裂缝发育程度决定的下渗差异；地貌上东部 Q1 易被侵蚀成洼地，利于汇水储水。
+            answer_note: 网络整理版参考答案（gaokao.cn PDF 附答案 + 微信原卷版），非官方评分文件。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索三组关键词，未见可信的含得分点与分值的评分细则原件。
+            verified: false
+
+          - id: "18(3)"
+            type: 简答题
+            score: 6
+            stem: 简析乌波卢岛西部 Q1 火山岩高岗形成的原因，并推断外力作用下其地形的演化。
+            answer: |
+              Q1 时期岩浆喷出形成火山岩，经外力长时间的风化、侵蚀等大部分 Q1 火山岩已消失，只有部分表层 Q1 火山岩保留；后期火山喷发形成的火山岩覆盖了 Q1 时期的火山岩，Q1 火山岩上覆土层较厚，植被覆盖率较高，周围火山岩被侵蚀掉，Q1 时期保留的表层火山岩出露形成高岗。
+              高岗面积减少，海拔变低，坡度变缓；进一步被侵蚀可能形成沟谷或洼地。
+            analysis: |
+              Q1 岩层上覆土层厚、植被覆盖较好而抗蚀，周边新火山岩被侵蚀后残留成高岗；后续外力侵蚀使其面积缩小、海拔降低、坡度变缓，最终可能形成沟谷或洼地。
+            answer_note: 网络整理版参考答案（gaokao.cn PDF 附答案 + 微信原卷版），非官方评分文件。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索三组关键词，未见可信的含得分点与分值的评分细则原件。
+            verified: false
+
+      - id: "19"
+        type: 综合题
+        score: 18
+        material: |
+          2023 年 2～3 月北半球中高纬大气环流异常，导致沙源地气候异常暖干。持续偏暖偏干对沙源地地表物质产生重要影响。沙尘强度、传输路径等又与天气系统密切相关。图 1 为 2023 年 2～3 月北半球部分区域海平面气压距平（相对于多年气压平均值的差值）图。图 2 示意 2023 年春季两次沙尘天气中部分城市日最高 PM10 质量浓度的变化（图 2-a）和高、低压中心位置（均为当日 17 时）的变化（图 2-b）。
+        stem: 阅读图文材料，完成下列要求。
+        figures:
+          - id: "海平面气压距平图与沙尘天气图（图1、图2-a、图2-b）"
+            image: papers/2024/黑龙江卷/pages/q19_pressure.png
+            note: 第 19 题配图，一张图内含图 1、图 2-a、图 2-b
+        sub_questions:
+          - id: "19(1)"
+            type: 简答题
+            score: 6
+            stem: 根据海平面气压距平分布的主要特征，分析沙源地气候异常暖干的原因。
+            answer: |
+              欧亚大陆上空的大气环流异常，呈纬向带状分布；西伯利亚高压和东亚大槽偏弱，冷空气势力偏弱；蒙古国周边受高压异常控制，天气晴朗，降水稀少。
+            analysis: |
+              由气压距平图判断高纬环流带状分布、西伯利亚高压与东亚大槽偏弱使冷空气不易南下；沙源地受高压异常控制，晴朗少雨而升温蒸发旺盛。
+            answer_note: 网络整理版参考答案（gaokao.cn PDF 附答案 + 微信原卷版），非官方评分文件。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索三组关键词，未见可信的含得分点与分值的评分细则原件。
+            verified: false
+
+          - id: "19(2)"
+            type: 简答题
+            score: 4
+            stem: 说明持续偏暖偏干对沙源地地表物质的影响。
+            answer: |
+              持续偏暖，加热地表温度，土壤失墒，土质疏松；气候偏暖，蒸发偏强，积雪覆盖低，土壤易干化、开裂，阻碍植被生长；持续偏暖和偏干造成沙源地沙砾干燥松散，为沙尘暴的发生提供了极为有利的沙源条件。
+            analysis: |
+              偏暖使土壤失墒、蒸发增强，偏干使积雪少、植被返青生长受阻，最终形成大量干燥松散的沙源物质。
+            answer_note: 网络整理版参考答案（gaokao.cn PDF 附答案 + 微信原卷版），非官方评分文件。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索三组关键词，未见可信的含得分点与分值的评分细则原件。
+            verified: false
+
+          - id: "19(3)"
+            type: 简答题
+            score: 8
+            stem: 据图 2-a，指出与 3 月相比，4 月沙尘传输强度和路径的特点，结合图 2-b 分析差异产生的原因。
+            answer: |
+              特点：沙尘传输强度有所降低，路径由向东转变为向东和向东南方向。
+              原因：3 月蒙古高压气压值较高，势力较强，易形成超级沙尘暴，蒙古高压向东北方向移动，强沙尘暴侵袭我国东北地区；4 月蒙古高压气压值下降，势力减弱，冷高压强度较弱，沙尘传输强度较之前有所下降，蒙古高压向东南方向移动，在弱冷空气的作用下，沙尘粒子进一步向东南漂移。
+            analysis: |
+              据 PM10 浓度曲线比较传输强度与路径；据高、低压中心位置及移动方向解释差异：3 月高压强且向东北移动，4 月高压减弱且向东南移动。
+            answer_note: 以 gaokao.cn PDF 附答案为准；21cnjy 解析版称"4 月强度更强、路径偏南"，与此相反，异说已记入 verification.discrepancies。
+            rubric: null
+            rubric_source: null
+            rubric_status: not_found
+            rubric_note: 已检索三组关键词，未见可信的含得分点与分值的评分细则原件。
+            verified: false
